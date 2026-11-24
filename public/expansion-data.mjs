@@ -1110,7 +1110,7 @@ export const expansionDrafts=[
     "batch": 4,
     "name": "Garnet Atelier",
     "status": "review",
-    "photo": "/assets/expansion/n130-v1.png",
+    "photo": "/assets/expansion/n130-v2.png",
     "size": [
       1122,
       1402
@@ -1122,10 +1122,10 @@ export const expansionDrafts=[
       1402
     ],
     "sourceFace": [
-      38.8,
+      39.5,
       5.3,
-      13.5,
-      13.5
+      13,
+      14.2
     ],
     "background": "#451722",
     "ink": "#fff0dc",
@@ -1142,7 +1142,18 @@ export const expansionDrafts=[
       "editorial.coverLines.0.title": "THE DETAILS\nTHAT SET\nYOU APART",
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
-    }
+    },
+    "maskSrc": "/assets/expansion/masks/n130-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n130-v1.png",
+        "maskSrc": "/assets/expansion/masks/n130-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
   },
   {
     "id": "n131",
@@ -1190,7 +1201,7 @@ export const expansionDrafts=[
     "batch": 4,
     "name": "Cobalt Salon",
     "status": "review",
-    "photo": "/assets/expansion/n132-v1.png",
+    "photo": "/assets/expansion/n132-v2.png",
     "size": [
       1122,
       1402
@@ -1202,10 +1213,10 @@ export const expansionDrafts=[
       1402
     ],
     "sourceFace": [
-      44.4,
-      4.2,
-      11.3,
-      11.2
+      44.3,
+      4.7,
+      11.5,
+      11.4
     ],
     "background": "#143a77",
     "ink": "#fff2e3",
@@ -1222,7 +1233,18 @@ export const expansionDrafts=[
       "editorial.coverLines.0.title": "A BOLD\nPOINT\nOF VIEW",
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
-    }
+    },
+    "maskSrc": "/assets/expansion/masks/n132-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n132-v1.png",
+        "maskSrc": "/assets/expansion/masks/n132-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
   },
   {
     "id": "n133",
@@ -1230,7 +1252,7 @@ export const expansionDrafts=[
     "batch": 4,
     "name": "Desert Nocturne",
     "status": "review",
-    "photo": "/assets/expansion/n133-v1.png",
+    "photo": "/assets/expansion/n133-v2.png",
     "size": [
       1122,
       1402
@@ -1242,10 +1264,10 @@ export const expansionDrafts=[
       1402
     ],
     "sourceFace": [
-      43.4,
-      4.3,
-      13.8,
-      13.8
+      44,
+      4.8,
+      12.5,
+      12.8
     ],
     "background": "#c8a984",
     "ink": "#332a25",
@@ -1262,7 +1284,18 @@ export const expansionDrafts=[
       "editorial.coverLines.0.title": "A WORLD\nOF YOUR\nOWN",
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
-    }
+    },
+    "maskSrc": "/assets/expansion/masks/n133-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n133-v1.png",
+        "maskSrc": "/assets/expansion/masks/n133-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
   },
   {
     "id": "n134",
@@ -1310,7 +1343,7 @@ export const expansionDrafts=[
     "batch": 4,
     "name": "Orchid Sovereign",
     "status": "review",
-    "photo": "/assets/expansion/n135-v1.png",
+    "photo": "/assets/expansion/n135-v2.png",
     "size": [
       1122,
       1402
@@ -1342,7 +1375,18 @@ export const expansionDrafts=[
       "editorial.coverLines.0.title": "MADE\nTO STAND\nAPART",
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
-    }
+    },
+    "maskSrc": "/assets/expansion/masks/n135-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n135-v1.png",
+        "maskSrc": "/assets/expansion/masks/n135-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
   },
   {
     "id": "n136",
@@ -1470,7 +1514,7 @@ export const expansionDrafts=[
     "batch": 4,
     "name": "Emerald Pavilion",
     "status": "review",
-    "photo": "/assets/expansion/n139-v1.png",
+    "photo": "/assets/expansion/n139-v2.png",
     "size": [
       1122,
       1402
@@ -1502,10 +1546,21 @@ export const expansionDrafts=[
       "editorial.coverLines.0.title": "THE ROOTS\nOF A\nSIGNATURE",
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
-    }
+    },
+    "maskSrc": "/assets/expansion/masks/n139-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n139-v1.png",
+        "maskSrc": "/assets/expansion/masks/n139-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
   }
 ];
-export const expansionMaskIndex=Object.fromEntries(expansionDrafts.map(d=>[d.photo,{maskSrc:'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}]));
+export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));
 const clone=x=>structuredClone(x);
 export function projectForExpansionDraft(value){
  const d=typeof value==='string'?expansionDrafts.find(d=>d.id===value):value;if(!d||!expansionDrafts.some(item=>item.id===d.id))throw Error('Choose an available new design.');

@@ -1,0 +1,119 @@
+{
+  "id": "n132-v2",
+  "designId": "n132",
+  "sourceSrc": "/assets/expansion/n132-v2.png",
+  "maskSrc": "/assets/expansion/masks/n132-v2.png",
+  "sourceSha256": "9c61d872c0adac31b6688e4d148d98af2134fb341d4422b6713770cff8adad71",
+  "maskSha256": "98ec9020773c65e9d8a2a645a810813075a9bb56d096d05ee6c340c49eb3d0cd",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-v2-source-analysis+speaker-connected-component +v2-source-checked-feather-header-contours",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 174,
+      "mean": 254.91272015655576,
+      "opaqueFraction": 0.9973907371167645,
+      "over240Fraction": 0.9981735159817352
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        543,
+        121
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        589,
+        120
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        566,
+        174
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        550,
+        45
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCoutureFeathers": {
+      "point": [
+        360,
+        240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCoutureFeathers": {
+      "point": [
+        760,
+        275
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundBlueColumn": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundRightColumn": {
+      "point": [
+        980,
+        230
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundSetPanel": {
+      "point": [
+        140,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "repairRecord": "work\\design-goal\\leg-fixes\\n132-v2.json",
+  "opaquePixels": 242426,
+  "transparentPixels": 1239337
+}

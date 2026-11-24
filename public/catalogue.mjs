@@ -8,6 +8,7 @@ import {campaignTemplates,campaignSampleDimensions} from './campaign-designs.mjs
 import {referenceTemplates,referenceSampleDimensions} from './reference-designs.mjs';
 import {curatedTemplates,curatedSampleDimensions} from './curated-designs.mjs';
 import {selectedTemplates,selectionSnapshot} from './selected-template-data.mjs';
+import {expansionDrafts} from './expansion-data.mjs';
 
 // All sample photography is original AI artwork. Photos are shared across editable layouts.
 const additionalPhotos={
@@ -20,7 +21,7 @@ const additionalPhotos={
  'executive-onyx':{size:[1122,1402],face:[43,10,11,11],palette:['#181c20','#f4e9d6','#c3a16a']},
  'teal-gold-couture':{size:[1122,1402],face:[42.5,15,11,11],palette:['#073c42','#f4e9ca','#d2b269']}
 };
-export const sampleDimensions={...Object.fromEntries(Object.values(originalPhotographs).map(p=>[p.src,p.size])),...approvedDimensions,...curatedSampleDimensions,...referenceSampleDimensions,...campaignSampleDimensions,...editorialSampleDimensions,...Object.fromEntries(Object.entries(additionalPhotos).map(([id,p])=>['/assets/library/'+id+'.png',p.size])),...Object.fromEntries(selectedTemplates.map(s=>[s.assets.person,s.sampleSize]))};
+export const sampleDimensions={...Object.fromEntries(Object.values(originalPhotographs).map(p=>[p.src,p.size])),...approvedDimensions,...curatedSampleDimensions,...referenceSampleDimensions,...campaignSampleDimensions,...editorialSampleDimensions,...Object.fromEntries(Object.entries(additionalPhotos).map(([id,p])=>['/assets/library/'+id+'.png',p.size])),...Object.fromEntries(selectedTemplates.map(s=>[s.assets.person,s.sampleSize])),...Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,d.size],...(d.previousPhotos||[]).map(p=>[p.src,p.size])]))};
 const photos=new Map();
 for(const source of approved.filter(s=>s.editorial.layout==='scene')){
  const src=source.assets.person,id=src.split('/').at(-1).replace('.png','');

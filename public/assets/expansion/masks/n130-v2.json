@@ -1,0 +1,111 @@
+{
+  "id": "n130-v2",
+  "designId": "n130",
+  "sourceSrc": "/assets/expansion/n130-v2.png",
+  "maskSrc": "/assets/expansion/masks/n130-v2.png",
+  "sourceSha256": "576b2248946de1c1f0ad02549e92705f5f165de75c466d6b07aca340da639187",
+  "maskSha256": "80d8e94c3500ec52146b16580b82da639007c52d2e9398c2e9f54551c2e7244f",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-v2-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        475,
+        146
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        540,
+        146
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        507,
+        211
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        450,
+        50
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftWineShoulder": {
+      "point": [
+        315,
+        265
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightWineShoulder": {
+      "point": [
+        675,
+        280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundRedLacquer": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundCharcoalWall": {
+      "point": [
+        950,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "repairRecord": "work\\design-goal\\leg-fixes\\n130-v2.json",
+  "opaquePixels": 663801,
+  "transparentPixels": 752024
+}

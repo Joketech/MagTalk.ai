@@ -1,0 +1,135 @@
+{
+  "id": "n139-v2",
+  "designId": "n139",
+  "sourceSrc": "/assets/expansion/n139-v2.png",
+  "maskSrc": "/assets/expansion/masks/n139-v2.png",
+  "sourceSha256": "47ba1127f01840fcaac0629c74d0a5d8dbf1704500ccf5c34ee2ac6b8f481d3a",
+  "maskSha256": "48ac7679b578104be83364bb1ace77d52bbb43a6ffb4c4f3a24cf0a05ece5538",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-v2-source-analysis+speaker-connected-component +v2-source-checked-arm-contour",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        504,
+        102
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        555,
+        102
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        533,
+        154
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        500,
+        25
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "emeraldFeatherShoulder": {
+      "point": [
+        705,
+        270
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "emeraldBodice": {
+      "point": [
+        470,
+        365
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBareArm": {
+      "point": [
+        350,
+        360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundLimestoneArch": {
+      "point": [
+        100,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundColumn": {
+      "point": [
+        840,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundGardenFoliage": {
+      "point": [
+        970,
+        270
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundMonsteraProp": {
+      "point": [
+        120,
+        680
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "repairRecord": "work\\design-goal\\leg-fixes\\n139-v2.json",
+  "opaquePixels": 726071,
+  "transparentPixels": 805983
+}

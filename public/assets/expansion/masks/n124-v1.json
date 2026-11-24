@@ -1,0 +1,108 @@
+{
+  "id": "n124",
+  "sourceSrc": "/assets/expansion/n124-v1.png",
+  "maskSrc": "/assets/expansion/masks/n124-v1.png",
+  "sourceSha256": "cfbe4849669929ed3077b9af1928530b7aaa280150be30a1fbe44c50df019e28",
+  "maskSha256": "dc928789528405ac11b94c8203ca8d55377136b09d98295177a1d156e26bdb20",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 772604,
+  "transparentPixels": 744309,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 148,
+      "mean": 254.94358052668593,
+      "opaqueFraction": 0.9989450652496679,
+      "over240Fraction": 0.9990232085645073
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        465,
+        223
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        562,
+        216
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        519,
+        321
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCurls": {
+      "point": [
+        350,
+        140
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "orangeShoulder": {
+      "point": [
+        150,
+        350
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBareShoulder": {
+      "point": [
+        740,
+        500
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundTerracotta": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundGalleryWall": {
+      "point": [
+        900,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

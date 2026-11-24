@@ -1,0 +1,100 @@
+{
+  "id": "n128",
+  "sourceSrc": "/assets/expansion/n128-v1.png",
+  "maskSrc": "/assets/expansion/masks/n128-v1.png",
+  "sourceSha256": "dde34e1852358c1dbc6bb012e1a89173c22759764e840a19c12fe393b900b773",
+  "maskSha256": "1883ee3f304b2c7a7bc578890976515b19b7d6d25194aab1ec5704ac05d35574",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 885265,
+  "transparentPixels": 667648,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        527,
+        171
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        626,
+        166
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        582,
+        266
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chestnutWaves": {
+      "point": [
+        350,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cobaltShoulder": {
+      "point": [
+        900,
+        450
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundIvoryCurve": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundCobaltWall": {
+      "point": [
+        1000,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

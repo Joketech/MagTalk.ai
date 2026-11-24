@@ -1,0 +1,124 @@
+{
+  "id": "n123",
+  "sourceSrc": "/assets/expansion/n123-v1.png",
+  "maskSrc": "/assets/expansion/masks/n123-v1.png",
+  "sourceSha256": "5082572af85236624ad9475046ad075da344bb5a2103ba8d0c727417e74bba40",
+  "maskSha256": "0e69400c29fe1f08a64aa673c43209f82d7aec0c9946cf8118dbe7910d99a018",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component +source-connected-human-emerald-analysis",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 894327,
+  "transparentPixels": 657507,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        521,
+        127
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        589,
+        123
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        558,
+        183
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBob": {
+      "point": [
+        445,
+        240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBob": {
+      "point": [
+        635,
+        260
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "emeraldShoulder": {
+      "point": [
+        745,
+        285
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "emeraldTrousers": {
+      "point": [
+        790,
+        700
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundJadeArch": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundRecess": {
+      "point": [
+        750,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundIvoryChair": {
+      "point": [
+        980,
+        510
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

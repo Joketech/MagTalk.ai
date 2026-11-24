@@ -1,0 +1,100 @@
+{
+  "id": "n129",
+  "sourceSrc": "/assets/expansion/n129-v1.png",
+  "maskSrc": "/assets/expansion/masks/n129-v1.png",
+  "sourceSha256": "a32e86937946749d42fe901eded557734923dfdf368b6bc5f0e607c18b9e32f8",
+  "maskSha256": "281dc0eb2bfd34a7ce3c931b69e602c9ad0e3c7ddf9321c6b6cc0ef4871149c0",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 582826,
+  "transparentPixels": 903459,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 200,
+      "mean": 254.97494272623138,
+      "opaqueFraction": 0.9991408934707904,
+      "over240Fraction": 0.9994272623138603
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        534,
+        101
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        582,
+        101
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        562,
+        149
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "croppedHair": {
+      "point": [
+        550,
+        40
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "plumCouture": {
+      "point": [
+        430,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundVelvetLeft": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundVelvetRight": {
+      "point": [
+        940,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

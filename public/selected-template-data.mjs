@@ -3,7 +3,7 @@
 export const selectionSnapshot={
   "version": 1,
   "selectedAt": "2026-11-24",
-  "total": 109,
+  "total": 119,
   "current": 54,
   "previous": 47,
   "excluded": [
@@ -63,7 +63,7 @@ export const selectionSnapshot={
       "name": "The Colour Atelier"
     }
   ],
-  "expansion": 8
+  "expansion": 18
 };
 export const selectedTemplateKeys=[
   "current:couture-founder",
@@ -174,7 +174,17 @@ export const selectedTemplateKeys=[
   "expansion:n106",
   "expansion:n107",
   "expansion:n108",
-  "expansion:n109"
+  "expansion:n109",
+  "expansion:n110",
+  "expansion:n111",
+  "expansion:n112",
+  "expansion:n113",
+  "expansion:n114",
+  "expansion:n115",
+  "expansion:n116",
+  "expansion:n117",
+  "expansion:n118",
+  "expansion:n119"
 ];
 export const selectedTemplates=[
   {
@@ -20501,6 +20511,1586 @@ export const selectedTemplates=[
         "website": "yourbrand.com",
         "primary": "#d5dbdf",
         "secondary": "#253a45",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n110",
+    "sourceCollection": "expansion",
+    "sourceId": "n110",
+    "sourceNumber": 110,
+    "sourceLabel": "New 110",
+    "catalogueNo": 110,
+    "name": "Monarch Study",
+    "category": "Fashion & identity",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n110",
+      "Monarch Study",
+      "MONARCH"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A huge editable first-letter monogram sits behind the actual model. A relaxed italic lower-left hero balances a high narrow right statement and low right deck.",
+    "reviewStatus": "selected",
+    "background": "#132434",
+    "ink": "#f8edda",
+    "accent": "#b58c61",
+    "brand": "YOUR BRAND",
+    "hook": "Make your\nmark.",
+    "description": "A signature is more than a name. It is the care, craft and point of view behind everything you create.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      53.8,
+      5.5,
+      16,
+      14.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n110",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "MONARCH",
+      "kicker": "THE ART OF AN ORIGINAL SIGNATURE",
+      "issue": "THE MONOGRAM STUDY / 01",
+      "coverLines": [
+        {
+          "title": "PRESENCE,\nWITH PURPOSE",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n110-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n110",
+    "artDirectionNotes": [
+      "Complete seated couture portrait, adult model prominent, both hands and full seated line preserved."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n110",
+      "name": "Monarch Study",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#132434",
+      "ink": "#f8edda",
+      "accent": "#b58c61",
+      "brand": "YOUR BRAND",
+      "hook": "Make your\nmark.",
+      "description": "A signature is more than a name. It is the care, craft and point of view behind everything you create.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A huge editable first-letter monogram sits behind the actual model. A relaxed italic lower-left hero balances a high narrow right statement and low right deck.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        53.801355206847354,
+        5.5,
+        16.00570613409415,
+        14.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n110-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n110",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "MONARCH",
+        "kicker": "THE ART OF AN ORIGINAL SIGNATURE",
+        "issue": "THE MONOGRAM STUDY / 01",
+        "coverLines": [
+          {
+            "title": "PRESENCE,\nWITH PURPOSE",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#b58c61",
+        "secondary": "#132434",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n111",
+    "sourceCollection": "expansion",
+    "sourceId": "n111",
+    "sourceNumber": 111,
+    "sourceLabel": "New 111",
+    "catalogueNo": 111,
+    "name": "Vermilion Divide",
+    "category": "Tailoring & attitude",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n111",
+      "Vermilion Divide",
+      "CONTRAST"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "High-contrast editorial split: a tall condensed statement at upper left, a short opposite deck at lower right and a separate lower-left classic note.",
+    "reviewStatus": "selected",
+    "background": "#8b1320",
+    "ink": "#fff2e5",
+    "accent": "#e2a38a",
+    "brand": "YOUR BRAND",
+    "hook": "BOLD.\nBY\nCHOICE.",
+    "description": "An original perspective, expressed with clarity. Introduce the choices that make your brand your own.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39.5,
+      8.4,
+      19.5,
+      20.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n111",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "CONTRAST",
+      "kicker": "THE CONFIDENCE TO CHOOSE YOUR OWN DIRECTION",
+      "issue": "THE CONTRAST EDIT / 01",
+      "coverLines": [
+        {
+          "title": "A DISTINCT\nPOINT OF VIEW",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n111-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n111",
+    "artDirectionNotes": [
+      "Strong intentional medium portrait; torso continues naturally through lower edge, face frontal and clear."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n111",
+      "name": "Vermilion Divide",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#8b1320",
+      "ink": "#fff2e5",
+      "accent": "#e2a38a",
+      "brand": "YOUR BRAND",
+      "hook": "BOLD.\nBY\nCHOICE.",
+      "description": "An original perspective, expressed with clarity. Introduce the choices that make your brand your own.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "High-contrast editorial split: a tall condensed statement at upper left, a short opposite deck at lower right and a separate lower-left classic note.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        39.496255349500714,
+        8.4,
+        19.506954350927245,
+        20.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n111-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n111",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "CONTRAST",
+        "kicker": "THE CONFIDENCE TO CHOOSE YOUR OWN DIRECTION",
+        "issue": "THE CONTRAST EDIT / 01",
+        "coverLines": [
+          {
+            "title": "A DISTINCT\nPOINT OF VIEW",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#e2a38a",
+        "secondary": "#8b1320",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n112",
+    "sourceCollection": "expansion",
+    "sourceId": "n112",
+    "sourceNumber": 112,
+    "sourceLabel": "New 112",
+    "catalogueNo": 112,
+    "name": "Feline Signature",
+    "category": "Beauty & signature style",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n112",
+      "Feline Signature",
+      "INSTINCT"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A broad lower modern feature contrasts with the gold serif masthead; a small left deck sits higher and a narrow right story follows the outer edge.",
+    "reviewStatus": "selected",
+    "background": "#3c0f19",
+    "ink": "#f9e9cd",
+    "accent": "#d8b770",
+    "brand": "YOUR BRAND",
+    "hook": "OWN YOUR\nNATURE.",
+    "description": "Confidence in the details. Character in every choice.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      28,
+      16.5,
+      49,
+      44
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n112",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "INSTINCT",
+      "kicker": "A POINT OF VIEW THAT CANNOT BE MISTAKEN",
+      "issue": "THE SIGNATURE INSTINCT / 01",
+      "coverLines": [
+        {
+          "title": "THE FINISH\nTHAT SETS YOU APART",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n112-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n112",
+    "artDirectionNotes": [
+      "Dominant beauty close-up, full uncovered hair silhouette, eyes and entire speaking mouth visible."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n112",
+      "name": "Feline Signature",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#3c0f19",
+      "ink": "#f9e9cd",
+      "accent": "#d8b770",
+      "brand": "YOUR BRAND",
+      "hook": "OWN YOUR\nNATURE.",
+      "description": "Confidence in the details. Character in every choice.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A broad lower modern feature contrasts with the gold serif masthead; a small left deck sits higher and a narrow right story follows the outer edge.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        27.992154065620547,
+        16.5,
+        49.01747503566333,
+        44
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n112-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n112",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "INSTINCT",
+        "kicker": "A POINT OF VIEW THAT CANNOT BE MISTAKEN",
+        "issue": "THE SIGNATURE INSTINCT / 01",
+        "coverLines": [
+          {
+            "title": "THE FINISH\nTHAT SETS YOU APART",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d8b770",
+        "secondary": "#3c0f19",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n113",
+    "sourceCollection": "expansion",
+    "sourceId": "n113",
+    "sourceNumber": 113,
+    "sourceLabel": "New 113",
+    "catalogueNo": 113,
+    "name": "Velvet Wilderness",
+    "category": "Couture & wilderness",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n113",
+      "Velvet Wilderness",
+      "TERRANE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Three calm right-aligned serif steps at lower right, an opposing lower-left deck and a strong upper-left statement. No words across the human face.",
+    "reviewStatus": "selected",
+    "background": "#163b2b",
+    "ink": "#ffeed4",
+    "accent": "#c18859",
+    "brand": "YOUR BRAND",
+    "hook": "Power.\nWith\npoise.",
+    "description": "A distinctive presence. A considered approach. The story behind a brand with its own character.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      30,
+      9.5,
+      15.5,
+      13.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n113",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "TERRANE",
+      "kicker": "A RICHER EXPRESSION OF CHARACTER",
+      "issue": "THE WILDERNESS SALON / 01",
+      "coverLines": [
+        {
+          "title": "INSTINCT,\nBEAUTIFULLY EXPRESSED",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n113-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n113",
+    "artDirectionNotes": [
+      "Complete full seated figure, emerald couture and shoes visible. Human remains the large, camera-facing speaking subject."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n113",
+      "name": "Velvet Wilderness",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#163b2b",
+      "ink": "#ffeed4",
+      "accent": "#c18859",
+      "brand": "YOUR BRAND",
+      "hook": "Power.\nWith\npoise.",
+      "description": "A distinctive presence. A considered approach. The story behind a brand with its own character.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Three calm right-aligned serif steps at lower right, an opposing lower-left deck and a strong upper-left statement. No words across the human face.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        29.992867332382318,
+        9.5,
+        15.505527817403706,
+        13.7
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n113-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n113",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "TERRANE",
+        "kicker": "A RICHER EXPRESSION OF CHARACTER",
+        "issue": "THE WILDERNESS SALON / 01",
+        "coverLines": [
+          {
+            "title": "INSTINCT,\nBEAUTIFULLY EXPRESSED",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#c18859",
+        "secondary": "#163b2b",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n114",
+    "sourceCollection": "expansion",
+    "sourceId": "n114",
+    "sourceNumber": 114,
+    "sourceLabel": "New 114",
+    "catalogueNo": 114,
+    "name": "Crimson Cadence",
+    "category": "Couture & repose",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n114",
+      "Crimson Cadence",
+      "CADENCE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A compact italic upper-left story and a long narrow right caption leave the reclining figure open across the middle; a separate low left label anchors the page.",
+    "reviewStatus": "selected",
+    "background": "#442121",
+    "ink": "#fae5cc",
+    "accent": "#d88172",
+    "brand": "YOUR BRAND",
+    "hook": "The art\nof repose.",
+    "description": "A clear point of view can be expressed with quiet confidence. Share the choices, skill and intention behind your work.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      28.5,
+      9.8,
+      24,
+      21
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n114",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "CADENCE",
+      "kicker": "THE CONFIDENCE TO SET YOUR OWN RHYTHM",
+      "issue": "THE CRIMSON CADENCE / 01",
+      "coverLines": [
+        {
+          "title": "A SIGNATURE\nIN EVERY DETAIL",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n114-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n114",
+    "artDirectionNotes": [
+      "Complete reclining red-leather couture pose on a stone plinth; face upright and directly to camera, no sideways speaking mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n114",
+      "name": "Crimson Cadence",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#442121",
+      "ink": "#fae5cc",
+      "accent": "#d88172",
+      "brand": "YOUR BRAND",
+      "hook": "The art\nof repose.",
+      "description": "A clear point of view can be expressed with quiet confidence. Share the choices, skill and intention behind your work.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A compact italic upper-left story and a long narrow right caption leave the reclining figure open across the middle; a separate low left label anchors the page.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        28.492332382310988,
+        9.8,
+        24.008559201141225,
+        21
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n114-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n114",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "CADENCE",
+        "kicker": "THE CONFIDENCE TO SET YOUR OWN RHYTHM",
+        "issue": "THE CRIMSON CADENCE / 01",
+        "coverLines": [
+          {
+            "title": "A SIGNATURE\nIN EVERY DETAIL",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d88172",
+        "secondary": "#442121",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n115",
+    "sourceCollection": "expansion",
+    "sourceId": "n115",
+    "sourceNumber": 115,
+    "sourceLabel": "New 115",
+    "catalogueNo": 115,
+    "name": "Bloom Beneath",
+    "category": "Floral & aquatic couture",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n115",
+      "Bloom Beneath",
+      "BLOOM"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An expansive italic lower-right feature, a short lower-left deck and a high slim left story make a fluid asymmetric arrangement.",
+    "reviewStatus": "selected",
+    "background": "#135e67",
+    "ink": "#fff3e5",
+    "accent": "#f5b69e",
+    "brand": "YOUR BRAND",
+    "hook": "Beauty,\nbelow the\nsurface.",
+    "description": "The care, imagination and craft behind your brand.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      34,
+      10,
+      29,
+      25
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n115",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "BLOOM",
+      "kicker": "IMAGINATION, GIVEN A DISTINCTIVE FORM",
+      "issue": "THE UNDERWATER BLOOM / 01",
+      "coverLines": [
+        {
+          "title": "DEPTH.\nDETAIL.\nEXPRESSION.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n115-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n115",
+    "artDirectionNotes": [
+      "Prominent medium beauty portrait; frontal model, clear eyes and mouth, torso/gown continuing naturally through bottom edge."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n115",
+      "name": "Bloom Beneath",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#135e67",
+      "ink": "#fff3e5",
+      "accent": "#f5b69e",
+      "brand": "YOUR BRAND",
+      "hook": "Beauty,\nbelow the\nsurface.",
+      "description": "The care, imagination and craft behind your brand.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "An expansive italic lower-right feature, a short lower-left deck and a high slim left story make a fluid asymmetric arrangement.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        33.99429386590585,
+        10,
+        29.010342368045645,
+        25
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n115-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n115",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "BLOOM",
+        "kicker": "IMAGINATION, GIVEN A DISTINCTIVE FORM",
+        "issue": "THE UNDERWATER BLOOM / 01",
+        "coverLines": [
+          {
+            "title": "DEPTH.\nDETAIL.\nEXPRESSION.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#f5b69e",
+        "secondary": "#135e67",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n116",
+    "sourceCollection": "expansion",
+    "sourceId": "n116",
+    "sourceNumber": 116,
+    "sourceLabel": "New 116",
+    "catalogueNo": 116,
+    "name": "Obsidian Tide",
+    "category": "Architectural fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n116",
+      "Obsidian Tide",
+      "VECTOR"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Bold geometric modern masthead and wide low sans-serif feature; a narrow high-left statement and mid-right deck keep the central architecture and full figure open.",
+    "reviewStatus": "selected",
+    "background": "#101820",
+    "ink": "#fff0dc",
+    "accent": "#f86048",
+    "brand": "YOUR BRAND",
+    "hook": "SHAPE THE FUTURE.",
+    "description": "Your perspective, your process and a direction that feels entirely your own.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45,
+      5,
+      11.2,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n116",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "VECTOR",
+      "kicker": "THE SHAPE OF YOUR NEXT CHAPTER",
+      "issue": "THE ARCHITECTURAL TIDE / 01",
+      "coverLines": [
+        {
+          "title": "BUILT ON\nA CLEAR IDEA",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n116-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n116",
+    "artDirectionNotes": [
+      "Complete standing architectural fashion figure; both shoes, hands and full red tailoring visible, model prominent."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n116",
+      "name": "Obsidian Tide",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#101820",
+      "ink": "#fff0dc",
+      "accent": "#f86048",
+      "brand": "YOUR BRAND",
+      "hook": "SHAPE THE FUTURE.",
+      "description": "Your perspective, your process and a direction that feels entirely your own.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Bold geometric modern masthead and wide low sans-serif feature; a narrow high-left statement and mid-right deck keep the central architecture and full figure open.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        44.998216833095576,
+        5,
+        11.203994293865904,
+        11
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n116-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n116",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "VECTOR",
+        "kicker": "THE SHAPE OF YOUR NEXT CHAPTER",
+        "issue": "THE ARCHITECTURAL TIDE / 01",
+        "coverLines": [
+          {
+            "title": "BUILT ON\nA CLEAR IDEA",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#f86048",
+        "secondary": "#101820",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n117",
+    "sourceCollection": "expansion",
+    "sourceId": "n117",
+    "sourceNumber": 117,
+    "sourceLabel": "New 117",
+    "catalogueNo": 117,
+    "name": "Raffia Reverie",
+    "category": "Resort & personal style",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n117",
+      "Raffia Reverie",
+      "SOLSTICE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A tall lower-left serif story balances a restrained right deck and high right editorial note; no horizon-spanning banner or framing lines.",
+    "reviewStatus": "selected",
+    "background": "#344536",
+    "ink": "#fff1d6",
+    "accent": "#cd9b64",
+    "brand": "YOUR BRAND",
+    "hook": "THE ART\nOF YOUR\nOWN WAY.",
+    "description": "Natural confidence. Considered detail. A story with room to grow.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      40,
+      4,
+      12.5,
+      12.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n117",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "SOLSTICE",
+      "kicker": "A DISTINCTIVE PATH, BEAUTIFULLY CHOSEN",
+      "issue": "THE RESORT EXPRESSION / 01",
+      "coverLines": [
+        {
+          "title": "AN ORIGINAL\nPOINT OF VIEW",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n117-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n117",
+    "artDirectionNotes": [
+      "Full standing adult model on a wood boat by lotus, head-to-toe couture prominent, not a tiny landscape figure."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n117",
+      "name": "Raffia Reverie",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#344536",
+      "ink": "#fff1d6",
+      "accent": "#cd9b64",
+      "brand": "YOUR BRAND",
+      "hook": "THE ART\nOF YOUR\nOWN WAY.",
+      "description": "Natural confidence. Considered detail. A story with room to grow.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A tall lower-left serif story balances a restrained right deck and high right editorial note; no horizon-spanning banner or framing lines.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        39.99643366619116,
+        4,
+        12.504457917261053,
+        12.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n117-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n117",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "SOLSTICE",
+        "kicker": "A DISTINCTIVE PATH, BEAUTIFULLY CHOSEN",
+        "issue": "THE RESORT EXPRESSION / 01",
+        "coverLines": [
+          {
+            "title": "AN ORIGINAL\nPOINT OF VIEW",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#cd9b64",
+        "secondary": "#344536",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n118",
+    "sourceCollection": "expansion",
+    "sourceId": "n118",
+    "sourceNumber": 118,
+    "sourceLabel": "New 118",
+    "catalogueNo": 118,
+    "name": "Liquid Light",
+    "category": "Beauty & spectral light",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n118",
+      "Liquid Light",
+      "LIQUID"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A very low wide italic feature and fine one-line deck form a compact lower typography tier; a small right statement balances the close face.",
+    "reviewStatus": "selected",
+    "background": "#092c28",
+    "ink": "#fff4d4",
+    "accent": "#d9c16e",
+    "brand": "YOUR BRAND",
+    "hook": "Light,\nwithout limits.",
+    "description": "Your signature in every detail.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      25,
+      17,
+      47.5,
+      45.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n118",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "LIQUID",
+      "kicker": "THE BEAUTY OF A DISTINCT PERSPECTIVE",
+      "issue": "THE SPECTRAL LIGHT EDIT / 01",
+      "coverLines": [
+        {
+          "title": "A CLOSER\nPOINT OF\nVIEW",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n118-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n118",
+    "artDirectionNotes": [
+      "Extreme beauty portrait at the water surface; direct frontal eyes and the entire speaking mouth clear. Keep a natural lower water zone for copy."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n118",
+      "name": "Liquid Light",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#092c28",
+      "ink": "#fff4d4",
+      "accent": "#d9c16e",
+      "brand": "YOUR BRAND",
+      "hook": "Light,\nwithout limits.",
+      "description": "Your signature in every detail.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A very low wide italic feature and fine one-line deck form a compact lower typography tier; a small right statement balances the close face.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        24.991084165477893,
+        17,
+        47.516940085592005,
+        45.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n118-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n118",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "LIQUID",
+        "kicker": "THE BEAUTY OF A DISTINCT PERSPECTIVE",
+        "issue": "THE SPECTRAL LIGHT EDIT / 01",
+        "coverLines": [
+          {
+            "title": "A CLOSER\nPOINT OF\nVIEW",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d9c16e",
+        "secondary": "#092c28",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n119",
+    "sourceCollection": "expansion",
+    "sourceId": "n119",
+    "sourceNumber": 119,
+    "sourceLabel": "New 119",
+    "catalogueNo": 119,
+    "name": "Lotus Rhapsody",
+    "category": "Couture & lagoon",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n119",
+      "Lotus Rhapsody",
+      "RHAPSODY"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A generous centred low italic feature and short centred deck balance one upper-left editorial note, leaving the whole reclining figure open in the photographic middle.",
+    "reviewStatus": "selected",
+    "background": "#3e5b4a",
+    "ink": "#fff1e5",
+    "accent": "#e6a7bc",
+    "brand": "YOUR BRAND",
+    "hook": "Where vision\nblooms.",
+    "description": "The imagination, care and character behind your signature.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      25,
+      5,
+      14,
+      13
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n119",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "RHAPSODY",
+      "kicker": "A WORLD SHAPED BY YOUR IMAGINATION",
+      "issue": "THE LOTUS RHAPSODY / 01",
+      "coverLines": [
+        {
+          "title": "MAKE ROOM\nFOR POSSIBILITY",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n119-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n119",
+    "artDirectionNotes": [
+      "Complete reclining adult figure on a pearl-white boat, ivory embroidered gown visible, head upright to camera, model prominent."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n119",
+      "name": "Lotus Rhapsody",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#3e5b4a",
+      "ink": "#fff1e5",
+      "accent": "#e6a7bc",
+      "brand": "YOUR BRAND",
+      "hook": "Where vision\nblooms.",
+      "description": "The imagination, care and character behind your signature.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A generous centred low italic feature and short centred deck balance one upper-left editorial note, leaving the whole reclining figure open in the photographic middle.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        24.991084165477893,
+        5,
+        14.00499286733238,
+        13
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n119-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n119",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "RHAPSODY",
+        "kicker": "A WORLD SHAPED BY YOUR IMAGINATION",
+        "issue": "THE LOTUS RHAPSODY / 01",
+        "coverLines": [
+          {
+            "title": "MAKE ROOM\nFOR POSSIBILITY",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#e6a7bc",
+        "secondary": "#3e5b4a",
         "logo": null
       },
       "campaign": {

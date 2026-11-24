@@ -4,7 +4,7 @@ MagTalk.ai is a standalone magazine studio for product and service business owne
 
 ## Selected collection
 
-The active collection contains **109 user-selected covers: 54 current looks, 47 previous designs and 8 newly created covers**. The studio, lookbook and review use the captured selection. Unpicked covers are removed from browsing. Historical assets, styles and IDs remain for saved-project compatibility without adding to gallery totals.
+The active collection contains **119 user-selected covers: 54 current looks, 47 previous designs and 18 newly created covers**. The studio, lookbook and review use the captured selection. Unpicked covers are removed from browsing. Historical assets, styles and IDs remain for saved-project compatibility without adding to gallery totals.
 
 Current and previous editions have independent collection-qualified IDs, preserving both when the user picked both versions. The selection snapshot records the chosen cover numbers and eleven excluded entries. Previous P023 is excluded. Selected covers use versioned AI person replacements while retaining the chosen backgrounds, layouts and framing.
 
@@ -76,6 +76,6 @@ A job contains the flattened creative PNG, speaker crop and pixel rectangle, nar
 
 Before releasing talking video, review identity, lip sync, teeth, seams, narration timing, captions and unchanged surrounding artwork. Review model and weight licences when choosing a GPU adapter.
 
-The first expansion batch adds eight newly generated fashion photographs and eight editable compositions (New 102–109), selected in the live review. They are available in the native studio and at /expansion.html. The collection now contains 109 selected designs, with 391 remaining toward the 500 target.
+The first two expansion batches add eighteen separately generated fashion photographs and eighteen editable compositions (New 102–119), selected in the live review. They are available in the native studio and at /expansion.html?batch=1 and ?batch=2. The collection contains 119 selected designs, with 381 remaining toward the 500 target.
 
-The next ten covers (New 110–119) are available for review at /expansion.html?batch=2. The batch selector preserves the approved first expansion batch and keeps each batch's choices and edited words separate. These ten review designs are not included in the 109 selected total.
+The next ten covers (New 120–129) are available for review at /expansion.html?batch=3. Each has its own AI photograph, fictional adult model and editable arrangement. The batch selector preserves the earlier approved batches and keeps each batch's choices and edited words separate. These ten review designs are not included in the 119 selected total.

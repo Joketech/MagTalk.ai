@@ -1,0 +1,108 @@
+{
+  "id": "n125",
+  "sourceSrc": "/assets/expansion/n125-v1.png",
+  "maskSrc": "/assets/expansion/masks/n125-v1.png",
+  "sourceSha256": "6e79b1b54fc21d1097e855a09900e94ac1b5b4716b88b660d88e6ff8ef4153da",
+  "maskSha256": "09ee082000cb59210b03a733807c94500b2c874c8a35d050f7c714b683cdee02",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 1122248,
+  "transparentPixels": 404203,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        497,
+        370
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        659,
+        363
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        597,
+        549
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "platinumWaves": {
+      "point": [
+        300,
+        500
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "platinumCrown": {
+      "point": [
+        460,
+        120
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "coutureCollar": {
+      "point": [
+        600,
+        750
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundCorrugation": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundMetalPanel": {
+      "point": [
+        1000,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

@@ -1,4 +1,4 @@
-// Approved first batch and separate new review designs. Counts come from the selected catalogue.
+// Approved expansion designs and separate review batches. Counts come from the selected catalogue.
 export const expansionDrafts=[
   {
     "id": "n102",
@@ -700,6 +700,406 @@ export const expansionDrafts=[
       "hook": "Where vision\nblooms.",
       "description": "The imagination, care and character behind your signature.",
       "editorial.coverLines.0.title": "MAKE ROOM\nFOR POSSIBILITY",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n120",
+    "number": 120,
+    "batch": 3,
+    "name": "Ivory Architecture",
+    "status": "review",
+    "photo": "/assets/expansion/n120-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.7,
+      3.1,
+      11.2,
+      10.4
+    ],
+    "background": "#d9ccb4",
+    "ink": "#30271d",
+    "accent": "#92744f",
+    "font": "editorial",
+    "framing": "A prominent complete standing figure in an ivory cape gown on a coastal travertine staircase; preserve both shoes, hands and the full couture line.",
+    "description": "A substantial lower-left serif statement balances a slim high right paragraph and a low right sans-serif story. Warm dark typography sits within tactile pale architecture.",
+    "copy": {
+      "editorial.masthead": "AUREVE",
+      "editorial.kicker": "THE ARCHITECTURE OF PRESENCE",
+      "editorial.issue": "THE IVORY EDIT / 01",
+      "hook": "THE SHAPE\nOF A\nSIGNATURE.",
+      "description": "The care behind the craft. Introduce the details that give your business its lasting character.",
+      "editorial.coverLines.0.title": "DESIGNED\nTO ENDURE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n121",
+    "number": 121,
+    "batch": 3,
+    "name": "Scarlet Profile",
+    "status": "review",
+    "photo": "/assets/expansion/n121-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.2,
+      12.8,
+      46.7,
+      44.3
+    ],
+    "background": "#8a101f",
+    "ink": "#fff1df",
+    "accent": "#dcb061",
+    "font": "modern",
+    "framing": "A dominant intentional copper-ponytail beauty close-up with clear green eyes and mouth; the torso continues naturally beyond the cover edge.",
+    "description": "A broad modern lower headline and a compact low right deck leave the close-up face dominant. A narrow gold classic story sits well to the left of the actual face.",
+    "copy": {
+      "editorial.masthead": "VERMERA",
+      "editorial.kicker": "CONFIDENCE / IN EVERY DETAIL",
+      "editorial.issue": "THE SCARLET PORTRAIT / 02",
+      "hook": "A SHARPER\nPRESENCE.",
+      "description": "Confidence, expressed in every detail.",
+      "editorial.coverLines.0.title": "THE\nDETAILS\nTHAT\nDEFINE YOU",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n122",
+    "number": 122,
+    "batch": 3,
+    "name": "Midnight Terrace",
+    "status": "review",
+    "photo": "/assets/expansion/n122-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.5,
+      4.4,
+      11.2,
+      10.5
+    ],
+    "background": "#142334",
+    "ink": "#fff2df",
+    "accent": "#b7bccb",
+    "font": "editorial",
+    "framing": "A complete prominent standing black-velvet couture figure on a richly lit blue-hour rooftop; keep both shoes and hands intact.",
+    "description": "A low left serif tower has a generous lower right deck. A compact elevated right sans-serif feature introduces the city without crowding the portrait.",
+    "copy": {
+      "editorial.masthead": "NOCTIVE",
+      "editorial.kicker": "BOLD IDEAS / AFTER HOURS",
+      "editorial.issue": "THE MIDNIGHT EDIT / 03",
+      "hook": "AFTER\nTHE\nORDINARY.",
+      "description": "Meet the perspective, precision and people that set your work apart.",
+      "editorial.coverLines.0.title": "THE CITY.\nYOUR\nCANVAS.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n123",
+    "number": 123,
+    "batch": 3,
+    "name": "Jade Sculptress",
+    "status": "review",
+    "photo": "/assets/expansion/n123-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.2,
+      3.4,
+      14.3,
+      14.1
+    ],
+    "background": "#123c30",
+    "ink": "#fff4d8",
+    "accent": "#d8b871",
+    "font": "editorial",
+    "framing": "A complete seated emerald silk jumpsuit portrait in an ivory chair and jade lacquer arch; retain hands, wide trouser legs and both complete heels.",
+    "description": "Three large right-aligned modern words contrast with an upper-left italic story and a quiet low left paragraph. The portrait and chair keep their complete proportions.",
+    "copy": {
+      "editorial.masthead": "JADENNE",
+      "editorial.kicker": "FORM / FEELING / ORIGINALITY",
+      "editorial.issue": "THE JADE STUDY / 04",
+      "hook": "FORM.\nFEELING.\nFREEDOM.",
+      "description": "Design is a point of view. Tell the story of the choices, skill and imagination behind your signature.",
+      "editorial.coverLines.0.title": "THE ART\nOF BEING\nYOURSELF",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n124",
+    "number": 124,
+    "batch": 3,
+    "name": "Saffron Manifesto",
+    "status": "review",
+    "photo": "/assets/expansion/n124-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      35.9,
+      7.2,
+      21.3,
+      20.6
+    ],
+    "background": "#a75534",
+    "ink": "#fff1d8",
+    "accent": "#f5c175",
+    "font": "editorial",
+    "framing": "An intentional medium three-quarter portrait in a burnt-orange couture gown against dimensional terracotta; keep the folded shoulder, hands and camera-facing mouth natural.",
+    "description": "A typeset drop-cap essay at mid-left balances a large italic lower-right declaration. A separate lower-left modern statement gives the warm composition a second rhythm.",
+    "copy": {
+      "editorial.masthead": "SAFFRA",
+      "editorial.kicker": "COLOUR / WITH A POINT OF VIEW",
+      "editorial.issue": "THE SAFFRON EDIT / 05",
+      "hook": "A bolder\nway\nto be seen.",
+      "description": "Presence grows from conviction. Share the ideas, craftsmanship and attention that give your business a point of view.",
+      "editorial.coverLines.0.title": "COLOUR.\nWITH\nCHARACTER.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n125",
+    "number": 125,
+    "batch": 3,
+    "name": "Platinum Afterglow",
+    "status": "review",
+    "photo": "/assets/expansion/n125-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      36,
+      12,
+      33,
+      35
+    ],
+    "background": "#463c56",
+    "ink": "#fff2e7",
+    "accent": "#d7cfed",
+    "font": "editorial",
+    "framing": "A dominant medium-close silver couture portrait with very long platinum waves, broad cheekbones and clear gray eyes against violet corrugated metal; torso continues through the edge.",
+    "description": "A sweeping broad low italic feature sits below the beauty portrait. A short classic paragraph fits to the left of the face; a compact modern story balances the right edge.",
+    "copy": {
+      "editorial.masthead": "PLATINE",
+      "editorial.kicker": "LIGHT / THE PERSONAL EDIT",
+      "editorial.issue": "THE PLATINUM PORTRAIT / 06",
+      "hook": "In your\nown light.",
+      "description": "A luminous point of view. The details, confidence and character behind your next chapter.",
+      "editorial.coverLines.0.title": "THE GLOW\nOF A\nCLEAR IDEA",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n126",
+    "number": 126,
+    "batch": 3,
+    "name": "Rose Horizon",
+    "status": "review",
+    "photo": "/assets/expansion/n126-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      40,
+      5,
+      11,
+      10.5
+    ],
+    "background": "#e9cdd0",
+    "ink": "#492636",
+    "accent": "#98634d",
+    "font": "editorial",
+    "framing": "A complete standing rose-tulle couture figure in a richly detailed palazzo courtyard; preserve the full dress and natural shoes rather than shrinking the model.",
+    "description": "Four emphatic right-aligned serif steps rise above the lower-right hem. A low left paragraph and a high left modern statement create an open editorial middle.",
+    "copy": {
+      "editorial.masthead": "ROSELLE",
+      "editorial.kicker": "A NEW SEASON / YOUR OWN STORY",
+      "editorial.issue": "THE ROSE HORIZON / 07",
+      "hook": "LET\nYOUR\nVISION\nBLOOM.",
+      "description": "Make space for your ambition. Introduce the person, the purpose and the possibilities behind your brand.",
+      "editorial.coverLines.0.title": "ROOTED\nIN YOUR\nOWN STORY",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n127",
+    "number": 127,
+    "batch": 3,
+    "name": "Onyx Reverie",
+    "status": "review",
+    "photo": "/assets/expansion/n127-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      50.5,
+      6.3,
+      14,
+      12.2
+    ],
+    "background": "#30231f",
+    "ink": "#fff1df",
+    "accent": "#d6ad7d",
+    "font": "modern",
+    "framing": "A complete seated black-and-cream graphic couture portrait with long fringe against a copper screen; preserve the full seated silhouette and prominent human scale.",
+    "description": "An oversized condensed left-hand feature anchors the lower composition. A long low right deck and an elevated right italic statement produce a contrasting editorial pace.",
+    "copy": {
+      "editorial.masthead": "ONYRIA",
+      "editorial.kicker": "A CLEAR POINT OF VIEW",
+      "editorial.issue": "THE ONYX REVERIE / 08",
+      "hook": "A CLEAR\nPOINT\nOF VIEW.",
+      "description": "Your perspective makes the difference. Meet the people and principles that give your work its own direction.",
+      "editorial.coverLines.0.title": "THE PERSON\nBEHIND THE\nPRESENCE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n128",
+    "number": 128,
+    "batch": 3,
+    "name": "Cerulean Form",
+    "status": "review",
+    "photo": "/assets/expansion/n128-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43,
+      3.5,
+      19,
+      22
+    ],
+    "background": "#e8e3d8",
+    "ink": "#123f67",
+    "accent": "#a07039",
+    "font": "modern",
+    "framing": "A strong intentional three-quarter cobalt suit portrait with long chestnut waves against a tactile modernist ivory-and-cobalt wall; retain natural hands and an unobstructed speaking face.",
+    "description": "Three large modern left-side words begin below the masthead and face. A lower-right sans-serif paragraph balances a low left italic statement across a deliberately open centre.",
+    "copy": {
+      "editorial.masthead": "CERULA",
+      "editorial.kicker": "IDEAS / IN FULL COLOUR",
+      "editorial.issue": "THE CERULEAN FORM / 09",
+      "hook": "IDEAS.\nIN FULL\nCOLOUR.",
+      "description": "Where a fresh perspective becomes a clear statement. Discover the thinking behind your next move.",
+      "editorial.coverLines.0.title": "THE COURAGE\nTO CREATE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n129",
+    "number": 129,
+    "batch": 3,
+    "name": "Violet Rebellion",
+    "status": "review",
+    "photo": "/assets/expansion/n129-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44,
+      3,
+      11.5,
+      10.5
+    ],
+    "background": "#231726",
+    "ink": "#fff0df",
+    "accent": "#d7a5cf",
+    "font": "editorial",
+    "framing": "A complete standing plum trouser-gown portrait with a shaved crop in a richly lit black theatre; preserve shoes, hands and strong adult runway proportions.",
+    "description": "A dramatic three-step low right serif entrance is paired with a quiet low left paragraph and a compact high left modern story. The centre stays photographic and assertive.",
+    "copy": {
+      "editorial.masthead": "VIOREL",
+      "editorial.kicker": "THE COURAGE TO BE ORIGINAL",
+      "editorial.issue": "THE VIOLET EDIT / 10",
+      "hook": "MAKE\nYOUR\nENTRANCE.",
+      "description": "An original vision deserves a memorable presence. Tell the story only your business can tell.",
+      "editorial.coverLines.0.title": "THE POWER\nTO STAND\nAPART.",
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
     }

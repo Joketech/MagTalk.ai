@@ -1,0 +1,108 @@
+{
+  "id": "n120",
+  "sourceSrc": "/assets/expansion/n120-v1.png",
+  "maskSrc": "/assets/expansion/masks/n120-v1.png",
+  "sourceSha256": "58c31ac93bda94d5962d5d7bc29d6ea3de202cdb5240111a4ce345cac9393ca5",
+  "maskSha256": "4c223f30621f90d9d3752a535c3aca9d72d53740920fa0b213b3957f7d5d6dc0",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 798439,
+  "transparentPixels": 745386,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 238,
+      "mean": 254.9925176056338,
+      "opaqueFraction": 0.9992664319248826,
+      "over240Fraction": 0.9998532863849765
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        540,
+        99
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        587,
+        99
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        564,
+        144
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        555,
+        45
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCapeFold": {
+      "point": [
+        350,
+        240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCapeFold": {
+      "point": [
+        720,
+        270
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundTravertineLeft": {
+      "point": [
+        200,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundTravertineRight": {
+      "point": [
+        950,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

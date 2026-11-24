@@ -1,0 +1,124 @@
+{
+  "id": "n121",
+  "sourceSrc": "/assets/expansion/n121-v1.png",
+  "maskSrc": "/assets/expansion/masks/n121-v1.png",
+  "sourceSha256": "5e33eeca401fddc7fd3292468360957a8561b0e0d421688428c9fab0d99ff6ed",
+  "maskSha256": "1fa05cd1d5879b03c91bb7ee548a404b846c9e8529b108669688e2d2dad86e4e",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component +source-connected-copper-ponytail-analysis",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 946016,
+  "transparentPixels": 604736,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        508,
+        458
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        716,
+        434
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        638,
+        684
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "topHair": {
+      "point": [
+        500,
+        70
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ponytailUpper": {
+      "point": [
+        300,
+        200
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ponytailMid": {
+      "point": [
+        300,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ponytailLower": {
+      "point": [
+        250,
+        400
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "glove": {
+      "point": [
+        750,
+        1200
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundTaffetaLeft": {
+      "point": [
+        50,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundTaffetaRight": {
+      "point": [
+        1050,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

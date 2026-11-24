@@ -1,5 +1,6 @@
 import {expansionBatch002Compositions} from './expansion-batch-002.mjs';
-// Eight independently authored expansion studies. Drafts are not active catalogue entries.
+import {expansionBatch003Compositions} from './expansion-batch-003.mjs';
+// Independent native expansion arrangements; the selected catalogue controls approval.
 const W=1080,H=1350;
 const F={display:"'Baskerville Old Face','Times New Roman',Georgia,serif",classic:"Georgia,'Times New Roman',serif",sans:"'Segoe UI',Arial,sans-serif",condensed:"'Arial Narrow','Bahnschrift Condensed',Arial,sans-serif"};
 const K={m:'editorial.masthead',k:'editorial.kicker',i:'editorial.issue',h:'hook',d:'description',t:'editorial.coverLines.0.title',n:'brandKit.name',u:'brandKit.website'};
@@ -37,7 +38,8 @@ export const expansionCompositions={
   s('m',[60,112,960,224],238,'display',{weight:700,maxLines:1,align:'center'}),s('k',[66,72,650,24],16,'sans',{tracking:1,maxLines:1}),s('i',[792,74,222,24],16,'classic',{align:'right',maxLines:1}),
   s('h',[65,1030,950,164],77,'display',{weight:700,maxLines:2,lineHeight:1.03,align:'center'}),s('d',[216,1211,648,57],24,'classic',{maxLines:2,lineHeight:1.14,align:'center'}),s('t',[68,485,279,172],34,'classic',{maxLines:4,color:'accent'}),
   s('n',[66,1295,580,25],17,'sans',{weight:700,maxLines:1}),s('u',[698,1295,316,25],15,'sans',{align:'right',maxLines:1})]},
- ...expansionBatch002Compositions
+ ...expansionBatch002Compositions,
+ ...expansionBatch003Compositions
 };
 const clone=x=>structuredClone(x);
 const overlap=(a,b,gap=0)=>a[0]<b[0]+b[2]+gap&&a[0]+a[2]+gap>b[0]&&a[1]<b[1]+b[3]+gap&&a[1]+a[3]+gap>b[1];

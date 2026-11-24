@@ -265,8 +265,10 @@ function expansionCover(c,p,images){
   // Native layer edits retain their actual position/crop, and the subject mask
   // follows the same geometry. An empty photo space has no face to obscure.
   if(person)layer(c,person,p,images);
-  withReadableText(c,p,()=>drawExpansionTypography(c,p,{skipMasthead:!empty}));
-  if(!empty)paintMastheadBehindSubject(c,p,{images,drawMasthead:drawExpansionMasthead,box:expansionMastheadBox(p)});
+  const monogram=Boolean(expansionComposition(p)?.monogram),title=()=>empty?drawExpansionMasthead(c,p):paintMastheadBehindSubject(c,p,{images,drawMasthead:drawExpansionMasthead,box:expansionMastheadBox(p)});
+  if(monogram)title();
+  withReadableText(c,p,()=>drawExpansionTypography(c,p,{skipMasthead:monogram||!empty}));
+  if(!monogram&&!empty)title();
  }
  for(const l of p.layers.filter(l=>!isBackground(l)&&l.id!=='person'))layer(c,l,p,images);
  const logo=image(images,p.brandKit?.logo);if(logo?.complete&&logo.naturalWidth){const [x,y,w,h]=expansionComposition(p).logoBox,scale=Math.min(w/logo.naturalWidth,h/logo.naturalHeight);c.drawImage(logo,x+(w-logo.naturalWidth*scale)/2,y+(h-logo.naturalHeight*scale)/2,logo.naturalWidth*scale,logo.naturalHeight*scale)}

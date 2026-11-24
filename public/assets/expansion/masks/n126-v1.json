@@ -1,0 +1,453 @@
+{
+  "id": "n126",
+  "sourceSrc": "/assets/expansion/n126-v1.png",
+  "maskSrc": "/assets/expansion/masks/n126-v1.png",
+  "sourceSha256": "d75594f65255f98532d16f7b983330f59e79e429ec31f3dcb4716faf41a4baf6",
+  "maskSha256": "e051fd7e08b2f1e4e3f6c263e5f31714ba12c92889b431b2d03ff59f716402f3",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component +source-connected-rose-couture-and-necklace-interior-analysis +source-measured-background-contour-cleanup",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 1059929,
+  "transparentPixels": 499005,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 250.58015837442105,
+      "opaqueFraction": 0.9775885253249664,
+      "over240Fraction": 0.9787838039743015
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255,
+      "opaqueFraction": 1,
+      "over240Fraction": 1
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255,
+      "opaqueFraction": 1,
+      "over240Fraction": 1
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255,
+      "opaqueFraction": 1,
+      "over240Fraction": 1
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        483,
+        126
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        533,
+        124
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        507,
+        173
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "naturalCurls": {
+      "point": [
+        500,
+        50
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        500,
+        230
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pearlCollar": {
+      "point": [
+        500,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        350,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pinkBodice": {
+      "point": [
+        500,
+        350
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundRoses": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundCourtyard": {
+      "point": [
+        1000,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundStoneIsland": {
+      "point": [
+        280,
+        330
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftUpperArm": {
+      "point": [
+        345,
+        320
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "refinement": {
+    "method": "source-colour-measured-shoulder-contour-background-alpha-removal",
+    "priorMaskSha256": "174ddc6b3718011ba97f6341796e8034ccef3ccd0996ef37b0099581202b58e6",
+    "removedBackgroundPixels": 2962,
+    "changedBox": [
+      239,
+      280,
+      328,
+      354
+    ],
+    "measuredContour": [
+      [
+        280,
+        335
+      ],
+      [
+        281,
+        335
+      ],
+      [
+        282,
+        335
+      ],
+      [
+        283,
+        335
+      ],
+      [
+        284,
+        335
+      ],
+      [
+        285,
+        335
+      ],
+      [
+        286,
+        334
+      ],
+      [
+        287,
+        334
+      ],
+      [
+        288,
+        334
+      ],
+      [
+        289,
+        333
+      ],
+      [
+        290,
+        334
+      ],
+      [
+        291,
+        334
+      ],
+      [
+        292,
+        334
+      ],
+      [
+        293,
+        334
+      ],
+      [
+        294,
+        333
+      ],
+      [
+        295,
+        333
+      ],
+      [
+        296,
+        333
+      ],
+      [
+        297,
+        332
+      ],
+      [
+        298,
+        332
+      ],
+      [
+        299,
+        332
+      ],
+      [
+        300,
+        332
+      ],
+      [
+        301,
+        332
+      ],
+      [
+        302,
+        332
+      ],
+      [
+        303,
+        331
+      ],
+      [
+        304,
+        331
+      ],
+      [
+        305,
+        331
+      ],
+      [
+        306,
+        331
+      ],
+      [
+        307,
+        330
+      ],
+      [
+        308,
+        330
+      ],
+      [
+        309,
+        330
+      ],
+      [
+        310,
+        330
+      ],
+      [
+        311,
+        330
+      ],
+      [
+        312,
+        330
+      ],
+      [
+        313,
+        330
+      ],
+      [
+        314,
+        330
+      ],
+      [
+        315,
+        330
+      ],
+      [
+        316,
+        330
+      ],
+      [
+        317,
+        329
+      ],
+      [
+        318,
+        329
+      ],
+      [
+        319,
+        329
+      ],
+      [
+        320,
+        329
+      ],
+      [
+        321,
+        329
+      ],
+      [
+        322,
+        329
+      ],
+      [
+        323,
+        329
+      ],
+      [
+        324,
+        329
+      ],
+      [
+        325,
+        329
+      ],
+      [
+        326,
+        329
+      ],
+      [
+        327,
+        329
+      ],
+      [
+        328,
+        328
+      ],
+      [
+        329,
+        328
+      ],
+      [
+        330,
+        328
+      ],
+      [
+        331,
+        328
+      ],
+      [
+        332,
+        328
+      ],
+      [
+        333,
+        328
+      ],
+      [
+        334,
+        328
+      ],
+      [
+        335,
+        328
+      ],
+      [
+        336,
+        328
+      ],
+      [
+        337,
+        328
+      ],
+      [
+        338,
+        327
+      ],
+      [
+        339,
+        327
+      ],
+      [
+        340,
+        327
+      ],
+      [
+        341,
+        327
+      ],
+      [
+        342,
+        327
+      ],
+      [
+        343,
+        327
+      ],
+      [
+        344,
+        327
+      ],
+      [
+        345,
+        327
+      ],
+      [
+        346,
+        327
+      ],
+      [
+        347,
+        327
+      ],
+      [
+        348,
+        327
+      ],
+      [
+        349,
+        327
+      ],
+      [
+        350,
+        327
+      ],
+      [
+        351,
+        327
+      ],
+      [
+        352,
+        327
+      ],
+      [
+        353,
+        327
+      ],
+      [
+        354,
+        327
+      ]
+    ]
+  }
+}

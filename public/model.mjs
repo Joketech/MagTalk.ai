@@ -1,5 +1,6 @@
 import {templateCatalogue,sampleDimensions,importableTemplates,archivedTemplates} from './catalogue.mjs';
 import {parseDesignKey} from './layout-engine.mjs';
+import {expansionCompositions} from './expansion-layouts.mjs';
 export const WIDTH=1080,HEIGHT=1350;
 const copy=o=>structuredClone(o),hex=/^#[\da-f]{6}$/i;
 const purposes=['promotion','service'],pageKinds=['cover','story','product','offer'];
@@ -92,6 +93,7 @@ function validatePage(p){
   if(e.sourceTemplateId!==undefined&&(!validText(e.sourceTemplateId,100)||!allStarters.some(s=>s.id===e.sourceTemplateId)))throw Error('Magazine source styling is invalid.');
   const normalizedBox=value=>Array.isArray(value)&&value.length===4&&value.every(Number.isFinite)&&value[0]>=0&&value[1]>=0&&value[2]>=3&&value[3]>=3&&value[0]+value[2]<=100.001&&value[1]+value[3]<=100.001;
   if(e.layout==='curated'&&(typeof e.designKey!=='string'||!e.designKey||![...starters,...archivedTemplates].some(s=>s.editorial.layout==='curated'&&s.editorial.designKey===e.designKey)))throw Error('Magazine composition is invalid.');
+  if(e.designKey?.startsWith('expansion-')&&!Object.hasOwn(expansionCompositions,e.designKey.slice(10)))throw Error('Magazine expansion composition is invalid.');
   if(e.layout==='library'){
    try{parseDesignKey(e.designKey)}catch{throw Error('Magazine layout is invalid.')}
    if(!normalizedBox(e.designFace))throw Error('Magazine face placement is invalid.');

@@ -6,7 +6,9 @@ import {editorialCompositions,drawEditorialTypography} from './editorial-render.
 import {referenceCompositions,drawReferenceTypography} from './reference-render.mjs';
 import {campaignCompositions,drawCampaignTypography} from './campaign-render.mjs';
 import {drawPreviousMasthead,previousMastheadBox} from './previous-mastheads.mjs';
-import {paintMastheadBehindSubject} from './subject-masthead-layer.mjs';
+import {paintMastheadBehindSubject,maskSourcesForProject} from './subject-masthead-layer.mjs';
+import {paintExpansionCover} from './expansion-painter.mjs';
+import {expansionComposition,drawExpansionTypography,drawExpansionMasthead,expansionMastheadBox} from './expansion-layouts.mjs';
 
 // One canvas renderer for the editable magazine, page previews and exported artwork.
 const SERIF="Georgia, 'Times New Roman', serif",SANS="'Segoe UI', Arial, sans-serif";
@@ -253,6 +255,22 @@ function curatedCover(c,p,images){
  let logoBox;protectFace(c,p,()=>withReadableText(c,p,()=>{logoBox=(p.editorial.designKey?.startsWith('original-')?drawOriginalTypography:editorialCompositions[p.editorial.designKey]?drawEditorialTypography:referenceCompositions[p.editorial.designKey]?drawReferenceTypography:campaignCompositions[p.editorial.designKey]?drawCampaignTypography:drawCuratedTypography)(c,p,{images})}));
  const logo=image(images,p.brandKit?.logo);if(logo?.complete&&logo.naturalWidth){const [x,y,w,h]=logoBox||[929,1232,96,55],scale=Math.min(w/logo.naturalWidth,h/logo.naturalHeight);c.drawImage(logo,x+(w-logo.naturalWidth*scale)/2,y+(h-logo.naturalHeight*scale)/2,logo.naturalWidth*scale,logo.naturalHeight*scale)}
 }
+function expansionCover(c,p,images){
+ const person=p.layers.find(l=>l.id==='person'),empty=person?.src===EMPTY_IMAGE;
+ const originalFrame=person?.box?.every((n,i)=>n===[0,0,100,100][i])&&(person.opacity===undefined||person.opacity===1);
+ if(!empty&&originalFrame&&maskSourcesForProject(p).length){
+  // Keep the selected review's exact painting path for the unchanged full-page photo.
+  paintExpansionCover(c,p,{images});
+ }else{
+  // Native layer edits retain their actual position/crop, and the subject mask
+  // follows the same geometry. An empty photo space has no face to obscure.
+  if(person)layer(c,person,p,images);
+  withReadableText(c,p,()=>drawExpansionTypography(c,p,{skipMasthead:!empty}));
+  if(!empty)paintMastheadBehindSubject(c,p,{images,drawMasthead:drawExpansionMasthead,box:expansionMastheadBox(p)});
+ }
+ for(const l of p.layers.filter(l=>!isBackground(l)&&l.id!=='person'))layer(c,l,p,images);
+ const logo=image(images,p.brandKit?.logo);if(logo?.complete&&logo.naturalWidth){const [x,y,w,h]=expansionComposition(p).logoBox,scale=Math.min(w/logo.naturalWidth,h/logo.naturalHeight);c.drawImage(logo,x+(w-logo.naturalWidth*scale)/2,y+(h-logo.naturalHeight*scale)/2,logo.naturalWidth*scale,logo.naturalHeight*scale)}
+}
 function libraryCover(c,p,images){
  const person=p.layers.find(l=>l.id==='person'),face=person.src===EMPTY_IMAGE||p.faceConfirmed===false?p.editorial.designFace:faceBox(p);
  const recipe=recipeForDesignKey(p.editorial.designKey,face,p.editorial.productFrame);
@@ -303,6 +321,7 @@ export function paintCreative(c,p,{images,overlays=false,faceMode=false,at=0,wit
  else if(p.pageKind==='story')story(c,p,images);
  else if(p.pageKind==='product')detail(c,p,images);
  else if(p.pageKind==='offer')directory(c,p,images);
+ else if(p.editorial?.designKey?.startsWith('expansion-'))expansionCover(c,p,images);
  else if(p.editorial?.layout==='curated')curatedCover(c,p,images);
  else if(p.editorial?.layout==='library')libraryCover(c,p,images);
  else if(p.editorial?.layout==='scene')sceneCover(c,p,images);
@@ -315,7 +334,7 @@ export function paintCreative(c,p,{images,overlays=false,faceMode=false,at=0,wit
  else if(p.templateId==='product-journal')coverProduct(c,p,images);
  else if(p.templateId==='service-review')coverService(c,p,images);
  else coverReview(c,p,images);
- if(p.pageKind==='cover'&&p.editorial?.mastheadBehindModel===true)paintMastheadBehindSubject(c,p,{images,drawMasthead:drawPreviousMasthead,box:previousMastheadBox()});
+ if(p.pageKind==='cover'&&p.editorial?.mastheadBehindModel===true&&!p.editorial?.designKey?.startsWith('expansion-'))paintMastheadBehindSubject(c,p,{images,drawMasthead:drawPreviousMasthead,box:previousMastheadBox()});
  if(p.captions&&playing&&withCaptions)captions(c,p,at);
  if(overlays&&faceMode)speakingOverlay(c,p);
  c.restore();

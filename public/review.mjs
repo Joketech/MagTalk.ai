@@ -5,10 +5,10 @@ import {maskSourcesForProject} from './subject-masthead-layer.mjs';
 
 const $=id=>document.getElementById(id),images=new Map(),PAGE_SIZE=24;
 const params=new URLSearchParams(location.search);
-let collection=['current','previous','selected'].includes(params.get('collection'))?params.get('collection'):'selected',page=1,pages=1,run=0,timer;
-const versionLabel=s=>s.sourceCollection==='previous'?'Previous':'Current';
+let collection=['current','previous','expansion','selected'].includes(params.get('collection'))?params.get('collection'):'selected',page=1,pages=1,run=0,timer;
+const versionLabel=s=>s.sourceCollection==='previous'?'Previous':s.sourceCollection==='expansion'?'New':'Current';
 const numberLabel=s=>(s.sourceCollection==='previous'?'P':'#')+String(s.sourceNumber).padStart(3,'0');
-const coverLabel=s=>versionLabel(s)+' '+numberLabel(s);
+const coverLabel=s=>s.sourceLabel||versionLabel(s)+' '+numberLabel(s);
 const keptText=()=>selectedTemplates.map(s=>coverLabel(s)+' — '+s.name).join('\n');
 function preload(src){
  if(!images.has(src)){const i=new Image,ready=new Promise((resolve,reject)=>{i.onload=resolve;i.onerror=()=>reject(Error('A cover image could not load.'))});images.set(src,{i,ready});i.src=src}
@@ -18,10 +18,10 @@ function showKept(scroll=true){$('kept-text').value=keptText();$('kept-panel').h
 async function render(){
  const token=++run,q=$('review-search').value.trim().toLowerCase(),rows=selectedTemplates.filter(s=>(collection==='selected'||s.sourceCollection===collection)&&(!q||[s.name,s.editorial?.masthead,coverLabel(s),String(s.sourceNumber).padStart(3,'0')].join(' ').toLowerCase().includes(q)));
  pages=Math.max(1,Math.ceil(rows.length/PAGE_SIZE));page=Math.min(page,pages);const start=(page-1)*PAGE_SIZE;
- $('review-status').textContent='Showing '+(rows.length?start+1:0)+'–'+Math.min(start+PAGE_SIZE,rows.length)+' of '+rows.length+' selected designs · '+selectionSnapshot.current+' current + '+selectionSnapshot.previous+' previous';
+ $('review-status').textContent='Showing '+(rows.length?start+1:0)+'–'+Math.min(start+PAGE_SIZE,rows.length)+' of '+rows.length+' selected designs · '+selectionSnapshot.current+' current + '+selectionSnapshot.previous+' previous'+(selectionSnapshot.expansion?' + '+selectionSnapshot.expansion+' new':'');
  $('kept-count').textContent=selectionSnapshot.total;
- for(const c of ['current','previous','selected'])$('review-'+c).setAttribute('aria-pressed',String(collection===c));
- $('review-heading').textContent=collection==='selected'?'Your selected designs.':collection==='previous'?'Your selected previous designs.':'Your selected current designs.';
+ for(const c of ['current','previous','expansion','selected'])$('review-'+c).setAttribute('aria-pressed',String(collection===c));
+ $('review-heading').textContent=collection==='selected'?'Your selected designs.':collection==='previous'?'Your selected previous designs.':collection==='expansion'?'Your selected new designs.':'Your selected current designs.';
  $('review-intro').textContent='Your chosen high-fashion covers, with their AI models and magazine styling preserved. Open any design in the studio to make it yours.';
  const query=new URLSearchParams(location.search);query.set('collection',collection);history.replaceState(null,'',location.pathname+'?'+query);
  $('review-page').textContent='Page '+page+' of '+pages;$('review-prev').disabled=page<=1;$('review-next').disabled=page>=pages;$('review-first').disabled=page<=1;$('review-last').disabled=page>=pages;
@@ -38,7 +38,7 @@ async function render(){
  }catch(error){if(token===run)$('review-status').textContent=error.message}finally{if(token===run)$('review-grid').setAttribute('aria-busy','false')}
 }
 function switchCollection(next){clearTimeout(timer);collection=next;page=1;$('review-search').value='';render()}
-for(const name of ['current','previous','selected'])$('review-'+name).onclick=()=>switchCollection(name);
+for(const name of ['current','previous','expansion','selected'])$('review-'+name).onclick=()=>switchCollection(name);
 $('review-search').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{page=1;render()},180)};
 function jump(next){page=next;render();window.scrollTo({top:0})}
 $('review-first').onclick=()=>jump(1);$('review-prev').onclick=()=>jump(page-1);$('review-next').onclick=()=>jump(page+1);$('review-last').onclick=()=>jump(pages);

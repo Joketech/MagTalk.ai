@@ -3,6 +3,7 @@ import {paintCreative} from './render.mjs';
 import {maskSourcesForProject,retainPortablePortraitMask} from './subject-masthead-layer.mjs';
 import {editorialVisibleFields} from './editorial-render.mjs';
 import {originalVisibleFields} from './original-layouts.mjs';
+import {expansionVisibleFields} from './expansion-layouts.mjs';
 import {packProject,unpackProject,MAX_PROJECT_LENGTH} from './project-io.mjs';
 const $=id=>document.getElementById(id),canvas=$('canvas'),ctx=canvas.getContext('2d');
 let project=createProject(),past=[],future=[],panel='dashboard',faceMode=false,drag=null,time=0,playing=false,recorder=null,recordStream=null,recordTimer=null,recordStarted=0,imageAction='person',renderId=null,pollTimer=null;
@@ -87,7 +88,7 @@ function syncStudio(){
  renderPages();
 }
 function syncEditorialVisibility(){
- const isCover=project.pageKind==='cover',key=project.editorial?.designKey||'',visible=isCover?(key.startsWith('original-')?originalVisibleFields(project):project.editorial.layout==='curated'?editorialVisibleFields(project):[]):[],shown=visible.length?new Set(visible):null;
+ const isCover=project.pageKind==='cover',key=project.editorial?.designKey||'',visible=isCover?(key.startsWith('expansion-')?expansionVisibleFields(project):key.startsWith('original-')?originalVisibleFields(project):project.editorial.layout==='curated'?editorialVisibleFields(project):[]):[],shown=visible.length?new Set(visible):null;
  const controls={masthead:'editorial.masthead',issue:'editorial.issue',kicker:'editorial.kicker',brand:'brandKit.name',hook:'hook',description:'description',cta:'cta','line-title-0':'editorial.coverLines.0.title','line-body-0':'editorial.coverLines.0.body','line-title-1':'editorial.coverLines.1.title','line-body-1':'editorial.coverLines.1.body'};
  for(const [id,field]of Object.entries(controls))$(id).closest('label').hidden=Boolean(shown&&!shown.has(field));
  if(!shown)$('line-body-1').closest('label').hidden=isCover&&(project.editorial.layout==='scene'||project.templateId==='couture-founder');

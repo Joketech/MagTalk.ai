@@ -4,7 +4,7 @@ MagTalk.ai is a standalone magazine studio for product and service business owne
 
 ## Selected collection
 
-The active collection contains **101 user-selected covers: 54 current looks and 47 previous designs**. The studio, lookbook and review use the captured selection. Unpicked covers are removed from browsing. Historical assets, styles and IDs remain for saved-project compatibility without adding to gallery totals.
+The active collection contains **109 user-selected covers: 54 current looks, 47 previous designs and 8 newly created covers**. The studio, lookbook and review use the captured selection. Unpicked covers are removed from browsing. Historical assets, styles and IDs remain for saved-project compatibility without adding to gallery totals.
 
 Current and previous editions have independent collection-qualified IDs, preserving both when the user picked both versions. The selection snapshot records the chosen cover numbers and eleven excluded entries. Previous P023 is excluded. Selected covers use versioned AI person replacements while retaining the chosen backgrounds, layouts and framing.
 
@@ -75,3 +75,5 @@ Set TALKING_WORKER_URL and optionally TALKING_WORKER_TOKEN in the server environ
 A job contains the flattened creative PNG, speaker crop and pixel rectangle, narration, script, brief and captions. The replace-speaker-box-only mode requires preserving typography, products, packaging and pixels outside speaking/optional subtitle regions. The bridge renders one selected page at a time.
 
 Before releasing talking video, review identity, lip sync, teeth, seams, narration timing, captions and unchanged surrounding artwork. Review model and weight licences when choosing a GPU adapter.
+
+The first expansion batch adds eight newly generated fashion photographs and eight editable compositions (New 102–109), selected in the live review. They are available in the native studio and at /expansion.html. The collection now contains 109 selected designs, with 391 remaining toward the 500 target.

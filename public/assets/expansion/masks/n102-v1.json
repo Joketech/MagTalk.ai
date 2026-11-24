@@ -1,0 +1,48 @@
+{
+  "id": "n102",
+  "sourceSrc": "/assets/expansion/n102-v1.png",
+  "maskSrc": "/assets/expansion/masks/n102-v1.png",
+  "sourceSha256": "bccf6f18c180a041ab5c1e880e5c355b316854cfc5aae1dea777e98943247d32",
+  "maskSha256": "0c3ccae835cfb50c00239a6fcb4ddf6a81143ed11671657fb4df48789a79cf7e",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 401647,
+  "transparentPixels": 769779,
+  "faceCheck": {
+    "declaredFace": {
+      "minimum": 0,
+      "mean": 218.2236012382481,
+      "opaqueFraction": 0.787663379958725,
+      "over240Fraction": 0.7962909883054345
+    },
+    "faceCore": {
+      "minimum": 46,
+      "mean": 254.2779230769231,
+      "opaqueFraction": 0.9928461538461538,
+      "over240Fraction": 0.9934615384615385
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true
+}

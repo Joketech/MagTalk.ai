@@ -1,12 +1,14 @@
 // Keep title pixels off the actual model silhouette without repainting, moving or
 // resampling the photograph already on the main cover canvas.
 import {portraitMaskIndex} from './portrait-mask-index.mjs';
+import {expansionMaskIndex} from './expansion-data.mjs';
 
 const WIDTH=1080,HEIGHT=1350;
 const defaultBox=[60,112,960,224];
 const enabled=p=>p?.editorial?.mastheadBehindModel===true;
 const validBox=value=>Array.isArray(value)&&value.length===4&&value.every(Number.isFinite)&&value[2]>0&&value[3]>0;
 const personLayer=p=>p?.layers?.find(layer=>layer.id==='person')||p?.layers?.find(layer=>layer.role==='person');
+const knownPortraitMasks={...portraitMaskIndex,...expansionMaskIndex};
 const portableImage=src=>typeof src==='string'&&/^data:image\/(png|jpeg|webp);base64,/.test(src);
 const fingerprintCache=new Map();
 
@@ -23,7 +25,7 @@ function portraitFingerprint(src){
  fingerprintCache.set(src,value);return value;
 }
 
-export function retainPortablePortraitMask(p,sourceSrc,{maskIndex=portraitMaskIndex}={}){
+export function retainPortablePortraitMask(p,sourceSrc,{maskIndex=knownPortraitMasks}={}){
  if(!enabled(p))return false;
  const person=personLayer(p),source=typeof sourceSrc==='string'&&Object.hasOwn(maskIndex,sourceSrc)?maskIndex[sourceSrc]:null;
  if(!person||!source||typeof source.maskSrc!=='string'||!source.maskSrc||!portableImage(person.src))return false;
@@ -44,7 +46,7 @@ function maskEntry(p,maskIndex){
  return {person,entry};
 }
 
-export function maskSourcesForProject(p,{maskIndex=portraitMaskIndex}={}){
+export function maskSourcesForProject(p,{maskIndex=knownPortraitMasks}={}){
  const match=maskEntry(p,maskIndex);return match?[match.entry.maskSrc]:[];
 }
 
@@ -56,7 +58,7 @@ function makeCanvas(width,height){
  return null;
 }
 
-export function paintMastheadBehindSubject(c,p,{images,drawMasthead,box=defaultBox,canvasFactory=makeCanvas,maskIndex=portraitMaskIndex}={}){
+export function paintMastheadBehindSubject(c,p,{images,drawMasthead,box=defaultBox,canvasFactory=makeCanvas,maskIndex=knownPortraitMasks}={}){
  const match=maskEntry(p,maskIndex);
  if(!match||!validBox(box)||!validBox(match.person.box)||typeof drawMasthead!=='function')return false;
  const stored=images?.get(match.entry.maskSrc),mask=stored?.i||stored;

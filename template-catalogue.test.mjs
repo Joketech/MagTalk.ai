@@ -8,6 +8,7 @@ import {packProject,unpackProject} from './public/project-io.mjs';
 import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public/selected-template-data.mjs';
 import {reviewCovers} from './public/review-data.mjs';
 import {previousReviewCovers} from './public/previous-review-data.mjs';
+import {expansionDrafts} from './public/expansion-data.mjs';
 
 const stablePrefixIds=['couture-founder','scarlet-couture','beauty-atelier','executive-profile','product-sculpture','expertise-dossier','taste-enterprise','paris-muse','midnight-gold','studio-power','azure-founder','plum-atelier'];
 const ids=starters.map(s=>s.id);
@@ -25,22 +26,23 @@ test('replacement photos keep face confirmation through save and cannot render w
 const sceneStarters=()=>starters.filter(s=>['scene','curated'].includes(s.editorial.layout));
 const near=(actual,expected,message)=>assert.ok(Math.abs(actual-expected)<1e-8,message||`${actual} != ${expected}`);
 
-test('the public collection contains exactly the 101 captured selections and excludes all eleven unpicked looks',()=>{
- assert.equal(starters.length,101);assert.equal(catalogueFacts.designs,starters.length);assert.equal(catalogueFacts.selectedDesigns,101);assert.equal(catalogueFacts.selectedCurrent,54);assert.equal(catalogueFacts.selectedPrevious,47);
- assert.deepEqual(ids,selectedTemplateKeys);assert.deepEqual(starters,selectedTemplates);assert.equal(new Set(ids).size,101);
- assert.equal(selectionSnapshot.total,101);assert.equal(selectionSnapshot.excluded.length,11);
+test('the public collection contains the 109 captured selections and excludes all eleven unpicked earlier looks',()=>{
+ assert.equal(starters.length,109);assert.equal(catalogueFacts.designs,starters.length);assert.equal(catalogueFacts.selectedDesigns,109);assert.equal(catalogueFacts.selectedCurrent,54);assert.equal(catalogueFacts.selectedPrevious,47);assert.equal(catalogueFacts.selectedExpansion,8);
+ assert.deepEqual(ids,selectedTemplateKeys);assert.deepEqual(starters,selectedTemplates);assert.equal(new Set(ids).size,109);
+ assert.equal(selectionSnapshot.total,109);assert.equal(selectionSnapshot.expansion,8);assert.equal(selectionSnapshot.excluded.length,11);
  const numbers=Array.from({length:56},(_,i)=>i+1);
  assert.deepEqual(starters.filter(s=>s.sourceCollection==='current').map(s=>s.sourceNumber),numbers.filter(n=>![43,55].includes(n)));
  assert.deepEqual(starters.filter(s=>s.sourceCollection==='previous').map(s=>s.sourceNumber),numbers.filter(n=>![23,34,35,36,37,38,39,52,55].includes(n)));
- const reviewed=[...reviewCovers.map(s=>'current:'+s.id),...previousReviewCovers.map(s=>'previous:'+s.id)];
+ assert.deepEqual(starters.filter(s=>s.sourceCollection==='expansion').map(s=>s.sourceNumber),[102,103,104,105,106,107,108,109]);
+ const reviewed=[...reviewCovers.map(s=>'current:'+s.id),...previousReviewCovers.map(s=>'previous:'+s.id),...expansionDrafts.map(s=>'expansion:'+s.id)];
  assert.deepEqual(new Set([...ids,...selectionSnapshot.excluded.map(s=>s.key)]),new Set(reviewed));
  for(const excluded of selectionSnapshot.excluded)assert.equal(ids.includes(excluded.key),false,excluded.key+' must not return to browsing');
  assert.equal(ids.includes('previous:couture-founder'),false,'deselected P023 stays removed');
  for(const source of starters){
-  assert.equal(source.reviewStatus,'selected');assert.equal(source.id,source.sourceCollection+':'+source.sourceId);assert.ok(source.sourceNumber>=1&&source.sourceNumber<=56);assert.match(source.sourceLabel,/^(Current #|Previous P)\d{3}$/);
+  assert.equal(source.reviewStatus,'selected');assert.equal(source.id,source.sourceCollection+':'+source.sourceId);assert.ok(source.sourceNumber>=1&&source.sourceNumber<=(source.sourceCollection==='expansion'?109:56));assert.match(source.sourceLabel,/^(Current #|Previous P|New )\d{3}$/);
   assert.equal(source.sourceReference,undefined);assert.equal(source.referenceFile,undefined);
   const p=createProject(source.id);validateProject(p);assert.equal(p.templateId,source.id);assert.deepEqual(p.layers,source.seedProject.layers);assert.deepEqual(p.editorial,source.seedProject.editorial);assert.deepEqual(p.face,source.seedProject.face);
-  assert.ok(['promotion','service'].includes(p.purpose));assert.ok(p.editorial.masthead.length>=4&&p.editorial.coverLines.length>=2);
+  assert.ok(['promotion','service'].includes(p.purpose));assert.ok(p.editorial.masthead.length>=4&&p.editorial.coverLines.length>=(source.sourceCollection==='expansion'?1:2));
   const palette=[p.background,p.ink,p.accent];p.brandKit.primary='#FA754E';assert.deepEqual([p.background,p.ink,p.accent],palette,'app branding must not recolour artwork');
  }
  for(const id of stablePrefixIds)assert.equal(createProject(id).templateId,id,'old saved-project identifier remains compatible');
@@ -75,7 +77,7 @@ test('every active photograph fills the cover and keeps its speaking area on the
 test('all sample assets exist with accurate dimensions and cover crops preserve natural proportions',async()=>{
  const sources=new Set(starters.flatMap(s=>Object.values(s.assets)));
  for(const src of sources){
-  assert.match(src,/^\/assets\/(?:(?:collection|templates|library|references|couture|model-replacements)\/[a-z0-9-]+|emerald-camera-model|dark-editorial-studio)\.png$/);
+  assert.match(src,/^\/assets\/(?:(?:collection|templates|library|references|couture|model-replacements|expansion)\/[a-z0-9-]+|emerald-camera-model|dark-editorial-studio)\.png$/);
   const url=new URL('./public'+src,import.meta.url);assert.ok((await stat(url)).size>1000);
   const data=await readFile(url);assert.equal(data.subarray(1,4).toString(),'PNG');
   const dimensions=sampleDimensions[src];assert.ok(dimensions,src+' needs declared dimensions');
@@ -137,7 +139,7 @@ test('creator-photo mode clears sample portrait and product images while retaini
 
 test('business-shoot covers avoid forced product boxes while selected product compositions retain their original overlays',()=>{
  const products=starters.filter(s=>s.product),shoots=starters.filter(s=>!s.product);
- assert.equal(catalogueFacts.productOverlays,products.length);assert.equal(catalogueFacts.businessShoots,shoots.length);assert.equal(products.length,2);assert.equal(shoots.length,99);
+ assert.equal(catalogueFacts.productOverlays,products.length);assert.equal(catalogueFacts.businessShoots,shoots.length);assert.equal(products.length,2);assert.equal(shoots.length,107);
  assert.ok(starters.filter(s=>s.sourceCollection==='current').every(s=>s.product===null));
  for(const source of starters)for(const sampleImages of [true,false])assert.equal(createProject(source.id,{sampleImages}).layers.some(l=>l.id==='product'),Boolean(source.product),source.id);
  const legacy=createProject('product-journal');assert.ok(layer(legacy,'product'));assert.equal(legacy.purpose,'promotion');assert.notEqual(layer(legacy,'person'),layer(legacy,'product'));

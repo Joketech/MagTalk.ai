@@ -3,7 +3,7 @@
 export const selectionSnapshot={
   "version": 1,
   "selectedAt": "2026-11-24",
-  "total": 101,
+  "total": 109,
   "current": 54,
   "previous": 47,
   "excluded": [
@@ -62,7 +62,8 @@ export const selectionSnapshot={
       "number": 55,
       "name": "The Colour Atelier"
     }
-  ]
+  ],
+  "expansion": 8
 };
 export const selectedTemplateKeys=[
   "current:couture-founder",
@@ -165,7 +166,15 @@ export const selectedTemplateKeys=[
   "previous:expertise-dossier",
   "previous:studio-power",
   "previous:azure-founder",
-  "previous:reference-teal-sculpture"
+  "previous:reference-teal-sculpture",
+  "expansion:n102",
+  "expansion:n103",
+  "expansion:n104",
+  "expansion:n105",
+  "expansion:n106",
+  "expansion:n107",
+  "expansion:n108",
+  "expansion:n109"
 ];
 export const selectedTemplates=[
   {
@@ -19229,6 +19238,1270 @@ export const selectedTemplates=[
         "secondary": "#073c42",
         "logo": null,
         "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n102",
+    "sourceCollection": "expansion",
+    "sourceId": "n102",
+    "sourceNumber": 102,
+    "sourceLabel": "New 102",
+    "catalogueNo": 102,
+    "name": "Velvet Authority",
+    "category": "Tailoring & attitude",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n102",
+      "Velvet Authority",
+      "VELVET"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Rich lower-right serif hero and a genuinely typeset drop-cap paragraph at upper left; a separate compact lower-left story.",
+    "reviewStatus": "selected",
+    "background": "#590918",
+    "ink": "#fff0e6",
+    "accent": "#eab19a",
+    "brand": "YOUR BRAND",
+    "hook": "THE ART\nOF AUTHORITY",
+    "description": "Presence begins with a point of view. Introduce the ideas, skill and character behind your business.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      38,
+      7.4,
+      15.8,
+      14
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n102",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "VELVET",
+      "kicker": "COUTURE / THE FOUNDER EDIT",
+      "issue": "THE SIGNATURE EDIT / 01",
+      "coverLines": [
+        {
+          "title": "A SIGNATURE\nTHAT SPEAKS",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n102-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n102",
+    "artDirectionNotes": [
+      "Full seated editorial portrait; complete chair, full red tailoring and both shoes naturally visible; human fills most of cover."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n102",
+      "name": "Velvet Authority",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#590918",
+      "ink": "#fff0e6",
+      "accent": "#eab19a",
+      "brand": "YOUR BRAND",
+      "hook": "THE ART\nOF AUTHORITY",
+      "description": "Presence begins with a point of view. Introduce the ideas, skill and character behind your business.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Rich lower-right serif hero and a genuinely typeset drop-cap paragraph at upper left; a separate compact lower-left story.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        37.99572039942939,
+        7.400000000000001,
+        15.805634807417974,
+        14
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n102-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n102",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "VELVET",
+        "kicker": "COUTURE / THE FOUNDER EDIT",
+        "issue": "THE SIGNATURE EDIT / 01",
+        "coverLines": [
+          {
+            "title": "A SIGNATURE\nTHAT SPEAKS",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#eab19a",
+        "secondary": "#590918",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n103",
+    "sourceCollection": "expansion",
+    "sourceId": "n103",
+    "sourceNumber": 103,
+    "sourceLabel": "New 103",
+    "catalogueNo": 103,
+    "name": "Gilded Regard",
+    "category": "Jewellery & beauty",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n103",
+      "Gilded Regard",
+      "REGARD"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Gold masthead behind head/hat silhouette, a wide lower modern statement, small asymmetric edge notes. Face remains the dominant centre.",
+    "reviewStatus": "selected",
+    "background": "#343d41",
+    "ink": "#fff4e0",
+    "accent": "#deb46b",
+    "brand": "YOUR BRAND",
+    "hook": "BOLD.\nBY DESIGN.",
+    "description": "The details that turn a clear idea into a distinctive signature.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      33.5,
+      19.5,
+      40.5,
+      40
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n103",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "REGARD",
+      "kicker": "THE ART OF A FIRST IMPRESSION",
+      "issue": "THE SIGNATURE EDIT / 02",
+      "coverLines": [
+        {
+          "title": "THE CONFIDENCE\nTO BE ORIGINAL",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n103-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n103",
+    "artDirectionNotes": [
+      "Dominant close beauty portrait with full crown/millinery silhouette, clear eyes and mouth, torso continuing naturally through lower edge."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n103",
+      "name": "Gilded Regard",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#343d41",
+      "ink": "#fff4e0",
+      "accent": "#deb46b",
+      "brand": "YOUR BRAND",
+      "hook": "BOLD.\nBY DESIGN.",
+      "description": "The details that turn a clear idea into a distinctive signature.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Gold masthead behind head/hat silhouette, a wide lower modern statement, small asymmetric edge notes. Face remains the dominant centre.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        33.49411554921541,
+        19.499999999999996,
+        40.514443651925816,
+        40
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n103-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n103",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "REGARD",
+        "kicker": "THE ART OF A FIRST IMPRESSION",
+        "issue": "THE SIGNATURE EDIT / 02",
+        "coverLines": [
+          {
+            "title": "THE CONFIDENCE\nTO BE ORIGINAL",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#deb46b",
+        "secondary": "#343d41",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n104",
+    "sourceCollection": "expansion",
+    "sourceId": "n104",
+    "sourceNumber": 104,
+    "sourceLabel": "New 104",
+    "catalogueNo": 104,
+    "name": "Chrome Reign",
+    "category": "Couture & silhouette",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n104",
+      "Chrome Reign",
+      "CHROME"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Oversized modern masthead, tall bold left feature and right-aligned compact deck; cool type against burgundy photographic depth.",
+    "reviewStatus": "selected",
+    "background": "#501522",
+    "ink": "#ffe2e7",
+    "accent": "#f2f1f0",
+    "brand": "YOUR BRAND",
+    "hook": "SHINE\nON YOUR\nOWN TERMS.",
+    "description": "Your perspective. Your craft. A collection with a point of view.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      52.3,
+      6.8,
+      16.4,
+      14.4
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n104",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "CHROME",
+      "kicker": "STYLE WITH PRESENCE / VOL. 01",
+      "issue": "THE SIGNATURE EDIT / 03",
+      "coverLines": [
+        {
+          "title": "THE WORK\nBEHIND THE FINISH",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n104-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n104",
+    "artDirectionNotes": [
+      "Complete seated silver-couture portrait with chair, hands, garment and shoes visible where the pose requires them; prominent human."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n104",
+      "name": "Chrome Reign",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#501522",
+      "ink": "#ffe2e7",
+      "accent": "#f2f1f0",
+      "brand": "YOUR BRAND",
+      "hook": "SHINE\nON YOUR\nOWN TERMS.",
+      "description": "Your perspective. Your craft. A collection with a point of view.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Oversized modern masthead, tall bold left feature and right-aligned compact deck; cool type against burgundy photographic depth.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        52.300820256776035,
+        6.800000000000001,
+        16.4058487874465,
+        14.4
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n104-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n104",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "CHROME",
+        "kicker": "STYLE WITH PRESENCE / VOL. 01",
+        "issue": "THE SIGNATURE EDIT / 03",
+        "coverLines": [
+          {
+            "title": "THE WORK\nBEHIND THE FINISH",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#f2f1f0",
+        "secondary": "#501522",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n105",
+    "sourceCollection": "expansion",
+    "sourceId": "n105",
+    "sourceNumber": 105,
+    "sourceLabel": "New 105",
+    "catalogueNo": 105,
+    "name": "Espresso Poise",
+    "category": "Architectural fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n105",
+      "Espresso Poise",
+      "POISE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Chocolate type with a tall classic lower-left headline, offset right supporting copy and restrained upper-edge note; generous photographic centre.",
+    "reviewStatus": "selected",
+    "background": "#aba8a3",
+    "ink": "#291c18",
+    "accent": "#fff4dd",
+    "brand": "YOUR BRAND",
+    "hook": "THE POWER\nOF LESS.",
+    "description": "A considered approach to the things that matter.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      55,
+      3.9,
+      21.6,
+      19.6
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n105",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "POISE",
+      "kicker": "QUIET CONFIDENCE / PERSONAL BRAND",
+      "issue": "THE SIGNATURE EDIT / 04",
+      "coverLines": [
+        {
+          "title": "DETAIL.\nWITH PURPOSE.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n105-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n105",
+    "artDirectionNotes": [
+      "Intentional medium portrait from full crown through upper thighs, naturally continuing into bottom edge; oversized tailoring remains visible."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n105",
+      "name": "Espresso Poise",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#aba8a3",
+      "ink": "#291c18",
+      "accent": "#fff4dd",
+      "brand": "YOUR BRAND",
+      "hook": "THE POWER\nOF LESS.",
+      "description": "A considered approach to the things that matter.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Chocolate type with a tall classic lower-left headline, offset right supporting copy and restrained upper-edge note; generous photographic centre.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        55.00178316690443,
+        3.9,
+        21.607703281027103,
+        19.6
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n105-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n105",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "POISE",
+        "kicker": "QUIET CONFIDENCE / PERSONAL BRAND",
+        "issue": "THE SIGNATURE EDIT / 04",
+        "coverLines": [
+          {
+            "title": "DETAIL.\nWITH PURPOSE.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#fff4dd",
+        "secondary": "#aba8a3",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n106",
+    "sourceCollection": "expansion",
+    "sourceId": "n106",
+    "sourceNumber": 106,
+    "sourceLabel": "New 106",
+    "catalogueNo": 106,
+    "name": "Wild Sovereignty",
+    "category": "Tailoring & attitude",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n106",
+      "Wild Sovereignty",
+      "SOVEREIGN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "High-contrast oversized masthead, wide lower-right editorial feature, a high narrow left statement and a low compact deck. Keep words off the human face.",
+    "reviewStatus": "selected",
+    "background": "#061b1f",
+    "ink": "#fff9e9",
+    "accent": "#c6e5d7",
+    "brand": "YOUR BRAND",
+    "hook": "INSTINCT.\nWITH INTENTION.",
+    "description": "A bold presence. A distinct point of view. A story that is unmistakably yours.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.5,
+      11.5,
+      23,
+      22.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n106",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "SOVEREIGN",
+      "kicker": "DISTINCTIVE BY INSTINCT",
+      "issue": "THE SIGNATURE EDIT / 05",
+      "coverLines": [
+        {
+          "title": "A DIFFERENT\nKIND OF AUTHORITY",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n106-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n106",
+    "artDirectionNotes": [
+      "Prominent human couture portrait with black panther co-actor; never a tiny distant person in a large landscape."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n106",
+      "name": "Wild Sovereignty",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#061b1f",
+      "ink": "#fff9e9",
+      "accent": "#c6e5d7",
+      "brand": "YOUR BRAND",
+      "hook": "INSTINCT.\nWITH INTENTION.",
+      "description": "A bold presence. A distinct point of view. A story that is unmistakably yours.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "High-contrast oversized masthead, wide lower-right editorial feature, a high narrow left statement and a low compact deck. Keep words off the human face.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        44.49803851640514,
+        11.5,
+        23.00820256776034,
+        22.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n106-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n106",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "SOVEREIGN",
+        "kicker": "DISTINCTIVE BY INSTINCT",
+        "issue": "THE SIGNATURE EDIT / 05",
+        "coverLines": [
+          {
+            "title": "A DIFFERENT\nKIND OF AUTHORITY",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#c6e5d7",
+        "secondary": "#061b1f",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n107",
+    "sourceCollection": "expansion",
+    "sourceId": "n107",
+    "sourceNumber": 107,
+    "sourceLabel": "New 107",
+    "catalogueNo": 107,
+    "name": "Pearl Current",
+    "category": "Evening & glamour",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n107",
+      "Pearl Current",
+      "PELAGIC"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An expansive italic lower feature, a narrow side story higher on the right and a short left deck. Airy type over luminous depth, no box framing.",
+    "reviewStatus": "selected",
+    "background": "#126777",
+    "ink": "#f7f5e7",
+    "accent": "#d8ebc9",
+    "brand": "YOUR BRAND",
+    "hook": "A DIFFERENT\nKIND OF DEPTH.",
+    "description": "The layers of care, imagination and craft behind your brand.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.5,
+      4,
+      22,
+      20
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n107",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "PELAGIC",
+      "kicker": "THE COUTURE IN MOTION ISSUE",
+      "issue": "THE SIGNATURE EDIT / 06",
+      "coverLines": [
+        {
+          "title": "MADE TO\nLEAVE AN IMPRESSION",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n107-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n107",
+    "artDirectionNotes": [
+      "Front-facing pearled couture portrait in a luminous aqua underwater-inspired set; full crown and clear mouth visible."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n107",
+      "name": "Pearl Current",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#126777",
+      "ink": "#f7f5e7",
+      "accent": "#d8ebc9",
+      "brand": "YOUR BRAND",
+      "hook": "A DIFFERENT\nKIND OF DEPTH.",
+      "description": "The layers of care, imagination and craft behind your brand.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "An expansive italic lower feature, a narrow side story higher on the right and a short left deck. Airy type over luminous depth, no box framing.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        44.49803851640514,
+        4,
+        22.007845934379453,
+        20
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n107-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n107",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "PELAGIC",
+        "kicker": "THE COUTURE IN MOTION ISSUE",
+        "issue": "THE SIGNATURE EDIT / 06",
+        "coverLines": [
+          {
+            "title": "MADE TO\nLEAVE AN IMPRESSION",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d8ebc9",
+        "secondary": "#126777",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n108",
+    "sourceCollection": "expansion",
+    "sourceId": "n108",
+    "sourceNumber": 108,
+    "sourceLabel": "New 108",
+    "catalogueNo": 108,
+    "name": "Lotus Reverie",
+    "category": "Evening & glamour",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n108",
+      "Lotus Reverie",
+      "REVERIE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Three-step right-hand serif headline, one small lower-left story and a slim mid-left deck. Scale the model for the portrait, never for the wording.",
+    "reviewStatus": "selected",
+    "background": "#173f29",
+    "ink": "#fff9e9",
+    "accent": "#e0c4f4",
+    "brand": "YOUR BRAND",
+    "hook": "MAKE\nROOM FOR\nWONDER.",
+    "description": "Your vision, expressed with confidence and imagination.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      34.5,
+      5.5,
+      16.5,
+      15.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n108",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "REVERIE",
+      "kicker": "IMAGINATION / INSIDE THE BRAND",
+      "issue": "THE SIGNATURE EDIT / 07",
+      "coverLines": [
+        {
+          "title": "THE IDEAS\nTHAT MOVE YOU",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n108-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n108",
+    "artDirectionNotes": [
+      "Grownup adult model prominent on a boat in a lotus lagoon; pose and garment complete or intentionally framed, never miniature."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n108",
+      "name": "Lotus Reverie",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#173f29",
+      "ink": "#fff9e9",
+      "accent": "#e0c4f4",
+      "brand": "YOUR BRAND",
+      "hook": "MAKE\nROOM FOR\nWONDER.",
+      "description": "Your vision, expressed with confidence and imagination.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Three-step right-hand serif headline, one small lower-left story and a slim mid-left deck. Scale the model for the portrait, never for the wording.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        34.49447218259629,
+        5.5,
+        16.505884450784592,
+        15.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n108-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n108",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "REVERIE",
+        "kicker": "IMAGINATION / INSIDE THE BRAND",
+        "issue": "THE SIGNATURE EDIT / 07",
+        "coverLines": [
+          {
+            "title": "THE IDEAS\nTHAT MOVE YOU",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#e0c4f4",
+        "secondary": "#173f29",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n109",
+    "sourceCollection": "expansion",
+    "sourceId": "n109",
+    "sourceNumber": 109,
+    "sourceLabel": "New 109",
+    "catalogueNo": 109,
+    "name": "Pearl Dominion",
+    "category": "Architectural fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n109",
+      "Pearl Dominion",
+      "DOMINION"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Wide centred lower feature above a compact editorial deck; one high side statement balances the shell, with a bold full-width masthead behind the subject.",
+    "reviewStatus": "selected",
+    "background": "#253a45",
+    "ink": "#fff1d7",
+    "accent": "#d5dbdf",
+    "brand": "YOUR BRAND",
+    "hook": "EXTRAORDINARY,\nBY NATURE.",
+    "description": "A signature story, shaped around the person behind it.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      36.8,
+      5.3,
+      15.5,
+      14.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n109",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "DOMINION",
+      "kicker": "BEYOND THE EXPECTED",
+      "issue": "THE SIGNATURE EDIT / 08",
+      "coverLines": [
+        {
+          "title": "THE BEAUTY\nOF A CLEAR VISION",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n109-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n109",
+    "artDirectionNotes": [
+      "Complete seated power pose in a sculptural oyster-shell set, long white/platinum gown and water reflections visible."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n109",
+      "name": "Pearl Dominion",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#253a45",
+      "ink": "#fff1d7",
+      "accent": "#d5dbdf",
+      "brand": "YOUR BRAND",
+      "hook": "EXTRAORDINARY,\nBY NATURE.",
+      "description": "A signature story, shaped around the person behind it.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Wide centred lower feature above a compact editorial deck; one high side statement balances the shell, with a bold full-width masthead behind the subject.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        36.795292439372325,
+        5.3,
+        15.505527817403706,
+        14.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n109-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n109",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "DOMINION",
+        "kicker": "BEYOND THE EXPECTED",
+        "issue": "THE SIGNATURE EDIT / 08",
+        "coverLines": [
+          {
+            "title": "THE BEAUTY\nOF A CLEAR VISION",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d5dbdf",
+        "secondary": "#253a45",
+        "logo": null
       },
       "campaign": {
         "subject": "",

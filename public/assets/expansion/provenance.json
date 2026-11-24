@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-24",
+  "batch": 1,
+  "status": "eight new review drafts; selected catalogue unchanged",
+  "images": [
+    {
+      "id": "n102",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n102-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset type: original full-bleed luxury fashion cover photograph, portrait 4:5. Create a wholly fictional gorgeous young adult Black woman aged 26 with a deep mahogany complexion, a very short sculpted black pixie haircut, wide-set dark eyes, striking cheekbones, full defined lips, polished expensive makeup and a poised powerful direct-to-camera gaze. She wears an impeccably tailored oxblood silk suit with architectural shoulders, a clean modest plunging lapel neckline, fluid wide-leg trousers, sculptural yellow-gold earrings and a bold polished gold cuff. Seat her in an original relaxed but commanding asymmetrical pose on a curved scarlet velvet settee: one arm along its back, the other resting elegantly on her knee, both hands anatomically natural. Rich physical set: layered crimson velvet drapery, warm deep red shadowed plaster, tactile upholstery and a discreet dark reflective floor; dramatic luxury studio key light and sculpted falloff, luminous skin, high-end editorial photography with authentic fine fabric detail. The entire seated figure and both elegant oxblood pointed shoes remain visible, with the person occupying roughly 75–80 percent of image height; the head is prominent around the upper fifth, not miniature, and there is no artificial empty title strip. Full background fills the complete image. Her eyes and mouth must be clearly visible and ready to address the camera. Invent every facial feature and scene arrangement independently; do not recreate any real person or existing fashion cover. PHOTOGRAPH ONLY: absolutely no typography, logos, publication names, borders, watermarks or graphic overlays. No eyewear, headwrap, gele, scarf, extra fingers, deformed limbs, cropped shoes, floating cutout or gold palace roof.",
+      "generation": "exec-98fdd6f8-4d69-45b7-a3ed-2db01906b9f6.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n103",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n103-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset type: original full-bleed luxury beauty fashion cover photograph, vertical 4:5. A completely fictional exceptionally beautiful white adult woman aged 25 with a short sculpted copper-red bob, cool green eyes, defined broad cheekbones, a distinctive straight nose and refined full lips with rich oxblood lipstick. Intentional glamorous medium close-up from upper torso through head; the black architectural couture neckline continues naturally through the lower image edge. An asymmetric sculptural burgundy felt fashion hat tilts away from her eyes, with her polished uncovered copper hair clearly visible; this is millinery, no scarf or headwrap. A red opera-gloved hand frames the far side of her jaw, without covering her mouth or touching her lips; natural five fingers. Oversized dark garnet-and-gold earrings and an original bold gold collar finish the expensive styling. She faces and looks directly into the camera with strong confident attitude, both eyes, nose and mouth fully clear. Rich physical studio backdrop: charcoal slate with subtle hand-worked texture, deep luminous burgundy shadow, a diagonal shaft of hard fashion light revealing stone depth; premium beauty photography, carefully polished makeup, realistic luminous skin with pores, deep controlled contrast. Prominent close-up face, crown starts around 10% down the frame; do not move or shrink the model for a masthead, and do not add blank margins. Generate a fresh face and original arrangement, not a person or cover copied from any reference. PHOTOGRAPH ONLY, no words, logos, watermark, brand or borders. No glasses or sunglasses, no headwrap, no face obstruction, no duplicate model, malformed hands or artificial plastic skin.",
+      "generation": "exec-bb48f73e-359a-4df6-9c6a-3425a82cfba9.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n104",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n104-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset type: original luxury fashion editorial photograph for a full-bleed magazine cover, portrait 4:5. Invent an exceptionally beautiful young adult East Asian woman aged 27, distinctive long straight jet-black hair tucked behind one ear, angular cheekbones, tapered jaw, almond dark eyes, luminous porcelain-olive skin and refined polished makeup. Strong direct-camera gaze, expressive confident attitude, both eyes and speaking mouth completely clear. She wears a bespoke long-sleeved silver paillette couture minidress with an architectural high neck and beautifully shaped waist, luxurious platinum metallic thigh-high boots, oversized sculptural silver earrings and a broad silver ring. She is seated on an original curved chrome chair at a slight angle: one leg extends diagonally forward, the other rests closer to the chair, knees apart only in a relaxed tasteful editorial stance with the dress properly covering her; one forearm resting on the chair arm and the other hand on her thigh. Include her entire seated body, both complete boots and the chrome chair base; model occupies about 80 percent of image height, not far away. Rich cinematic studio set: deep burgundy cyclorama, a pool of focused light behind her, plum reflected shadows and a polished dark cherry floor, premium silver sparkle captured with controlled fashion spotlights. This must look like an expensively directed couture shoot, not a cutout or plain catalogue photograph. No gold palace ceiling. Do not reserve a blank title strip or shrink the model for typography. Wholly new fictional identity and original pose, never reproduce a person or cover from a reference. PHOTOGRAPH ONLY: no writing, logos, mastheads, frames, watermark or graphics. No eyewear, headwrap, gele or scarf, no extra limbs, distorted knees, merged fingers or cropped footwear.",
+      "generation": "exec-a5adb7e8-b704-4290-bc4f-b1f1426c30ef.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n105",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n105-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset type: original full-bleed luxury fashion editorial photograph, vertical 4:5. Create a striking fictional Latina adult model aged 28 with warm olive skin, strong arched brows, distinctive sculpted cheeks, a slightly broad straight nose, full soft rose-brown lips and short softly waved dark chocolate hair cut at the jaw. Beautiful refined makeup, luminous realistic skin, powerful polished attitude and a clear direct-to-camera gaze; both eyes and her speaking mouth unobstructed. She wears an impeccably tailored oversized espresso-brown sculptural blazer with satin lapels and a matching rich chocolate floor-length silk skirt, dramatic thick yellow-gold hoop earrings, an oversized hammered gold wrist cuff and bold rings. Intentional medium fashion portrait: she leans forward with both forearms poised naturally over the curving back of an ivory sculptural upholstered chair, hands relaxed and anatomically graceful, chin lifted slightly in command; her body and clothing continue naturally through the bottom edge of the frame, never a floating half-body cutout. Compose her prominently in the centre-right with her head around the upper fifth, not small or distant. Rich physical studio: curved stone-gray plaster niche, visible subtle limewash texture, warm diagonal window light and soft deep chocolate shadow, expensive tactile upholstery and sculptural architectural depth. Editorial lens quality, couture fabric detail, beautiful hair and makeup, natural fine skin texture. Generate a genuinely new fictional face and original photographed arrangement. No empty headline band; do not move the model down to leave room for a masthead. PHOTOGRAPH ONLY with no text, logos, watermarks, borders or graphic layout. No glasses, sunglasses, headwrap, gele, scarf, office props, product bottles, extra fingers, malformed limbs or generic plain boring backdrop.",
+      "generation": "exec-46b7dec9-ef60-47c8-8787-e031fe1288d7.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n106",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n106-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original luxury high-fashion magazine cover photograph, portrait 4:5 full-bleed, no typography.\nPrimary request: Create an entirely new fictional South Asian woman fashion model, clearly age 26, with bronze skin, a strong elegant jaw and sculpted cheekbones, uncovered sleek wet short black bob, expressive dark brown eyes, visible lips, and a fearless direct gaze at camera. She is styled in an exceptional jet-black sculptural couture gown with precise gemstone embroidery and an architectural neckline, and a statement black onyx and platinum necklace with substantial matching earrings. Rich glossy natural skin, polished professional editorial makeup with a subtle saturated teal eye accent.\nScene/backdrop: a cinematic rain-kissed tropical couture set at night: layered dark emerald broad leaves, wet black volcanic stone, glistening shallow water, and a restrained teal rim light creating real photographic depth. A sleek black panther sits as a secondary companion low in the left foreground, with a recognizable paw and beautifully lit black fur; the animal does not block the model's face or mouth.\nComposition/framing: intentional prominent waist-to-head fashion portrait, shoulders angled slightly while face turns directly toward camera, elegant posture, one relaxed hand visible at waist. The woman fills most of the frame and her head is naturally large, not distant. Keep complete head and hair within the image, with head beginning around 10% of image height; her torso continues naturally through the bottom edge. The animal stays lower and smaller than the human model. Do not reserve blank header space; editable cover typography will be layered behind the model later.\nLighting/mood: expensive editorial flash mixed with controlled teal side light and luminous skin, deep blacks with visible detail, polished couture campaign realism, tactile material texture, confident glamorous attitude.\nConstraints: one new adult human identity, one secondary black panther, anatomically correct elegant hands, realistic face and fashion photography; no glasses, sunglasses, headscarf, gele, headwrap, hat, visible brand logo, letters, text, watermark, border or magazine artwork. Conceive a fresh scene rather than recreating any existing publication cover.",
+      "generation": "exec-f5c215b4-1e6b-49b2-b7d0-e3ff7ee1e18e.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n107",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n107-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: an original luxury couture magazine cover photograph, portrait 4:5 full-bleed with no text.\nPrimary request: Create a new fictional white woman fashion model, unmistakably an adult aged 25, with copper freckles, sea-green eyes, refined elongated facial features, and flowing curly auburn hair. Her look must be a new identity, not a celebrity or a person from any existing fashion cover. She wears an extraordinary pearl-encrusted ivory couture dress with a sculptural curved bodice and fine translucent tulle billowing from the shoulders and skirt, substantial pearl and aquamarine earrings, an elegant jewel collar, and polished expensive editorial makeup.\nScene/backdrop: a real-looking underwater fashion shoot in luminous clear turquoise water. Sunlight casts delicate moving caustic light patterns on her skin, pearls and tulle. A softly visible limestone underwater set with flowing fabric creates rich spatial depth, rather than a blank blue background. There are no fish, mermaid features, masks or breathing equipment.\nComposition/framing: prominent three-quarter fashion portrait, her head begins near the upper 8% of the frame, fully visible curls float upward and sideways. She is upright, looking straight at the camera with open eyes, calm confidence and clearly visible unobstructed lips, holding one hand gracefully at her waist and one lightly away from her body. Her head and upper body are large and dominant; her skirt flows naturally through the lower image edge. Do not show a tiny distant full-body person. Maintain anatomically realistic human body and fingers. Do not leave extra blank header space, because editable magazine type will be layered behind her head later.\nLighting/mood: photographic editorial beauty, warm sun on copper hair and luminous skin, aquamarine shadows, detailed nacre and gemstone sparkle, cinematic water depth, refined glamour with powerful poise, tack-sharp eyes.\nConstraints: one fictional young adult woman, fresh face, high-fashion realism, no eyewear, headwraps, headscarves, hats, visible brand marks, logos, letters, captions, borders, watermarks or magazine typography. This is an independently conceived fashion scene.",
+      "generation": "exec-9704b600-10be-4765-977c-2878b4edc5c4.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n108",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n108-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original luxury high-fashion magazine cover photograph, portrait 4:5, full-bleed, photography only.\nPrimary request: A new fictional young adult Black woman fashion model, age 27, deep luminous dark complexion, high sculptural cheekbones, wide expressive dark eyes and full graceful lips, long elegant uncovered braids drawn back from the face. She wears an exceptional lavender silk couture dinner gown: precise architectural folded bodice, dramatic sculptural shoulder and a beautifully draped long flowing skirt, platinum and amethyst statement earrings and a bold silver cuff, polished editorial beauty makeup. This must be a distinct new identity and independently styled scene.\nScene/backdrop: an atmospheric deep-green lotus lagoon, broad wet lily leaves and delicate pale pink water lilies, lush hanging tropical foliage, visible warm shafts of sunlight and reflections. The model is sitting upright with effortless authority in a sleek black lacquered couture-show canoe, with generous gown fabric trailing elegantly within the vessel. The canoe is a real solid object sitting on the water, not floating in the sky or merging with the body.\nComposition/framing: photograph from a close three-quarter frontal camera position with natural lens proportions. Her full seated figure and the dress occupy about 75% of the image height and remain prominent, not a tiny distant scenic person. Keep the entire head, the long gown, and the pointed silver shoes visible. Her face is turned toward the camera with unobstructed eyes and speaking mouth, chin held confidently; one hand rests on the canoe's side, the other relaxed on her knee. The boat extends naturally beyond one lower side of the frame while the complete seated person remains comfortably inside. Include luxurious set depth and reflections around her, not a blank green backdrop. Do not push the model downward or shrink her to create space for lettering.\nLighting/mood: extraordinarily rich professional fashion editorial, luminous dark skin, tactile lavender silk, crisp jewelry, dappled sunlight against deep green water, confident glamorous attitude.\nConstraints: a single new adult human, anatomically plausible legs and hands and boat perspective, uncover her hair fully, no glasses, sunglasses, scarves, headwraps, crowns, hats, text, logo, publication mark, border or watermark. Preserve the visual qualities of an expensive couture shoot, not a holiday snapshot.",
+      "generation": "exec-8acdc54d-5fa6-4c96-8cc8-e8ab189ef6e1.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    },
+    {
+      "id": "n109",
+      "method": "built-in image_gen",
+      "intent": "original fictional adult fashion photograph",
+      "src": "/assets/expansion/n109-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original luxury high-fashion magazine cover photograph, portrait 4:5 full-bleed, no words or publication marks.\nPrimary request: Create a new fictional East Asian woman fashion model, clearly an adult aged 26, with pale luminous skin, distinctive elegant almond-shaped eyes, sculpted cheeks and full lips, dark shoulder-length soft waves worn uncovered. She wears a magnificent platinum-ivory fluid silk dinner gown with an intricate sculptural pleated bodice, a long dramatic draped skirt and natural leg opening, bold diamond drop earrings, a sculptural platinum cuff and a fine diamond collar. Professional polished hair and makeup, confident regal attitude.\nScene/backdrop: an expensive surreal physical couture set on the shore: a giant open sculptural pearl-white oyster shell seat, iridescent mother-of-pearl nacre with soft silver edges, standing in a shallow calm seafoam-colored tidal pool. Dark sculptural rocks, subtle water reflections, misty horizon and storm-gray coastal sky with one luminous break of light create rich depth. The shell must look like a refined sculptural set, not a cartoon, not a common domestic chair. No repeated gold roof or palace setting.\nComposition/framing: elegant full seated figure in a strong asymmetric fashion pose, model sitting upright in the shell with one relaxed arm resting on its rim and one graceful hand on her thigh, both legs arranged naturally and both silver sandal shoes visible. Her face looks directly at camera, with eyes and speaking mouth fully unobstructed. The complete figure fills roughly 80% of the frame height and the woman is prominent, not tiny or distant. The shell curves around her from the shoulders down and does not hide her hair. Gown fabric spills in an intentional luxurious arrangement onto the dark wet rocks and shallow reflective water. Do not make empty masthead space; her head can naturally overlap future editable typography behind it.\nLighting/mood: cinematic luxurious high-fashion campaign photography, bright sculptural soft light on face, sparkling diamonds, subtle nacre shine and realistic silk highlights against a stormy coastal background, realistic anatomy and fine material details.\nConstraints: exactly one fictional adult woman, distinct original identity, realistic hands and legs, no glasses, sunglasses, hats, crowns, scarves, headwraps, printed words, logos, watermarks, borders, magazine letters or copied publication cover composition.",
+      "generation": "exec-16a181e6-df0d-4338-b19a-4b0bef6e483f.png",
+      "noEyewear": true,
+      "noHeadwrap": true
+    }
+  ]
+}

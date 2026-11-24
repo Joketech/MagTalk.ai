@@ -1,0 +1,52 @@
+{
+  "id": "n107",
+  "sourceSrc": "/assets/expansion/n107-v1.png",
+  "maskSrc": "/assets/expansion/masks/n107-v1.png",
+  "sourceSha256": "20d16644523f5796045f2964dc59d1b73a876462d19a017f9b67dde56e046bc4",
+  "maskSha256": "2f074f0e285862368d8b8fd20067698ddce63a2060ccceb7d004f10915a3eb9f",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+source-connected-copper-hair-analysis",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 946981,
+  "transparentPixels": 517401,
+  "faceCheck": {
+    "declaredFace": {
+      "minimum": 0,
+      "mean": 239.35757663389242,
+      "opaqueFraction": 0.8930451127819549,
+      "over240Fraction": 0.9146761133603238
+    },
+    "faceCore": {
+      "minimum": 38,
+      "mean": 254.7054054054054,
+      "opaqueFraction": 0.9959655307481394,
+      "over240Fraction": 0.9965530748139444
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "refinement": {
+    "addedOpaquePixels": 174208,
+    "note": "Warm source-color curls connected to the AI-detected face; intervening cyan water remains transparent."
+  }
+}

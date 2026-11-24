@@ -1,0 +1,124 @@
+{
+  "id": "n109",
+  "sourceSrc": "/assets/expansion/n109-v1.png",
+  "maskSrc": "/assets/expansion/masks/n109-v1.png",
+  "sourceSha256": "7fe45c92c513a367985f71e66c2fbdf0a101fbec1e229ab824955b0d1e151957",
+  "maskSha256": "94349bc38c829d8e1675ab26598be9bc87baf0ecc4a605d99f7cd6de6fa1be36",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+source-connected-human-only-header-analysis",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 851709,
+  "transparentPixels": 607381,
+  "faceCheck": {
+    "declaredFace": {
+      "minimum": 0,
+      "mean": 253.2819754338517,
+      "opaqueFraction": 0.9918018931710615,
+      "over240Fraction": 0.9923089925625422
+    },
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "refinement": {
+    "removedHeaderPropPixels": 55984,
+    "note": "Header foreground follows connected dark hair and warm skin source contours; reflective upper bodice interiors are protected between measured outer human-contour borders. Cool pearl shell stays behind the masthead; eye/lip interiors remain enclosed by the actual outer face contour."
+  },
+  "headerPointChecks": {
+    "leftShellUpper": {
+      "point": [
+        250,
+        190
+      ],
+      "alpha": 0
+    },
+    "leftShellLower": {
+      "point": [
+        140,
+        300
+      ],
+      "alpha": 0
+    },
+    "face": {
+      "point": [
+        480,
+        200
+      ],
+      "alpha": 255
+    },
+    "rightShell": {
+      "point": [
+        780,
+        260
+      ],
+      "alpha": 0
+    },
+    "darkHair": {
+      "point": [
+        400,
+        110
+      ],
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        250,
+        320
+      ],
+      "alpha": 255
+    },
+    "silverBodiceLeft": {
+      "point": [
+        400,
+        325
+      ],
+      "alpha": 255
+    },
+    "silverBodiceRight": {
+      "point": [
+        450,
+        330
+      ],
+      "alpha": 255
+    },
+    "clavicleLeft": {
+      "point": [
+        420,
+        320
+      ],
+      "alpha": 255
+    },
+    "clavicleRight": {
+      "point": [
+        500,
+        315
+      ],
+      "alpha": 255
+    }
+  }
+}

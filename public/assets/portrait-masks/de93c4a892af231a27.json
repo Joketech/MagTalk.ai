@@ -1,0 +1,16 @@
+{
+  "id": "reference-ivory-salon",
+  "n": 13,
+  "src": "/assets/library/ivory-salon.png",
+  "inputPath": "/assets/library/ivory-salon.png",
+  "filename": "de93c4a892af231a27.png",
+  "maskSrc": "/assets/portrait-masks/de93c4a892af231a27.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "371c046f978682580e309cb587b150a972cc51f82fa594440350998d7a6c5ec7",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 731845,
+  "transparentPixels": 774894
+}

@@ -1,0 +1,16 @@
+{
+  "id": "reference-opera-velvet",
+  "n": 14,
+  "src": "/assets/model-replacements/previous-014-v1.png",
+  "inputPath": "/assets/model-replacements/previous-014-v1.png",
+  "filename": "985484a58edea8df99.png",
+  "maskSrc": "/assets/portrait-masks/985484a58edea8df99.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "23b1d84f4beab040717516ed614b82613afd4ec928b7b02286e13444002daa11",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 608036,
+  "transparentPixels": 696175
+}

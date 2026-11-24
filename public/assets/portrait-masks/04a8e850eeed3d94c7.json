@@ -1,0 +1,16 @@
+{
+  "id": "product-sculpture",
+  "n": 50,
+  "src": "/assets/model-replacements/previous-050-v1.png",
+  "inputPath": "/assets/model-replacements/previous-050-v1.png",
+  "filename": "04a8e850eeed3d94c7.png",
+  "maskSrc": "/assets/portrait-masks/04a8e850eeed3d94c7.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "74df4b36ca2f9f4daddcf2671da239dde79148b4b59c57575d21e77d3c7b72d7",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 624058,
+  "transparentPixels": 915942
+}

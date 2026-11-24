@@ -1,0 +1,16 @@
+{
+  "id": "reference-editorial-130422",
+  "n": 28,
+  "src": "/assets/references/r-130422.png",
+  "inputPath": "/assets/references/r-130422.png",
+  "filename": "753df87040e020c4fd.png",
+  "maskSrc": "/assets/portrait-masks/753df87040e020c4fd.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "56cf66ecae46b383ed8294e4f4154265e604585d2b2632220c332c4e08e5de7a",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 233478,
+  "transparentPixels": 1297209
+}

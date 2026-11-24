@@ -1,0 +1,16 @@
+{
+  "id": "paris-muse",
+  "n": 3,
+  "src": "/assets/collection/paris-muse.png",
+  "inputPath": "/assets/collection/paris-muse.png",
+  "filename": "39bf4e049499f5804f.png",
+  "maskSrc": "/assets/portrait-masks/39bf4e049499f5804f.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "eeca3ccfaba2270a64edaf48bf2290d2c2d6bc2bb609a294435c063487a8c430",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 275871,
+  "transparentPixels": 1265556
+}

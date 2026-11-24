@@ -1,0 +1,16 @@
+{
+  "id": "reference-paper-room",
+  "n": 29,
+  "src": "/assets/library/newspaper-couture.png",
+  "inputPath": "/assets/library/newspaper-couture.png",
+  "filename": "1125eb5869d9336d87.png",
+  "maskSrc": "/assets/portrait-masks/1125eb5869d9336d87.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "495bc44989b6ac2da255f051333169cc7177807ef87e385b4832f021cdfb123f",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 658310,
+  "transparentPixels": 887349
+}

@@ -1,0 +1,16 @@
+{
+  "id": "beauty-atelier",
+  "n": 48,
+  "src": "/assets/model-replacements/previous-048-v1.png",
+  "inputPath": "/assets/model-replacements/previous-048-v1.png",
+  "filename": "1207e777213aca9a57.png",
+  "maskSrc": "/assets/portrait-masks/1207e777213aca9a57.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "d929576d74519214729cce13f9d8975d22447f94b97f338fc252c1d561bf810f",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 642345,
+  "transparentPixels": 906180
+}

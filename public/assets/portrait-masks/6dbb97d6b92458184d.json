@@ -1,0 +1,16 @@
+{
+  "id": "reference-aurelle-duality",
+  "n": 26,
+  "src": "/assets/model-replacements/previous-026-v1.png",
+  "inputPath": "/assets/model-replacements/previous-026-v1.png",
+  "filename": "6dbb97d6b92458184d.png",
+  "maskSrc": "/assets/portrait-masks/6dbb97d6b92458184d.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "f89a1bf676306b57f4447162d6df71e155c6caebf5f51f566558f3cbc7ab2c97",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 163124,
+  "transparentPixels": 1184627
+}

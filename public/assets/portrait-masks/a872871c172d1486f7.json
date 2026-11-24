@@ -1,0 +1,16 @@
+{
+  "id": "reference-paper-room",
+  "n": 29,
+  "src": "/assets/model-replacements/previous-029-v1.png",
+  "inputPath": "/assets/model-replacements/previous-029-v1.png",
+  "filename": "a872871c172d1486f7.png",
+  "maskSrc": "/assets/portrait-masks/a872871c172d1486f7.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "2ee5d04b6e426633282796d8b4e514f8078ee5d5de0c8a5b54cc3411872b75f3",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 667326,
+  "transparentPixels": 878910
+}

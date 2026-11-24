@@ -1,0 +1,16 @@
+{
+  "id": "reference-campaign-130332",
+  "n": 36,
+  "src": "/assets/references/r-130332.png",
+  "inputPath": "/assets/references/r-130332.png",
+  "filename": "d46d12197dffa79157.png",
+  "maskSrc": "/assets/portrait-masks/d46d12197dffa79157.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "7af70c26cf26a80e33cd3672d2fcc314e5028faeeec56caf8ffb4e57bd559629",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 721779,
+  "transparentPixels": 729658
+}

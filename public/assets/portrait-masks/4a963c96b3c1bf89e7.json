@@ -1,0 +1,16 @@
+{
+  "id": "product-sculpture",
+  "n": 50,
+  "src": "/assets/collection/fragrance-noir.png",
+  "inputPath": "/assets/collection/fragrance-noir.png",
+  "filename": "4a963c96b3c1bf89e7.png",
+  "maskSrc": "/assets/portrait-masks/4a963c96b3c1bf89e7.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "f7f441ed97176ad4a185392374bff439b2bb248e77c1a7df7a9bb652439a2ba2",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 624826,
+  "transparentPixels": 918497
+}

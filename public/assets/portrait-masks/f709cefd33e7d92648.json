@@ -1,0 +1,16 @@
+{
+  "id": "executive-profile",
+  "n": 49,
+  "src": "/assets/model-replacements/previous-049-v1.png",
+  "inputPath": "/assets/model-replacements/previous-049-v1.png",
+  "filename": "f709cefd33e7d92648.png",
+  "maskSrc": "/assets/portrait-masks/f709cefd33e7d92648.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "a2b38d887c13f84483a574f826005180f25cb15318b2de3688acb1ee8c88f5b2",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 288355,
+  "transparentPixels": 1265833
+}

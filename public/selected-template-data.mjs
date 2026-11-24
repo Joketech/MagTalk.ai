@@ -1,0 +1,19241 @@
+// Final user-selected collection. Generated from the captured kept-cover list.
+// The complete reviewed project is frozen so activation cannot change its artwork.
+export const selectionSnapshot={
+  "version": 1,
+  "selectedAt": "2026-11-24",
+  "total": 101,
+  "current": 54,
+  "previous": 47,
+  "excluded": [
+    {
+      "key": "current:reference-editorial-145910",
+      "number": 43,
+      "name": "The Blush Structure"
+    },
+    {
+      "key": "current:reference-editorial-130422",
+      "number": 55,
+      "name": "The Sculptural Flight"
+    },
+    {
+      "key": "previous:couture-founder",
+      "number": 23,
+      "name": "The Couture Founder"
+    },
+    {
+      "key": "previous:reference-campaign-130301",
+      "number": 34,
+      "name": "Pigment Playground"
+    },
+    {
+      "key": "previous:reference-campaign-130317",
+      "number": 35,
+      "name": "Connected by Care"
+    },
+    {
+      "key": "previous:reference-campaign-130332",
+      "number": 36,
+      "name": "The Pour Edition"
+    },
+    {
+      "key": "previous:reference-campaign-130343",
+      "number": 37,
+      "name": "Beyond the Screen"
+    },
+    {
+      "key": "previous:reference-campaign-130358",
+      "number": 38,
+      "name": "The Reach Edit"
+    },
+    {
+      "key": "previous:reference-burgundy-command",
+      "number": 39,
+      "name": "The Presence Issue"
+    },
+    {
+      "key": "previous:taste-enterprise",
+      "number": 52,
+      "name": "The Restaurant Journal"
+    },
+    {
+      "key": "previous:plum-atelier",
+      "number": 55,
+      "name": "The Colour Atelier"
+    }
+  ]
+};
+export const selectedTemplateKeys=[
+  "current:couture-founder",
+  "current:scarlet-couture",
+  "current:beauty-atelier",
+  "current:executive-profile",
+  "current:product-sculpture",
+  "current:expertise-dossier",
+  "current:taste-enterprise",
+  "current:paris-muse",
+  "current:midnight-gold",
+  "current:studio-power",
+  "current:azure-founder",
+  "current:plum-atelier",
+  "current:reference-runway",
+  "current:reference-paper-room",
+  "current:reference-blue-lounge",
+  "current:reference-cultural-authority",
+  "current:reference-monochrome-lime",
+  "current:reference-ivory-salon",
+  "current:reference-onyx-executive",
+  "current:reference-teal-sculpture",
+  "current:reference-paparazzi-focus",
+  "current:reference-rose-window",
+  "current:reference-rouge-leather",
+  "current:reference-opera-velvet",
+  "current:reference-heirloom-gold",
+  "current:reference-aurelle-duality",
+  "current:reference-peach-muse",
+  "current:reference-burgundy-command",
+  "current:reference-campaign-130553",
+  "current:reference-campaign-130603",
+  "current:reference-campaign-130201",
+  "current:reference-campaign-130301",
+  "current:reference-campaign-130317",
+  "current:reference-campaign-130332",
+  "current:reference-campaign-130343",
+  "current:reference-campaign-130358",
+  "current:reference-campaign-130041",
+  "current:reference-campaign-130057",
+  "current:reference-campaign-130123",
+  "current:reference-campaign-130135",
+  "current:reference-campaign-130148",
+  "current:reference-campaign-130213",
+  "current:reference-editorial-145930",
+  "current:reference-editorial-150015",
+  "current:reference-editorial-145712",
+  "current:reference-editorial-145727",
+  "current:reference-editorial-145738",
+  "current:reference-editorial-145755",
+  "current:reference-editorial-145841",
+  "current:reference-editorial-145447",
+  "current:reference-editorial-145514",
+  "current:reference-editorial-145527",
+  "current:reference-editorial-130411",
+  "current:reference-editorial-130452",
+  "previous:reference-runway",
+  "previous:reference-editorial-145910",
+  "previous:paris-muse",
+  "previous:reference-editorial-145930",
+  "previous:reference-paparazzi-focus",
+  "previous:reference-monochrome-lime",
+  "previous:reference-editorial-150015",
+  "previous:scarlet-couture",
+  "previous:reference-editorial-145712",
+  "previous:reference-editorial-145727",
+  "previous:reference-editorial-145738",
+  "previous:reference-editorial-145755",
+  "previous:reference-ivory-salon",
+  "previous:reference-opera-velvet",
+  "previous:reference-heirloom-gold",
+  "previous:reference-editorial-145841",
+  "previous:reference-cultural-authority",
+  "previous:reference-editorial-145447",
+  "previous:reference-editorial-145514",
+  "previous:reference-editorial-145527",
+  "previous:reference-rose-window",
+  "previous:reference-rouge-leather",
+  "previous:midnight-gold",
+  "previous:reference-blue-lounge",
+  "previous:reference-aurelle-duality",
+  "previous:reference-editorial-130411",
+  "previous:reference-editorial-130422",
+  "previous:reference-paper-room",
+  "previous:reference-editorial-130452",
+  "previous:reference-campaign-130553",
+  "previous:reference-campaign-130603",
+  "previous:reference-campaign-130201",
+  "previous:reference-campaign-130041",
+  "previous:reference-campaign-130057",
+  "previous:reference-onyx-executive",
+  "previous:reference-campaign-130123",
+  "previous:reference-campaign-130135",
+  "previous:reference-campaign-130148",
+  "previous:reference-campaign-130213",
+  "previous:reference-peach-muse",
+  "previous:beauty-atelier",
+  "previous:executive-profile",
+  "previous:product-sculpture",
+  "previous:expertise-dossier",
+  "previous:studio-power",
+  "previous:azure-founder",
+  "previous:reference-teal-sculpture"
+];
+export const selectedTemplates=[
+  {
+    "id": "current:couture-founder",
+    "sourceCollection": "current",
+    "sourceId": "couture-founder",
+    "sourceNumber": 1,
+    "sourceLabel": "Current #001",
+    "catalogueNo": 1,
+    "name": "The Sculptural Presence",
+    "category": "Couture & silhouette",
+    "niche": "Founder magazine",
+    "purpose": "service",
+    "tags": [
+      "founder",
+      "luxury",
+      "fashion",
+      "leadership",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #001",
+      "The Sculptural Presence",
+      "VELORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A blackened-stone gallery set with tall smoked-glass fins and a soft pool of reflected light. A floor-length emerald silk gown with an angular shoulder, large brushed-gold earrings and narrow fashion glasses. A complete standing figure with one hip angled, shoulders open and a direct camera-facing mouth. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Presence,\nin full form.",
+    "description": "A sculpted silhouette, a confident gaze and the quiet strength of considered proportion.",
+    "cta": "Explore the cover story",
+    "script": "Welcome to YOUR BRAND. A sculpted silhouette, a confident gaze and the quiet strength of considered proportion. Explore the cover story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0,
+      90,
+      1072,
+      1340
+    ],
+    "face": [
+      41.5,
+      31.8,
+      11,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-couture-founder",
+      "masthead": "VELORA",
+      "kicker": "VELORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SCULPTED SHOULDER",
+          "body": "Volume that changes the line of a look."
+        },
+        {
+          "title": "A STUDY IN POISE",
+          "body": "Modern couture with a personal point of view."
+        }
+      ],
+      "sourceTemplateId": "couture-founder"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-001-v2.png"
+    },
+    "sampleSize": [
+      1072,
+      1467
+    ],
+    "aiSample": "current:couture-founder",
+    "artDirectionNotes": [
+      "A blackened-stone gallery set with tall smoked-glass fins and a soft pool of reflected light.",
+      "A floor-length emerald silk gown with an angular shoulder, large brushed-gold earrings and narrow fashion glasses.",
+      "A complete standing figure with one hip angled, shoulders open and a direct camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Sculptural Presence",
+      "templateId": "current:couture-founder",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Presence,\nin full form.",
+      "description": "A sculpted silhouette, a confident gaze and the quiet strength of considered proportion.",
+      "cta": "Explore the cover story",
+      "script": "Welcome to YOUR BRAND. A sculpted silhouette, a confident gaze and the quiet strength of considered proportion. Explore the cover story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-001-v2.png",
+          "crop": [
+            0,
+            90,
+            1072,
+            1340
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        41.5,
+        28.09746268656716,
+        11,
+        9.852985074626865
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 1.98,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 1.98,
+          "end": 9.85,
+          "text": "A sculpted silhouette, a confident gaze and the quiet strength of considered proportion."
+        },
+        {
+          "start": 9.85,
+          "end": 12,
+          "text": "Explore the cover story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-couture-founder",
+        "masthead": "VELORA",
+        "kicker": "VELORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SCULPTED SHOULDER",
+            "body": "Volume that changes the line of a look."
+          },
+          {
+            "title": "A STUDY IN POISE",
+            "body": "Modern couture with a personal point of view."
+          }
+        ],
+        "sourceTemplateId": "couture-founder"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:scarlet-couture",
+    "sourceCollection": "current",
+    "sourceId": "scarlet-couture",
+    "sourceNumber": 2,
+    "sourceLabel": "Current #002",
+    "catalogueNo": 2,
+    "name": "The Lacquered Volume",
+    "category": "Evening & glamour",
+    "niche": "Founder magazine",
+    "purpose": "promotion",
+    "tags": [
+      "red",
+      "couture",
+      "fashion",
+      "clothing",
+      "rose",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #002",
+      "The Lacquered Volume",
+      "NALORE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A dark oxblood lacquer set with offset polished-metal panels and a gleaming floor. A sculptural ruby jacquard gown, long fitted gloves and faceted crystal cuffs. A complete full-length pose with a firm hand at the waist and the face turned directly to camera. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Couture in\none gesture.",
+    "description": "A bold silhouette meets glossy texture and precise, deliberate styling.",
+    "cta": "Discover the fashion edit",
+    "script": "Welcome to YOUR BRAND. A bold silhouette meets glossy texture and precise, deliberate styling. Discover the fashion edit.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      30.5,
+      9.5,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-scarlet-couture",
+      "masthead": "NALORE",
+      "kicker": "NALORE / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 02",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE CONTOUR EDIT",
+          "body": "A close look at shape, seam and the movement of fabric."
+        },
+        {
+          "title": "CONFIDENCE, COMPOSED",
+          "body": "A striking look carried with ease."
+        }
+      ],
+      "sourceTemplateId": "scarlet-couture"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-002-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:scarlet-couture",
+    "artDirectionNotes": [
+      "A dark oxblood lacquer set with offset polished-metal panels and a gleaming floor, without roses or floral props.",
+      "A sculptural ruby jacquard gown, long fitted gloves and faceted crystal cuffs.",
+      "A complete full-length pose with a firm hand at the waist and the face turned directly to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Lacquered Volume",
+      "templateId": "current:scarlet-couture",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Couture in\none gesture.",
+      "description": "A bold silhouette meets glossy texture and precise, deliberate styling.",
+      "cta": "Discover the fashion edit",
+      "script": "Welcome to YOUR BRAND. A bold silhouette meets glossy texture and precise, deliberate styling. Discover the fashion edit.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-002-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        30.5,
+        9.503388017118402,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.22,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.22,
+          "end": 9.37,
+          "text": "A bold silhouette meets glossy texture and precise, deliberate styling."
+        },
+        {
+          "start": 9.37,
+          "end": 12,
+          "text": "Discover the fashion edit."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-scarlet-couture",
+        "masthead": "NALORE",
+        "kicker": "NALORE / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 02",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE CONTOUR EDIT",
+            "body": "A close look at shape, seam and the movement of fabric."
+          },
+          {
+            "title": "CONFIDENCE, COMPOSED",
+            "body": "A striking look carried with ease."
+          }
+        ],
+        "sourceTemplateId": "scarlet-couture"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:beauty-atelier",
+    "sourceCollection": "current",
+    "sourceId": "beauty-atelier",
+    "sourceNumber": 3,
+    "sourceLabel": "Current #003",
+    "catalogueNo": 3,
+    "name": "The Opaline Light",
+    "category": "Editorial portrait",
+    "niche": "Beauty business magazine",
+    "purpose": "promotion",
+    "tags": [
+      "beauty",
+      "skincare",
+      "wellness",
+      "cosmetics",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #003",
+      "The Opaline Light",
+      "OVELUNE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A luminous cream set of translucent stone screens, opal reflections and warm directional lighting. A champagne liquid-satin gown with a draped neckline, pearl-like sculptural earrings and sleek glossy hair. A dominant medium portrait with both shoulders visible and the gown continuing naturally through the lower cover. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Light moves.\nStyle stays.",
+    "description": "Pearlescent fabric, polished skin and a silhouette that catches every change of light.",
+    "cta": "Open the luminous edit",
+    "script": "Welcome to YOUR BRAND. Pearlescent fabric, polished skin and a silhouette that catches every change of light. Open the luminous edit.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      31.5,
+      39.5,
+      23,
+      19
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-beauty-atelier",
+      "masthead": "OVELUNE",
+      "kicker": "OVELUNE / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 03",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LUMINOUS DETAIL",
+          "body": "A delicate balance of sheen, texture and shape."
+        },
+        {
+          "title": "BEAUTY IN THE FRAME",
+          "body": "Refined makeup and a clear, confident gaze."
+        }
+      ],
+      "sourceTemplateId": "beauty-atelier"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-003-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:beauty-atelier",
+    "artDirectionNotes": [
+      "A luminous cream set of translucent stone screens, opal reflections and warm directional lighting, without skincare props.",
+      "A champagne liquid-satin gown with a draped neckline, pearl-like sculptural earrings and sleek glossy hair.",
+      "A dominant medium portrait with both shoulders visible and the gown continuing naturally through the lower cover."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Opaline Light",
+      "templateId": "current:beauty-atelier",
+      "niche": "Beauty business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Light moves.\nStyle stays.",
+      "description": "Pearlescent fabric, polished skin and a silhouette that catches every change of light.",
+      "cta": "Open the luminous edit",
+      "script": "Welcome to YOUR BRAND. Pearlescent fabric, polished skin and a silhouette that catches every change of light. Open the luminous edit.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-003-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        31.49340228245364,
+        39.49999999999999,
+        23.00820256776034,
+        19
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.02,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.02,
+          "end": 9.89,
+          "text": "Pearlescent fabric, polished skin and a silhouette that catches every change of light."
+        },
+        {
+          "start": 9.89,
+          "end": 12,
+          "text": "Open the luminous edit."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-beauty-atelier",
+        "masthead": "OVELUNE",
+        "kicker": "OVELUNE / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 03",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LUMINOUS DETAIL",
+            "body": "A delicate balance of sheen, texture and shape."
+          },
+          {
+            "title": "BEAUTY IN THE FRAME",
+            "body": "Refined makeup and a clear, confident gaze."
+          }
+        ],
+        "sourceTemplateId": "beauty-atelier"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#786042",
+        "secondary": "#d3c8b6",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:executive-profile",
+    "sourceCollection": "current",
+    "sourceId": "executive-profile",
+    "sourceNumber": 4,
+    "sourceLabel": "Current #004",
+    "catalogueNo": 4,
+    "name": "The Midnight Structure",
+    "category": "Tailoring & attitude",
+    "niche": "Executive business magazine",
+    "purpose": "service",
+    "tags": [
+      "executive",
+      "leadership",
+      "consulting",
+      "finance",
+      "current",
+      "Current #004",
+      "The Midnight Structure",
+      "MEROVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Tailoring,\nwith presence.",
+    "description": "Sharp lines and rich materials create a powerful fashion portrait.",
+    "cta": "Discover the tailoring story",
+    "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.1,
+      31.3,
+      9.8,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-executive-profile",
+      "masthead": "MEROVA",
+      "kicker": "MEROVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 04",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE ARCHITECTURAL CUT",
+          "body": "A strong shoulder, an exact waist and a deliberate stance."
+        },
+        {
+          "title": "AFTER-DARK POLISH",
+          "body": "Statement accessories against immaculate tailoring."
+        }
+      ],
+      "sourceTemplateId": "executive-profile"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-004-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:executive-profile",
+    "artDirectionNotes": [
+      "A dramatic charcoal fashion set with cobalt lacquer columns and a softly illuminated metallic floor, without office furniture.",
+      "A sculptural black wool tuxedo dress with a satin lapel, oversized silver jewellery and a sleek wet-look hairstyle.",
+      "A complete standing figure, hands resting low, with a confident direct-to-camera expression."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Midnight Structure",
+      "templateId": "current:executive-profile",
+      "niche": "Executive business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Tailoring,\nwith presence.",
+      "description": "Sharp lines and rich materials create a powerful fashion portrait.",
+      "cta": "Discover the tailoring story",
+      "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-004-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.09860912981456,
+        31.3,
+        9.803495007132666,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.43,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.43,
+          "end": 7.54,
+          "text": "A closer look at the leadership, experience and decisions behind the business."
+        },
+        {
+          "start": 7.54,
+          "end": 8.46,
+          "text": "Meet our team."
+        },
+        {
+          "start": 8.46,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-executive-profile",
+        "masthead": "MEROVA",
+        "kicker": "MEROVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 04",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE ARCHITECTURAL CUT",
+            "body": "A strong shoulder, an exact waist and a deliberate stance."
+          },
+          {
+            "title": "AFTER-DARK POLISH",
+            "body": "Statement accessories against immaculate tailoring."
+          }
+        ],
+        "sourceTemplateId": "executive-profile"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#deb7a2",
+        "secondary": "#342a28",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:product-sculpture",
+    "sourceCollection": "current",
+    "sourceId": "product-sculpture",
+    "sourceNumber": 5,
+    "sourceLabel": "Current #005",
+    "catalogueNo": 5,
+    "name": "The Bronze Current",
+    "category": "Jewellery & beauty",
+    "niche": "Product design magazine",
+    "purpose": "promotion",
+    "tags": [
+      "product",
+      "fragrance",
+      "design",
+      "luxury",
+      "home",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #005",
+      "The Bronze Current",
+      "SORELI"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A bronze-toned set of rippled metal ribs and reflective amber glass. A copper silk evening gown, sculptural bronze cuffs and a polished high ponytail. A complete figure in a subtle turning pose, face frontal, with the full hem and both shoes inside the frame. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A line of silk.\nA flash of bronze.",
+    "description": "Warm metallic tones and fluid draping create an evening look with its own rhythm.",
+    "cta": "Follow the evening story",
+    "script": "Welcome to YOUR BRAND. Warm metallic tones and fluid draping create an evening look with its own rhythm. Follow the evening story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0,
+      90,
+      1072,
+      1340
+    ],
+    "face": [
+      44,
+      32.4,
+      11,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-product-sculpture",
+      "masthead": "SORELI",
+      "kicker": "SORELI / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 05",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE DRAPE IN MOTION",
+          "body": "Soft folds meet a purposeful silhouette."
+        },
+        {
+          "title": "A METALLIC ACCENT",
+          "body": "Bold jewellery gives the look a clear finishing note."
+        }
+      ],
+      "sourceTemplateId": "product-sculpture"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-005-v1.png"
+    },
+    "sampleSize": [
+      1072,
+      1467
+    ],
+    "aiSample": "current:product-sculpture",
+    "artDirectionNotes": [
+      "A bronze-toned set of rippled metal ribs and reflective amber glass, without fragrance bottles or commercial packaging.",
+      "A copper silk evening gown, sculptural bronze cuffs and a polished high ponytail.",
+      "A complete figure in a subtle turning pose, face frontal, with the full hem and both shoes inside the frame."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Bronze Current",
+      "templateId": "current:product-sculpture",
+      "niche": "Product design magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A line of silk.\nA flash of bronze.",
+      "description": "Warm metallic tones and fluid draping create an evening look with its own rhythm.",
+      "cta": "Follow the evening story",
+      "script": "Welcome to YOUR BRAND. Warm metallic tones and fluid draping create an evening look with its own rhythm. Follow the evening story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-005-v1.png",
+          "crop": [
+            0,
+            90,
+            1072,
+            1340
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44,
+        28.75432835820895,
+        11,
+        10.400373134328358
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.07,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.07,
+          "end": 9.65,
+          "text": "Warm metallic tones and fluid draping create an evening look with its own rhythm."
+        },
+        {
+          "start": 9.65,
+          "end": 12,
+          "text": "Follow the evening story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-product-sculpture",
+        "masthead": "SORELI",
+        "kicker": "SORELI / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 05",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE DRAPE IN MOTION",
+            "body": "Soft folds meet a purposeful silhouette."
+          },
+          {
+            "title": "A METALLIC ACCENT",
+            "body": "Bold jewellery gives the look a clear finishing note."
+          }
+        ],
+        "sourceTemplateId": "product-sculpture"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:expertise-dossier",
+    "sourceCollection": "current",
+    "sourceId": "expertise-dossier",
+    "sourceNumber": 6,
+    "sourceLabel": "Current #006",
+    "catalogueNo": 6,
+    "name": "The Graphic Muse",
+    "category": "Architectural fashion",
+    "niche": "Service business magazine",
+    "purpose": "service",
+    "tags": [
+      "creative",
+      "studio",
+      "agency",
+      "photography",
+      "technology",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #006",
+      "The Graphic Muse",
+      "TESSARO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An abstract graphite set with suspended ivory geometric slabs and a deep black floor. A sculpted ivory-and-black couture ensemble, a wide polished cuff and dramatic geometric earrings. A complete fashion stance with an asymmetric shoulder line and a clear camera-facing mouth. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A bold line.\nAn unmistakable mood.",
+    "description": "Contrasting shapes and precise styling turn a fashion portrait into a statement.",
+    "cta": "View the style story",
+    "script": "Welcome to YOUR BRAND. Contrasting shapes and precise styling turn a fashion portrait into a statement. View the style story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0,
+      90,
+      1072,
+      1340
+    ],
+    "face": [
+      45.4,
+      34.1,
+      9,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-expertise-dossier",
+      "masthead": "TESSARO",
+      "kicker": "TESSARO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 06",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LINE OF THE LOOK",
+          "body": "Clean geometry with an expressive silhouette."
+        },
+        {
+          "title": "DETAILS WITH ATTITUDE",
+          "body": "Strong accessories and beautifully finished hair."
+        }
+      ],
+      "sourceTemplateId": "expertise-dossier"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-006-v1.png"
+    },
+    "sampleSize": [
+      1072,
+      1467
+    ],
+    "aiSample": "current:expertise-dossier",
+    "artDirectionNotes": [
+      "An abstract graphite set with suspended ivory geometric slabs and a deep black floor, without tools, desks or screens.",
+      "A sculpted ivory-and-black couture ensemble, a wide polished cuff and dramatic geometric earrings.",
+      "A complete fashion stance with an asymmetric shoulder line and a clear camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Graphic Muse",
+      "templateId": "current:expertise-dossier",
+      "niche": "Service business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A bold line.\nAn unmistakable mood.",
+      "description": "Contrasting shapes and precise styling turn a fashion portrait into a statement.",
+      "cta": "View the style story",
+      "script": "Welcome to YOUR BRAND. Contrasting shapes and precise styling turn a fashion portrait into a statement. View the style story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-006-v1.png",
+          "crop": [
+            0,
+            90,
+            1072,
+            1340
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.4,
+        30.615447761194037,
+        9,
+        9.852985074626865
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.15,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.15,
+          "end": 9.95,
+          "text": "Contrasting shapes and precise styling turn a fashion portrait into a statement."
+        },
+        {
+          "start": 9.95,
+          "end": 12,
+          "text": "View the style story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-expertise-dossier",
+        "masthead": "TESSARO",
+        "kicker": "TESSARO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 06",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LINE OF THE LOOK",
+            "body": "Clean geometry with an expressive silhouette."
+          },
+          {
+            "title": "DETAILS WITH ATTITUDE",
+            "body": "Strong accessories and beautifully finished hair."
+          }
+        ],
+        "sourceTemplateId": "expertise-dossier"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:taste-enterprise",
+    "sourceCollection": "current",
+    "sourceId": "taste-enterprise",
+    "sourceNumber": 7,
+    "sourceLabel": "Current #007",
+    "catalogueNo": 7,
+    "name": "The Saffron Silhouette",
+    "category": "Couture & silhouette",
+    "niche": "Restaurant business magazine",
+    "purpose": "promotion",
+    "tags": [
+      "food",
+      "restaurant",
+      "hospitality",
+      "catering",
+      "menu",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #007",
+      "The Saffron Silhouette",
+      "MAVELO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A rich terracotta fashion set with curved amber-resin walls and long cinematic shadows. A saffron pleated evening gown, a broad gold collar and polished swept-back hair. A complete figure with one leg gently forward, hands low and the gaze fixed on camera. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Colour,\nbeautifully held.",
+    "description": "A warm couture palette and sculptural fabric create a striking full-length portrait.",
+    "cta": "Discover the colour story",
+    "script": "Welcome to YOUR BRAND. A warm couture palette and sculptural fabric create a striking full-length portrait. Discover the colour story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      31.5,
+      9.5,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-taste-enterprise",
+      "masthead": "MAVELO",
+      "kicker": "MAVELO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 07",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE WARMTH OF COLOUR",
+          "body": "Saffron, umber and a quiet metallic accent."
+        },
+        {
+          "title": "SHAPE WITH MOVEMENT",
+          "body": "An elegant silhouette that keeps its energy."
+        }
+      ],
+      "sourceTemplateId": "taste-enterprise"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-007-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:taste-enterprise",
+    "artDirectionNotes": [
+      "A rich terracotta fashion set with curved amber-resin walls and long cinematic shadows, without food or restaurant elements.",
+      "A saffron pleated evening gown, a broad gold collar and polished swept-back hair.",
+      "A complete figure with one leg gently forward, hands low and the gaze fixed on camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Saffron Silhouette",
+      "templateId": "current:taste-enterprise",
+      "niche": "Restaurant business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Colour,\nbeautifully held.",
+      "description": "A warm couture palette and sculptural fabric create a striking full-length portrait.",
+      "cta": "Discover the colour story",
+      "script": "Welcome to YOUR BRAND. A warm couture palette and sculptural fabric create a striking full-length portrait. Discover the colour story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-007-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        31.5,
+        9.503388017118402,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2,
+          "end": 9.63,
+          "text": "A warm couture palette and sculptural fabric create a striking full-length portrait."
+        },
+        {
+          "start": 9.63,
+          "end": 12,
+          "text": "Discover the colour story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-taste-enterprise",
+        "masthead": "MAVELO",
+        "kicker": "MAVELO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 07",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE WARMTH OF COLOUR",
+            "body": "Saffron, umber and a quiet metallic accent."
+          },
+          {
+            "title": "SHAPE WITH MOVEMENT",
+            "body": "An elegant silhouette that keeps its energy."
+          }
+        ],
+        "sourceTemplateId": "taste-enterprise"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:paris-muse",
+    "sourceCollection": "current",
+    "sourceId": "paris-muse",
+    "sourceNumber": 8,
+    "sourceLabel": "Current #008",
+    "catalogueNo": 8,
+    "name": "The Porcelain Walk",
+    "category": "Evening & glamour",
+    "niche": "Founder magazine",
+    "purpose": "promotion",
+    "tags": [
+      "paris",
+      "pink",
+      "silk",
+      "fashion",
+      "lifestyle",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #008",
+      "The Porcelain Walk",
+      "RUEVEN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A pale porcelain courtyard set with freestanding sculptural arches and a rain-polished reflective floor. An ivory architectural coat dress over a fluid blush skirt, crystal earrings and a sleek sculpted bob. A complete walking pose toward the camera, with both shoes visible and the face unobstructed. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "An elegant line.\nA modern stride.",
+    "description": "Soft tailoring and luminous detail bring a fresh sense of movement to couture.",
+    "cta": "See the couture story",
+    "script": "Welcome to YOUR BRAND. Soft tailoring and luminous detail bring a fresh sense of movement to couture. See the couture story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.5,
+      31.5,
+      10.5,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-paris-muse",
+      "masthead": "RUEVEN",
+      "kicker": "RUEVEN / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 08",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE NEW PROPORTION",
+          "body": "A long silhouette with a measured twist."
+        },
+        {
+          "title": "STYLE IN THE DETAILS",
+          "body": "Fine texture and bold accessories, considered together."
+        }
+      ],
+      "sourceTemplateId": "paris-muse"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-008-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:paris-muse",
+    "artDirectionNotes": [
+      "A pale porcelain courtyard set with freestanding sculptural arches and a rain-polished reflective floor, without a landmark or Paris street.",
+      "An ivory architectural coat dress over a fluid blush skirt, crystal earrings and a sleek sculpted bob.",
+      "A complete walking pose toward the camera, with both shoes visible and the face unobstructed."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Porcelain Walk",
+      "templateId": "current:paris-muse",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "An elegant line.\nA modern stride.",
+      "description": "Soft tailoring and luminous detail bring a fresh sense of movement to couture.",
+      "cta": "See the couture story",
+      "script": "Welcome to YOUR BRAND. Soft tailoring and luminous detail bring a fresh sense of movement to couture. See the couture story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-008-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.49839514978602,
+        31.5,
+        10.503744650499286,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.17,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.17,
+          "end": 9.83,
+          "text": "Soft tailoring and luminous detail bring a fresh sense of movement to couture."
+        },
+        {
+          "start": 9.83,
+          "end": 12,
+          "text": "See the couture story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-paris-muse",
+        "masthead": "RUEVEN",
+        "kicker": "RUEVEN / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 08",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE NEW PROPORTION",
+            "body": "A long silhouette with a measured twist."
+          },
+          {
+            "title": "STYLE IN THE DETAILS",
+            "body": "Fine texture and bold accessories, considered together."
+          }
+        ],
+        "sourceTemplateId": "paris-muse"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#786042",
+        "secondary": "#d3c8b6",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:midnight-gold",
+    "sourceCollection": "current",
+    "sourceId": "midnight-gold",
+    "sourceNumber": 9,
+    "sourceLabel": "Current #009",
+    "catalogueNo": 9,
+    "name": "The Nocturne Form",
+    "category": "Editorial portrait",
+    "niche": "Founder magazine",
+    "purpose": "service",
+    "tags": [
+      "black",
+      "gold",
+      "gala",
+      "luxury",
+      "leadership",
+      "current",
+      "Current #009",
+      "The Nocturne Form",
+      "NOCTIVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "The night,\nin a new form.",
+    "description": "A dark silhouette and a disciplined glint of metal create a rich evening portrait.",
+    "cta": "Open the night edit",
+    "script": "Meet the people behind your business. The founder, the vision and the decisions shaping the business. Discover our story. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.2,
+      32.4,
+      10,
+      9.1
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-midnight-gold",
+      "masthead": "NOCTIVA",
+      "kicker": "NOCTIVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 09",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SHAPE OF EVENING",
+          "body": "A sculptural gown with quiet strength."
+        },
+        {
+          "title": "A GLINT OF GOLD",
+          "body": "Statement detail against a deep tonal palette."
+        }
+      ],
+      "sourceTemplateId": "midnight-gold"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-009-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:midnight-gold",
+    "artDirectionNotes": [
+      "A near-black set with tall translucent amber pillars and a single luminous circular floor reflection, without a runway or palace setting.",
+      "A black sculptural evening gown with an origami hip detail, bold gold bangles and a smooth high bun.",
+      "A complete standing figure, one shoulder turned slightly, with a confident direct camera gaze."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Nocturne Form",
+      "templateId": "current:midnight-gold",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "The night,\nin a new form.",
+      "description": "A dark silhouette and a disciplined glint of metal create a rich evening portrait.",
+      "cta": "Open the night edit",
+      "script": "Meet the people behind your business. The founder, the vision and the decisions shaping the business. Discover our story. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-009-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.19828815977176,
+        32.4,
+        10.003566333808843,
+        9.1
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.57,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.57,
+          "end": 6.94,
+          "text": "The founder, the vision and the decisions shaping the business."
+        },
+        {
+          "start": 6.94,
+          "end": 8.26,
+          "text": "Discover our story."
+        },
+        {
+          "start": 8.26,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-midnight-gold",
+        "masthead": "NOCTIVA",
+        "kicker": "NOCTIVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 09",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SHAPE OF EVENING",
+            "body": "A sculptural gown with quiet strength."
+          },
+          {
+            "title": "A GLINT OF GOLD",
+            "body": "Statement detail against a deep tonal palette."
+          }
+        ],
+        "sourceTemplateId": "midnight-gold"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#cfad62",
+        "secondary": "#17120f",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:studio-power",
+    "sourceCollection": "current",
+    "sourceId": "studio-power",
+    "sourceNumber": 10,
+    "sourceLabel": "Current #010",
+    "catalogueNo": 10,
+    "name": "The Vermilion Gesture",
+    "category": "Tailoring & attitude",
+    "niche": "Executive business magazine",
+    "purpose": "service",
+    "tags": [
+      "red",
+      "tailoring",
+      "executive",
+      "studio",
+      "professional",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #010",
+      "The Vermilion Gesture",
+      "AVENRO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A deep plum fashion stage with offset vermilion fabric planes and a softly mirrored black floor. A structured vermilion silk coat gown, a thick silver chain and dramatic angular earrings. A full-length fashion pose with one hand low on the hip and a clear frontal face. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Style makes\nits own entrance.",
+    "description": "Rich colour and sharp proportion express a powerful fashion attitude.",
+    "cta": "Explore the statement edit",
+    "script": "Welcome to YOUR BRAND. Rich colour and sharp proportion express a powerful fashion attitude. Explore the statement edit.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44,
+      31,
+      10,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-studio-power",
+      "masthead": "AVENRO",
+      "kicker": "AVENRO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 10",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE STRONG SHOULDER",
+          "body": "A confident cut with a clear point of view."
+        },
+        {
+          "title": "COLOUR IN COMMAND",
+          "body": "A striking tone, polished hair and considered accessories."
+        }
+      ],
+      "sourceTemplateId": "studio-power"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-010-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:studio-power",
+    "artDirectionNotes": [
+      "A deep plum fashion stage with offset vermilion fabric planes and a softly mirrored black floor.",
+      "A structured vermilion silk coat gown, a thick silver chain and dramatic angular earrings.",
+      "A full-length fashion pose with one hand low on the hip and a clear frontal face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Vermilion Gesture",
+      "templateId": "current:studio-power",
+      "niche": "Executive business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Style makes\nits own entrance.",
+      "description": "Rich colour and sharp proportion express a powerful fashion attitude.",
+      "cta": "Explore the statement edit",
+      "script": "Welcome to YOUR BRAND. Rich colour and sharp proportion express a powerful fashion attitude. Explore the statement edit.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-010-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        43.997860199714694,
+        31,
+        10.003566333808843,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.24,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.24,
+          "end": 9.25,
+          "text": "Rich colour and sharp proportion express a powerful fashion attitude."
+        },
+        {
+          "start": 9.25,
+          "end": 12,
+          "text": "Explore the statement edit."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-studio-power",
+        "masthead": "AVENRO",
+        "kicker": "AVENRO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 10",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE STRONG SHOULDER",
+            "body": "A confident cut with a clear point of view."
+          },
+          {
+            "title": "COLOUR IN COMMAND",
+            "body": "A striking tone, polished hair and considered accessories."
+          }
+        ],
+        "sourceTemplateId": "studio-power"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:azure-founder",
+    "sourceCollection": "current",
+    "sourceId": "azure-founder",
+    "sourceNumber": 11,
+    "sourceLabel": "Current #011",
+    "catalogueNo": 11,
+    "name": "The Electric Line",
+    "category": "Jewellery & beauty",
+    "niche": "Executive business magazine",
+    "purpose": "service",
+    "tags": [
+      "menswear",
+      "male",
+      "turquoise",
+      "urban",
+      "city",
+      "current",
+      "Current #011",
+      "The Electric Line",
+      "AVENTO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A fresh line.\nAn electric presence.",
+    "description": "Unexpected colour and precise tailoring give the portrait its own energy.",
+    "cta": "Meet the electric edit",
+    "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.5,
+      30.8,
+      11,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-azure-founder",
+      "masthead": "AVENTO",
+      "kicker": "AVENTO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 11",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE NEW TAILORING",
+          "body": "A clean silhouette with a striking finish."
+        },
+        {
+          "title": "DRESSED WITH INTENT",
+          "body": "Sharp accessories and a confident stance."
+        }
+      ],
+      "sourceTemplateId": "azure-founder"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-011-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:azure-founder",
+    "artDirectionNotes": [
+      "A moody electric-blue sculpture court with brushed-steel fins and a glossy slate floor, without a city crossing.",
+      "A young adult male model in a deep cobalt sculptural suit, an open silk neckline, bold rings and fashion glasses.",
+      "A complete standing pose, both shoes visible, with relaxed hands and direct camera-facing eyes and mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Electric Line",
+      "templateId": "current:azure-founder",
+      "niche": "Executive business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A fresh line.\nAn electric presence.",
+      "description": "Unexpected colour and precise tailoring give the portrait its own energy.",
+      "cta": "Meet the electric edit",
+      "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-011-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.49803851640514,
+        30.8,
+        11.003922967189727,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.43,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.43,
+          "end": 7.54,
+          "text": "A closer look at the leadership, experience and decisions behind the business."
+        },
+        {
+          "start": 7.54,
+          "end": 8.46,
+          "text": "Meet our team."
+        },
+        {
+          "start": 8.46,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-azure-founder",
+        "masthead": "AVENTO",
+        "kicker": "AVENTO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 11",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE NEW TAILORING",
+            "body": "A clean silhouette with a striking finish."
+          },
+          {
+            "title": "DRESSED WITH INTENT",
+            "body": "Sharp accessories and a confident stance."
+          }
+        ],
+        "sourceTemplateId": "azure-founder"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#80e0df",
+        "secondary": "#40585d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:plum-atelier",
+    "sourceCollection": "current",
+    "sourceId": "plum-atelier",
+    "sourceNumber": 12,
+    "sourceLabel": "Current #012",
+    "catalogueNo": 12,
+    "name": "The Violet Fold",
+    "category": "Architectural fashion",
+    "niche": "Beauty business magazine",
+    "purpose": "promotion",
+    "tags": [
+      "purple",
+      "makeup",
+      "palette",
+      "cosmetics",
+      "current",
+      "Current #012",
+      "The Violet Fold",
+      "ORIVEL"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A fold of colour.\nA shift of mood.",
+    "description": "An expressive couture silhouette brings depth and texture to a vivid fashion story.",
+    "cta": "Open the violet story",
+    "script": "Meet the people behind your product brand. Introduce your collection, its details and the people behind the brand. Explore the collection. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      37.5,
+      31,
+      24,
+      23
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-plum-atelier",
+      "masthead": "ORIVEL",
+      "kicker": "ORIVEL / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 12",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE FABRIC STUDY",
+          "body": "Sculptural folds with a soft, luminous finish."
+        },
+        {
+          "title": "A PERSONAL SIGNATURE",
+          "body": "Confident styling in an unexpected palette."
+        }
+      ],
+      "sourceTemplateId": "plum-atelier"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-012-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:plum-atelier",
+    "artDirectionNotes": [
+      "A dark aubergine set with monumental folded-lacquer sculptures and low pools of lavender light, without a cosmetics compact.",
+      "A violet silk-faille gown with a dramatic folded bodice, silver ear cuffs and a glossy sculpted updo.",
+      "A complete figure seated on a simple black stone bench, with both shoes visible and the face frontal."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Violet Fold",
+      "templateId": "current:plum-atelier",
+      "niche": "Beauty business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A fold of colour.\nA shift of mood.",
+      "description": "An expressive couture silhouette brings depth and texture to a vivid fashion story.",
+      "cta": "Open the violet story",
+      "script": "Meet the people behind your product brand. Introduce your collection, its details and the people behind the brand. Explore the collection. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-012-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.49554208273895,
+        31,
+        24.008559201141225,
+        23
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.65,
+          "text": "Meet the people behind your product brand."
+        },
+        {
+          "start": 2.65,
+          "end": 7.13,
+          "text": "Introduce your collection, its details and the people behind the brand."
+        },
+        {
+          "start": 7.13,
+          "end": 8.59,
+          "text": "Explore the collection."
+        },
+        {
+          "start": 8.59,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-plum-atelier",
+        "masthead": "ORIVEL",
+        "kicker": "ORIVEL / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 12",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE FABRIC STUDY",
+            "body": "Sculptural folds with a soft, luminous finish."
+          },
+          {
+            "title": "A PERSONAL SIGNATURE",
+            "body": "Confident styling in an unexpected palette."
+          }
+        ],
+        "sourceTemplateId": "plum-atelier"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#cbb2e0",
+        "secondary": "#483257",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-runway",
+    "sourceCollection": "current",
+    "sourceId": "reference-runway",
+    "sourceNumber": 13,
+    "sourceLabel": "Current #013",
+    "catalogueNo": 13,
+    "name": "The Silver Interval",
+    "category": "Couture & silhouette",
+    "niche": "Runway & collection magazine",
+    "purpose": "promotion",
+    "tags": [
+      "runway-silver",
+      "individually composed",
+      "reference study",
+      "runway & collection",
+      "current",
+      "Current #013",
+      "The Silver Interval",
+      "NOREVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the silver runway reference: one complete model, a visible runway and audience, fine display lettering above and strong typography below. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A pause.\nA silver flash.",
+    "description": "Metallic couture and a powerful pose create an image with lasting presence.",
+    "cta": "Discover the silver edit",
+    "script": "Meet the people behind our business. The collection. The craft. The person behind it. Explore the collection. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.5,
+      32,
+      10.5,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-runway",
+      "masthead": "NOREVA",
+      "kicker": "NOREVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 13",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE REFLECTIVE LINE",
+          "body": "Silver texture shaped into a clear silhouette."
+        },
+        {
+          "title": "THE STILL MOMENT",
+          "body": "Strength in posture, polish in the details."
+        }
+      ],
+      "sourceTemplateId": "reference-runway"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-013-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-runway",
+    "artDirectionNotes": [
+      "A quiet dark fashion set of hovering brushed-aluminium rectangles and a charcoal reflection pool, without spectators or a runway.",
+      "A silver mesh column gown over an opaque lining, oversized chrome earrings and smooth side-parted hair.",
+      "A complete standing figure with a sculptural arm position below the face and both feet grounded."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Silver Interval",
+      "templateId": "current:reference-runway",
+      "niche": "Runway & collection magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A pause.\nA silver flash.",
+      "description": "Metallic couture and a powerful pose create an image with lasting presence.",
+      "cta": "Discover the silver edit",
+      "script": "Meet the people behind our business. The collection. The craft. The person behind it. Explore the collection. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-013-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.49839514978602,
+        32,
+        10.503744650499286,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.15,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.15,
+          "end": 4.47,
+          "text": "The collection."
+        },
+        {
+          "start": 4.47,
+          "end": 5.35,
+          "text": "The craft."
+        },
+        {
+          "start": 5.35,
+          "end": 7.19,
+          "text": "The person behind it."
+        },
+        {
+          "start": 7.19,
+          "end": 9.2,
+          "text": "Explore the collection."
+        },
+        {
+          "start": 9.2,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-runway",
+        "masthead": "NOREVA",
+        "kicker": "NOREVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 13",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE REFLECTIVE LINE",
+            "body": "Silver texture shaped into a clear silhouette."
+          },
+          {
+            "title": "THE STILL MOMENT",
+            "body": "Strength in posture, polish in the details."
+          }
+        ],
+        "sourceTemplateId": "reference-runway"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d7e4ed",
+        "secondary": "#111a22",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-paper-room",
+    "sourceCollection": "current",
+    "sourceId": "reference-paper-room",
+    "sourceNumber": 14,
+    "sourceLabel": "Current #014",
+    "catalogueNo": 14,
+    "name": "The Ivory Geometry",
+    "category": "Evening & glamour",
+    "niche": "Editorial & print magazine",
+    "purpose": "service",
+    "tags": [
+      "newspaper-couture",
+      "individually composed",
+      "reference study",
+      "editorial & print",
+      "current",
+      "Current #014",
+      "The Ivory Geometry",
+      "LUNARO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the newspaper-lined room: the seated founder remains large, while a strong three-line left story contrasts with narrow editorial notes. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Form speaks\nbefore words.",
+    "description": "Graphic couture and tactile materials shape a portrait with deliberate restraint.",
+    "cta": "Enter the form edit",
+    "script": "Meet the people behind our business. Your work deserves a story with a point of view. Read the business story. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.5,
+      30.8,
+      10,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-paper-room",
+      "masthead": "LUNARO",
+      "kicker": "LUNARO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 14",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE IVORY STUDY",
+          "body": "A clean silhouette against rich shadow."
+        },
+        {
+          "title": "AN ANGLE OF ATTITUDE",
+          "body": "Precise styling with a confident gaze."
+        }
+      ],
+      "sourceTemplateId": "reference-paper-room"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-014-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-paper-room",
+    "artDirectionNotes": [
+      "A tactile black set with oversized ivory plaster ellipses and low directional spotlights, without newsprint or paper-covered walls.",
+      "An ivory asymmetric couture trouser suit with a long sculptural train, black crystal cuffs and sleek hair.",
+      "A complete full-length pose leaning subtly against a freestanding black stone shape, face turned squarely to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Ivory Geometry",
+      "templateId": "current:reference-paper-room",
+      "niche": "Editorial & print magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Form speaks\nbefore words.",
+      "description": "Graphic couture and tactile materials shape a portrait with deliberate restraint.",
+      "cta": "Enter the form edit",
+      "script": "Meet the people behind our business. Your work deserves a story with a point of view. Read the business story. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-014-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.49839514978602,
+        30.8,
+        10.003566333808843,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.09,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.09,
+          "end": 7.2,
+          "text": "Your work deserves a story with a point of view."
+        },
+        {
+          "start": 7.2,
+          "end": 9.26,
+          "text": "Read the business story."
+        },
+        {
+          "start": 9.26,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-paper-room",
+        "masthead": "LUNARO",
+        "kicker": "LUNARO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 14",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE IVORY STUDY",
+            "body": "A clean silhouette against rich shadow."
+          },
+          {
+            "title": "AN ANGLE OF ATTITUDE",
+            "body": "Precise styling with a confident gaze."
+          }
+        ],
+        "sourceTemplateId": "reference-paper-room"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#b9d5e8",
+        "secondary": "#303b43",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-blue-lounge",
+    "sourceCollection": "current",
+    "sourceId": "reference-blue-lounge",
+    "sourceNumber": 15,
+    "sourceLabel": "Current #015",
+    "catalogueNo": 15,
+    "name": "The Blue Meridian",
+    "category": "Editorial portrait",
+    "niche": "Evening & velvet magazine",
+    "purpose": "service",
+    "tags": [
+      "sapphire-lounge",
+      "individually composed",
+      "reference study",
+      "evening & velvet",
+      "current",
+      "Current #015",
+      "The Blue Meridian",
+      "VESPERA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the blue faux-fur seated cover: the complete portrait leads, with restrained narrow notes at the edges and ample photographic breathing room. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Deep colour.\nClear presence.",
+    "description": "A blue evening silhouette is held in rich light and a beautifully controlled pose.",
+    "cta": "Discover the blue edit",
+    "script": "Meet the people behind our business. A portrait of the person, the purpose and the business. Discover the story. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      40,
+      32,
+      20.5,
+      21
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-blue-lounge",
+      "masthead": "VESPERA",
+      "kicker": "VESPERA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 15",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE DEPTH OF BLUE",
+          "body": "Velvet-like light with a fluid couture line."
+        },
+        {
+          "title": "A COMPOSED GAZE",
+          "body": "Polished makeup and a strong personal attitude."
+        }
+      ],
+      "sourceTemplateId": "reference-blue-lounge"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-015-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-blue-lounge",
+    "artDirectionNotes": [
+      "A deep indigo set with curved translucent cobalt glass and a polished blue-black floor, without faux fur or a lounge chair.",
+      "A sapphire satin gown with sculpted pleated sleeves, large crystal earrings and a sleek chin-length bob.",
+      "A complete standing figure with hands gently crossed below the waist and an unobstructed frontal face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Blue Meridian",
+      "templateId": "current:reference-blue-lounge",
+      "niche": "Evening & velvet magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Deep colour.\nClear presence.",
+      "description": "A blue evening silhouette is held in rich light and a beautifully controlled pose.",
+      "cta": "Discover the blue edit",
+      "script": "Meet the people behind our business. A portrait of the person, the purpose and the business. Discover the story. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-015-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        39.99643366619116,
+        32,
+        20.50731098430813,
+        21
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.04,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.04,
+          "end": 7.68,
+          "text": "A portrait of the person, the purpose and the business."
+        },
+        {
+          "start": 7.68,
+          "end": 9.29,
+          "text": "Discover the story."
+        },
+        {
+          "start": 9.29,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-blue-lounge",
+        "masthead": "VESPERA",
+        "kicker": "VESPERA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 15",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE DEPTH OF BLUE",
+            "body": "Velvet-like light with a fluid couture line."
+          },
+          {
+            "title": "A COMPOSED GAZE",
+            "body": "Polished makeup and a strong personal attitude."
+          }
+        ],
+        "sourceTemplateId": "reference-blue-lounge"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#b0cee9",
+        "secondary": "#081e32",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-cultural-authority",
+    "sourceCollection": "current",
+    "sourceId": "reference-cultural-authority",
+    "sourceNumber": 16,
+    "sourceLabel": "Current #016",
+    "catalogueNo": 16,
+    "name": "The Woven Radiance",
+    "category": "Tailoring & attitude",
+    "niche": "Culture & identity magazine",
+    "purpose": "service",
+    "tags": [
+      "gold-heritage",
+      "individually composed",
+      "reference study",
+      "culture & identity",
+      "current",
+      "Current #016",
+      "The Woven Radiance",
+      "KINTARA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the black-and-yellow headwrap cover: bold upper lettering, a prominent camera-facing founder, stacked left emphasis and small contrasting editorial notes. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Texture carries\nits own power.",
+    "description": "Rich woven couture and bold accessories create a striking modern portrait.",
+    "cta": "Open the texture story",
+    "script": "Meet the people behind our business. Build a business story that reflects your own identity. Meet the founder. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.6,
+      31.7,
+      10,
+      9.8
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-cultural-authority",
+      "masthead": "KINTARA",
+      "kicker": "KINTARA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 16",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE TEXTURE STORY",
+          "body": "A tactile surface with an architectural silhouette."
+        },
+        {
+          "title": "GOLD, WITH INTENTION",
+          "body": "Sculptural jewellery against beautifully finished fabric."
+        }
+      ],
+      "sourceTemplateId": "reference-cultural-authority"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-016-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-cultural-authority",
+    "artDirectionNotes": [
+      "A warm charcoal fashion set with sweeping woven-metal panels and concentrated gold side lighting, without a headwrap portrait recreation.",
+      "A bronze-and-black handwoven-looking couture gown, sculptural gold earrings and short natural hair styled with precision.",
+      "A full-length power stance with the face and mouth entirely clear, hands resting low."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Woven Radiance",
+      "templateId": "current:reference-cultural-authority",
+      "niche": "Culture & identity magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Texture carries\nits own power.",
+      "description": "Rich woven couture and bold accessories create a striking modern portrait.",
+      "cta": "Open the texture story",
+      "script": "Meet the people behind our business. Build a business story that reflects your own identity. Meet the founder. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-016-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.59843081312411,
+        31.7,
+        10.003566333808843,
+        9.8
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.09,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.09,
+          "end": 7.8,
+          "text": "Build a business story that reflects your own identity."
+        },
+        {
+          "start": 7.8,
+          "end": 9.26,
+          "text": "Meet the founder."
+        },
+        {
+          "start": 9.26,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-cultural-authority",
+        "masthead": "KINTARA",
+        "kicker": "KINTARA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 16",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE TEXTURE STORY",
+            "body": "A tactile surface with an architectural silhouette."
+          },
+          {
+            "title": "GOLD, WITH INTENTION",
+            "body": "Sculptural jewellery against beautifully finished fabric."
+          }
+        ],
+        "sourceTemplateId": "reference-cultural-authority"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#f6bf29",
+        "secondary": "#171211",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-monochrome-lime",
+    "sourceCollection": "current",
+    "sourceId": "reference-monochrome-lime",
+    "sourceNumber": 17,
+    "sourceLabel": "Current #017",
+    "catalogueNo": 17,
+    "name": "The Monochrome Tension",
+    "category": "Jewellery & beauty",
+    "niche": "Monochrome & contrast magazine",
+    "purpose": "service",
+    "tags": [
+      "monochrome-lime",
+      "individually composed",
+      "reference study",
+      "monochrome & contrast",
+      "current",
+      "Current #017",
+      "The Monochrome Tension",
+      "CLERON"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the low-angle monochrome city reference: the large seated subject and foreground perspective remain visible, with a wide coloured headline across the lower cover. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A strong shape.\nA clear contrast.",
+    "description": "Black, white and a small charge of colour create a disciplined fashion statement.",
+    "cta": "Explore the contrast edit",
+    "script": "Meet the people behind our business. Introduce the ideas and the people moving your business forward. Explore the next chapter. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.6,
+      31,
+      9.5,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-monochrome-lime",
+      "masthead": "CLERON",
+      "kicker": "CLERON / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 17",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE CONTRAST STUDY",
+          "body": "A clean line against a deep shadow."
+        },
+        {
+          "title": "THE COLOUR INTERRUPTION",
+          "body": "One considered accent changes the mood."
+        }
+      ],
+      "sourceTemplateId": "reference-monochrome-lime"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-017-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-monochrome-lime",
+    "artDirectionNotes": [
+      "A black-and-white checker of large sculptural wall planes and a wet charcoal floor, without skyscrapers or near-lens glasses.",
+      "A black sculptural dress with one acid-lime silk panel, bold white earrings and glossy pulled-back hair.",
+      "A complete upright stance with a slightly angled hip and direct camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Monochrome Tension",
+      "templateId": "current:reference-monochrome-lime",
+      "niche": "Monochrome & contrast magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A strong shape.\nA clear contrast.",
+      "description": "Black, white and a small charge of colour create a disciplined fashion statement.",
+      "cta": "Explore the contrast edit",
+      "script": "Meet the people behind our business. Introduce the ideas and the people moving your business forward. Explore the next chapter. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-017-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.59843081312411,
+        31,
+        9.503388017118402,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.75,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.75,
+          "end": 7.64,
+          "text": "Introduce the ideas and the people moving your business forward."
+        },
+        {
+          "start": 7.64,
+          "end": 9.55,
+          "text": "Explore the next chapter."
+        },
+        {
+          "start": 9.55,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-monochrome-lime",
+        "masthead": "CLERON",
+        "kicker": "CLERON / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 17",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE CONTRAST STUDY",
+            "body": "A clean line against a deep shadow."
+          },
+          {
+            "title": "THE COLOUR INTERRUPTION",
+            "body": "One considered accent changes the mood."
+          }
+        ],
+        "sourceTemplateId": "reference-monochrome-lime"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#dced46",
+        "secondary": "#24282b",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-ivory-salon",
+    "sourceCollection": "current",
+    "sourceId": "reference-ivory-salon",
+    "sourceNumber": 18,
+    "sourceLabel": "Current #018",
+    "catalogueNo": 18,
+    "name": "The Soft Monument",
+    "category": "Architectural fashion",
+    "niche": "Luxury & lifestyle magazine",
+    "purpose": "service",
+    "tags": [
+      "ivory-salon",
+      "individually composed",
+      "reference study",
+      "luxury & lifestyle",
+      "current",
+      "Current #018",
+      "The Soft Monument",
+      "ELVORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the ivory evening-gown couch cover: a large medium portrait, warm physical depth and layered small typography around an elegant lower-left story. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Softness,\non a grand scale.",
+    "description": "Luminous fabric and a monumental silhouette create a beautifully poised evening image.",
+    "cta": "Discover the soft edit",
+    "script": "Meet the people behind our business. An elegant introduction to the business and its point of view. Open your next chapter. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      37.5,
+      32.5,
+      22,
+      21.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-ivory-salon",
+      "masthead": "ELVORA",
+      "kicker": "ELVORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 18",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SOFT STRUCTURE",
+          "body": "A gown that balances volume and lightness."
+        },
+        {
+          "title": "A LUMINOUS FINISH",
+          "body": "Refined makeup and polished accessories."
+        }
+      ],
+      "sourceTemplateId": "reference-ivory-salon"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-018-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-ivory-salon",
+    "artDirectionNotes": [
+      "A pale limestone fashion set with giant smooth pebble sculptures and warm shafts of light, without a sofa or decorated salon.",
+      "A soft ivory silk-organza gown with an architectural cape sleeve, sculptural pearl earrings and a glossy low bun.",
+      "A complete standing figure, hands visible at the sides, with a lifted chin and clear frontal gaze."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Soft Monument",
+      "templateId": "current:reference-ivory-salon",
+      "niche": "Luxury & lifestyle magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Softness,\non a grand scale.",
+      "description": "Luminous fabric and a monumental silhouette create a beautifully poised evening image.",
+      "cta": "Discover the soft edit",
+      "script": "Meet the people behind our business. An elegant introduction to the business and its point of view. Open your next chapter. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-018-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.49554208273895,
+        32.5,
+        22.007845934379453,
+        21.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.82,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.82,
+          "end": 7.68,
+          "text": "An elegant introduction to the business and its point of view."
+        },
+        {
+          "start": 7.68,
+          "end": 9.49,
+          "text": "Open your next chapter."
+        },
+        {
+          "start": 9.49,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-ivory-salon",
+        "masthead": "ELVORA",
+        "kicker": "ELVORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 18",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SOFT STRUCTURE",
+            "body": "A gown that balances volume and lightness."
+          },
+          {
+            "title": "A LUMINOUS FINISH",
+            "body": "Refined makeup and polished accessories."
+          }
+        ],
+        "sourceTemplateId": "reference-ivory-salon"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#825b2a",
+        "secondary": "#b6a18d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-onyx-executive",
+    "sourceCollection": "current",
+    "sourceId": "reference-onyx-executive",
+    "sourceNumber": 19,
+    "sourceLabel": "Current #019",
+    "catalogueNo": 19,
+    "name": "The Onyx Cut",
+    "category": "Couture & silhouette",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "executive-onyx",
+      "individually composed",
+      "reference study",
+      "leadership & expertise",
+      "current",
+      "Current #019",
+      "The Onyx Cut",
+      "KAVORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Adapts the confident tailored executive reference: a full standing figure in a rich architectural environment, narrow side notes and bold lower typography. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Precision,\nwith an edge.",
+    "description": "A dark couture silhouette meets immaculate grooming and bold jewellery.",
+    "cta": "See the onyx story",
+    "script": "Meet the people behind our business. The experience, the discipline and the person behind the business. Explore our expertise. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.2,
+      31.5,
+      11,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-onyx-executive",
+      "masthead": "KAVORA",
+      "kicker": "KAVORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 19",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE CUT IN FOCUS",
+          "body": "A considered line from shoulder to hem."
+        },
+        {
+          "title": "DARKNESS AND LIGHT",
+          "body": "Subtle sheen gives the tailoring depth."
+        }
+      ],
+      "sourceTemplateId": "reference-onyx-executive"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-019-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-onyx-executive",
+    "artDirectionNotes": [
+      "A black mineral fashion set with narrow luminous amber gaps and a dark polished floor, without an office interior.",
+      "A young adult male model in an onyx sculptural longline suit, a satin sash detail, bold silver rings and clean grooming.",
+      "A complete standing pose with one foot forward, hands away from the face and clear eye contact."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Onyx Cut",
+      "templateId": "current:reference-onyx-executive",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Precision,\nwith an edge.",
+      "description": "A dark couture silhouette meets immaculate grooming and bold jewellery.",
+      "cta": "See the onyx story",
+      "script": "Meet the people behind our business. The experience, the discipline and the person behind the business. Explore our expertise. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-019-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.197931526390875,
+        31.5,
+        11.003922967189727,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.77,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.77,
+          "end": 7.84,
+          "text": "The experience, the discipline and the person behind the business."
+        },
+        {
+          "start": 7.84,
+          "end": 9.54,
+          "text": "Explore our expertise."
+        },
+        {
+          "start": 9.54,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-onyx-executive",
+        "masthead": "KAVORA",
+        "kicker": "KAVORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 19",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE CUT IN FOCUS",
+            "body": "A considered line from shoulder to hem."
+          },
+          {
+            "title": "DARKNESS AND LIGHT",
+            "body": "Subtle sheen gives the tailoring depth."
+          }
+        ],
+        "sourceTemplateId": "reference-onyx-executive"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c6a46e",
+        "secondary": "#171c21",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-teal-sculpture",
+    "sourceCollection": "current",
+    "sourceId": "reference-teal-sculpture",
+    "sourceNumber": 20,
+    "sourceLabel": "Current #020",
+    "catalogueNo": 20,
+    "name": "The Teal Horizon",
+    "category": "Evening & glamour",
+    "niche": "Surreal & sculptural magazine",
+    "purpose": "service",
+    "tags": [
+      "teal-gold-couture",
+      "individually composed",
+      "reference study",
+      "surreal & sculptural",
+      "current",
+      "Current #020",
+      "The Teal Horizon",
+      "ELSERA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the teal-and-gold flowing-gown composition: the full figure and sculptural background lead, with a small left story and carefully separated right-side editorial notes. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Colour opens\na new horizon.",
+    "description": "A saturated couture look and a spacious setting create a fresh expression of luxury.",
+    "cta": "Open the teal edit",
+    "script": "Meet the people behind our business. Your ideas, shaped into an unmistakable business presence. Discover your expression. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.2,
+      31.6,
+      11,
+      10
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-teal-sculpture",
+      "masthead": "ELSERA",
+      "kicker": "ELSERA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 20",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE COLOUR FIELD",
+          "body": "A rich tone with a clear silhouette."
+        },
+        {
+          "title": "A WIDER VIEW",
+          "body": "Style held with ease and confidence."
+        }
+      ],
+      "sourceTemplateId": "reference-teal-sculpture"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-020-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-teal-sculpture",
+    "artDirectionNotes": [
+      "A deep petrol set with layered translucent teal discs and a reflective graphite floor, without a second giant face or gold ribbons.",
+      "A long teal silk gown with an architectural side pleat, bold brushed-gold earrings and softly sculpted hair.",
+      "A complete standing figure with one arm gently extended below shoulder level and a direct camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Teal Horizon",
+      "templateId": "current:reference-teal-sculpture",
+      "niche": "Surreal & sculptural magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Colour opens\na new horizon.",
+      "description": "A saturated couture look and a spacious setting create a fresh expression of luxury.",
+      "cta": "Open the teal edit",
+      "script": "Meet the people behind our business. Your ideas, shaped into an unmistakable business presence. Discover your expression. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-020-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.19828815977176,
+        31.6,
+        11.003922967189727,
+        10
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.86,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.86,
+          "end": 7.46,
+          "text": "Your ideas, shaped into an unmistakable business presence."
+        },
+        {
+          "start": 7.46,
+          "end": 9.45,
+          "text": "Discover your expression."
+        },
+        {
+          "start": 9.45,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-teal-sculpture",
+        "masthead": "ELSERA",
+        "kicker": "ELSERA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 20",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE COLOUR FIELD",
+            "body": "A rich tone with a clear silhouette."
+          },
+          {
+            "title": "A WIDER VIEW",
+            "body": "Style held with ease and confidence."
+          }
+        ],
+        "sourceTemplateId": "reference-teal-sculpture"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#dbb86c",
+        "secondary": "#073c42",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-paparazzi-focus",
+    "sourceCollection": "current",
+    "sourceId": "reference-paparazzi-focus",
+    "sourceNumber": 21,
+    "sourceLabel": "Current #021",
+    "catalogueNo": 21,
+    "name": "The Framed Light",
+    "category": "Editorial portrait",
+    "niche": "Creator & spotlight magazine",
+    "purpose": "service",
+    "tags": [
+      "creator & spotlight",
+      "reference 145953",
+      "individually composed",
+      "current",
+      "Current #021",
+      "The Framed Light",
+      "ALVERO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145953: an intentional large medium portrait fills the page. Cameras frame the founder; the face and mouth stay clear. The main story sits over the ivory dress, with compact notes between cameras. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A look that\nholds the light.",
+    "description": "Clean couture and confident styling give this portrait a clear modern presence.",
+    "cta": "Discover the portrait edit",
+    "script": "Meet the people behind our business. A closer look at the person shaping your business. Step into your next chapter. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      37.5,
+      32,
+      23.5,
+      21.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-paparazzi-focus",
+      "masthead": "ALVERO",
+      "kicker": "ALVERO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 21",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LIGHT STUDY",
+          "body": "A measured interplay of sheen and shadow."
+        },
+        {
+          "title": "A FACE WITH ATTITUDE",
+          "body": "Polished beauty styling and a direct gaze."
+        }
+      ],
+      "sourceTemplateId": "reference-paparazzi-focus"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-021-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-paparazzi-focus",
+    "artDirectionNotes": [
+      "A smoked-glass fashion set with nested illuminated rectangular frames, without cameras or photographers.",
+      "A structured ivory evening gown, large sculptural silver earrings and a short polished platinum hairstyle.",
+      "A dominant medium portrait, hands below the chest, with the gown continuing naturally through the lower frame."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Framed Light",
+      "templateId": "current:reference-paparazzi-focus",
+      "niche": "Creator & spotlight magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A look that\nholds the light.",
+      "description": "Clean couture and confident styling give this portrait a clear modern presence.",
+      "cta": "Discover the portrait edit",
+      "script": "Meet the people behind our business. A closer look at the person shaping your business. Step into your next chapter. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-021-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.49554208273895,
+        32,
+        23.50838088445078,
+        21.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.9,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.9,
+          "end": 6.92,
+          "text": "A closer look at the person shaping your business."
+        },
+        {
+          "start": 6.92,
+          "end": 9.18,
+          "text": "Step into your next chapter."
+        },
+        {
+          "start": 9.18,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-paparazzi-focus",
+        "masthead": "ALVERO",
+        "kicker": "ALVERO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 21",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LIGHT STUDY",
+            "body": "A measured interplay of sheen and shadow."
+          },
+          {
+            "title": "A FACE WITH ATTITUDE",
+            "body": "Polished beauty styling and a direct gaze."
+          }
+        ],
+        "sourceTemplateId": "reference-paparazzi-focus"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#faf8f2",
+        "secondary": "#bdc1c9",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-rose-window",
+    "sourceCollection": "current",
+    "sourceId": "reference-rose-window",
+    "sourceNumber": 22,
+    "sourceLabel": "Current #022",
+    "catalogueNo": 22,
+    "name": "The Rose Dimension",
+    "category": "Tailoring & attitude",
+    "niche": "Beauty & cosmetics magazine",
+    "purpose": "service",
+    "tags": [
+      "beauty & cosmetics",
+      "reference 145543",
+      "individually composed",
+      "current",
+      "Current #022",
+      "The Rose Dimension",
+      "ROSELIN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145543: a dominant camera-facing beauty portrait, patterned window light and layered rose textures. Narrow side stories stay outside the face; a broad, elegant lower headline rests on the tulle. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A softer colour.\nA stronger silhouette.",
+    "description": "Rose-toned couture and architectural volume bring a fresh energy to evening style.",
+    "cta": "Explore the rose edit",
+    "script": "Meet the people behind our business. The person, the purpose and the care behind your work. Discover the story behind the glow. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.1,
+      32.5,
+      10.8,
+      9.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-rose-window",
+      "masthead": "ROSELIN",
+      "kicker": "ROSELIN / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 22",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE VOLUME STUDY",
+          "body": "Soft colour shaped with deliberate confidence."
+        },
+        {
+          "title": "THE FINISHING NOTE",
+          "body": "Bold jewels and immaculate hair complete the look."
+        }
+      ],
+      "sourceTemplateId": "reference-rose-window"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-022-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-rose-window",
+    "artDirectionNotes": [
+      "A dark rose-quartz set with faceted translucent slabs and a softly glowing floor, without vintage window shadows or bubble props.",
+      "A rose silk-taffeta gown with a folded shoulder structure, large pink-stone earrings and a sleek low chignon.",
+      "A complete standing figure with one hand at the waist and a poised frontal face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Rose Dimension",
+      "templateId": "current:reference-rose-window",
+      "niche": "Beauty & cosmetics magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A softer colour.\nA stronger silhouette.",
+      "description": "Rose-toned couture and architectural volume bring a fresh energy to evening style.",
+      "cta": "Explore the rose edit",
+      "script": "Meet the people behind our business. The person, the purpose and the care behind your work. Discover the story behind the glow. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-022-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.09825249643367,
+        32.5,
+        10.803851640513551,
+        9.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.7,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.7,
+          "end": 6.75,
+          "text": "The person, the purpose and the care behind your work."
+        },
+        {
+          "start": 6.75,
+          "end": 9.38,
+          "text": "Discover the story behind the glow."
+        },
+        {
+          "start": 9.38,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-rose-window",
+        "masthead": "ROSELIN",
+        "kicker": "ROSELIN / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 22",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE VOLUME STUDY",
+            "body": "Soft colour shaped with deliberate confidence."
+          },
+          {
+            "title": "THE FINISHING NOTE",
+            "body": "Bold jewels and immaculate hair complete the look."
+          }
+        ],
+        "sourceTemplateId": "reference-rose-window"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#f7abc0",
+        "secondary": "#733747",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-rouge-leather",
+    "sourceCollection": "current",
+    "sourceId": "reference-rouge-leather",
+    "sourceNumber": 23,
+    "sourceLabel": "Current #023",
+    "catalogueNo": 23,
+    "name": "The Crimson Edge",
+    "category": "Jewellery & beauty",
+    "niche": "Fashion & atelier magazine",
+    "purpose": "promotion",
+    "tags": [
+      "fashion & atelier",
+      "reference 145555",
+      "individually composed",
+      "current",
+      "Current #023",
+      "The Crimson Edge",
+      "SIVARO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145555: a deliberate large medium beauty portrait, visible lips and rich red satin depth. A condensed left-hand declaration contrasts with a wide serif masthead and lower black-leather storytelling. No separate product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A bold texture.\nA precise gesture.",
+    "description": "Strong material contrast and a confident pose create a sharp couture image.",
+    "cta": "See the crimson story",
+    "script": "Meet the people behind our business. A collection with a point of view. A founder with something to say. Discover the signature collection. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      38.5,
+      31,
+      23,
+      20
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-rouge-leather",
+      "masthead": "SIVARO",
+      "kicker": "SIVARO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 23",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE MATERIAL CONTRAST",
+          "body": "Smooth satin meets sculptural leather-like texture."
+        },
+        {
+          "title": "A POLISHED EDGE",
+          "body": "Graphic jewellery and striking beauty styling."
+        }
+      ],
+      "sourceTemplateId": "reference-rouge-leather"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-023-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-rouge-leather",
+    "artDirectionNotes": [
+      "A charcoal and deep crimson set with tall matte-red cylinders and a glossy black floor, without satin drapes or cherry props.",
+      "A black sculptural evening dress with a crimson lacquered corset detail, bold dark earrings and short silver natural curls.",
+      "A complete fashion stance with the arms low and a direct camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Crimson Edge",
+      "templateId": "current:reference-rouge-leather",
+      "niche": "Fashion & atelier magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A bold texture.\nA precise gesture.",
+      "description": "Strong material contrast and a confident pose create a sharp couture image.",
+      "cta": "See the crimson story",
+      "script": "Meet the people behind our business. A collection with a point of view. A founder with something to say. Discover the signature collection. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-023-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.49589871611983,
+        31,
+        23.00820256776034,
+        20
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.52,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.52,
+          "end": 4.91,
+          "text": "A collection with a point of view."
+        },
+        {
+          "start": 4.91,
+          "end": 7.16,
+          "text": "A founder with something to say."
+        },
+        {
+          "start": 7.16,
+          "end": 9.55,
+          "text": "Discover the signature collection."
+        },
+        {
+          "start": 9.55,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-rouge-leather",
+        "masthead": "SIVARO",
+        "kicker": "SIVARO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 23",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE MATERIAL CONTRAST",
+            "body": "Smooth satin meets sculptural leather-like texture."
+          },
+          {
+            "title": "A POLISHED EDGE",
+            "body": "Graphic jewellery and striking beauty styling."
+          }
+        ],
+        "sourceTemplateId": "reference-rouge-leather"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#f43f57",
+        "secondary": "#8d001c",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-opera-velvet",
+    "sourceCollection": "current",
+    "sourceId": "reference-opera-velvet",
+    "sourceNumber": 24,
+    "sourceLabel": "Current #024",
+    "catalogueNo": 24,
+    "name": "The Velvet Architecture",
+    "category": "Architectural fashion",
+    "niche": "Evening & velvet magazine",
+    "purpose": "service",
+    "tags": [
+      "evening & velvet",
+      "reference 145816",
+      "individually composed",
+      "current",
+      "Current #024",
+      "The Velvet Architecture",
+      "EVENRA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145816: a symmetrical camera-facing medium portrait, clear face and mouth, deep black curtains and oversized velvet folds. Small notes frame the shoulders; italic lower typography echoes the flowing couture. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Drama,\nbeautifully controlled.",
+    "description": "A richly textured evening look is held in a poised and deliberate frame.",
+    "cta": "Open the velvet edit",
+    "script": "Meet the people behind our business. A story of expertise, expression and the business you are building. Open your next chapter. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      40.2,
+      33,
+      20,
+      20
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-opera-velvet",
+      "masthead": "EVENRA",
+      "kicker": "EVENRA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 24",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE EVENING STRUCTURE",
+          "body": "Generous volume with a refined silhouette."
+        },
+        {
+          "title": "THE QUIET GESTURE",
+          "body": "Confidence carried through posture and detail."
+        }
+      ],
+      "sourceTemplateId": "reference-opera-velvet"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-024-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-opera-velvet",
+    "artDirectionNotes": [
+      "A deep aubergine fashion set with curved velvet-covered architectural panels and thin metallic floor inlays, without a giant collar portrait recreation.",
+      "A burgundy velvet gown with one sculptural pleated sleeve, ivory crystal cuffs and polished waves.",
+      "A complete figure seated upright on a low bronze cube, with both shoes and hands visible."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Velvet Architecture",
+      "templateId": "current:reference-opera-velvet",
+      "niche": "Evening & velvet magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Drama,\nbeautifully controlled.",
+      "description": "A richly textured evening look is held in a poised and deliberate frame.",
+      "cta": "Open the velvet edit",
+      "script": "Meet the people behind our business. A story of expertise, expression and the business you are building. Open your next chapter. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-024-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        40.19650499286734,
+        33,
+        20.007132667617686,
+        20
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.68,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.68,
+          "end": 7.67,
+          "text": "A story of expertise, expression and the business you are building."
+        },
+        {
+          "start": 7.67,
+          "end": 9.39,
+          "text": "Open your next chapter."
+        },
+        {
+          "start": 9.39,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-opera-velvet",
+        "masthead": "EVENRA",
+        "kicker": "EVENRA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 24",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE EVENING STRUCTURE",
+            "body": "Generous volume with a refined silhouette."
+          },
+          {
+            "title": "THE QUIET GESTURE",
+            "body": "Confidence carried through posture and detail."
+          }
+        ],
+        "sourceTemplateId": "reference-opera-velvet"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c996a5",
+        "secondary": "#1a1119",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-heirloom-gold",
+    "sourceCollection": "current",
+    "sourceId": "reference-heirloom-gold",
+    "sourceNumber": 25,
+    "sourceLabel": "Current #025",
+    "catalogueNo": 25,
+    "name": "The Gilded Line",
+    "category": "Couture & silhouette",
+    "niche": "Culture & identity magazine",
+    "purpose": "service",
+    "tags": [
+      "culture & identity",
+      "reference 145827",
+      "individually composed",
+      "current",
+      "Current #025",
+      "The Gilded Line",
+      "TALORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145827: a full-page close-up with a large protected speaking face. Selective gold jewellery remains part of the replacement photograph. The masthead stays above the forehead; narrow outer stories and a lower-right italic headline preserve the portrait. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A glint of gold.\nA clear point of view.",
+    "description": "Sculptural jewellery and dark couture create a striking, richly lit fashion portrait.",
+    "cta": "Discover the gilded edit",
+    "script": "Meet the people behind our business. An enduring perspective. An unmistakable business story. Discover the person behind the work. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39,
+      32,
+      23,
+      21
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-heirloom-gold",
+      "masthead": "TALORA",
+      "kicker": "TALORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 25",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE JEWELLERY FORM",
+          "body": "Bold metallic shapes against a clean neckline."
+        },
+        {
+          "title": "THE DARK SILHOUETTE",
+          "body": "A deliberate balance of fabric, skin and light."
+        }
+      ],
+      "sourceTemplateId": "reference-heirloom-gold"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-025-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-heirloom-gold",
+    "artDirectionNotes": [
+      "A deep bronze fashion set of rippled smoked mirrors and warm moving reflections, without selective-colour monochrome skin.",
+      "A black silk gown with a long sculpted neckline, original geometric gold earrings and glossy loose waves.",
+      "A dominant medium portrait with warm full-colour skin and the face directed toward camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Gilded Line",
+      "templateId": "current:reference-heirloom-gold",
+      "niche": "Culture & identity magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A glint of gold.\nA clear point of view.",
+      "description": "Sculptural jewellery and dark couture create a striking, richly lit fashion portrait.",
+      "cta": "Discover the gilded edit",
+      "script": "Meet the people behind our business. An enduring perspective. An unmistakable business story. Discover the person behind the work. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-025-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.99607703281027,
+        32,
+        23.00820256776034,
+        21
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.67,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.67,
+          "end": 4.45,
+          "text": "An enduring perspective."
+        },
+        {
+          "start": 4.45,
+          "end": 6.75,
+          "text": "An unmistakable business story."
+        },
+        {
+          "start": 6.75,
+          "end": 9.41,
+          "text": "Discover the person behind the work."
+        },
+        {
+          "start": 9.41,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-heirloom-gold",
+        "masthead": "TALORA",
+        "kicker": "TALORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 25",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE JEWELLERY FORM",
+            "body": "Bold metallic shapes against a clean neckline."
+          },
+          {
+            "title": "THE DARK SILHOUETTE",
+            "body": "A deliberate balance of fabric, skin and light."
+          }
+        ],
+        "sourceTemplateId": "reference-heirloom-gold"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d5b25f",
+        "secondary": "#171819",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-aurelle-duality",
+    "sourceCollection": "current",
+    "sourceId": "reference-aurelle-duality",
+    "sourceNumber": 26,
+    "sourceLabel": "Current #026",
+    "catalogueNo": 26,
+    "name": "The Liquid Shape",
+    "category": "Evening & glamour",
+    "niche": "Surreal & sculptural magazine",
+    "purpose": "service",
+    "tags": [
+      "surreal & sculptural",
+      "reference 130248",
+      "individually composed",
+      "current",
+      "Current #026",
+      "The Liquid Shape",
+      "ORVELA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 130248: a two-scale editorial composition, the camera-facing blue-gown founder standing complete in the foreground. That foreground face is the speaker; the oversized grayscale profile is part of the background. Type follows the outer edges and lower gown without covering the speaking face. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "One silhouette.\nMany possibilities.",
+    "description": "Fluid fabric and an original physical setting give this couture image its own sense of movement.",
+    "cta": "Enter the liquid edit",
+    "script": "Meet the people behind our business. Ideas with presence. A business with a point of view. Discover the story in full. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.3,
+      32,
+      10,
+      10
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-aurelle-duality",
+      "masthead": "ORVELA",
+      "kicker": "ORVELA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 26",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE FLOWING LINE",
+          "body": "Drape shaped with a strong editorial hand."
+        },
+        {
+          "title": "A SCULPTURAL ACCENT",
+          "body": "Confident jewellery and beautifully finished hair."
+        }
+      ],
+      "sourceTemplateId": "reference-aurelle-duality"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-026-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-aurelle-duality",
+    "artDirectionNotes": [
+      "A petrol-blue fashion set with large clear-resin wave sculptures and soft amber underlighting, without a giant profile or duplicate presenter.",
+      "A deep blue liquid-satin gown with an asymmetric hem sweep, bold gold bangles and sleek hair.",
+      "One complete full-length presenter in a turning power pose, with the face square to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Liquid Shape",
+      "templateId": "current:reference-aurelle-duality",
+      "niche": "Surreal & sculptural magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "One silhouette.\nMany possibilities.",
+      "description": "Fluid fabric and an original physical setting give this couture image its own sense of movement.",
+      "cta": "Enter the liquid edit",
+      "script": "Meet the people behind our business. Ideas with presence. A business with a point of view. Discover the story in full. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-026-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.29832382310984,
+        32,
+        10.003566333808843,
+        10
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.88,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.88,
+          "end": 4.48,
+          "text": "Ideas with presence."
+        },
+        {
+          "start": 4.48,
+          "end": 7.04,
+          "text": "A business with a point of view."
+        },
+        {
+          "start": 7.04,
+          "end": 9.2,
+          "text": "Discover the story in full."
+        },
+        {
+          "start": 9.2,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-aurelle-duality",
+        "masthead": "ORVELA",
+        "kicker": "ORVELA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 26",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE FLOWING LINE",
+            "body": "Drape shaped with a strong editorial hand."
+          },
+          {
+            "title": "A SCULPTURAL ACCENT",
+            "body": "Confident jewellery and beautifully finished hair."
+          }
+        ],
+        "sourceTemplateId": "reference-aurelle-duality"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d5b264",
+        "secondary": "#073f43",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-peach-muse",
+    "sourceCollection": "current",
+    "sourceId": "reference-peach-muse",
+    "sourceNumber": 27,
+    "sourceLabel": "Current #027",
+    "catalogueNo": 27,
+    "name": "The Warm Contour",
+    "category": "Editorial portrait",
+    "niche": "Luxury & lifestyle magazine",
+    "purpose": "service",
+    "tags": [
+      "luxury & lifestyle",
+      "reference 130222",
+      "individually composed",
+      "current",
+      "Current #027",
+      "The Warm Contour",
+      "AUREVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 130222: a warm close-up, expressive face, statement gold jewellery and tactile peach fur. The masthead sits high above the face, restrained side notes frame it, and the personal lower headline sits on the fur. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Warmth,\nwith definition.",
+    "description": "Rich neutral colour and considered proportion create a personal luxury statement.",
+    "cta": "Explore the warm edit",
+    "script": "Meet the people behind our business. An introduction to your expertise, your presence and your purpose. Meet the person behind the brand. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39.5,
+      33,
+      23.5,
+      22
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-peach-muse",
+      "masthead": "AUREVA",
+      "kicker": "AUREVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 27",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE CONTOUR STORY",
+          "body": "Soft drape with a clear structural line."
+        },
+        {
+          "title": "A WARMER LIGHT",
+          "body": "Luminous makeup and sculptural metallic detail."
+        }
+      ],
+      "sourceTemplateId": "reference-peach-muse"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-027-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-peach-muse",
+    "artDirectionNotes": [
+      "A warm travertine fashion set with overlapping curved metal screens and soft reflected light, without a fur-wrap portrait recreation.",
+      "A terracotta silk gown with sculpted ruching, broad bronze earrings and a sleek sculptural updo.",
+      "A dominant medium portrait with clear shoulders, hands low and a confident camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Warm Contour",
+      "templateId": "current:reference-peach-muse",
+      "niche": "Luxury & lifestyle magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Warmth,\nwith definition.",
+      "description": "Rich neutral colour and considered proportion create a personal luxury statement.",
+      "cta": "Explore the warm edit",
+      "script": "Meet the people behind our business. An introduction to your expertise, your presence and your purpose. Meet the person behind the brand. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-027-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        39.496255349500714,
+        33,
+        23.50838088445078,
+        22
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.54,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.54,
+          "end": 7.2,
+          "text": "An introduction to your expertise, your presence and your purpose."
+        },
+        {
+          "start": 7.2,
+          "end": 9.53,
+          "text": "Meet the person behind the brand."
+        },
+        {
+          "start": 9.53,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-peach-muse",
+        "masthead": "AUREVA",
+        "kicker": "AUREVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 27",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE CONTOUR STORY",
+            "body": "Soft drape with a clear structural line."
+          },
+          {
+            "title": "A WARMER LIGHT",
+            "body": "Luminous makeup and sculptural metallic detail."
+          }
+        ],
+        "sourceTemplateId": "reference-peach-muse"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#4d201d",
+        "secondary": "#7a422e",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-burgundy-command",
+    "sourceCollection": "current",
+    "sourceId": "reference-burgundy-command",
+    "sourceNumber": 28,
+    "sourceLabel": "Current #028",
+    "catalogueNo": 28,
+    "name": "The Poised Authority",
+    "category": "Tailoring & attitude",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "leadership & expertise",
+      "reference 130026",
+      "individually composed",
+      "current",
+      "Current #028",
+      "The Poised Authority",
+      "ARVONA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 130026: a complete, commanding seated portrait, rich burgundy upper wall and warm lower panel. The masthead remains above the face; a stacked gold declaration sits left, with dark lower stories on the light wall. No product box.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Poise is\na powerful gesture.",
+    "description": "A strong couture silhouette and bold accessories create a commanding portrait.",
+    "cta": "Discover the poise story",
+    "script": "Meet the people behind our business. The influence moves in silence. The work speaks for itself. Discover the person behind the purpose. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.6,
+      32.5,
+      9.7,
+      10
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-burgundy-command",
+      "masthead": "ARVONA",
+      "kicker": "ARVONA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 28",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE POWER OF PROPORTION",
+          "body": "A generous line with precise tailoring."
+        },
+        {
+          "title": "THE SIGNATURE GESTURE",
+          "body": "A confident stance and a beautifully controlled gaze."
+        }
+      ],
+      "sourceTemplateId": "reference-burgundy-command"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-028-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-burgundy-command",
+    "artDirectionNotes": [
+      "A rich charcoal fashion set with a monumental arched bronze wall and reflected burgundy light, without a two-tone studio split.",
+      "A burgundy silk trouser gown with an elongated sculptural jacket, bold gold cuffs and polished hair without a headwrap.",
+      "A complete standing power pose, both shoes visible, with the face open and directed to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Poised Authority",
+      "templateId": "current:reference-burgundy-command",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Poise is\na powerful gesture.",
+      "description": "A strong couture silhouette and bold accessories create a commanding portrait.",
+      "cta": "Discover the poise story",
+      "script": "Meet the people behind our business. The influence moves in silence. The work speaks for itself. Discover the person behind the purpose. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-028-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.59843081312411,
+        32.5,
+        9.703459343794577,
+        10
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.57,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.57,
+          "end": 4.79,
+          "text": "The influence moves in silence."
+        },
+        {
+          "start": 4.79,
+          "end": 6.72,
+          "text": "The work speaks for itself."
+        },
+        {
+          "start": 6.72,
+          "end": 9.5,
+          "text": "Discover the person behind the purpose."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-burgundy-command",
+        "masthead": "ARVONA",
+        "kicker": "ARVONA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 28",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE POWER OF PROPORTION",
+            "body": "A generous line with precise tailoring."
+          },
+          {
+            "title": "THE SIGNATURE GESTURE",
+            "body": "A confident stance and a beautifully controlled gaze."
+          }
+        ],
+        "sourceTemplateId": "reference-burgundy-command"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d5a94f",
+        "secondary": "#480b20",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130553",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130553",
+    "sourceNumber": 29,
+    "sourceLabel": "Current #029",
+    "catalogueNo": 29,
+    "name": "The Lime Accent",
+    "category": "Jewellery & beauty",
+    "niche": "Beauty & skincare magazine",
+    "purpose": "promotion",
+    "tags": [
+      "individually composed",
+      "beauty & skincare",
+      "high fashion",
+      "couture portrait",
+      "revised editorial concept",
+      "current",
+      "Current #029",
+      "The Lime Accent",
+      "LIOREN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A dark slate fashion set with translucent citron glass blades and soft cream reflections. A black silk gown with a sculptural lime shoulder, bold silver cuffs and a polished high ponytail. A complete standing figure with a strong hip angle and a visible camera-facing mouth. The full-page photo and all magazine words are replaceable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "One bright note.\nA new kind of energy.",
+    "description": "A precise colour accent and a bold evening silhouette create a fresh couture statement.",
+    "cta": "Open the accent edit",
+    "script": "Welcome to YOUR BRAND. A precise colour accent and a bold evening silhouette create a fresh couture statement. Open the accent edit.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.7,
+      34.9,
+      8,
+      8
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130553",
+      "masthead": "LIOREN",
+      "kicker": "LIOREN / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 29",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE ACCENT IN FOCUS",
+          "body": "A vivid detail against a disciplined palette."
+        },
+        {
+          "title": "THE BEAUTY FINISH",
+          "body": "Polished skin, graphic jewellery and a clear gaze."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130553"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-029-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130553",
+    "artDirectionNotes": [
+      "A dark slate fashion set with translucent citron glass blades and soft cream reflections, without skincare products or a pink counter.",
+      "A black silk gown with a sculptural lime shoulder, bold silver cuffs and a polished high ponytail.",
+      "A complete standing figure with a strong hip angle and a visible camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Lime Accent",
+      "templateId": "current:reference-campaign-130553",
+      "niche": "Beauty & skincare magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "One bright note.\nA new kind of energy.",
+      "description": "A precise colour accent and a bold evening silhouette create a fresh couture statement.",
+      "cta": "Open the accent edit",
+      "script": "Welcome to YOUR BRAND. A precise colour accent and a bold evening silhouette create a fresh couture statement. Open the accent edit.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-029-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.69810984308131,
+        34.9,
+        8.002853067047075,
+        8
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.04,
+          "text": "Welcome to YOUR BRAND."
+        },
+        {
+          "start": 2.04,
+          "end": 10.06,
+          "text": "A precise colour accent and a bold evening silhouette create a fresh couture statement."
+        },
+        {
+          "start": 10.06,
+          "end": 12,
+          "text": "Open the accent edit."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130553",
+        "masthead": "LIOREN",
+        "kicker": "LIOREN / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 29",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE ACCENT IN FOCUS",
+            "body": "A vivid detail against a disciplined palette."
+          },
+          {
+            "title": "THE BEAUTY FINISH",
+            "body": "Polished skin, graphic jewellery and a clear gaze."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130553"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7aa7c",
+        "secondary": "#181310",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130603",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130603",
+    "sourceNumber": 30,
+    "sourceLabel": "Current #030",
+    "catalogueNo": 30,
+    "name": "The Satin Afterglow",
+    "category": "Architectural fashion",
+    "niche": "Beauty & cosmetics magazine",
+    "purpose": "promotion",
+    "tags": [
+      "130603",
+      "individually composed",
+      "reference study",
+      "beauty & cosmetics",
+      "current",
+      "Current #030",
+      "The Satin Afterglow",
+      "PELORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large speaking beauty portrait and integrated lip-product props on a stone ledge. Sparse pale pink type follows the satin scene, with the mouth unobstructed.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Satin catches\nthe last light.",
+    "description": "Fluid fabric, rich colour and polished beauty styling create a striking evening portrait.",
+    "cta": "Discover the satin edit",
+    "script": "Meet the person behind our business. Meet the person and the perspective behind your beauty collection. Discover your signature shade.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      32.6,
+      8.8,
+      8.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130603",
+      "masthead": "PELORA",
+      "kicker": "PELORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 30",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SATIN STUDY",
+          "body": "A clean line with luminous surface detail."
+        },
+        {
+          "title": "A BOLD FINISH",
+          "body": "Statement jewellery and a confident expression."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130603"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-030-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130603",
+    "artDirectionNotes": [
+      "A dark garnet fashion set with narrow luminous amber panels and a glossy red-black floor, without lip products or satin curtain props.",
+      "A raspberry satin column gown with a dramatic draped back, bold gold earrings and loose copper-brown waves.",
+      "A dominant medium portrait with hands below the neckline and a direct camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Satin Afterglow",
+      "templateId": "current:reference-campaign-130603",
+      "niche": "Beauty & cosmetics magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Satin catches\nthe last light.",
+      "description": "Fluid fabric, rich colour and polished beauty styling create a striking evening portrait.",
+      "cta": "Discover the satin edit",
+      "script": "Meet the person behind our business. Meet the person and the perspective behind your beauty collection. Discover your signature shade.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-030-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        32.6,
+        8.803138373751782,
+        8.7
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.27,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.27,
+          "end": 9.27,
+          "text": "Meet the person and the perspective behind your beauty collection."
+        },
+        {
+          "start": 9.27,
+          "end": 12,
+          "text": "Discover your signature shade."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130603",
+        "masthead": "PELORA",
+        "kicker": "PELORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 30",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SATIN STUDY",
+            "body": "A clean line with luminous surface detail."
+          },
+          {
+            "title": "A BOLD FINISH",
+            "body": "Statement jewellery and a confident expression."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130603"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#dba0b6",
+        "secondary": "#8c0b2d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130201",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130201",
+    "sourceNumber": 31,
+    "sourceLabel": "Current #031",
+    "catalogueNo": 31,
+    "name": "The Burgundy Interval",
+    "category": "Couture & silhouette",
+    "niche": "Founder & editorial magazine",
+    "purpose": "service",
+    "tags": [
+      "130201",
+      "individually composed",
+      "reference study",
+      "founder & editorial",
+      "current",
+      "Current #031",
+      "The Burgundy Interval",
+      "ORENVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A complete reclining founder with a newspaper held below the face, burgundy double exposure, small left editorial marker and a large lower serif story.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A moment\nof deliberate style.",
+    "description": "Deep colour and an elegant silhouette create an image with calm, confident energy.",
+    "cta": "Explore the tonal edit",
+    "script": "Meet the person behind our business. An inside view of the work, the decisions and the next chapter. Read the founder story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      42,
+      35,
+      14.5,
+      14.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130201",
+      "masthead": "ORENVA",
+      "kicker": "ORENVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 31",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE TONAL STORY",
+          "body": "Burgundy texture against rich shadow."
+        },
+        {
+          "title": "THE COMPOSED POSE",
+          "body": "A strong line from shoulder to shoe."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130201"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-031-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130201",
+    "artDirectionNotes": [
+      "A dark wine-coloured fashion set with tall matte ceramic arches and a soft metallic floor reflection, without newspapers or duplicate portrait layers.",
+      "A burgundy silk evening jumpsuit with a sculptural waist and a flowing overskirt, gold cuffs and sleek hair.",
+      "A complete standing figure with one leg forward and relaxed visible hands."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Burgundy Interval",
+      "templateId": "current:reference-campaign-130201",
+      "niche": "Founder & editorial magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A moment\nof deliberate style.",
+      "description": "Deep colour and an elegant silhouette create an image with calm, confident energy.",
+      "cta": "Explore the tonal edit",
+      "script": "Meet the person behind our business. An inside view of the work, the decisions and the next chapter. Read the founder story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-031-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        41.99714693295293,
+        35,
+        14.505171184022823,
+        14.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.54,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.54,
+          "end": 9.73,
+          "text": "An inside view of the work, the decisions and the next chapter."
+        },
+        {
+          "start": 9.73,
+          "end": 12,
+          "text": "Read the founder story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130201",
+        "masthead": "ORENVA",
+        "kicker": "ORENVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 31",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE TONAL STORY",
+            "body": "Burgundy texture against rich shadow."
+          },
+          {
+            "title": "THE COMPOSED POSE",
+            "body": "A strong line from shoulder to shoe."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130201"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d4a6bc",
+        "secondary": "#43112a",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130301",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130301",
+    "sourceNumber": 32,
+    "sourceLabel": "Current #032",
+    "catalogueNo": 32,
+    "name": "The Lavender Form",
+    "category": "Evening & glamour",
+    "niche": "Beauty & cosmetics magazine",
+    "purpose": "promotion",
+    "tags": [
+      "130301",
+      "individually composed",
+      "reference study",
+      "beauty & cosmetics",
+      "current",
+      "Current #032",
+      "The Lavender Form",
+      "LUMERO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The full seated figure interacts with an oversized purple compact. The upper masthead has restrained dimensional depth, with a round collection note and a refined lower brand lockup.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A fresh shape.\nA vivid expression.",
+    "description": "Unexpected colour and strong proportion give this couture portrait its own character.",
+    "cta": "See the lavender story",
+    "script": "Meet the person behind our business. Your collection, your colour story and the creative person behind it. Explore the palette.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.7,
+      31.7,
+      8.6,
+      8.8
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130301",
+      "masthead": "LUMERO",
+      "kicker": "LUMERO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 32",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SCULPTURAL FOLD",
+          "body": "Lavender fabric with a bold dimensional line."
+        },
+        {
+          "title": "A LUMINOUS DETAIL",
+          "body": "Refined metallic jewellery against rich colour."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130301"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-032-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130301",
+    "artDirectionNotes": [
+      "A deep purple fashion set with suspended translucent lilac rings and a polished violet floor, without oversized makeup or powder props.",
+      "A lavender faille gown with a geometric folded skirt, broad silver earrings and sleek glossy hair.",
+      "A complete full-length stance with one shoulder angled and a clear frontal face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Lavender Form",
+      "templateId": "current:reference-campaign-130301",
+      "niche": "Beauty & cosmetics magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A fresh shape.\nA vivid expression.",
+      "description": "Unexpected colour and strong proportion give this couture portrait its own character.",
+      "cta": "See the lavender story",
+      "script": "Meet the person behind our business. Your collection, your colour story and the creative person behind it. Explore the palette.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-032-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.6984664764622,
+        31.7,
+        8.603067047075605,
+        8.8
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.46,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.46,
+          "end": 10.08,
+          "text": "Your collection, your colour story and the creative person behind it."
+        },
+        {
+          "start": 10.08,
+          "end": 12,
+          "text": "Explore the palette."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130301",
+        "masthead": "LUMERO",
+        "kicker": "LUMERO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 32",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SCULPTURAL FOLD",
+            "body": "Lavender fabric with a bold dimensional line."
+          },
+          {
+            "title": "A LUMINOUS DETAIL",
+            "body": "Refined metallic jewellery against rich colour."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130301"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#6d3d86",
+        "secondary": "#b98ed0",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130317",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130317",
+    "sourceNumber": 33,
+    "sourceLabel": "Current #033",
+    "catalogueNo": 33,
+    "name": "The Rose Framework",
+    "category": "Editorial portrait",
+    "niche": "Product campaign magazine",
+    "purpose": "promotion",
+    "tags": [
+      "130317",
+      "individually composed",
+      "reference study",
+      "product campaign",
+      "current",
+      "Current #033",
+      "The Rose Framework",
+      "CALENO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A two-person pink photographic composition uses an integrated product to bridge the panels. Short editable scene captions leave both faces clear; there is one primary speaking presenter.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A clean line.\nA softer mood.",
+    "description": "Architectural couture and warm colour create a beautifully balanced fashion story.",
+    "cta": "Open the rose framework edit",
+    "script": "Meet the person behind our business. One collection, shared across the moments that make up your day. Find your everyday favourite.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.4,
+      33.1,
+      8.8,
+      8.9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130317",
+      "masthead": "CALENO",
+      "kicker": "CALENO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 33",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SHAPE OF SOFTNESS",
+          "body": "Rose fabric with a strong graphic silhouette."
+        },
+        {
+          "title": "THE CONTEMPORARY JEWEL",
+          "body": "Bold accessories, delicately balanced."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130317"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-033-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130317",
+    "artDirectionNotes": [
+      "A smoked-rose fashion set of offset stone rectangles and a glass floor bridge, without a two-panel product handoff or bottle.",
+      "A warm pink sculptural coat gown, bold rose-metal cuffs and a polished braided updo.",
+      "One complete standing presenter with both hands visible and the mouth directed clearly to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Rose Framework",
+      "templateId": "current:reference-campaign-130317",
+      "niche": "Product campaign magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A clean line.\nA softer mood.",
+      "description": "Architectural couture and warm colour create a beautifully balanced fashion story.",
+      "cta": "Open the rose framework edit",
+      "script": "Meet the person behind our business. One collection, shared across the moments that make up your day. Find your everyday favourite.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-033-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.39835948644793,
+        33.10000000000001,
+        8.803138373751782,
+        8.9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.35,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.35,
+          "end": 9.3,
+          "text": "One collection, shared across the moments that make up your day."
+        },
+        {
+          "start": 9.3,
+          "end": 12,
+          "text": "Find your everyday favourite."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130317",
+        "masthead": "CALENO",
+        "kicker": "CALENO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 33",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SHAPE OF SOFTNESS",
+            "body": "Rose fabric with a strong graphic silhouette."
+          },
+          {
+            "title": "THE CONTEMPORARY JEWEL",
+            "body": "Bold accessories, delicately balanced."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130317"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#fff5ed",
+        "secondary": "#e99eb1",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130332",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130332",
+    "sourceNumber": 34,
+    "sourceLabel": "Current #034",
+    "catalogueNo": 34,
+    "name": "The Amber Rhythm",
+    "category": "Tailoring & attitude",
+    "niche": "Food & drink magazine",
+    "purpose": "promotion",
+    "tags": [
+      "130332",
+      "individually composed",
+      "reference study",
+      "food & drink",
+      "current",
+      "Current #034",
+      "The Amber Rhythm",
+      "BRENOVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large presenter pours from an oversized coffee container through an editorial band into a second photographic scene; beans and ice connect the action. Original packaging remains part of the replaceable example photo.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Warm colour.\nA fluid rhythm.",
+    "description": "Amber-toned couture and deliberate movement create a rich evening image.",
+    "cta": "Discover the amber edit",
+    "script": "Meet the person behind our business. Introduce the blend, the craft and the people behind your coffee. Meet your next coffee moment.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      42,
+      33.7,
+      15,
+      14
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130332",
+      "masthead": "BRENOVA",
+      "kicker": "BRENOVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 34",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE FABRIC IN MOTION",
+          "body": "Soft drape with a confident line."
+        },
+        {
+          "title": "A GOLDEN NOTE",
+          "body": "Graphic jewellery against a warm tonal palette."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130332"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-034-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130332",
+    "artDirectionNotes": [
+      "A deep amber fashion set with layered bronze mesh sculptures and long cinematic shadows, without coffee, pouring objects or split panels.",
+      "An amber silk gown with a dramatic side drape, large gold earrings and sleek dark hair.",
+      "A complete walking pose with both shoes visible and the face turned directly to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Amber Rhythm",
+      "templateId": "current:reference-campaign-130332",
+      "niche": "Food & drink magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Warm colour.\nA fluid rhythm.",
+      "description": "Amber-toned couture and deliberate movement create a rich evening image.",
+      "cta": "Discover the amber edit",
+      "script": "Meet the person behind our business. Introduce the blend, the craft and the people behind your coffee. Meet your next coffee moment.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-034-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        41.99714693295293,
+        33.699999999999996,
+        15.005349500713265,
+        14
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.32,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.32,
+          "end": 9.32,
+          "text": "Introduce the blend, the craft and the people behind your coffee."
+        },
+        {
+          "start": 9.32,
+          "end": 12,
+          "text": "Meet your next coffee moment."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130332",
+        "masthead": "BRENOVA",
+        "kicker": "BRENOVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 34",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE FABRIC IN MOTION",
+            "body": "Soft drape with a confident line."
+          },
+          {
+            "title": "A GOLDEN NOTE",
+            "body": "Graphic jewellery against a warm tonal palette."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130332"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#e0bb7c",
+        "secondary": "#85865d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130343",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130343",
+    "sourceNumber": 35,
+    "sourceLabel": "Current #035",
+    "catalogueNo": 35,
+    "name": "The Orange Statement",
+    "category": "Jewellery & beauty",
+    "niche": "Digital & technology magazine",
+    "purpose": "service",
+    "tags": [
+      "130343",
+      "individually composed",
+      "reference study",
+      "digital & technology",
+      "current",
+      "Current #035",
+      "The Orange Statement",
+      "NEXARO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The full presenter steps through a gold-edged phone, retaining the exaggerated foreground shoe and clear face. A strong left typography column complements the dynamic photographic perspective.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Colour makes\nits own statement.",
+    "description": "Vivid couture and confident styling turn a full-length portrait into a striking fashion image.",
+    "cta": "Explore the statement story",
+    "script": "Meet the person behind our business. Bring the people and the ideas behind your service into the spotlight. Explore what we can create.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.3,
+      31.2,
+      8.8,
+      8.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130343",
+      "masthead": "NEXARO",
+      "kicker": "NEXARO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 35",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE BRIGHT SILHOUETTE",
+          "body": "A strong line in a fearless colour."
+        },
+        {
+          "title": "THE GRAPHIC DETAIL",
+          "body": "Bold jewellery and immaculate finishing."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130343"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-035-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130343",
+    "artDirectionNotes": [
+      "A charcoal fashion set with hovering orange lacquer discs and a polished black reflection floor, without a phone frame or app symbols.",
+      "A floor-length sculptural orange evening coat over a silk gown, bold chrome cuffs and lightly tinted fashion glasses.",
+      "A complete power stance with both shoes visible, one hand low on the hip and a clear frontal face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Orange Statement",
+      "templateId": "current:reference-campaign-130343",
+      "niche": "Digital & technology magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Colour makes\nits own statement.",
+      "description": "Vivid couture and confident styling turn a full-length portrait into a striking fashion image.",
+      "cta": "Explore the statement story",
+      "script": "Meet the person behind our business. Bring the people and the ideas behind your service into the spotlight. Explore what we can create.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-035-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.29868045649073,
+        31.2,
+        8.803138373751782,
+        8.7
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.56,
+          "text": "Bring the people and the ideas behind your service into the spotlight."
+        },
+        {
+          "start": 9.56,
+          "end": 12,
+          "text": "Explore what we can create."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130343",
+        "masthead": "NEXARO",
+        "kicker": "NEXARO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 35",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE BRIGHT SILHOUETTE",
+            "body": "A strong line in a fearless colour."
+          },
+          {
+            "title": "THE GRAPHIC DETAIL",
+            "body": "Bold jewellery and immaculate finishing."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130343"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#ef7d13",
+        "secondary": "#fffdf7",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130358",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130358",
+    "sourceNumber": 36,
+    "sourceLabel": "Current #036",
+    "catalogueNo": 36,
+    "name": "The Verdant Line",
+    "category": "Architectural fashion",
+    "niche": "Digital & creative magazine",
+    "purpose": "service",
+    "tags": [
+      "130358",
+      "individually composed",
+      "reference study",
+      "digital & creative",
+      "current",
+      "Current #036",
+      "The Verdant Line",
+      "RENVIO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The complete green-clad presenter reaches through a phone into a physical portfolio room. Small original magazine captions sit around the photographic structure, with no social-post interface or passport inset.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A deeper green.\nA sharper silhouette.",
+    "description": "Rich colour and a poised gesture create a modern couture portrait with clear attitude.",
+    "cta": "Open the green edit",
+    "script": "Meet the person behind our business. The portfolio, the person and the possibilities behind your business. Step into our creative world.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.2,
+      33.2,
+      9.2,
+      8.8
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130358",
+      "masthead": "RENVIO",
+      "kicker": "RENVIO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 36",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LONG LINE",
+          "body": "A fluid shape with an architectural edge."
+        },
+        {
+          "title": "THE POLISHED GAZE",
+          "body": "Refined beauty styling and bold accessories."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130358"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-036-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130358",
+    "artDirectionNotes": [
+      "A deep forest fashion set with overlapping translucent green blades and bright chrome reflections, without a phone or portfolio snapshots.",
+      "A vivid green satin evening suit with a long cape train, sculptural silver jewellery and polished loose waves.",
+      "A complete upright stance with both hands visible below the face and direct camera eye contact."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Verdant Line",
+      "templateId": "current:reference-campaign-130358",
+      "niche": "Digital & creative magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A deeper green.\nA sharper silhouette.",
+      "description": "Rich colour and a poised gesture create a modern couture portrait with clear attitude.",
+      "cta": "Open the green edit",
+      "script": "Meet the person behind our business. The portfolio, the person and the possibilities behind your business. Step into our creative world.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-036-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.19828815977176,
+        33.2,
+        9.203281027104136,
+        8.8
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.23,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.23,
+          "end": 9.4,
+          "text": "The portfolio, the person and the possibilities behind your business."
+        },
+        {
+          "start": 9.4,
+          "end": 12,
+          "text": "Step into our creative world."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130358",
+        "masthead": "RENVIO",
+        "kicker": "RENVIO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 36",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LONG LINE",
+            "body": "A fluid shape with an architectural edge."
+          },
+          {
+            "title": "THE POLISHED GAZE",
+            "body": "Refined beauty styling and bold accessories."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130358"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d8e8cb",
+        "secondary": "#659447",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130041",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130041",
+    "sourceNumber": 37,
+    "sourceLabel": "Current #037",
+    "catalogueNo": 37,
+    "name": "The Charcoal Balance",
+    "category": "Couture & silhouette",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "130041",
+      "individually composed",
+      "reference study",
+      "leadership & expertise",
+      "current",
+      "Current #037",
+      "The Charcoal Balance",
+      "MORENA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The seated burgundy-suit portrait stays large against a smoky grey studio. The masthead ends in bright red, with a compact left statement and an oversized white serif lower story.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A strong line.\nA quiet confidence.",
+    "description": "Dark texture and exact proportion create a beautifully controlled fashion portrait.",
+    "cta": "Discover the balance story",
+    "script": "Meet the person behind our business. Meet the thinking, the experience and the ambitions behind the business. Discover the business behind the vision.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      43.5,
+      32.2,
+      12,
+      12
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130041",
+      "masthead": "MORENA",
+      "kicker": "MORENA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 37",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE BALANCE OF FORM",
+          "body": "Structured tailoring with room to move."
+        },
+        {
+          "title": "A PERSONAL ATTITUDE",
+          "body": "Confidence carried through a simple gesture."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130041"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-037-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130041",
+    "artDirectionNotes": [
+      "A smoked-charcoal fashion set with broad concrete curves and narrow warm light gaps, without executive seating.",
+      "A graphite couture trouser suit with an asymmetric silk sash, bold gold rings and sleek hair.",
+      "A complete full-length pose with one shoulder forward and a clear camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Charcoal Balance",
+      "templateId": "current:reference-campaign-130041",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A strong line.\nA quiet confidence.",
+      "description": "Dark texture and exact proportion create a beautifully controlled fashion portrait.",
+      "cta": "Discover the balance story",
+      "script": "Meet the person behind our business. Meet the thinking, the experience and the ambitions behind the business. Discover the business behind the vision.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-037-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        43.497681883024256,
+        32.2,
+        12.004279600570612,
+        12
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.92,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 2.92,
+          "end": 8.75,
+          "text": "Meet the thinking, the experience and the ambitions behind the business."
+        },
+        {
+          "start": 8.75,
+          "end": 12,
+          "text": "Discover the business behind the vision."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130041",
+        "masthead": "MORENA",
+        "kicker": "MORENA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 37",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE BALANCE OF FORM",
+            "body": "Structured tailoring with room to move."
+          },
+          {
+            "title": "A PERSONAL ATTITUDE",
+            "body": "Confidence carried through a simple gesture."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130041"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#ec2028",
+        "secondary": "#505251",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130057",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130057",
+    "sourceNumber": 38,
+    "sourceLabel": "Current #038",
+    "catalogueNo": 38,
+    "name": "The Shadow Cut",
+    "category": "Evening & glamour",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "130057",
+      "individually composed",
+      "reference study",
+      "leadership & expertise",
+      "current",
+      "Current #038",
+      "The Shadow Cut",
+      "CLAVERO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large waist-up founder fills the page naturally. A soft graduated grey studio fades towards black under a large two-line serif feature and a narrow supporting deck.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Shape emerges\nfrom shadow.",
+    "description": "A dark couture silhouette is brought to life through precise lighting and polished detail.",
+    "cta": "See the shadow edit",
+    "script": "Meet the person behind our business. The experience and the perspective behind a business with purpose. Read the leadership story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.1,
+      32.9,
+      8.8,
+      8.8
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130057",
+      "masthead": "CLAVERO",
+      "kicker": "CLAVERO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 38",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SHADOW STUDY",
+          "body": "An exact line against a textured dark field."
+        },
+        {
+          "title": "THE METALLIC EDGE",
+          "body": "A restrained flash of statement jewellery."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130057"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-038-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130057",
+    "artDirectionNotes": [
+      "A near-black mineral fashion set with a tall silver crescent sculpture and a soft pool of reflected light.",
+      "A black sculptural gown with an angular waist structure, silver cuffs and smooth glossy hair.",
+      "A dominant three-quarter portrait continuing naturally to the lower edge, with hands visible and the face frontal."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Shadow Cut",
+      "templateId": "current:reference-campaign-130057",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Shape emerges\nfrom shadow.",
+      "description": "A dark couture silhouette is brought to life through precise lighting and polished detail.",
+      "cta": "See the shadow edit",
+      "script": "Meet the person behind our business. The experience and the perspective behind a business with purpose. Read the leadership story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-038-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.09860912981456,
+        32.9,
+        8.803138373751782,
+        8.8
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.38,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.38,
+          "end": 9.56,
+          "text": "The experience and the perspective behind a business with purpose."
+        },
+        {
+          "start": 9.56,
+          "end": 12,
+          "text": "Read the leadership story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130057",
+        "masthead": "CLAVERO",
+        "kicker": "CLAVERO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 38",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SHADOW STUDY",
+            "body": "An exact line against a textured dark field."
+          },
+          {
+            "title": "THE METALLIC EDGE",
+            "body": "A restrained flash of statement jewellery."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130057"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d7dcda",
+        "secondary": "#2f3232",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130123",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130123",
+    "sourceNumber": 39,
+    "sourceLabel": "Current #039",
+    "catalogueNo": 39,
+    "name": "The Bronze Poise",
+    "category": "Editorial portrait",
+    "niche": "Consulting & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "130123",
+      "individually composed",
+      "reference study",
+      "consulting & expertise",
+      "current",
+      "Current #039",
+      "The Bronze Poise",
+      "TEROVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The complete burgundy-suited founder stands against warm chocolate with one hand on a pale plinth. An airy editorial role list and a right-side quote complement a large lower identity.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Tailoring,\nheld with confidence.",
+    "description": "A richly styled menswear silhouette meets strong posture and a polished finish.",
+    "cta": "Explore the menswear portrait",
+    "script": "Meet the person behind our business. Meet the person who brings your service and your business story to life. Discover our perspective.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.6,
+      32.6,
+      8.8,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130123",
+      "masthead": "TEROVA",
+      "kicker": "TEROVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 39",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE NEW PROPORTION",
+          "body": "A long jacket and a considered line."
+        },
+        {
+          "title": "THE ACCESSORY NOTE",
+          "body": "Bold rings and a clean silk neckline."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130123"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-039-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130123",
+    "artDirectionNotes": [
+      "A warm bronze fashion set with faceted dark stone forms and a smooth charcoal floor, without a principal’s plinth or office cues.",
+      "A handsome young adult male model in a deep burgundy sculptural evening suit, a silk collar detail, bold rings and polished grooming.",
+      "A complete standing figure, both shoes visible, hands low and eyes directed to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Bronze Poise",
+      "templateId": "current:reference-campaign-130123",
+      "niche": "Consulting & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Tailoring,\nheld with confidence.",
+      "description": "A richly styled menswear silhouette meets strong posture and a polished finish.",
+      "cta": "Explore the menswear portrait",
+      "script": "Meet the person behind our business. Meet the person who brings your service and your business story to life. Discover our perspective.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-039-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.59843081312411,
+        32.6,
+        8.803138373751782,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.74,
+          "text": "Meet the person who brings your service and your business story to life."
+        },
+        {
+          "start": 9.74,
+          "end": 12,
+          "text": "Discover our perspective."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130123",
+        "masthead": "TEROVA",
+        "kicker": "TEROVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 39",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE NEW PROPORTION",
+            "body": "A long jacket and a considered line."
+          },
+          {
+            "title": "THE ACCESSORY NOTE",
+            "body": "Bold rings and a clean silk neckline."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130123"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#edc0bc",
+        "secondary": "#50382c",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130135",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130135",
+    "sourceNumber": 40,
+    "sourceLabel": "Current #040",
+    "catalogueNo": 40,
+    "name": "The Coral Gesture",
+    "category": "Tailoring & attitude",
+    "niche": "Founder & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "130135",
+      "individually composed",
+      "reference study",
+      "founder & personal business",
+      "current",
+      "Current #040",
+      "The Coral Gesture",
+      "AVILO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large smiling burgundy-suited founder gestures naturally against taupe. The last section of the masthead is reversed on a burgundy block, with an elegant stacked lower story.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A bright mood.\nA confident gesture.",
+    "description": "Colour and couture come together in an expressive, beautifully styled portrait.",
+    "cta": "Discover the gesture edit",
+    "script": "Meet the person behind our business. A personal introduction to the business you are building. Meet the person behind the business.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39,
+      33.4,
+      19,
+      17.6
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130135",
+      "masthead": "AVILO",
+      "kicker": "AVILO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 40",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE CORAL STUDY",
+          "body": "Warm colour with a sculptural silhouette."
+        },
+        {
+          "title": "THE OPEN EXPRESSION",
+          "body": "A fresh beauty finish and a direct gaze."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130135"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-040-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130135",
+    "artDirectionNotes": [
+      "A deep warm-grey fashion set with sweeping coral lacquer panels and soft cream reflections, without a plain graduation-style backdrop.",
+      "A coral silk gown with a folded waist detail, large sculptural gold earrings and polished waves.",
+      "A complete standing figure with one hand lifted below shoulder level and a confident camera-facing expression."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Coral Gesture",
+      "templateId": "current:reference-campaign-130135",
+      "niche": "Founder & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A bright mood.\nA confident gesture.",
+      "description": "Colour and couture come together in an expressive, beautifully styled portrait.",
+      "cta": "Discover the gesture edit",
+      "script": "Meet the person behind our business. A personal introduction to the business you are building. Meet the person behind the business.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-040-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.99607703281027,
+        33.4,
+        19.006776034236804,
+        17.6
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.35,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.35,
+          "end": 8.65,
+          "text": "A personal introduction to the business you are building."
+        },
+        {
+          "start": 8.65,
+          "end": 12,
+          "text": "Meet the person behind the business."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130135",
+        "masthead": "AVILO",
+        "kicker": "AVILO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 40",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE CORAL STUDY",
+            "body": "Warm colour with a sculptural silhouette."
+          },
+          {
+            "title": "THE OPEN EXPRESSION",
+            "body": "A fresh beauty finish and a direct gaze."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130135"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#781d2b",
+        "secondary": "#746b61",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130148",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130148",
+    "sourceNumber": 41,
+    "sourceLabel": "Current #041",
+    "catalogueNo": 41,
+    "name": "The Gilded Proportion",
+    "category": "Jewellery & beauty",
+    "niche": "Professional practice magazine",
+    "purpose": "service",
+    "tags": [
+      "130148",
+      "individually composed",
+      "reference study",
+      "professional practice",
+      "current",
+      "Current #041",
+      "The Gilded Proportion",
+      "PRAVENA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The full burgundy-clad professional stands in a richly textured gold setting. A split-colour serif heading and elegant script lower feature balance concise service descriptions; credentials are creator-editable.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A golden detail.\nA powerful line.",
+    "description": "Precise couture and rich light create an evening portrait with deliberate presence.",
+    "cta": "Open the proportion story",
+    "script": "Meet the person behind our business. The people and the approach behind your professional practice. Get to know our practice.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      32.2,
+      8.8,
+      9.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130148",
+      "masthead": "PRAVENA",
+      "kicker": "PRAVENA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 41",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE PROPORTION STUDY",
+          "body": "A controlled silhouette with a bold shoulder."
+        },
+        {
+          "title": "THE GOLDEN FINISH",
+          "body": "Graphic accessories and beautifully polished hair."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130148"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-041-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130148",
+    "artDirectionNotes": [
+      "A warm black-and-bronze fashion set with ribbed reflective walls and a dark lacquer floor, without professional symbols or ornamental event corners.",
+      "A deep plum couture trouser gown with a sweeping silk sleeve, broad gold cuffs and a sleek low ponytail.",
+      "A complete full-length power pose with both shoes visible and the face square to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Gilded Proportion",
+      "templateId": "current:reference-campaign-130148",
+      "niche": "Professional practice magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A golden detail.\nA powerful line.",
+      "description": "Precise couture and rich light create an evening portrait with deliberate presence.",
+      "cta": "Open the proportion story",
+      "script": "Meet the person behind our business. The people and the approach behind your professional practice. Get to know our practice.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-041-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        32.2,
+        8.803138373751782,
+        9.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.51,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.51,
+          "end": 9.56,
+          "text": "The people and the approach behind your professional practice."
+        },
+        {
+          "start": 9.56,
+          "end": 12,
+          "text": "Get to know our practice."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130148",
+        "masthead": "PRAVENA",
+        "kicker": "PRAVENA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 41",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE PROPORTION STUDY",
+            "body": "A controlled silhouette with a bold shoulder."
+          },
+          {
+            "title": "THE GOLDEN FINISH",
+            "body": "Graphic accessories and beautifully polished hair."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130148"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#73102d",
+        "secondary": "#b59661",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-campaign-130213",
+    "sourceCollection": "current",
+    "sourceId": "reference-campaign-130213",
+    "sourceNumber": 42,
+    "sourceLabel": "Current #042",
+    "catalogueNo": 42,
+    "name": "The Sculpted Gaze",
+    "category": "Architectural fashion",
+    "niche": "Fashion & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "130213",
+      "individually composed",
+      "reference study",
+      "fashion & personal business",
+      "current",
+      "Current #042",
+      "The Sculpted Gaze",
+      "SOREVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A richly styled close-up with a black bob, pinstripes and statement rings fills the cover. Sparse script accents and large lower type leave the speaking face and mouth clear.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A look.\nA line.\nA lasting impression.",
+    "description": "A strong beauty portrait is framed by sculptural couture and confident styling.",
+    "cta": "Discover the portrait story",
+    "script": "Meet the person behind our business. Your point of view deserves a distinctive business story. Meet the voice behind the vision.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.4,
+      32.9,
+      8.7,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-campaign-130213",
+      "masthead": "SOREVA",
+      "kicker": "SOREVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 42",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE PORTRAIT LINE",
+          "body": "A clean neckline with a considered edge."
+        },
+        {
+          "title": "THE BOLD DETAIL",
+          "body": "Statement rings and a polished beauty finish."
+        }
+      ],
+      "sourceTemplateId": "reference-campaign-130213"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-042-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-campaign-130213",
+    "artDirectionNotes": [
+      "A dark crimson fashion set with tall matte-black fins and a low amber glow, without recreating a bob-and-finger cover pose.",
+      "A burgundy sculptural evening dress, original geometric rings and long glossy hair swept behind the shoulders.",
+      "A dominant close portrait with both hands low and the entire mouth clear for camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Sculpted Gaze",
+      "templateId": "current:reference-campaign-130213",
+      "niche": "Fashion & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A look.\nA line.\nA lasting impression.",
+      "description": "A strong beauty portrait is framed by sculptural couture and confident styling.",
+      "cta": "Discover the portrait story",
+      "script": "Meet the person behind our business. Your point of view deserves a distinctive business story. Meet the voice behind the vision.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-042-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.39871611982881,
+        32.9,
+        8.703102710413694,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.43,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.43,
+          "end": 8.86,
+          "text": "Your point of view deserves a distinctive business story."
+        },
+        {
+          "start": 8.86,
+          "end": 12,
+          "text": "Meet the voice behind the vision."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-campaign-130213",
+        "masthead": "SOREVA",
+        "kicker": "SOREVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 42",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE PORTRAIT LINE",
+            "body": "A clean neckline with a considered edge."
+          },
+          {
+            "title": "THE BOLD DETAIL",
+            "body": "Statement rings and a polished beauty finish."
+          }
+        ],
+        "sourceTemplateId": "reference-campaign-130213"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#ed4c58",
+        "secondary": "#790b0d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145930",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145930",
+    "sourceNumber": 44,
+    "sourceLabel": "Current #044",
+    "catalogueNo": 43,
+    "name": "The Ivory Pace",
+    "category": "Evening & glamour",
+    "niche": "Fashion & styling magazine",
+    "purpose": "service",
+    "tags": [
+      "145930",
+      "individually composed",
+      "reference study",
+      "fashion & styling",
+      "current",
+      "Current #044",
+      "The Ivory Pace",
+      "DRESSARO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An emphatic upper-left story and four-corner editorial notes preserve the complete heel-adjustment pose. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A fresh step.\nAn exact silhouette.",
+    "description": "Long clean lines and a confident stance bring a modern energy to evening couture.",
+    "cta": "Discover the pace story",
+    "script": "Meet the person behind our business. A clear introduction to the person and the approach behind your service. Find your next direction.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.2,
+      32.6,
+      8.8,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145930",
+      "masthead": "DRESSARO",
+      "kicker": "DRESSARO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 44",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LONG PROPORTION",
+          "body": "An elegant shape with a precise finish."
+        },
+        {
+          "title": "THE BLACK ACCENT",
+          "body": "A bold detail against luminous ivory."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145930"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-044-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145930",
+    "artDirectionNotes": [
+      "A black-and-ivory fashion set with tall offset limestone blades and a wet charcoal floor, without a street crossing or heel-adjustment pose.",
+      "An ivory longline couture coat gown with black sculptural cuffs and a polished high bun.",
+      "A complete walking pose with both feet visible and the face looking squarely at camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Ivory Pace",
+      "templateId": "current:reference-editorial-145930",
+      "niche": "Fashion & styling magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A fresh step.\nAn exact silhouette.",
+      "description": "Long clean lines and a confident stance bring a modern energy to evening couture.",
+      "cta": "Discover the pace story",
+      "script": "Meet the person behind our business. A clear introduction to the person and the approach behind your service. Find your next direction.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-044-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.198644793152646,
+        32.6,
+        8.803138373751782,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.74,
+          "text": "A clear introduction to the person and the approach behind your service."
+        },
+        {
+          "start": 9.74,
+          "end": 12,
+          "text": "Find your next direction."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145930",
+        "masthead": "DRESSARO",
+        "kicker": "DRESSARO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 44",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LONG PROPORTION",
+            "body": "An elegant shape with a precise finish."
+          },
+          {
+            "title": "THE BLACK ACCENT",
+            "body": "A bold detail against luminous ivory."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145930"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d4b79a",
+        "secondary": "#252521",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-150015",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-150015",
+    "sourceNumber": 45,
+    "sourceLabel": "Current #045",
+    "catalogueNo": 44,
+    "name": "The Cyan Architecture",
+    "category": "Editorial portrait",
+    "niche": "Menswear & street style magazine",
+    "purpose": "promotion",
+    "tags": [
+      "150015",
+      "individually composed",
+      "reference study",
+      "menswear & street style",
+      "current",
+      "Current #045",
+      "The Cyan Architecture",
+      "NAVERO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A fine sky masthead, floating italic side notes and an enormous ivory lower story across the complete turquoise figure. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A clear colour.\nA new proportion.",
+    "description": "A vivid menswear look brings strong shape and polished detail to the frame.",
+    "cta": "Open the cyan edit",
+    "script": "Meet the person behind our business. Introduce the collection and the point of view behind your business. Explore a different perspective.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.4,
+      32.4,
+      8.8,
+      9.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-150015",
+      "masthead": "NAVERO",
+      "kicker": "NAVERO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 45",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE COLOUR OF THE CUT",
+          "body": "Precise tailoring in a striking tone."
+        },
+        {
+          "title": "THE CONFIDENT STANCE",
+          "body": "Strong posture and a considered accessory."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-150015"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-045-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-150015",
+    "artDirectionNotes": [
+      "A deep graphite fashion set with towering cyan resin sculptures and cold silver reflections, without a city zebra crossing.",
+      "A handsome young adult male model in a sculptural cyan evening suit, a satin high collar and bold silver rings.",
+      "A complete standing power pose with both shoes and hands visible and a camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Cyan Architecture",
+      "templateId": "current:reference-editorial-150015",
+      "niche": "Menswear & street style magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A clear colour.\nA new proportion.",
+      "description": "A vivid menswear look brings strong shape and polished detail to the frame.",
+      "cta": "Open the cyan edit",
+      "script": "Meet the person behind our business. Introduce the collection and the point of view behind your business. Explore a different perspective.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-045-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.39871611982881,
+        32.4,
+        8.803138373751782,
+        9.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.18,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.18,
+          "end": 9.17,
+          "text": "Introduce the collection and the point of view behind your business."
+        },
+        {
+          "start": 9.17,
+          "end": 12,
+          "text": "Explore a different perspective."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-150015",
+        "masthead": "NAVERO",
+        "kicker": "NAVERO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 45",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE COLOUR OF THE CUT",
+            "body": "Precise tailoring in a striking tone."
+          },
+          {
+            "title": "THE CONFIDENT STANCE",
+            "body": "Strong posture and a considered accessory."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-150015"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#a5e4e7",
+        "secondary": "#50b6c6",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145712",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145712",
+    "sourceNumber": 46,
+    "sourceLabel": "Current #046",
+    "catalogueNo": 45,
+    "name": "The Red Contour",
+    "category": "Tailoring & attitude",
+    "niche": "Fashion & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "145712",
+      "individually composed",
+      "reference study",
+      "fashion & personal business",
+      "current",
+      "Current #046",
+      "The Red Contour",
+      "HUEVORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A red upper-left masthead, narrow sculptural side stories and a large white italic lower feature on tactile plaster. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Red,\nreconsidered.",
+    "description": "A bold colour becomes a sculptural evening silhouette with unmistakable presence.",
+    "cta": "Explore the red contour story",
+    "script": "Meet the person behind our business. Your style, your approach and your business story, expressed with confidence. Discover the person behind the presence.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      42,
+      34,
+      16,
+      15.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145712",
+      "masthead": "HUEVORA",
+      "kicker": "HUEVORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 46",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE CONTOUR OF COLOUR",
+          "body": "A precise line through rich fabric."
+        },
+        {
+          "title": "THE CLEAN GESTURE",
+          "body": "Polished styling with a strong personal attitude."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145712"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-046-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145712",
+    "artDirectionNotes": [
+      "A deep burgundy fashion set with pale pink travertine crescents and long directional shadows, without a beige vase set.",
+      "A long scarlet silk gown with an architectural folded hip, bold crystal cuffs and sleek glossy hair.",
+      "A complete full-length stance with an open shoulder line and direct camera-facing eyes and mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Red Contour",
+      "templateId": "current:reference-editorial-145712",
+      "niche": "Fashion & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Red,\nreconsidered.",
+      "description": "A bold colour becomes a sculptural evening silhouette with unmistakable presence.",
+      "cta": "Explore the red contour story",
+      "script": "Meet the person behind our business. Your style, your approach and your business story, expressed with confidence. Discover the person behind the presence.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-046-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        41.99714693295293,
+        34,
+        16.00570613409415,
+        15.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.83,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 2.83,
+          "end": 8.86,
+          "text": "Your style, your approach and your business story, expressed with confidence."
+        },
+        {
+          "start": 8.86,
+          "end": 12,
+          "text": "Discover the person behind the presence."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145712",
+        "masthead": "HUEVORA",
+        "kicker": "HUEVORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 46",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE CONTOUR OF COLOUR",
+            "body": "A precise line through rich fabric."
+          },
+          {
+            "title": "THE CLEAN GESTURE",
+            "body": "Polished styling with a strong personal attitude."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145712"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#b52315",
+        "secondary": "#a48b67",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145727",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145727",
+    "sourceNumber": 47,
+    "sourceLabel": "Current #047",
+    "catalogueNo": 46,
+    "name": "The Lacquered Attitude",
+    "category": "Jewellery & beauty",
+    "niche": "Fashion & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "145727",
+      "individually composed",
+      "reference study",
+      "fashion & expertise",
+      "current",
+      "Current #047",
+      "The Lacquered Attitude",
+      "BREVORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A huge black serif heading and compact red upper-left editorial statements around a dominant red-glove portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A sharp shape.\nA fearless mood.",
+    "description": "Lacquered detail and strong couture proportions create a portrait with clear attitude.",
+    "cta": "Discover the attitude edit",
+    "script": "Meet the person behind our business. Introduce the business and the person who gives it direction. Meet the mind behind the business.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.5,
+      31.8,
+      8.8,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145727",
+      "masthead": "BREVORA",
+      "kicker": "BREVORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 47",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE EDGE OF THE LOOK",
+          "body": "Bold material contrast with exact finishing."
+        },
+        {
+          "title": "THE CONFIDENT GAZE",
+          "body": "Graphic jewellery and a polished beauty finish."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145727"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-047-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145727",
+    "artDirectionNotes": [
+      "A cool graphite fashion set with tilted glossy vermilion slabs and a narrow silver reflection pool, without a red-glove close-up recreation.",
+      "A black couture evening suit with sculptural crimson shoulder panels, silver jewellery and short polished auburn hair.",
+      "A complete standing pose with hands below the waist and lightly tinted fashion glasses leaving the mouth clear."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Lacquered Attitude",
+      "templateId": "current:reference-editorial-145727",
+      "niche": "Fashion & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A sharp shape.\nA fearless mood.",
+      "description": "Lacquered detail and strong couture proportions create a portrait with clear attitude.",
+      "cta": "Discover the attitude edit",
+      "script": "Meet the person behind our business. Introduce the business and the person who gives it direction. Meet the mind behind the business.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-047-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.49875178316691,
+        31.8,
+        8.803138373751782,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.3,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.3,
+          "end": 8.88,
+          "text": "Introduce the business and the person who gives it direction."
+        },
+        {
+          "start": 8.88,
+          "end": 12,
+          "text": "Meet the mind behind the business."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145727",
+        "masthead": "BREVORA",
+        "kicker": "BREVORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 47",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE EDGE OF THE LOOK",
+            "body": "Bold material contrast with exact finishing."
+          },
+          {
+            "title": "THE CONFIDENT GAZE",
+            "body": "Graphic jewellery and a polished beauty finish."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145727"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#b41826",
+        "secondary": "#d1d2cf",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145738",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145738",
+    "sourceNumber": 48,
+    "sourceLabel": "Current #048",
+    "catalogueNo": 47,
+    "name": "The Satin Resolve",
+    "category": "Architectural fashion",
+    "niche": "Leadership & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "145738",
+      "individually composed",
+      "reference study",
+      "leadership & personal business",
+      "current",
+      "Current #048",
+      "The Satin Resolve",
+      "RESOLVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Black fine-serif branding above the window-lit portrait; a sparse white lower feature leaves the tailoring and belt visible. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Less gesture.\nMore presence.",
+    "description": "A refined silhouette and powerful lighting create an image with quiet strength.",
+    "cta": "See the satin resolve edit",
+    "script": "Meet the person behind our business. The thinking and the experience behind a considered business. Discover our point of view.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.4,
+      32.2,
+      8.4,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145738",
+      "masthead": "RESOLVA",
+      "kicker": "RESOLVA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 48",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SATIN LINE",
+          "body": "A controlled shape with a luminous finish."
+        },
+        {
+          "title": "THE STRONG DETAIL",
+          "body": "Bold jewellery against a restrained neckline."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145738"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-048-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145738",
+    "artDirectionNotes": [
+      "A dark taupe fashion set with wide brushed-metal arcs and a low strip of warm light, without diagonal window shadows.",
+      "A black satin gown with a sharply sculpted neckline, broad silver earrings and a sleek low chignon.",
+      "A complete standing figure with one hand low on the hip, chin lifted and a clear frontal mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Satin Resolve",
+      "templateId": "current:reference-editorial-145738",
+      "niche": "Leadership & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Less gesture.\nMore presence.",
+      "description": "A refined silhouette and powerful lighting create an image with quiet strength.",
+      "cta": "See the satin resolve edit",
+      "script": "Meet the person behind our business. The thinking and the experience behind a considered business. Discover our point of view.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-048-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.39871611982881,
+        32.2,
+        8.40299572039943,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.48,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.48,
+          "end": 9.38,
+          "text": "The thinking and the experience behind a considered business."
+        },
+        {
+          "start": 9.38,
+          "end": 12,
+          "text": "Discover our point of view."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145738",
+        "masthead": "RESOLVA",
+        "kicker": "RESOLVA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 48",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SATIN LINE",
+            "body": "A controlled shape with a luminous finish."
+          },
+          {
+            "title": "THE STRONG DETAIL",
+            "body": "Bold jewellery against a restrained neckline."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145738"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#191817",
+        "secondary": "#8b8981",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145755",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145755",
+    "sourceNumber": 49,
+    "sourceLabel": "Current #049",
+    "catalogueNo": 48,
+    "name": "The Monochrome Presence",
+    "category": "Couture & silhouette",
+    "niche": "Monochrome & identity magazine",
+    "purpose": "service",
+    "tags": [
+      "145755",
+      "individually composed",
+      "reference study",
+      "monochrome & identity",
+      "current",
+      "Current #049",
+      "The Monochrome Presence",
+      "PERSONA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Fine white top lettering, delicate side columns and a restrained centred lower story on a windswept monochrome portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A personal style.\nA powerful frame.",
+    "description": "Strong proportion and polished beauty styling create a striking monochrome fashion portrait.",
+    "cta": "Open the monochrome story",
+    "script": "Meet the person behind our business. A portrait of the person and the perspective behind the business. Read the story behind the portrait.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      41.8,
+      33.5,
+      17.3,
+      17.3
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145755",
+      "masthead": "PERSONA",
+      "kicker": "PERSONA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 49",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE BLACK-AND-WHITE LINE",
+          "body": "A clear shape with rich tonal depth."
+        },
+        {
+          "title": "THE FINISHING GESTURE",
+          "body": "Statement earrings and beautifully controlled hair."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145755"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-049-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145755",
+    "artDirectionNotes": [
+      "A black-and-white sculptural fashion set with curved lacquer surfaces and rich directional light, without a windswept portrait recreation.",
+      "A white sculptural evening gown with a black asymmetric cape panel, bold dark earrings and a smooth short bob.",
+      "A dominant medium portrait with the shoulders clearly framed and the mouth unobstructed."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Monochrome Presence",
+      "templateId": "current:reference-editorial-145755",
+      "niche": "Monochrome & identity magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A personal style.\nA powerful frame.",
+      "description": "Strong proportion and polished beauty styling create a striking monochrome fashion portrait.",
+      "cta": "Open the monochrome story",
+      "script": "Meet the person behind our business. A portrait of the person and the perspective behind the business. Read the story behind the portrait.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-049-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        41.79707560627675,
+        33.5,
+        17.3061697574893,
+        17.3
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.18,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.18,
+          "end": 8.91,
+          "text": "A portrait of the person and the perspective behind the business."
+        },
+        {
+          "start": 8.91,
+          "end": 12,
+          "text": "Read the story behind the portrait."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145755",
+        "masthead": "PERSONA",
+        "kicker": "PERSONA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 49",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE BLACK-AND-WHITE LINE",
+            "body": "A clear shape with rich tonal depth."
+          },
+          {
+            "title": "THE FINISHING GESTURE",
+            "body": "Statement earrings and beautifully controlled hair."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145755"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#c7c7c3",
+        "secondary": "#2c2c2c",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145841",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145841",
+    "sourceNumber": 50,
+    "sourceLabel": "Current #050",
+    "catalogueNo": 49,
+    "name": "The Midnight Bloom",
+    "category": "Evening & glamour",
+    "niche": "Eveningwear & runway magazine",
+    "purpose": "promotion",
+    "tags": [
+      "145841",
+      "individually composed",
+      "reference study",
+      "eveningwear & runway",
+      "current",
+      "Current #050",
+      "The Midnight Bloom",
+      "NUVELLA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large gold masthead and spare side-story stacks frame the complete gown, with a lower-right collection feature. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Evening,\nin a bold new shape.",
+    "description": "A dark gown and luminous sculptural detail create a rich couture image.",
+    "cta": "Discover the midnight story",
+    "script": "Meet the person behind our business. Discover the craft and the person behind your evening collection. Step into the collection.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      31.7,
+      9,
+      9.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145841",
+      "masthead": "NUVELLA",
+      "kicker": "NUVELLA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 50",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE SHAPE AFTER DARK",
+          "body": "A dramatic silhouette, precisely held."
+        },
+        {
+          "title": "THE METALLIC TRACE",
+          "body": "One bold accent follows the line of the look."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145841"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-050-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145841",
+    "artDirectionNotes": [
+      "A near-black fashion set with freestanding bronze petal-like metal sculptures and a dark mirror floor, without runway spectators or a gold-lined train.",
+      "A black silk gown with an architectural silver bodice and sculptural gold earrings.",
+      "A complete full-length pose with the gown and both shoes visible, the model looking directly to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Midnight Bloom",
+      "templateId": "current:reference-editorial-145841",
+      "niche": "Eveningwear & runway magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Evening,\nin a bold new shape.",
+      "description": "A dark gown and luminous sculptural detail create a rich couture image.",
+      "cta": "Discover the midnight story",
+      "script": "Meet the person behind our business. Discover the craft and the person behind your evening collection. Step into the collection.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-050-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        31.7,
+        9.00320970042796,
+        9.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.43,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.43,
+          "end": 9.62,
+          "text": "Discover the craft and the person behind your evening collection."
+        },
+        {
+          "start": 9.62,
+          "end": 12,
+          "text": "Step into the collection."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145841",
+        "masthead": "NUVELLA",
+        "kicker": "NUVELLA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 50",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE SHAPE AFTER DARK",
+            "body": "A dramatic silhouette, precisely held."
+          },
+          {
+            "title": "THE METALLIC TRACE",
+            "body": "One bold accent follows the line of the look."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145841"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#ba9552",
+        "secondary": "#0a0a0a",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145447",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145447",
+    "sourceNumber": 51,
+    "sourceLabel": "Current #051",
+    "catalogueNo": 50,
+    "name": "The Emerald Reveal",
+    "category": "Editorial portrait",
+    "niche": "Culture & personal brand magazine",
+    "purpose": "service",
+    "tags": [
+      "145447",
+      "individually composed",
+      "reference study",
+      "culture & personal brand",
+      "current",
+      "Current #051",
+      "The Emerald Reveal",
+      "ROOTARA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large red heading and right-curtain labels lead into a central confidence statement and three compact lower columns. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A colour,\nfully expressed.",
+    "description": "Rich green couture and confident beauty styling create a striking portrait with personal character.",
+    "cta": "Explore the emerald edit",
+    "script": "Meet the person behind our business. Meet the person and the perspective behind a distinctive business. Discover the voice behind the vision.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      32.5,
+      9,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145447",
+      "masthead": "ROOTARA",
+      "kicker": "ROOTARA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 51",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE DEEP COLOUR STUDY",
+          "body": "A saturated tone against deliberate shadow."
+        },
+        {
+          "title": "A BOLD PERSONAL NOTE",
+          "body": "Sculptural jewels and a clear, polished gaze."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145447"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-051-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145447",
+    "artDirectionNotes": [
+      "A dark emerald fashion set with split polished-stone forms and narrow amber light channels, without a curtain hiding part of the face.",
+      "An emerald silk gown with a sculptural one-shoulder sleeve, bold gold earrings and an elegant natural-texture updo.",
+      "A complete standing figure with the whole face visible and both hands below the waist."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Emerald Reveal",
+      "templateId": "current:reference-editorial-145447",
+      "niche": "Culture & personal brand magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A colour,\nfully expressed.",
+      "description": "Rich green couture and confident beauty styling create a striking portrait with personal character.",
+      "cta": "Explore the emerald edit",
+      "script": "Meet the person behind our business. Meet the person and the perspective behind a distinctive business. Discover the voice behind the vision.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-051-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        32.5,
+        9.00320970042796,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.11,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.11,
+          "end": 8.8,
+          "text": "Meet the person and the perspective behind a distinctive business."
+        },
+        {
+          "start": 8.8,
+          "end": 12,
+          "text": "Discover the voice behind the vision."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145447",
+        "masthead": "ROOTARA",
+        "kicker": "ROOTARA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 51",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE DEEP COLOUR STUDY",
+            "body": "A saturated tone against deliberate shadow."
+          },
+          {
+            "title": "A BOLD PERSONAL NOTE",
+            "body": "Sculptural jewels and a clear, polished gaze."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145447"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#d33d43",
+        "secondary": "#183c42",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145514",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145514",
+    "sourceNumber": 52,
+    "sourceLabel": "Current #052",
+    "catalogueNo": 51,
+    "name": "The Textured Line",
+    "category": "Tailoring & attitude",
+    "niche": "Editorial & creative business magazine",
+    "purpose": "service",
+    "tags": [
+      "145514",
+      "individually composed",
+      "reference study",
+      "editorial & creative business",
+      "current",
+      "Current #052",
+      "The Textured Line",
+      "LINORA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An oversized black masthead, red italic annotation and tall left story complement the complete red suit and torn-paper set. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "Texture gives\nshape its voice.",
+    "description": "Rich material and a strong silhouette create an evening look with deliberate depth.",
+    "cta": "Discover the texture edit",
+    "script": "Meet the person behind our business. A thoughtful introduction to your business and the person behind it. Open a different perspective.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      40.8,
+      34.5,
+      17.5,
+      17.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145514",
+      "masthead": "LINORA",
+      "kicker": "LINORA / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 52",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE MATERIAL STUDY",
+          "body": "A tactile finish with a precise couture line."
+        },
+        {
+          "title": "THE STRONG ACCESSORY",
+          "body": "Bold detail, thoughtfully placed."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145514"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-052-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145514",
+    "artDirectionNotes": [
+      "A warm ivory fashion set with layered rough stone plates and dark bronze reflections, without torn newsprint or paper collage.",
+      "A deep wine silk-jacquard gown with sculpted sleeves, large bronze cuffs and sleek glossy hair.",
+      "A complete upright pose with one shoulder angled and a clear camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Textured Line",
+      "templateId": "current:reference-editorial-145514",
+      "niche": "Editorial & creative business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "Texture gives\nshape its voice.",
+      "description": "Rich material and a strong silhouette create an evening look with deliberate depth.",
+      "cta": "Discover the texture edit",
+      "script": "Meet the person behind our business. A thoughtful introduction to your business and the person behind it. Open a different perspective.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-052-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        40.79671897289586,
+        34.5,
+        17.506241084165477,
+        17.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.38,
+          "text": "A thoughtful introduction to your business and the person behind it."
+        },
+        {
+          "start": 9.38,
+          "end": 12,
+          "text": "Open a different perspective."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145514",
+        "masthead": "LINORA",
+        "kicker": "LINORA / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 52",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE MATERIAL STUDY",
+            "body": "A tactile finish with a precise couture line."
+          },
+          {
+            "title": "THE STRONG ACCESSORY",
+            "body": "Bold detail, thoughtfully placed."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145514"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#9a1420",
+        "secondary": "#eeeae4",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-145527",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-145527",
+    "sourceNumber": 53,
+    "sourceLabel": "Current #053",
+    "catalogueNo": 52,
+    "name": "The Modern Frame",
+    "category": "Jewellery & beauty",
+    "niche": "Editorial & creative business magazine",
+    "purpose": "service",
+    "tags": [
+      "145527",
+      "individually composed",
+      "reference study",
+      "editorial & creative business",
+      "current",
+      "Current #053",
+      "The Modern Frame",
+      "MAREVO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A cream editorial grid, tall left headline and secondary eye/fabric detail windows surround a continuous full-page portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A precise frame.\nA personal expression.",
+    "description": "Clean couture and beautifully controlled beauty styling bring a modern point of view to the cover.",
+    "cta": "Open the modern frame edit",
+    "script": "Meet the person behind our business. Introduce the ideas and the person at the centre of your creative practice. Take a closer look.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      32.2,
+      8.8,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-145527",
+      "masthead": "MAREVO",
+      "kicker": "MAREVO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 53",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LINE IN FOCUS",
+          "body": "A clear silhouette with an unexpected detail."
+        },
+        {
+          "title": "THE BEAUTY OF RESTRAINT",
+          "body": "Polished hair, bold jewels and confident posture."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-145527"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-053-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-145527",
+    "artDirectionNotes": [
+      "A charcoal fashion set with ivory translucent ribbons of glass and a pale reflection floor, without a cream editorial collage or inset portraits.",
+      "An ivory sculptural trouser gown with a dramatic cape sleeve, original silver jewellery and sleek pulled-back hair.",
+      "One complete full-page presenter, both hands visible and the face turned squarely to camera."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Modern Frame",
+      "templateId": "current:reference-editorial-145527",
+      "niche": "Editorial & creative business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A precise frame.\nA personal expression.",
+      "description": "Clean couture and beautifully controlled beauty styling bring a modern point of view to the cover.",
+      "cta": "Open the modern frame edit",
+      "script": "Meet the person behind our business. Introduce the ideas and the person at the centre of your creative practice. Take a closer look.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-053-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        32.2,
+        8.803138373751782,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.32,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.32,
+          "end": 10.24,
+          "text": "Introduce the ideas and the person at the centre of your creative practice."
+        },
+        {
+          "start": 10.24,
+          "end": 12,
+          "text": "Take a closer look."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-145527",
+        "masthead": "MAREVO",
+        "kicker": "MAREVO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 53",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LINE IN FOCUS",
+            "body": "A clear silhouette with an unexpected detail."
+          },
+          {
+            "title": "THE BEAUTY OF RESTRAINT",
+            "body": "Polished hair, bold jewels and confident posture."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-145527"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#a99478",
+        "secondary": "#f0ede5",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-130411",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-130411",
+    "sourceNumber": 54,
+    "sourceLabel": "Current #054",
+    "catalogueNo": 53,
+    "name": "The Graphic Current",
+    "category": "Architectural fashion",
+    "niche": "Creative & digital services magazine",
+    "purpose": "service",
+    "tags": [
+      "130411",
+      "individually composed",
+      "reference study",
+      "creative & digital services",
+      "current",
+      "Current #054",
+      "The Graphic Current",
+      "MINDARO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Huge pale upper lettering and a dominant black lower feature with a cyan letter highlight complement the large founder and peripheral tools. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A fresh current.\nA striking silhouette.",
+    "description": "Graphic couture and sharp accessories create an image with clear modern energy.",
+    "cta": "Discover the graphic edit",
+    "script": "Meet the person behind our business. Your ideas, your tools and the thinking behind the finished work. Meet the creative mind behind your business.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.3,
+      32.5,
+      8.8,
+      9.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-130411",
+      "masthead": "MINDARO",
+      "kicker": "MINDARO / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 54",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE GEOMETRY OF STYLE",
+          "body": "A bold shoulder and a clean long line."
+        },
+        {
+          "title": "THE METALLIC PUNCTUATION",
+          "body": "Statement jewels give the look a precise finish."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-130411"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-054-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-130411",
+    "artDirectionNotes": [
+      "A deep cobalt fashion set with suspended charcoal loops and a softly illuminated silver floor, without surrounding hands or devices.",
+      "A cobalt-and-black sculptural gown with an angular neckline, bold chrome cuffs and a sleek high ponytail.",
+      "A complete standing power pose with all hands visible below the neckline and a direct camera gaze."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Graphic Current",
+      "templateId": "current:reference-editorial-130411",
+      "niche": "Creative & digital services magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A fresh current.\nA striking silhouette.",
+      "description": "Graphic couture and sharp accessories create an image with clear modern energy.",
+      "cta": "Discover the graphic edit",
+      "script": "Meet the person behind our business. Your ideas, your tools and the thinking behind the finished work. Meet the creative mind behind your business.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-054-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.29868045649073,
+        32.5,
+        8.803138373751782,
+        9.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.98,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 2.98,
+          "end": 8.36,
+          "text": "Your ideas, your tools and the thinking behind the finished work."
+        },
+        {
+          "start": 8.36,
+          "end": 12,
+          "text": "Meet the creative mind behind your business."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-130411",
+        "masthead": "MINDARO",
+        "kicker": "MINDARO / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 54",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE GEOMETRY OF STYLE",
+            "body": "A bold shoulder and a clean long line."
+          },
+          {
+            "title": "THE METALLIC PUNCTUATION",
+            "body": "Statement jewels give the look a precise finish."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-130411"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#12bce3",
+        "secondary": "#dbdddc",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "current:reference-editorial-130452",
+    "sourceCollection": "current",
+    "sourceId": "reference-editorial-130452",
+    "sourceNumber": 56,
+    "sourceLabel": "Current #056",
+    "catalogueNo": 54,
+    "name": "The Ivory Horizon",
+    "category": "Evening & glamour",
+    "niche": "Portfolio & design magazine",
+    "purpose": "service",
+    "tags": [
+      "130452",
+      "individually composed",
+      "reference study",
+      "portfolio & design",
+      "current",
+      "Current #056",
+      "The Ivory Horizon",
+      "SPATIOR"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Restrained gold-and-brown editorial labels follow the blank paper zones while the complete ivory-lace founder and curved portfolio remain the focus. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#191410",
+    "ink": "#f8efdf",
+    "accent": "#ceb28a",
+    "brand": "YOUR BRAND",
+    "hook": "A long line.\nAn open horizon.",
+    "description": "Luminous couture and a richly lit physical set create a poised fashion image.",
+    "cta": "Discover the horizon edit",
+    "script": "Meet the person behind our business. The projects and the point of view behind your design business. Discover the shape of your work.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      32.5,
+      8.8,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "original-reference-editorial-130452",
+      "masthead": "SPATIOR",
+      "kicker": "SPATIOR / THE FASHION PORTRAIT",
+      "issue": "THE COUTURE PORTRAIT / 56",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE IVORY EXPRESSION",
+          "body": "A soft tone with strong architectural form."
+        },
+        {
+          "title": "THE LUMINOUS DETAIL",
+          "body": "Refined beauty styling and a bold metallic accent."
+        }
+      ],
+      "sourceTemplateId": "reference-editorial-130452"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/current-056-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "current:reference-editorial-130452",
+    "artDirectionNotes": [
+      "A warm grey fashion set with a monumental pearl-like ring and tall translucent stone planes, without curled printed pages or portfolio rolls.",
+      "An ivory silk gown with a sweeping asymmetric cape, sculptural bronze jewellery and sleek glossy hair.",
+      "A complete standing figure with the full hem and both shoes visible and a direct camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "name": "The Ivory Horizon",
+      "templateId": "current:reference-editorial-130452",
+      "niche": "Portfolio & design magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#191410",
+      "ink": "#f8efdf",
+      "accent": "#ceb28a",
+      "brand": "YOUR BRAND",
+      "hook": "A long line.\nAn open horizon.",
+      "description": "Luminous couture and a richly lit physical set create a poised fashion image.",
+      "cta": "Discover the horizon edit",
+      "script": "Meet the person behind our business. The projects and the point of view behind your design business. Discover the shape of your work.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/model-replacements/current-056-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        32.5,
+        8.803138373751782,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.3,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.3,
+          "end": 9.07,
+          "text": "The projects and the point of view behind your design business."
+        },
+        {
+          "start": 9.07,
+          "end": 12,
+          "text": "Discover the shape of your work."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "original-reference-editorial-130452",
+        "masthead": "SPATIOR",
+        "kicker": "SPATIOR / THE FASHION PORTRAIT",
+        "issue": "THE COUTURE PORTRAIT / 56",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE IVORY EXPRESSION",
+            "body": "A soft tone with strong architectural form."
+          },
+          {
+            "title": "THE LUMINOUS DETAIL",
+            "body": "Refined beauty styling and a bold metallic accent."
+          }
+        ],
+        "sourceTemplateId": "reference-editorial-130452"
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "primary": "#967a4c",
+        "secondary": "#d7ccbb",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      },
+      "pageKind": "cover",
+      "customCreative": false
+    }
+  },
+  {
+    "id": "previous:reference-runway",
+    "sourceCollection": "previous",
+    "sourceId": "reference-runway",
+    "sourceNumber": 1,
+    "sourceLabel": "Previous P001",
+    "catalogueNo": 55,
+    "name": "Silver Runway",
+    "category": "Runway & collection",
+    "niche": "Runway & collection magazine",
+    "purpose": "promotion",
+    "tags": [
+      "runway-silver",
+      "individually composed",
+      "reference study",
+      "runway & collection",
+      "previous",
+      "Previous P001",
+      "Silver Runway",
+      "SPOTLIGHT"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the silver runway reference: one complete model, a visible runway and audience, fine display lettering above and strong typography below. No product box.",
+    "reviewStatus": "selected",
+    "background": "#111a22",
+    "ink": "#fff8e9",
+    "accent": "#d7e4ed",
+    "brand": "YOUR PRODUCT BRAND",
+    "hook": "SILVER\nIN MOTION.",
+    "description": "The collection. The craft. The person behind it.",
+    "cta": "Explore the collection",
+    "script": "Meet the people behind our business. The collection. The craft. The person behind it. Explore the collection. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      44,
+      18.5,
+      11,
+      10.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-runway",
+      "masthead": "SPOTLIGHT",
+      "kicker": "THE RUNWAY BUSINESS EDIT",
+      "issue": "VOL. 01 / COLLECTION",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE DETAIL\nTHAT DEFINES IT",
+          "body": "Introduce the considered elements of your collection."
+        },
+        {
+          "title": "BEHIND\nTHE LOOK",
+          "body": "Meet the creative vision behind your business."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-runway"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-001-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-runway",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Silver Runway",
+      "templateId": "previous:reference-runway",
+      "niche": "Runway & collection magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#111a22",
+      "ink": "#fff8e9",
+      "accent": "#d7e4ed",
+      "brand": "YOUR PRODUCT BRAND",
+      "hook": "SILVER\nIN MOTION.",
+      "description": "The collection. The craft. The person behind it.",
+      "cta": "Explore the collection",
+      "script": "Meet the people behind our business. The collection. The craft. The person behind it. Explore the collection. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-001-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        43.9978601997147,
+        18.5,
+        11.00392296718973,
+        10.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.15,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.15,
+          "end": 4.47,
+          "text": "The collection."
+        },
+        {
+          "start": 4.47,
+          "end": 5.35,
+          "text": "The craft."
+        },
+        {
+          "start": 5.35,
+          "end": 7.19,
+          "text": "The person behind it."
+        },
+        {
+          "start": 7.19,
+          "end": 9.2,
+          "text": "Explore the collection."
+        },
+        {
+          "start": 9.2,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-runway",
+        "masthead": "SPOTLIGHT",
+        "kicker": "THE RUNWAY BUSINESS EDIT",
+        "issue": "VOL. 01 / COLLECTION",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE DETAIL\nTHAT DEFINES IT",
+            "body": "Introduce the considered elements of your collection."
+          },
+          {
+            "title": "BEHIND\nTHE LOOK",
+            "body": "Meet the creative vision behind your business."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-runway"
+      },
+      "brandKit": {
+        "name": "YOUR PRODUCT BRAND",
+        "primary": "#d7e4ed",
+        "secondary": "#111a22",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145910",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145910",
+    "sourceNumber": 2,
+    "sourceLabel": "Previous P002",
+    "catalogueNo": 56,
+    "name": "Atelier Après-midi",
+    "category": "Fashion & accessories",
+    "niche": "Fashion & accessories magazine",
+    "purpose": "promotion",
+    "tags": [
+      "145910",
+      "individually composed",
+      "reference study",
+      "fashion & accessories",
+      "previous",
+      "Previous P002",
+      "Atelier Après-midi",
+      "ATELIER"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Pale rose masthead, a tall right-side collection story and quiet opposite-column notes on a full Paris lace portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#6c5548",
+    "ink": "#fff5e8",
+    "accent": "#e5b6bd",
+    "brand": "YOUR COLLECTION BRAND",
+    "hook": "A collection\nwith a sense\nof place.",
+    "description": "Discover the details and the perspective behind your fashion business.",
+    "cta": "Step inside the collection",
+    "script": "Meet the person behind our business. Discover the details and the perspective behind your fashion business. Step inside the collection.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      44,
+      9,
+      13,
+      12
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145910",
+      "masthead": "ATELIER",
+      "kicker": "THE PARIS BUSINESS EDIT",
+      "issue": "LACE / LIGHT / LOCATION",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE DETAILS\nMAKE THE STORY",
+          "body": "Introduce the craftsmanship behind your work."
+        },
+        {
+          "title": "A PERSONAL\nSIGNATURE",
+          "body": "Meet the person shaping your collection."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145910"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-002-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145910",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Atelier Après-midi",
+      "templateId": "previous:reference-editorial-145910",
+      "niche": "Fashion & accessories magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#6c5548",
+      "ink": "#fff5e8",
+      "accent": "#e5b6bd",
+      "brand": "YOUR COLLECTION BRAND",
+      "hook": "A collection\nwith a sense\nof place.",
+      "description": "Discover the details and the perspective behind your fashion business.",
+      "cta": "Step inside the collection",
+      "script": "Meet the person behind our business. Discover the details and the perspective behind your fashion business. Step inside the collection.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-002-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        43.9978601997147,
+        9.000000000000002,
+        13.0046362339515,
+        12
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.56,
+          "text": "Discover the details and the perspective behind your fashion business."
+        },
+        {
+          "start": 9.56,
+          "end": 12,
+          "text": "Step inside the collection."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145910",
+        "masthead": "ATELIER",
+        "kicker": "THE PARIS BUSINESS EDIT",
+        "issue": "LACE / LIGHT / LOCATION",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE DETAILS\nMAKE THE STORY",
+            "body": "Introduce the craftsmanship behind your work."
+          },
+          {
+            "title": "A PERSONAL\nSIGNATURE",
+            "body": "Meet the person shaping your collection."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145910"
+      },
+      "brandKit": {
+        "name": "YOUR COLLECTION BRAND",
+        "primary": "#e5b6bd",
+        "secondary": "#6c5548",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:paris-muse",
+    "sourceCollection": "previous",
+    "sourceId": "paris-muse",
+    "sourceNumber": 3,
+    "sourceLabel": "Previous P003",
+    "catalogueNo": 57,
+    "name": "The Parisian Muse",
+    "category": "Fashion & lifestyle",
+    "niche": "Founder magazine",
+    "purpose": "promotion",
+    "tags": [
+      "paris",
+      "pink",
+      "silk",
+      "fashion",
+      "lifestyle",
+      "previous",
+      "Previous P003",
+      "The Parisian Muse",
+      "MUSE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#a47a66",
+    "ink": "#fff1dd",
+    "accent": "#f8c2cc",
+    "brand": "YOUR PRODUCT BRAND",
+    "hook": "STYLE.\nWITH A STORY.",
+    "description": "Introduce your collection, your craftsmanship and the people behind your brand.",
+    "cta": "Discover our story",
+    "script": "Meet the people behind your product brand. Introduce your collection, your craftsmanship and the people behind your brand. Discover our story. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45,
+      15,
+      9,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "MUSE",
+      "kicker": "THE PRODUCT & PEOPLE EDITION",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE VISION\nBEHIND IT",
+          "body": "An introduction to the person and the purpose."
+        },
+        {
+          "title": "A BUSINESS\nWITH A VOICE",
+          "body": "Your expertise. Your next chapter."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "paris-muse"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-003-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:paris-muse",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Parisian Muse",
+      "templateId": "previous:paris-muse",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#a47a66",
+      "ink": "#fff1dd",
+      "accent": "#f8c2cc",
+      "brand": "YOUR PRODUCT BRAND",
+      "hook": "STYLE.\nWITH A STORY.",
+      "description": "Introduce your collection, your craftsmanship and the people behind your brand.",
+      "cta": "Discover our story",
+      "script": "Meet the people behind your product brand. Introduce your collection, your craftsmanship and the people behind your brand. Discover our story. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-003-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.998216833095576,
+        15,
+        9.00320970042796,
+        9
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.6,
+          "text": "Meet the people behind your product brand."
+        },
+        {
+          "start": 2.6,
+          "end": 7.48,
+          "text": "Introduce your collection, your craftsmanship and the people behind your brand."
+        },
+        {
+          "start": 7.48,
+          "end": 8.66,
+          "text": "Discover our story."
+        },
+        {
+          "start": 8.66,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "MUSE",
+        "kicker": "THE PRODUCT & PEOPLE EDITION",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE VISION\nBEHIND IT",
+            "body": "An introduction to the person and the purpose."
+          },
+          {
+            "title": "A BUSINESS\nWITH A VOICE",
+            "body": "Your expertise. Your next chapter."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "paris-muse"
+      },
+      "brandKit": {
+        "name": "YOUR PRODUCT BRAND",
+        "primary": "#f8c2cc",
+        "secondary": "#a47a66",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145930",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145930",
+    "sourceNumber": 4,
+    "sourceLabel": "Previous P004",
+    "catalogueNo": 58,
+    "name": "The City Stride",
+    "category": "Fashion & styling",
+    "niche": "Fashion & styling magazine",
+    "purpose": "service",
+    "tags": [
+      "145930",
+      "individually composed",
+      "reference study",
+      "fashion & styling",
+      "previous",
+      "Previous P004",
+      "The City Stride",
+      "STRIDE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An emphatic upper-left story and four-corner editorial notes preserve the complete heel-adjustment pose. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#252521",
+    "ink": "#eee9df",
+    "accent": "#d4b79a",
+    "brand": "YOUR BUSINESS",
+    "hook": "A STRONG\nFIRST\nIMPRESSION.",
+    "description": "A clear introduction to the person and the approach behind your service.",
+    "cta": "Find your next direction",
+    "script": "Meet the person behind our business. A clear introduction to the person and the approach behind your service. Find your next direction.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      48,
+      8,
+      12,
+      12
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145930",
+      "masthead": "STRIDE",
+      "kicker": "THE STREET STYLE BUSINESS EDIT",
+      "issue": "CITY / CONFIDENCE / CRAFT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "CONSIDERED\nFROM THE GROUND UP",
+          "body": "Introduce the details of your approach."
+        },
+        {
+          "title": "THE WAY\nYOU SHOW UP",
+          "body": "Your work, expressed with intention."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145930"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-004-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145930",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The City Stride",
+      "templateId": "previous:reference-editorial-145930",
+      "niche": "Fashion & styling magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#252521",
+      "ink": "#eee9df",
+      "accent": "#d4b79a",
+      "brand": "YOUR BUSINESS",
+      "hook": "A STRONG\nFIRST\nIMPRESSION.",
+      "description": "A clear introduction to the person and the approach behind your service.",
+      "cta": "Find your next direction",
+      "script": "Meet the person behind our business. A clear introduction to the person and the approach behind your service. Find your next direction.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-004-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        47.99928673323823,
+        8,
+        12.004279600570614,
+        12
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.74,
+          "text": "A clear introduction to the person and the approach behind your service."
+        },
+        {
+          "start": 9.74,
+          "end": 12,
+          "text": "Find your next direction."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145930",
+        "masthead": "STRIDE",
+        "kicker": "THE STREET STYLE BUSINESS EDIT",
+        "issue": "CITY / CONFIDENCE / CRAFT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "CONSIDERED\nFROM THE GROUND UP",
+            "body": "Introduce the details of your approach."
+          },
+          {
+            "title": "THE WAY\nYOU SHOW UP",
+            "body": "Your work, expressed with intention."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145930"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#d4b79a",
+        "secondary": "#252521",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-paparazzi-focus",
+    "sourceCollection": "previous",
+    "sourceId": "reference-paparazzi-focus",
+    "sourceNumber": 5,
+    "sourceLabel": "Previous P005",
+    "catalogueNo": 59,
+    "name": "In the Frame",
+    "category": "Creator & spotlight",
+    "niche": "Creator & spotlight magazine",
+    "purpose": "service",
+    "tags": [
+      "creator & spotlight",
+      "reference 145953",
+      "individually composed",
+      "previous",
+      "Previous P005",
+      "In the Frame",
+      "FOCUS"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145953: an intentional large medium portrait fills the page. Cameras frame the founder; the face and mouth stay clear. The main story sits over the ivory dress, with compact notes between cameras. No product box.",
+    "reviewStatus": "selected",
+    "background": "#bdc1c9",
+    "ink": "#17171b",
+    "accent": "#faf8f2",
+    "brand": "YOUR BUSINESS",
+    "hook": "ALL EYES\nON YOUR VISION.",
+    "description": "A closer look at the person shaping your business.",
+    "cta": "Step into your next chapter",
+    "script": "Meet the people behind our business. A closer look at the person shaping your business. Step into your next chapter. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      37,
+      17.5,
+      23.5,
+      20
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-paparazzi-focus",
+      "masthead": "FOCUS",
+      "kicker": "THE CREATOR BUSINESS ISSUE",
+      "issue": "VOL. 01 / IN THE FRAME",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE WORK\nBEHIND THE IMAGE",
+          "body": "Your craft, your process and your signature perspective."
+        },
+        {
+          "title": "A NAME\nTO REMEMBER",
+          "body": "Introduce the business behind the first impression."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-paparazzi-focus"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-005-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-paparazzi-focus",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "In the Frame",
+      "templateId": "previous:reference-paparazzi-focus",
+      "niche": "Creator & spotlight magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#bdc1c9",
+      "ink": "#17171b",
+      "accent": "#faf8f2",
+      "brand": "YOUR BUSINESS",
+      "hook": "ALL EYES\nON YOUR VISION.",
+      "description": "A closer look at the person shaping your business.",
+      "cta": "Step into your next chapter",
+      "script": "Meet the people behind our business. A closer look at the person shaping your business. Step into your next chapter. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-005-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        36.995363766048506,
+        17.5,
+        23.508380884450787,
+        20
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.9,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.9,
+          "end": 6.92,
+          "text": "A closer look at the person shaping your business."
+        },
+        {
+          "start": 6.92,
+          "end": 9.18,
+          "text": "Step into your next chapter."
+        },
+        {
+          "start": 9.18,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-paparazzi-focus",
+        "masthead": "FOCUS",
+        "kicker": "THE CREATOR BUSINESS ISSUE",
+        "issue": "VOL. 01 / IN THE FRAME",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE WORK\nBEHIND THE IMAGE",
+            "body": "Your craft, your process and your signature perspective."
+          },
+          {
+            "title": "A NAME\nTO REMEMBER",
+            "body": "Introduce the business behind the first impression."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-paparazzi-focus"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#faf8f2",
+        "secondary": "#bdc1c9",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-monochrome-lime",
+    "sourceCollection": "previous",
+    "sourceId": "reference-monochrome-lime",
+    "sourceNumber": 6,
+    "sourceLabel": "Previous P006",
+    "catalogueNo": 60,
+    "name": "The Contrast Issue",
+    "category": "Monochrome & contrast",
+    "niche": "Monochrome & contrast magazine",
+    "purpose": "service",
+    "tags": [
+      "monochrome-lime",
+      "individually composed",
+      "reference study",
+      "monochrome & contrast",
+      "previous",
+      "Previous P006",
+      "The Contrast Issue",
+      "CONTRAST"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the low-angle monochrome city reference: the large seated subject and foreground perspective remain visible, with a wide coloured headline across the lower cover. No product box.",
+    "reviewStatus": "selected",
+    "background": "#24282b",
+    "ink": "#f3f3e7",
+    "accent": "#dced46",
+    "brand": "YOUR BUSINESS",
+    "hook": "A NEW\nPERSPECTIVE.",
+    "description": "Introduce the ideas and the people moving your business forward.",
+    "cta": "Explore the next chapter",
+    "script": "Meet the people behind our business. Introduce the ideas and the people moving your business forward. Explore the next chapter. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      44,
+      22,
+      14,
+      14
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-monochrome-lime",
+      "masthead": "CONTRAST",
+      "kicker": "THE CONTEMPORARY BUSINESS EDIT",
+      "issue": "BLACK / WHITE / NEXT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE PERSON\nBEHIND THE WORK",
+          "body": "A clear view of the owner and the approach."
+        },
+        {
+          "title": "IDEAS\nIN FOCUS",
+          "body": "The thinking behind your next move."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-monochrome-lime"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-006-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-monochrome-lime",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Contrast Issue",
+      "templateId": "previous:reference-monochrome-lime",
+      "niche": "Monochrome & contrast magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#24282b",
+      "ink": "#f3f3e7",
+      "accent": "#dced46",
+      "brand": "YOUR BUSINESS",
+      "hook": "A NEW\nPERSPECTIVE.",
+      "description": "Introduce the ideas and the people moving your business forward.",
+      "cta": "Explore the next chapter",
+      "script": "Meet the people behind our business. Introduce the ideas and the people moving your business forward. Explore the next chapter. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-006-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        43.9978601997147,
+        22,
+        14.004992867332383,
+        14
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.75,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.75,
+          "end": 7.64,
+          "text": "Introduce the ideas and the people moving your business forward."
+        },
+        {
+          "start": 7.64,
+          "end": 9.55,
+          "text": "Explore the next chapter."
+        },
+        {
+          "start": 9.55,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-monochrome-lime",
+        "masthead": "CONTRAST",
+        "kicker": "THE CONTEMPORARY BUSINESS EDIT",
+        "issue": "BLACK / WHITE / NEXT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE PERSON\nBEHIND THE WORK",
+            "body": "A clear view of the owner and the approach."
+          },
+          {
+            "title": "IDEAS\nIN FOCUS",
+            "body": "The thinking behind your next move."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-monochrome-lime"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#dced46",
+        "secondary": "#24282b",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-150015",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-150015",
+    "sourceNumber": 7,
+    "sourceLabel": "Previous P007",
+    "catalogueNo": 61,
+    "name": "The Cyan Crossing",
+    "category": "Menswear & street style",
+    "niche": "Menswear & street style magazine",
+    "purpose": "promotion",
+    "tags": [
+      "150015",
+      "individually composed",
+      "reference study",
+      "menswear & street style",
+      "previous",
+      "Previous P007",
+      "The Cyan Crossing",
+      "OUTLOOK"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A fine sky masthead, floating italic side notes and an enormous ivory lower story across the complete turquoise figure. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#50b6c6",
+    "ink": "#fff8df",
+    "accent": "#a5e4e7",
+    "brand": "YOUR COLLECTION BRAND",
+    "hook": "A FRESH\nOUTLOOK.",
+    "description": "Introduce the collection and the point of view behind your business.",
+    "cta": "Explore a different perspective",
+    "script": "Meet the person behind our business. Introduce the collection and the point of view behind your business. Explore a different perspective.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      41,
+      8,
+      11,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-150015",
+      "masthead": "OUTLOOK",
+      "kicker": "THE CONTEMPORARY MENSWEAR EDIT",
+      "issue": "CITY / COLOUR / CHARACTER",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A NEW\nCITY LANGUAGE",
+          "body": "Show your collection in its own environment."
+        },
+        {
+          "title": "PERSONALITY,\nIN EVERY DETAIL",
+          "body": "Meet the person behind the design."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-150015"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-007-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-150015",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Cyan Crossing",
+      "templateId": "previous:reference-editorial-150015",
+      "niche": "Menswear & street style magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#50b6c6",
+      "ink": "#fff8df",
+      "accent": "#a5e4e7",
+      "brand": "YOUR COLLECTION BRAND",
+      "hook": "A FRESH\nOUTLOOK.",
+      "description": "Introduce the collection and the point of view behind your business.",
+      "cta": "Explore a different perspective",
+      "script": "Meet the person behind our business. Introduce the collection and the point of view behind your business. Explore a different perspective.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-007-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        40.99679029957205,
+        8,
+        11.00392296718973,
+        11
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.18,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.18,
+          "end": 9.17,
+          "text": "Introduce the collection and the point of view behind your business."
+        },
+        {
+          "start": 9.17,
+          "end": 12,
+          "text": "Explore a different perspective."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-150015",
+        "masthead": "OUTLOOK",
+        "kicker": "THE CONTEMPORARY MENSWEAR EDIT",
+        "issue": "CITY / COLOUR / CHARACTER",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A NEW\nCITY LANGUAGE",
+            "body": "Show your collection in its own environment."
+          },
+          {
+            "title": "PERSONALITY,\nIN EVERY DETAIL",
+            "body": "Meet the person behind the design."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-150015"
+      },
+      "brandKit": {
+        "name": "YOUR COLLECTION BRAND",
+        "primary": "#a5e4e7",
+        "secondary": "#50b6c6",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:scarlet-couture",
+    "sourceCollection": "previous",
+    "sourceId": "scarlet-couture",
+    "sourceNumber": 8,
+    "sourceLabel": "Previous P008",
+    "catalogueNo": 62,
+    "name": "The Scarlet Couture",
+    "category": "Fashion & luxury",
+    "niche": "Founder magazine",
+    "purpose": "promotion",
+    "tags": [
+      "red",
+      "couture",
+      "fashion",
+      "clothing",
+      "rose",
+      "previous",
+      "Previous P008",
+      "The Scarlet Couture",
+      "COUTURE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#850c22",
+    "ink": "#fff2dc",
+    "accent": "#e9b7a7",
+    "brand": "YOUR PRODUCT BRAND",
+    "hook": "THE POWER\nOF PRESENCE.",
+    "description": "Introduce your collection, your craftsmanship and the people behind your brand.",
+    "cta": "Discover our story",
+    "script": "Meet the people behind your product brand. Introduce your collection, your craftsmanship and the people behind your brand. Discover our story. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.3,
+      17.6,
+      9,
+      8.2
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "COUTURE",
+      "kicker": "THE PRODUCT & PEOPLE EDITION",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE VISION\nBEHIND IT",
+          "body": "An introduction to the person and the purpose."
+        },
+        {
+          "title": "A BUSINESS\nWITH A VOICE",
+          "body": "Your expertise. Your next chapter."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "scarlet-couture"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-008-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:scarlet-couture",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Scarlet Couture",
+      "templateId": "previous:scarlet-couture",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#850c22",
+      "ink": "#fff2dc",
+      "accent": "#e9b7a7",
+      "brand": "YOUR PRODUCT BRAND",
+      "hook": "THE POWER\nOF PRESENCE.",
+      "description": "Introduce your collection, your craftsmanship and the people behind your brand.",
+      "cta": "Discover our story",
+      "script": "Meet the people behind your product brand. Introduce your collection, your craftsmanship and the people behind your brand. Discover our story. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-008-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.29796718972896,
+        17.6,
+        9.00320970042796,
+        8.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.6,
+          "text": "Meet the people behind your product brand."
+        },
+        {
+          "start": 2.6,
+          "end": 7.48,
+          "text": "Introduce your collection, your craftsmanship and the people behind your brand."
+        },
+        {
+          "start": 7.48,
+          "end": 8.66,
+          "text": "Discover our story."
+        },
+        {
+          "start": 8.66,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "COUTURE",
+        "kicker": "THE PRODUCT & PEOPLE EDITION",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE VISION\nBEHIND IT",
+            "body": "An introduction to the person and the purpose."
+          },
+          {
+            "title": "A BUSINESS\nWITH A VOICE",
+            "body": "Your expertise. Your next chapter."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "scarlet-couture"
+      },
+      "brandKit": {
+        "name": "YOUR PRODUCT BRAND",
+        "primary": "#e9b7a7",
+        "secondary": "#850c22",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145712",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145712",
+    "sourceNumber": 9,
+    "sourceLabel": "Previous P009",
+    "catalogueNo": 63,
+    "name": "The Vermilion Form",
+    "category": "Fashion & personal business",
+    "niche": "Fashion & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "145712",
+      "individually composed",
+      "reference study",
+      "fashion & personal business",
+      "previous",
+      "Previous P009",
+      "The Vermilion Form",
+      "VERMILION"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A red upper-left masthead, narrow sculptural side stories and a large white italic lower feature on tactile plaster. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#a48b67",
+    "ink": "#fff1dc",
+    "accent": "#b52315",
+    "brand": "YOUR BUSINESS",
+    "hook": "Presence\nin full colour.",
+    "description": "Your style, your approach and your business story, expressed with confidence.",
+    "cta": "Discover the person behind the presence",
+    "script": "Meet the person behind our business. Your style, your approach and your business story, expressed with confidence. Discover the person behind the presence.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      39,
+      4.5,
+      18,
+      17.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145712",
+      "masthead": "VERMILION",
+      "kicker": "THE COLOUR OF CONFIDENCE",
+      "issue": "THE TAILORING EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE POWER\nOF A POINT OF VIEW",
+          "body": "Introduce your approach with intention."
+        },
+        {
+          "title": "SHAPED\nWITH PURPOSE",
+          "body": "The details behind a considered impression."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145712"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-009-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145712",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Vermilion Form",
+      "templateId": "previous:reference-editorial-145712",
+      "niche": "Fashion & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#a48b67",
+      "ink": "#fff1dc",
+      "accent": "#b52315",
+      "brand": "YOUR BUSINESS",
+      "hook": "Presence\nin full colour.",
+      "description": "Your style, your approach and your business story, expressed with confidence.",
+      "cta": "Discover the person behind the presence",
+      "script": "Meet the person behind our business. Your style, your approach and your business story, expressed with confidence. Discover the person behind the presence.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-009-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.99607703281027,
+        4.500000000000001,
+        18.006419400855922,
+        17.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.83,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 2.83,
+          "end": 8.86,
+          "text": "Your style, your approach and your business story, expressed with confidence."
+        },
+        {
+          "start": 8.86,
+          "end": 12,
+          "text": "Discover the person behind the presence."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145712",
+        "masthead": "VERMILION",
+        "kicker": "THE COLOUR OF CONFIDENCE",
+        "issue": "THE TAILORING EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE POWER\nOF A POINT OF VIEW",
+            "body": "Introduce your approach with intention."
+          },
+          {
+            "title": "SHAPED\nWITH PURPOSE",
+            "body": "The details behind a considered impression."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145712"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#b52315",
+        "secondary": "#a48b67",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145727",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145727",
+    "sourceNumber": 10,
+    "sourceLabel": "Previous P010",
+    "catalogueNo": 64,
+    "name": "The Red Directive",
+    "category": "Fashion & expertise",
+    "niche": "Fashion & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "145727",
+      "individually composed",
+      "reference study",
+      "fashion & expertise",
+      "previous",
+      "Previous P010",
+      "The Red Directive",
+      "DIRECTIVE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A huge black serif heading and compact red upper-left editorial statements around a dominant red-glove portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#d1d2cf",
+    "ink": "#1a1516",
+    "accent": "#b41826",
+    "brand": "YOUR BUSINESS",
+    "hook": "A point of view.\nAn unmistakable\nattitude.",
+    "description": "Introduce the business and the person who gives it direction.",
+    "cta": "Meet the mind behind the business",
+    "script": "Meet the person behind our business. Introduce the business and the person who gives it direction. Meet the mind behind the business.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      37.5,
+      21.5,
+      34.5,
+      32.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145727",
+      "masthead": "DIRECTIVE",
+      "kicker": "DEFINE YOUR OWN DIRECTION",
+      "issue": "THE ATTITUDE EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "DETAILS\nWITH INTENTION",
+          "body": "A considered introduction to your work."
+        },
+        {
+          "title": "YOUR NEXT\nSTATEMENT",
+          "body": "Share the perspective behind your business."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145727"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-010-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145727",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Red Directive",
+      "templateId": "previous:reference-editorial-145727",
+      "niche": "Fashion & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#d1d2cf",
+      "ink": "#1a1516",
+      "accent": "#b41826",
+      "brand": "YOUR BUSINESS",
+      "hook": "A point of view.\nAn unmistakable\nattitude.",
+      "description": "Introduce the business and the person who gives it direction.",
+      "cta": "Meet the mind behind the business",
+      "script": "Meet the person behind our business. Introduce the business and the person who gives it direction. Meet the mind behind the business.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-010-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.49554208273895,
+        21.5,
+        34.51230385164052,
+        32.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.3,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.3,
+          "end": 8.88,
+          "text": "Introduce the business and the person who gives it direction."
+        },
+        {
+          "start": 8.88,
+          "end": 12,
+          "text": "Meet the mind behind the business."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145727",
+        "masthead": "DIRECTIVE",
+        "kicker": "DEFINE YOUR OWN DIRECTION",
+        "issue": "THE ATTITUDE EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "DETAILS\nWITH INTENTION",
+            "body": "A considered introduction to your work."
+          },
+          {
+            "title": "YOUR NEXT\nSTATEMENT",
+            "body": "Share the perspective behind your business."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145727"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#b41826",
+        "secondary": "#d1d2cf",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145738",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145738",
+    "sourceNumber": 11,
+    "sourceLabel": "Previous P011",
+    "catalogueNo": 65,
+    "name": "The Quiet Command",
+    "category": "Leadership & personal business",
+    "niche": "Leadership & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "145738",
+      "individually composed",
+      "reference study",
+      "leadership & personal business",
+      "previous",
+      "Previous P011",
+      "The Quiet Command",
+      "COMMAND"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Black fine-serif branding above the window-lit portrait; a sparse white lower feature leaves the tailoring and belt visible. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#8b8981",
+    "ink": "#f4eee3",
+    "accent": "#191817",
+    "brand": "YOUR BUSINESS",
+    "hook": "Quiet\nconviction.",
+    "description": "The thinking and the experience behind a considered business.",
+    "cta": "Discover our point of view",
+    "script": "Meet the person behind our business. The thinking and the experience behind a considered business. Discover our point of view.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      36,
+      14,
+      23,
+      22
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145738",
+      "masthead": "COMMAND",
+      "kicker": "POISE / PURPOSE / PERSPECTIVE",
+      "issue": "THE WINDOW LIGHT EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A CONSIDERED\nAPPROACH",
+          "body": "Introduce your business and your expertise."
+        },
+        {
+          "title": "IN YOUR\nOWN WORDS",
+          "body": "Share the story behind your service."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145738"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-011-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145738",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Quiet Command",
+      "templateId": "previous:reference-editorial-145738",
+      "niche": "Leadership & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#8b8981",
+      "ink": "#f4eee3",
+      "accent": "#191817",
+      "brand": "YOUR BUSINESS",
+      "hook": "Quiet\nconviction.",
+      "description": "The thinking and the experience behind a considered business.",
+      "cta": "Discover our point of view",
+      "script": "Meet the person behind our business. The thinking and the experience behind a considered business. Discover our point of view.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-011-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        35.995007132667624,
+        14.000000000000002,
+        23.008202567760343,
+        22
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.48,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.48,
+          "end": 9.38,
+          "text": "The thinking and the experience behind a considered business."
+        },
+        {
+          "start": 9.38,
+          "end": 12,
+          "text": "Discover our point of view."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145738",
+        "masthead": "COMMAND",
+        "kicker": "POISE / PURPOSE / PERSPECTIVE",
+        "issue": "THE WINDOW LIGHT EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A CONSIDERED\nAPPROACH",
+            "body": "Introduce your business and your expertise."
+          },
+          {
+            "title": "IN YOUR\nOWN WORDS",
+            "body": "Share the story behind your service."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145738"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#191817",
+        "secondary": "#8b8981",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145755",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145755",
+    "sourceNumber": 12,
+    "sourceLabel": "Previous P012",
+    "catalogueNo": 66,
+    "name": "The Enduring Portrait",
+    "category": "Monochrome & identity",
+    "niche": "Monochrome & identity magazine",
+    "purpose": "service",
+    "tags": [
+      "145755",
+      "individually composed",
+      "reference study",
+      "monochrome & identity",
+      "previous",
+      "Previous P012",
+      "The Enduring Portrait",
+      "ENDURING"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Fine white top lettering, delicate side columns and a restrained centred lower story on a windswept monochrome portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#2c2c2c",
+    "ink": "#ffffff",
+    "accent": "#c7c7c3",
+    "brand": "YOUR BUSINESS",
+    "hook": "Beyond\nthe moment.",
+    "description": "A portrait of the person and the perspective behind the business.",
+    "cta": "Read the story behind the portrait",
+    "script": "Meet the person behind our business. A portrait of the person and the perspective behind the business. Read the story behind the portrait.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      38,
+      23,
+      30,
+      31
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145755",
+      "masthead": "ENDURING",
+      "kicker": "THE MONOCHROME BUSINESS EDIT",
+      "issue": "PERSON / PURPOSE / PRESENCE",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A DISTINCT\nPOINT OF VIEW",
+          "body": "Your work, expressed in your own way."
+        },
+        {
+          "title": "THE PERSON\nBEHIND THE NAME",
+          "body": "Meet the voice at the heart of your business."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145755"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-012-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145755",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Enduring Portrait",
+      "templateId": "previous:reference-editorial-145755",
+      "niche": "Monochrome & identity magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#2c2c2c",
+      "ink": "#ffffff",
+      "accent": "#c7c7c3",
+      "brand": "YOUR BUSINESS",
+      "hook": "Beyond\nthe moment.",
+      "description": "A portrait of the person and the perspective behind the business.",
+      "cta": "Read the story behind the portrait",
+      "script": "Meet the person behind our business. A portrait of the person and the perspective behind the business. Read the story behind the portrait.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-012-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.995720399429395,
+        23,
+        30.010699001426534,
+        31
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.18,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.18,
+          "end": 8.91,
+          "text": "A portrait of the person and the perspective behind the business."
+        },
+        {
+          "start": 8.91,
+          "end": 12,
+          "text": "Read the story behind the portrait."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145755",
+        "masthead": "ENDURING",
+        "kicker": "THE MONOCHROME BUSINESS EDIT",
+        "issue": "PERSON / PURPOSE / PRESENCE",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A DISTINCT\nPOINT OF VIEW",
+            "body": "Your work, expressed in your own way."
+          },
+          {
+            "title": "THE PERSON\nBEHIND THE NAME",
+            "body": "Meet the voice at the heart of your business."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145755"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#c7c7c3",
+        "secondary": "#2c2c2c",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-ivory-salon",
+    "sourceCollection": "previous",
+    "sourceId": "reference-ivory-salon",
+    "sourceNumber": 13,
+    "sourceLabel": "Previous P013",
+    "catalogueNo": 67,
+    "name": "The Ivory Society",
+    "category": "Luxury & lifestyle",
+    "niche": "Luxury & lifestyle magazine",
+    "purpose": "service",
+    "tags": [
+      "ivory-salon",
+      "individually composed",
+      "reference study",
+      "luxury & lifestyle",
+      "previous",
+      "Previous P013",
+      "The Ivory Society",
+      "SOCIETY"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the ivory evening-gown couch cover: a large medium portrait, warm physical depth and layered small typography around an elegant lower-left story. No product box.",
+    "reviewStatus": "selected",
+    "background": "#b6a18d",
+    "ink": "#2b201c",
+    "accent": "#825b2a",
+    "brand": "YOUR BUSINESS",
+    "hook": "The art of\nunderstatement.",
+    "description": "An elegant introduction to the business and its point of view.",
+    "cta": "Open your next chapter",
+    "script": "Meet the people behind our business. An elegant introduction to the business and its point of view. Open your next chapter. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      38,
+      18,
+      20,
+      21
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-ivory-salon",
+      "masthead": "SOCIETY",
+      "kicker": "POISE / PURPOSE / PERSONALITY",
+      "issue": "THE SALON EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "CONSIDERED\nFROM THE START",
+          "body": "The details behind a lasting first impression."
+        },
+        {
+          "title": "A SIGNATURE\nPERSPECTIVE",
+          "body": "Meet the person shaping your business story."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-ivory-salon"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-013-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-ivory-salon",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Ivory Society",
+      "templateId": "previous:reference-ivory-salon",
+      "niche": "Luxury & lifestyle magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#b6a18d",
+      "ink": "#2b201c",
+      "accent": "#825b2a",
+      "brand": "YOUR BUSINESS",
+      "hook": "The art of\nunderstatement.",
+      "description": "An elegant introduction to the business and its point of view.",
+      "cta": "Open your next chapter",
+      "script": "Meet the people behind our business. An elegant introduction to the business and its point of view. Open your next chapter. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-013-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.995720399429395,
+        18.000000000000004,
+        20.00713266761769,
+        21
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.82,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.82,
+          "end": 7.68,
+          "text": "An elegant introduction to the business and its point of view."
+        },
+        {
+          "start": 7.68,
+          "end": 9.49,
+          "text": "Open your next chapter."
+        },
+        {
+          "start": 9.49,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-ivory-salon",
+        "masthead": "SOCIETY",
+        "kicker": "POISE / PURPOSE / PERSONALITY",
+        "issue": "THE SALON EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "CONSIDERED\nFROM THE START",
+            "body": "The details behind a lasting first impression."
+          },
+          {
+            "title": "A SIGNATURE\nPERSPECTIVE",
+            "body": "Meet the person shaping your business story."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-ivory-salon"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#825b2a",
+        "secondary": "#b6a18d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-opera-velvet",
+    "sourceCollection": "previous",
+    "sourceId": "reference-opera-velvet",
+    "sourceNumber": 14,
+    "sourceLabel": "Previous P014",
+    "catalogueNo": 68,
+    "name": "The Velvet Opus",
+    "category": "Evening & velvet",
+    "niche": "Evening & velvet magazine",
+    "purpose": "service",
+    "tags": [
+      "evening & velvet",
+      "reference 145816",
+      "individually composed",
+      "previous",
+      "Previous P014",
+      "The Velvet Opus",
+      "OPERA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145816: a symmetrical camera-facing medium portrait, clear face and mouth, deep black curtains and oversized velvet folds. Small notes frame the shoulders; italic lower typography echoes the flowing couture. No product box.",
+    "reviewStatus": "selected",
+    "background": "#1a1119",
+    "ink": "#fff3e6",
+    "accent": "#c996a5",
+    "brand": "YOUR BUSINESS",
+    "hook": "An extraordinary\npoint of view.",
+    "description": "A story of expertise, expression and the business you are building.",
+    "cta": "Open your next chapter",
+    "script": "Meet the people behind our business. A story of expertise, expression and the business you are building. Open your next chapter. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      38.5,
+      10.2,
+      23,
+      21
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-opera-velvet",
+      "masthead": "OPERA",
+      "kicker": "THE PEOPLE BEHIND THE PRESENCE",
+      "issue": "COUTURE / BUSINESS / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE ART\nOF EXPRESSION",
+          "body": "The choices that give your business its own character."
+        },
+        {
+          "title": "PRESENCE\nWITH PURPOSE",
+          "body": "Meet the founder, the craft and the thinking behind it."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-opera-velvet"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-014-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-opera-velvet",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Velvet Opus",
+      "templateId": "previous:reference-opera-velvet",
+      "niche": "Evening & velvet magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#1a1119",
+      "ink": "#fff3e6",
+      "accent": "#c996a5",
+      "brand": "YOUR BUSINESS",
+      "hook": "An extraordinary\npoint of view.",
+      "description": "A story of expertise, expression and the business you are building.",
+      "cta": "Open your next chapter",
+      "script": "Meet the people behind our business. A story of expertise, expression and the business you are building. Open your next chapter. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-014-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.49589871611984,
+        10.2,
+        23.008202567760343,
+        21
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.68,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.68,
+          "end": 7.67,
+          "text": "A story of expertise, expression and the business you are building."
+        },
+        {
+          "start": 7.67,
+          "end": 9.39,
+          "text": "Open your next chapter."
+        },
+        {
+          "start": 9.39,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-opera-velvet",
+        "masthead": "OPERA",
+        "kicker": "THE PEOPLE BEHIND THE PRESENCE",
+        "issue": "COUTURE / BUSINESS / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE ART\nOF EXPRESSION",
+            "body": "The choices that give your business its own character."
+          },
+          {
+            "title": "PRESENCE\nWITH PURPOSE",
+            "body": "Meet the founder, the craft and the thinking behind it."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-opera-velvet"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#c996a5",
+        "secondary": "#1a1119",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-heirloom-gold",
+    "sourceCollection": "previous",
+    "sourceId": "reference-heirloom-gold",
+    "sourceNumber": 15,
+    "sourceLabel": "Previous P015",
+    "catalogueNo": 69,
+    "name": "Heirloom in Gold",
+    "category": "Culture & identity",
+    "niche": "Culture & identity magazine",
+    "purpose": "service",
+    "tags": [
+      "culture & identity",
+      "reference 145827",
+      "individually composed",
+      "previous",
+      "Previous P015",
+      "Heirloom in Gold",
+      "HEIRLOOM"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145827: a full-page close-up with a large protected speaking face. Selective gold jewellery remains part of the replacement photograph. The masthead stays above the forehead; narrow outer stories and a lower-right italic headline preserve the portrait. No product box.",
+    "reviewStatus": "selected",
+    "background": "#171819",
+    "ink": "#f4e8cd",
+    "accent": "#d5b25f",
+    "brand": "YOUR BUSINESS",
+    "hook": "Beyond\nthe expected.",
+    "description": "An enduring perspective. An unmistakable business story.",
+    "cta": "Discover the person behind the work",
+    "script": "Meet the people behind our business. An enduring perspective. An unmistakable business story. Discover the person behind the work. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      24,
+      12.5,
+      44,
+      52.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-heirloom-gold",
+      "masthead": "HEIRLOOM",
+      "kicker": "IDENTITY / CRAFT / CONTINUITY",
+      "issue": "THE GOLD ISSUE / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE ELEGANCE\nOF IDENTITY",
+          "body": "Your roots, your experience and the work they inspire."
+        },
+        {
+          "title": "DETAILS\nWITH MEANING",
+          "body": "Introduce the thinking behind your signature approach."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-heirloom-gold"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-015-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-heirloom-gold",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Heirloom in Gold",
+      "templateId": "previous:reference-heirloom-gold",
+      "niche": "Culture & identity magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#171819",
+      "ink": "#f4e8cd",
+      "accent": "#d5b25f",
+      "brand": "YOUR BUSINESS",
+      "hook": "Beyond\nthe expected.",
+      "description": "An enduring perspective. An unmistakable business story.",
+      "cta": "Discover the person behind the work",
+      "script": "Meet the people behind our business. An enduring perspective. An unmistakable business story. Discover the person behind the work. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-015-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        23.990727532097004,
+        12.5,
+        44.01569186875892,
+        52.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.67,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.67,
+          "end": 4.45,
+          "text": "An enduring perspective."
+        },
+        {
+          "start": 4.45,
+          "end": 6.75,
+          "text": "An unmistakable business story."
+        },
+        {
+          "start": 6.75,
+          "end": 9.41,
+          "text": "Discover the person behind the work."
+        },
+        {
+          "start": 9.41,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-heirloom-gold",
+        "masthead": "HEIRLOOM",
+        "kicker": "IDENTITY / CRAFT / CONTINUITY",
+        "issue": "THE GOLD ISSUE / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE ELEGANCE\nOF IDENTITY",
+            "body": "Your roots, your experience and the work they inspire."
+          },
+          {
+            "title": "DETAILS\nWITH MEANING",
+            "body": "Introduce the thinking behind your signature approach."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-heirloom-gold"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#d5b25f",
+        "secondary": "#171819",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145841",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145841",
+    "sourceNumber": 16,
+    "sourceLabel": "Previous P016",
+    "catalogueNo": 70,
+    "name": "The Gilded Walk",
+    "category": "Eveningwear & runway",
+    "niche": "Eveningwear & runway magazine",
+    "purpose": "promotion",
+    "tags": [
+      "145841",
+      "individually composed",
+      "reference study",
+      "eveningwear & runway",
+      "previous",
+      "Previous P016",
+      "The Gilded Walk",
+      "GILDED"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large gold masthead and spare side-story stacks frame the complete gown, with a lower-right collection feature. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#0a0a0a",
+    "ink": "#f5e8c5",
+    "accent": "#ba9552",
+    "brand": "YOUR COLLECTION BRAND",
+    "hook": "A moment\nin the making.",
+    "description": "Discover the craft and the person behind your evening collection.",
+    "cta": "Step into the collection",
+    "script": "Meet the person behind our business. Discover the craft and the person behind your evening collection. Step into the collection.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      45,
+      9,
+      11,
+      12
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145841",
+      "masthead": "GILDED",
+      "kicker": "THE EVENING COLLECTION EDIT",
+      "issue": "BLACK / GOLD / MOVEMENT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE COLLECTION\nAFTER DARK",
+          "body": "Introduce your collection and its character."
+        },
+        {
+          "title": "BEHIND\nTHE FINISH",
+          "body": "The details that shape your design."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145841"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-016-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145841",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Gilded Walk",
+      "templateId": "previous:reference-editorial-145841",
+      "niche": "Eveningwear & runway magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#0a0a0a",
+      "ink": "#f5e8c5",
+      "accent": "#ba9552",
+      "brand": "YOUR COLLECTION BRAND",
+      "hook": "A moment\nin the making.",
+      "description": "Discover the craft and the person behind your evening collection.",
+      "cta": "Step into the collection",
+      "script": "Meet the person behind our business. Discover the craft and the person behind your evening collection. Step into the collection.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-016-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.998216833095576,
+        9.000000000000002,
+        11.00392296718973,
+        12
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.43,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.43,
+          "end": 9.62,
+          "text": "Discover the craft and the person behind your evening collection."
+        },
+        {
+          "start": 9.62,
+          "end": 12,
+          "text": "Step into the collection."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145841",
+        "masthead": "GILDED",
+        "kicker": "THE EVENING COLLECTION EDIT",
+        "issue": "BLACK / GOLD / MOVEMENT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE COLLECTION\nAFTER DARK",
+            "body": "Introduce your collection and its character."
+          },
+          {
+            "title": "BEHIND\nTHE FINISH",
+            "body": "The details that shape your design."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145841"
+      },
+      "brandKit": {
+        "name": "YOUR COLLECTION BRAND",
+        "primary": "#ba9552",
+        "secondary": "#0a0a0a",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-cultural-authority",
+    "sourceCollection": "previous",
+    "sourceId": "reference-cultural-authority",
+    "sourceNumber": 17,
+    "sourceLabel": "Previous P017",
+    "catalogueNo": 71,
+    "name": "Legacy in Gold",
+    "category": "Culture & identity",
+    "niche": "Culture & identity magazine",
+    "purpose": "service",
+    "tags": [
+      "gold-heritage",
+      "individually composed",
+      "reference study",
+      "culture & identity",
+      "previous",
+      "Previous P017",
+      "Legacy in Gold",
+      "LEGACY"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the black-and-yellow headwrap cover: bold upper lettering, a prominent camera-facing founder, stacked left emphasis and small contrasting editorial notes. No product box.",
+    "reviewStatus": "selected",
+    "background": "#171211",
+    "ink": "#fff2cc",
+    "accent": "#f6bf29",
+    "brand": "YOUR BUSINESS",
+    "hook": "CULTURE.\nCRAFT.\nCOMMAND.",
+    "description": "Build a business story that reflects your own identity.",
+    "cta": "Meet the founder",
+    "script": "Meet the people behind our business. Build a business story that reflects your own identity. Meet the founder. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      39,
+      25,
+      23,
+      21
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-cultural-authority",
+      "masthead": "LEGACY",
+      "kicker": "A VOICE WITH A POINT OF VIEW",
+      "issue": "THE IDENTITY ISSUE / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE VISION\nBEHIND IT",
+          "body": "Introduce your business and the decisions that shape it."
+        },
+        {
+          "title": "ROOTED.\nREIMAGINED.",
+          "body": "Your story, your expertise and your next chapter."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-cultural-authority"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-017-v3.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-cultural-authority",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Legacy in Gold",
+      "templateId": "previous:reference-cultural-authority",
+      "niche": "Culture & identity magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#171211",
+      "ink": "#fff2cc",
+      "accent": "#f6bf29",
+      "brand": "YOUR BUSINESS",
+      "hook": "CULTURE.\nCRAFT.\nCOMMAND.",
+      "description": "Build a business story that reflects your own identity.",
+      "cta": "Meet the founder",
+      "script": "Meet the people behind our business. Build a business story that reflects your own identity. Meet the founder. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-017-v3.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.99607703281027,
+        25,
+        23.008202567760343,
+        21
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.09,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.09,
+          "end": 7.8,
+          "text": "Build a business story that reflects your own identity."
+        },
+        {
+          "start": 7.8,
+          "end": 9.26,
+          "text": "Meet the founder."
+        },
+        {
+          "start": 9.26,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-cultural-authority",
+        "masthead": "LEGACY",
+        "kicker": "A VOICE WITH A POINT OF VIEW",
+        "issue": "THE IDENTITY ISSUE / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE VISION\nBEHIND IT",
+            "body": "Introduce your business and the decisions that shape it."
+          },
+          {
+            "title": "ROOTED.\nREIMAGINED.",
+            "body": "Your story, your expertise and your next chapter."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-cultural-authority"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#f6bf29",
+        "secondary": "#171211",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145447",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145447",
+    "sourceNumber": 18,
+    "sourceLabel": "Previous P018",
+    "catalogueNo": 72,
+    "name": "The Velvet Reveal",
+    "category": "Culture & personal brand",
+    "niche": "Culture & personal brand magazine",
+    "purpose": "service",
+    "tags": [
+      "145447",
+      "individually composed",
+      "reference study",
+      "culture & personal brand",
+      "previous",
+      "Previous P018",
+      "The Velvet Reveal",
+      "REVEAL"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large red heading and right-curtain labels lead into a central confidence statement and three compact lower columns. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#183c42",
+    "ink": "#ede8dc",
+    "accent": "#d33d43",
+    "brand": "YOUR BUSINESS",
+    "hook": "CONFIDENCE,\nIN YOUR OWN WORDS.",
+    "description": "Meet the person and the perspective behind a distinctive business.",
+    "cta": "Discover the voice behind the vision",
+    "script": "Meet the person behind our business. Meet the person and the perspective behind a distinctive business. Discover the voice behind the vision.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      24,
+      20,
+      34,
+      34
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145447",
+      "masthead": "REVEAL",
+      "kicker": "THE CONFIDENCE BUSINESS EDIT",
+      "issue": "IDENTITY / EXPRESSION / VOICE",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE PERSON\nBEHIND THE PRESENCE",
+          "body": "Introduce the roots of your business story."
+        },
+        {
+          "title": "A WORLD\nOF YOUR OWN",
+          "body": "Share your approach, your work and your direction."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145447"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-018-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145447",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Velvet Reveal",
+      "templateId": "previous:reference-editorial-145447",
+      "niche": "Culture & personal brand magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#183c42",
+      "ink": "#ede8dc",
+      "accent": "#d33d43",
+      "brand": "YOUR BUSINESS",
+      "hook": "CONFIDENCE,\nIN YOUR OWN WORDS.",
+      "description": "Meet the person and the perspective behind a distinctive business.",
+      "cta": "Discover the voice behind the vision",
+      "script": "Meet the person behind our business. Meet the person and the perspective behind a distinctive business. Discover the voice behind the vision.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-018-v2.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        23.990727532097004,
+        20,
+        34.01212553495007,
+        34
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.11,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.11,
+          "end": 8.8,
+          "text": "Meet the person and the perspective behind a distinctive business."
+        },
+        {
+          "start": 8.8,
+          "end": 12,
+          "text": "Discover the voice behind the vision."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145447",
+        "masthead": "REVEAL",
+        "kicker": "THE CONFIDENCE BUSINESS EDIT",
+        "issue": "IDENTITY / EXPRESSION / VOICE",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE PERSON\nBEHIND THE PRESENCE",
+            "body": "Introduce the roots of your business story."
+          },
+          {
+            "title": "A WORLD\nOF YOUR OWN",
+            "body": "Share your approach, your work and your direction."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145447"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#d33d43",
+        "secondary": "#183c42",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145514",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145514",
+    "sourceNumber": 19,
+    "sourceLabel": "Previous P019",
+    "catalogueNo": 73,
+    "name": "The Paper Perspective",
+    "category": "Editorial & creative business",
+    "niche": "Editorial & creative business magazine",
+    "purpose": "service",
+    "tags": [
+      "145514",
+      "individually composed",
+      "reference study",
+      "editorial & creative business",
+      "previous",
+      "Previous P019",
+      "The Paper Perspective",
+      "PERSPECTIVE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An oversized black masthead, red italic annotation and tall left story complement the complete red suit and torn-paper set. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#eeeae4",
+    "ink": "#171717",
+    "accent": "#9a1420",
+    "brand": "YOUR BUSINESS",
+    "hook": "Your own\npoint of\nview.",
+    "description": "A thoughtful introduction to your business and the person behind it.",
+    "cta": "Open a different perspective",
+    "script": "Meet the person behind our business. A thoughtful introduction to your business and the person behind it. Open a different perspective.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      40,
+      15,
+      14,
+      13
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145514",
+      "masthead": "PERSPECTIVE",
+      "kicker": "The considered business edit",
+      "issue": "PAPER / POISE / PURPOSE",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE WORK\nBEHIND THE WORDS",
+          "body": "Introduce the thinking that informs your practice."
+        },
+        {
+          "title": "A STORY\nWITH SUBSTANCE",
+          "body": "Share the details behind your approach."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145514"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-019-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145514",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Paper Perspective",
+      "templateId": "previous:reference-editorial-145514",
+      "niche": "Editorial & creative business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#eeeae4",
+      "ink": "#171717",
+      "accent": "#9a1420",
+      "brand": "YOUR BUSINESS",
+      "hook": "Your own\npoint of\nview.",
+      "description": "A thoughtful introduction to your business and the person behind it.",
+      "cta": "Open a different perspective",
+      "script": "Meet the person behind our business. A thoughtful introduction to your business and the person behind it. Open a different perspective.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-019-v2.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        39.99643366619116,
+        15,
+        14.004992867332383,
+        13
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.38,
+          "text": "A thoughtful introduction to your business and the person behind it."
+        },
+        {
+          "start": 9.38,
+          "end": 12,
+          "text": "Open a different perspective."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145514",
+        "masthead": "PERSPECTIVE",
+        "kicker": "The considered business edit",
+        "issue": "PAPER / POISE / PURPOSE",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE WORK\nBEHIND THE WORDS",
+            "body": "Introduce the thinking that informs your practice."
+          },
+          {
+            "title": "A STORY\nWITH SUBSTANCE",
+            "body": "Share the details behind your approach."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145514"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#9a1420",
+        "secondary": "#eeeae4",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-145527",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-145527",
+    "sourceNumber": 20,
+    "sourceLabel": "Previous P020",
+    "catalogueNo": 74,
+    "name": "The Considered Edit",
+    "category": "Editorial & creative business",
+    "niche": "Editorial & creative business magazine",
+    "purpose": "service",
+    "tags": [
+      "145527",
+      "individually composed",
+      "reference study",
+      "editorial & creative business",
+      "previous",
+      "Previous P020",
+      "The Considered Edit",
+      "CONSIDERED"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A cream editorial grid, tall left headline and secondary eye/fabric detail windows surround a continuous full-page portrait. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#f0ede5",
+    "ink": "#141414",
+    "accent": "#a99478",
+    "brand": "YOUR BUSINESS",
+    "hook": "A modern\npoint of\nview.",
+    "description": "Introduce the ideas and the person at the centre of your creative practice.",
+    "cta": "Take a closer look",
+    "script": "Meet the person behind our business. Introduce the ideas and the person at the centre of your creative practice. Take a closer look.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      48,
+      19,
+      31,
+      30
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-145527",
+      "masthead": "CONSIDERED",
+      "kicker": "A JOURNAL OF WORK & PERSPECTIVE",
+      "issue": "THE EDITORIAL BUSINESS ISSUE",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "IN THE\nDETAIL",
+          "body": "The elements that give your work its character."
+        },
+        {
+          "title": "SMALL CHOICES.\nA CLEAR SIGNATURE.",
+          "body": "Share the thought behind your approach."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-145527"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-020-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-145527",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Considered Edit",
+      "templateId": "previous:reference-editorial-145527",
+      "niche": "Editorial & creative business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#f0ede5",
+      "ink": "#141414",
+      "accent": "#a99478",
+      "brand": "YOUR BUSINESS",
+      "hook": "A modern\npoint of\nview.",
+      "description": "Introduce the ideas and the person at the centre of your creative practice.",
+      "cta": "Take a closer look",
+      "script": "Meet the person behind our business. Introduce the ideas and the person at the centre of your creative practice. Take a closer look.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-020-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        47.99928673323823,
+        19,
+        31.01105563480742,
+        30
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.32,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.32,
+          "end": 10.24,
+          "text": "Introduce the ideas and the person at the centre of your creative practice."
+        },
+        {
+          "start": 10.24,
+          "end": 12,
+          "text": "Take a closer look."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-145527",
+        "masthead": "CONSIDERED",
+        "kicker": "A JOURNAL OF WORK & PERSPECTIVE",
+        "issue": "THE EDITORIAL BUSINESS ISSUE",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "IN THE\nDETAIL",
+            "body": "The elements that give your work its character."
+          },
+          {
+            "title": "SMALL CHOICES.\nA CLEAR SIGNATURE.",
+            "body": "Share the thought behind your approach."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-145527"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#a99478",
+        "secondary": "#f0ede5",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-rose-window",
+    "sourceCollection": "previous",
+    "sourceId": "reference-rose-window",
+    "sourceNumber": 21,
+    "sourceLabel": "Previous P021",
+    "catalogueNo": 75,
+    "name": "Rosé Reverie",
+    "category": "Beauty & cosmetics",
+    "niche": "Beauty & cosmetics magazine",
+    "purpose": "service",
+    "tags": [
+      "beauty & cosmetics",
+      "reference 145543",
+      "individually composed",
+      "previous",
+      "Previous P021",
+      "Rosé Reverie",
+      "ROSÉ"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145543: a dominant camera-facing beauty portrait, patterned window light and layered rose textures. Narrow side stories stay outside the face; a broad, elegant lower headline rests on the tulle. No product box.",
+    "reviewStatus": "selected",
+    "background": "#733747",
+    "ink": "#fff1e9",
+    "accent": "#f7abc0",
+    "brand": "YOUR BUSINESS",
+    "hook": "ELEGANCE.\nON YOUR TERMS.",
+    "description": "The person, the purpose and the care behind your work.",
+    "cta": "Discover the story behind the glow",
+    "script": "Meet the people behind our business. The person, the purpose and the care behind your work. Discover the story behind the glow. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      37.5,
+      24,
+      27,
+      26
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-rose-window",
+      "masthead": "ROSÉ",
+      "kicker": "THE BEAUTY OF A DISTINCT POINT OF VIEW",
+      "issue": "THE ROSE EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A SIGNATURE\nPOINT OF VIEW",
+          "body": "The details that make your business feel unmistakably yours."
+        },
+        {
+          "title": "BEAUTY\nWITH PURPOSE",
+          "body": "Introduce your expertise, your approach and your next chapter."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-rose-window"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-021-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-rose-window",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Rosé Reverie",
+      "templateId": "previous:reference-rose-window",
+      "niche": "Beauty & cosmetics magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#733747",
+      "ink": "#fff1e9",
+      "accent": "#f7abc0",
+      "brand": "YOUR BUSINESS",
+      "hook": "ELEGANCE.\nON YOUR TERMS.",
+      "description": "The person, the purpose and the care behind your work.",
+      "cta": "Discover the story behind the glow",
+      "script": "Meet the people behind our business. The person, the purpose and the care behind your work. Discover the story behind the glow. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-021-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.49554208273895,
+        24.000000000000004,
+        27.00962910128388,
+        26
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.7,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.7,
+          "end": 6.75,
+          "text": "The person, the purpose and the care behind your work."
+        },
+        {
+          "start": 6.75,
+          "end": 9.38,
+          "text": "Discover the story behind the glow."
+        },
+        {
+          "start": 9.38,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-rose-window",
+        "masthead": "ROSÉ",
+        "kicker": "THE BEAUTY OF A DISTINCT POINT OF VIEW",
+        "issue": "THE ROSE EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A SIGNATURE\nPOINT OF VIEW",
+            "body": "The details that make your business feel unmistakably yours."
+          },
+          {
+            "title": "BEAUTY\nWITH PURPOSE",
+            "body": "Introduce your expertise, your approach and your next chapter."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-rose-window"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#f7abc0",
+        "secondary": "#733747",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-rouge-leather",
+    "sourceCollection": "previous",
+    "sourceId": "reference-rouge-leather",
+    "sourceNumber": 22,
+    "sourceLabel": "Previous P022",
+    "catalogueNo": 76,
+    "name": "The Rouge Statement",
+    "category": "Fashion & atelier",
+    "niche": "Fashion & atelier magazine",
+    "purpose": "promotion",
+    "tags": [
+      "fashion & atelier",
+      "reference 145555",
+      "individually composed",
+      "previous",
+      "Previous P022",
+      "The Rouge Statement",
+      "ROUGE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 145555: a deliberate large medium beauty portrait, visible lips and rich red satin depth. A condensed left-hand declaration contrasts with a wide serif masthead and lower black-leather storytelling. No separate product box.",
+    "reviewStatus": "selected",
+    "background": "#8d001c",
+    "ink": "#fff6ed",
+    "accent": "#f43f57",
+    "brand": "YOUR COLLECTION",
+    "hook": "THE\nBOLD\nBUSINESS.",
+    "description": "A collection with a point of view. A founder with something to say.",
+    "cta": "Discover the signature collection",
+    "script": "Meet the people behind our business. A collection with a point of view. A founder with something to say. Discover the signature collection. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      36,
+      14,
+      29,
+      25
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-rouge-leather",
+      "masthead": "ROUGE",
+      "kicker": "STYLE / SUBSTANCE / A SIGNATURE VOICE",
+      "issue": "THE STATEMENT ISSUE / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "CONFIDENCE\nIN THE CRAFT",
+          "body": "Introduce the choices that make your collection distinctive."
+        },
+        {
+          "title": "NEW SEASON.\nNEW ENERGY.",
+          "body": "The ideas and the person behind what comes next."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-rouge-leather"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-022-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-rouge-leather",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Rouge Statement",
+      "templateId": "previous:reference-rouge-leather",
+      "niche": "Fashion & atelier magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#8d001c",
+      "ink": "#fff6ed",
+      "accent": "#f43f57",
+      "brand": "YOUR COLLECTION",
+      "hook": "THE\nBOLD\nBUSINESS.",
+      "description": "A collection with a point of view. A founder with something to say.",
+      "cta": "Discover the signature collection",
+      "script": "Meet the people behind our business. A collection with a point of view. A founder with something to say. Discover the signature collection. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-022-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        35.995007132667624,
+        14.000000000000002,
+        29.010342368045652,
+        25
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.52,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.52,
+          "end": 4.91,
+          "text": "A collection with a point of view."
+        },
+        {
+          "start": 4.91,
+          "end": 7.16,
+          "text": "A founder with something to say."
+        },
+        {
+          "start": 7.16,
+          "end": 9.55,
+          "text": "Discover the signature collection."
+        },
+        {
+          "start": 9.55,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-rouge-leather",
+        "masthead": "ROUGE",
+        "kicker": "STYLE / SUBSTANCE / A SIGNATURE VOICE",
+        "issue": "THE STATEMENT ISSUE / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "CONFIDENCE\nIN THE CRAFT",
+            "body": "Introduce the choices that make your collection distinctive."
+          },
+          {
+            "title": "NEW SEASON.\nNEW ENERGY.",
+            "body": "The ideas and the person behind what comes next."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-rouge-leather"
+      },
+      "brandKit": {
+        "name": "YOUR COLLECTION",
+        "primary": "#f43f57",
+        "secondary": "#8d001c",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:midnight-gold",
+    "sourceCollection": "previous",
+    "sourceId": "midnight-gold",
+    "sourceNumber": 24,
+    "sourceLabel": "Previous P024",
+    "catalogueNo": 77,
+    "name": "The Midnight Icon",
+    "category": "Founders & luxury",
+    "niche": "Founder magazine",
+    "purpose": "service",
+    "tags": [
+      "black",
+      "gold",
+      "gala",
+      "luxury",
+      "leadership",
+      "previous",
+      "Previous P024",
+      "The Midnight Icon",
+      "ICONIC"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#17120f",
+    "ink": "#ead4a1",
+    "accent": "#cfad62",
+    "brand": "YOUR BUSINESS",
+    "hook": "PRESENCE\nWITH PURPOSE.",
+    "description": "The founder, the vision and the decisions shaping the business.",
+    "cta": "Discover our story",
+    "script": "Meet the people behind your business. The founder, the vision and the decisions shaping the business. Discover our story. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      40,
+      22,
+      18,
+      17
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "ICONIC",
+      "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE VISION\nBEHIND IT",
+          "body": "An introduction to the person and the purpose."
+        },
+        {
+          "title": "A BUSINESS\nWITH A VOICE",
+          "body": "Your expertise. Your next chapter."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "midnight-gold"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-024-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:midnight-gold",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Midnight Icon",
+      "templateId": "previous:midnight-gold",
+      "niche": "Founder magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#17120f",
+      "ink": "#ead4a1",
+      "accent": "#cfad62",
+      "brand": "YOUR BUSINESS",
+      "hook": "PRESENCE\nWITH PURPOSE.",
+      "description": "The founder, the vision and the decisions shaping the business.",
+      "cta": "Discover our story",
+      "script": "Meet the people behind your business. The founder, the vision and the decisions shaping the business. Discover our story. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-024-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        39.99643366619116,
+        22,
+        18.00641940085592,
+        17
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.57,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.57,
+          "end": 6.94,
+          "text": "The founder, the vision and the decisions shaping the business."
+        },
+        {
+          "start": 6.94,
+          "end": 8.26,
+          "text": "Discover our story."
+        },
+        {
+          "start": 8.26,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "ICONIC",
+        "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE VISION\nBEHIND IT",
+            "body": "An introduction to the person and the purpose."
+          },
+          {
+            "title": "A BUSINESS\nWITH A VOICE",
+            "body": "Your expertise. Your next chapter."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "midnight-gold"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#cfad62",
+        "secondary": "#17120f",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-blue-lounge",
+    "sourceCollection": "previous",
+    "sourceId": "reference-blue-lounge",
+    "sourceNumber": 25,
+    "sourceLabel": "Previous P025",
+    "catalogueNo": 78,
+    "name": "Nocturne in Blue",
+    "category": "Evening & velvet",
+    "niche": "Evening & velvet magazine",
+    "purpose": "service",
+    "tags": [
+      "sapphire-lounge",
+      "individually composed",
+      "reference study",
+      "evening & velvet",
+      "previous",
+      "Previous P025",
+      "Nocturne in Blue",
+      "NOCTURNE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the blue faux-fur seated cover: the complete portrait leads, with restrained narrow notes at the edges and ample photographic breathing room. No product box.",
+    "reviewStatus": "selected",
+    "background": "#081e32",
+    "ink": "#f4ecdf",
+    "accent": "#b0cee9",
+    "brand": "YOUR BUSINESS",
+    "hook": "Quiet\nmagnetism.",
+    "description": "A portrait of the person, the purpose and the business.",
+    "cta": "Discover the story",
+    "script": "Meet the people behind our business. A portrait of the person, the purpose and the business. Discover the story. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      34,
+      18,
+      14,
+      13
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-blue-lounge",
+      "masthead": "NOCTURNE",
+      "kicker": "THE ART OF PRESENCE",
+      "issue": "THE BLUE EDITION / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "BEYOND\nTHE EXPECTED",
+          "body": "Introduce the perspective behind your work."
+        },
+        {
+          "title": "CONFIDENCE\nIN THE DETAILS",
+          "body": "Your expertise, expressed with intention."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-blue-lounge"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-025-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-blue-lounge",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Nocturne in Blue",
+      "templateId": "previous:reference-blue-lounge",
+      "niche": "Evening & velvet magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#081e32",
+      "ink": "#f4ecdf",
+      "accent": "#b0cee9",
+      "brand": "YOUR BUSINESS",
+      "hook": "Quiet\nmagnetism.",
+      "description": "A portrait of the person, the purpose and the business.",
+      "cta": "Discover the story",
+      "script": "Meet the people behind our business. A portrait of the person, the purpose and the business. Discover the story. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-025-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        33.99429386590585,
+        18.000000000000004,
+        14.004992867332383,
+        13
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.04,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.04,
+          "end": 7.68,
+          "text": "A portrait of the person, the purpose and the business."
+        },
+        {
+          "start": 7.68,
+          "end": 9.29,
+          "text": "Discover the story."
+        },
+        {
+          "start": 9.29,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-blue-lounge",
+        "masthead": "NOCTURNE",
+        "kicker": "THE ART OF PRESENCE",
+        "issue": "THE BLUE EDITION / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "BEYOND\nTHE EXPECTED",
+            "body": "Introduce the perspective behind your work."
+          },
+          {
+            "title": "CONFIDENCE\nIN THE DETAILS",
+            "body": "Your expertise, expressed with intention."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-blue-lounge"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#b0cee9",
+        "secondary": "#081e32",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-aurelle-duality",
+    "sourceCollection": "previous",
+    "sourceId": "reference-aurelle-duality",
+    "sourceNumber": 26,
+    "sourceLabel": "Previous P026",
+    "catalogueNo": 79,
+    "name": "The Aurelle Vision",
+    "category": "Surreal & sculptural",
+    "niche": "Surreal & sculptural magazine",
+    "purpose": "service",
+    "tags": [
+      "surreal & sculptural",
+      "reference 130248",
+      "individually composed",
+      "previous",
+      "Previous P026",
+      "The Aurelle Vision",
+      "AURELLE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 130248: a two-scale editorial composition, the camera-facing blue-gown founder standing complete in the foreground. That foreground face is the speaker; the oversized grayscale profile is part of the background. Type follows the outer edges and lower gown without covering the speaking face. No product box.",
+    "reviewStatus": "selected",
+    "background": "#073f43",
+    "ink": "#fff1d4",
+    "accent": "#d5b264",
+    "brand": "YOUR BUSINESS",
+    "hook": "VISION,\nAMPLIFIED.",
+    "description": "Ideas with presence. A business with a point of view.",
+    "cta": "Discover the story in full",
+    "script": "Meet the people behind our business. Ideas with presence. A business with a point of view. Discover the story in full. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      54.5,
+      8.2,
+      10,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-aurelle-duality",
+      "masthead": "AURELLE",
+      "kicker": "A DIFFERENT SCALE OF EXPRESSION",
+      "issue": "TEAL / GOLD / VISION",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE BIGGER\nPICTURE",
+          "body": "Introduce the ambition and the expertise behind your work."
+        },
+        {
+          "title": "SHAPED BY\nINTENTION",
+          "body": "The considered details that make your business yours."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-aurelle-duality"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-026-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-aurelle-duality",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Aurelle Vision",
+      "templateId": "previous:reference-aurelle-duality",
+      "niche": "Surreal & sculptural magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#073f43",
+      "ink": "#fff1d4",
+      "accent": "#d5b264",
+      "brand": "YOUR BUSINESS",
+      "hook": "VISION,\nAMPLIFIED.",
+      "description": "Ideas with presence. A business with a point of view.",
+      "cta": "Discover the story in full",
+      "script": "Meet the people behind our business. Ideas with presence. A business with a point of view. Discover the story in full. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-026-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        54.50160485021398,
+        8.200000000000001,
+        10.003566333808845,
+        11
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.88,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.88,
+          "end": 4.48,
+          "text": "Ideas with presence."
+        },
+        {
+          "start": 4.48,
+          "end": 7.04,
+          "text": "A business with a point of view."
+        },
+        {
+          "start": 7.04,
+          "end": 9.2,
+          "text": "Discover the story in full."
+        },
+        {
+          "start": 9.2,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-aurelle-duality",
+        "masthead": "AURELLE",
+        "kicker": "A DIFFERENT SCALE OF EXPRESSION",
+        "issue": "TEAL / GOLD / VISION",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE BIGGER\nPICTURE",
+            "body": "Introduce the ambition and the expertise behind your work."
+          },
+          {
+            "title": "SHAPED BY\nINTENTION",
+            "body": "The considered details that make your business yours."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-aurelle-duality"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#d5b264",
+        "secondary": "#073f43",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-130411",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-130411",
+    "sourceNumber": 27,
+    "sourceLabel": "Previous P027",
+    "catalogueNo": 80,
+    "name": "The Creative Multiplier",
+    "category": "Creative & digital services",
+    "niche": "Creative & digital services magazine",
+    "purpose": "service",
+    "tags": [
+      "130411",
+      "individually composed",
+      "reference study",
+      "creative & digital services",
+      "previous",
+      "Previous P027",
+      "The Creative Multiplier",
+      "MAKER"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Huge pale upper lettering and a dominant black lower feature with a cyan letter highlight complement the large founder and peripheral tools. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#dbdddc",
+    "ink": "#101010",
+    "accent": "#12bce3",
+    "brand": "YOUR BUSINESS",
+    "hook": "The work,\nmultiplied.",
+    "description": "Your ideas, your tools and the thinking behind the finished work.",
+    "cta": "Meet the creative mind behind your business",
+    "script": "Meet the person behind our business. Your ideas, your tools and the thinking behind the finished work. Meet the creative mind behind your business.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      40,
+      17,
+      20,
+      22
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-130411",
+      "masthead": "MAKER",
+      "kicker": "THE PERSON BEHIND THE POSSIBILITIES",
+      "issue": "THE CREATIVE SERVICE EDIT / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "AN IDEA\nTAKES SHAPE",
+          "body": "Introduce your process and your projects."
+        },
+        {
+          "title": "MORE THAN\nA FINISHED RESULT",
+          "body": "The person and the approach behind your service."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-130411"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-027-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-130411",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Creative Multiplier",
+      "templateId": "previous:reference-editorial-130411",
+      "niche": "Creative & digital services magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#dbdddc",
+      "ink": "#101010",
+      "accent": "#12bce3",
+      "brand": "YOUR BUSINESS",
+      "hook": "The work,\nmultiplied.",
+      "description": "Your ideas, your tools and the thinking behind the finished work.",
+      "cta": "Meet the creative mind behind your business",
+      "script": "Meet the person behind our business. Your ideas, your tools and the thinking behind the finished work. Meet the creative mind behind your business.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-027-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        39.99643366619116,
+        17,
+        20.00713266761769,
+        22
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.98,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 2.98,
+          "end": 8.36,
+          "text": "Your ideas, your tools and the thinking behind the finished work."
+        },
+        {
+          "start": 8.36,
+          "end": 12,
+          "text": "Meet the creative mind behind your business."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-130411",
+        "masthead": "MAKER",
+        "kicker": "THE PERSON BEHIND THE POSSIBILITIES",
+        "issue": "THE CREATIVE SERVICE EDIT / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "AN IDEA\nTAKES SHAPE",
+            "body": "Introduce your process and your projects."
+          },
+          {
+            "title": "MORE THAN\nA FINISHED RESULT",
+            "body": "The person and the approach behind your service."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-130411"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#12bce3",
+        "secondary": "#dbdddc",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-130422",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-130422",
+    "sourceNumber": 28,
+    "sourceLabel": "Previous P028",
+    "catalogueNo": 81,
+    "name": "The Work in Circulation",
+    "category": "Portfolio & editorial",
+    "niche": "Portfolio & editorial magazine",
+    "purpose": "service",
+    "tags": [
+      "130422",
+      "individually composed",
+      "reference study",
+      "portfolio & editorial",
+      "previous",
+      "Previous P028",
+      "The Work in Circulation",
+      "CIRCULATION"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A sparse top masthead and strong open-side statement leave the complete pinstripe founder and floating magazine pages prominent. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#e6e7e5",
+    "ink": "#1d1b1b",
+    "accent": "#7c2237",
+    "brand": "YOUR BUSINESS",
+    "hook": "Your work.\nIn every\nchapter.",
+    "description": "Bring the stories and the projects behind your business into view.",
+    "cta": "Explore the work behind the pages",
+    "script": "Meet the person behind our business. Bring the stories and the projects behind your business into view. Explore the work behind the pages.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      43,
+      8,
+      10,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-130422",
+      "masthead": "CIRCULATION",
+      "kicker": "A PORTFOLIO WITH A POINT OF VIEW",
+      "issue": "THE WORK / THE PERSON / THE STORY",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE PAGES\nOF YOUR PRACTICE",
+          "body": "Introduce the work that shapes your business."
+        },
+        {
+          "title": "A PERSONAL\nPERSPECTIVE",
+          "body": "Meet the person at the centre of the portfolio."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-130422"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-028-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-130422",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Work in Circulation",
+      "templateId": "previous:reference-editorial-130422",
+      "niche": "Portfolio & editorial magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#e6e7e5",
+      "ink": "#1d1b1b",
+      "accent": "#7c2237",
+      "brand": "YOUR BUSINESS",
+      "hook": "Your work.\nIn every\nchapter.",
+      "description": "Bring the stories and the projects behind your business into view.",
+      "cta": "Explore the work behind the pages",
+      "script": "Meet the person behind our business. Bring the stories and the projects behind your business into view. Explore the work behind the pages.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-028-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        42.99750356633381,
+        8,
+        10.003566333808845,
+        11
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.18,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.18,
+          "end": 9,
+          "text": "Bring the stories and the projects behind your business into view."
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "text": "Explore the work behind the pages."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-130422",
+        "masthead": "CIRCULATION",
+        "kicker": "A PORTFOLIO WITH A POINT OF VIEW",
+        "issue": "THE WORK / THE PERSON / THE STORY",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE PAGES\nOF YOUR PRACTICE",
+            "body": "Introduce the work that shapes your business."
+          },
+          {
+            "title": "A PERSONAL\nPERSPECTIVE",
+            "body": "Meet the person at the centre of the portfolio."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-130422"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#7c2237",
+        "secondary": "#e6e7e5",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-paper-room",
+    "sourceCollection": "previous",
+    "sourceId": "reference-paper-room",
+    "sourceNumber": 29,
+    "sourceLabel": "Previous P029",
+    "catalogueNo": 82,
+    "name": "The Paper Room",
+    "category": "Editorial & print",
+    "niche": "Editorial & print magazine",
+    "purpose": "service",
+    "tags": [
+      "newspaper-couture",
+      "individually composed",
+      "reference study",
+      "editorial & print",
+      "previous",
+      "Previous P029",
+      "The Paper Room",
+      "PAPER"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the newspaper-lined room: the seated founder remains large, while a strong three-line left story contrasts with narrow editorial notes. No product box.",
+    "reviewStatus": "selected",
+    "background": "#303b43",
+    "ink": "#f5efdd",
+    "accent": "#b9d5e8",
+    "brand": "YOUR BUSINESS",
+    "hook": "MAKE YOUR\nOWN\nHEADLINES.",
+    "description": "Your work deserves a story with a point of view.",
+    "cta": "Read the business story",
+    "script": "Meet the people behind our business. Your work deserves a story with a point of view. Read the business story. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      37.5,
+      10.5,
+      12.5,
+      12.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-paper-room",
+      "masthead": "PAPER",
+      "kicker": "IDEAS / PEOPLE / PERSPECTIVE",
+      "issue": "THE PRINT EDIT / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE WAY\nYOU WORK",
+          "body": "The process and the people behind the finished work."
+        },
+        {
+          "title": "A DIFFERENT\nPERSPECTIVE",
+          "body": "Present the ideas that distinguish your business."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-paper-room"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-029-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-paper-room",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Paper Room",
+      "templateId": "previous:reference-paper-room",
+      "niche": "Editorial & print magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#303b43",
+      "ink": "#f5efdd",
+      "accent": "#b9d5e8",
+      "brand": "YOUR BUSINESS",
+      "hook": "MAKE YOUR\nOWN\nHEADLINES.",
+      "description": "Your work deserves a story with a point of view.",
+      "cta": "Read the business story",
+      "script": "Meet the people behind our business. Your work deserves a story with a point of view. Read the business story. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-029-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.49554208273895,
+        10.500000000000002,
+        12.504457917261057,
+        12.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.09,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 3.09,
+          "end": 7.2,
+          "text": "Your work deserves a story with a point of view."
+        },
+        {
+          "start": 7.2,
+          "end": 9.26,
+          "text": "Read the business story."
+        },
+        {
+          "start": 9.26,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-paper-room",
+        "masthead": "PAPER",
+        "kicker": "IDEAS / PEOPLE / PERSPECTIVE",
+        "issue": "THE PRINT EDIT / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE WAY\nYOU WORK",
+            "body": "The process and the people behind the finished work."
+          },
+          {
+            "title": "A DIFFERENT\nPERSPECTIVE",
+            "body": "Present the ideas that distinguish your business."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-paper-room"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#b9d5e8",
+        "secondary": "#303b43",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-editorial-130452",
+    "sourceCollection": "previous",
+    "sourceId": "reference-editorial-130452",
+    "sourceNumber": 30,
+    "sourceLabel": "Previous P030",
+    "catalogueNo": 83,
+    "name": "The Portfolio Architecture",
+    "category": "Portfolio & design",
+    "niche": "Portfolio & design magazine",
+    "purpose": "service",
+    "tags": [
+      "130452",
+      "individually composed",
+      "reference study",
+      "portfolio & design",
+      "previous",
+      "Previous P030",
+      "The Portfolio Architecture",
+      "FOLIO"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Restrained gold-and-brown editorial labels follow the blank paper zones while the complete ivory-lace founder and curved portfolio remain the focus. Main photo fills the complete cover. No separate product layer.",
+    "reviewStatus": "selected",
+    "background": "#d7ccbb",
+    "ink": "#3a3026",
+    "accent": "#967a4c",
+    "brand": "YOUR BUSINESS",
+    "hook": "A portfolio\nwith\npresence.",
+    "description": "The projects and the point of view behind your design business.",
+    "cta": "Discover the shape of your work",
+    "script": "Meet the person behind our business. The projects and the point of view behind your design business. Discover the shape of your work.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      42,
+      9,
+      13,
+      13
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-editorial-130452",
+      "masthead": "FOLIO",
+      "kicker": "THE DESIGN BUSINESS JOURNAL",
+      "issue": "FORM / MATERIAL / PERSPECTIVE",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE WORK\nIN CONTEXT",
+          "body": "Introduce the ideas behind your portfolio."
+        },
+        {
+          "title": "A CONSIDERED\nEXPRESSION",
+          "body": "Your practice, your projects and your perspective."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-editorial-130452"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-030-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-editorial-130452",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Portfolio Architecture",
+      "templateId": "previous:reference-editorial-130452",
+      "niche": "Portfolio & design magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#d7ccbb",
+      "ink": "#3a3026",
+      "accent": "#967a4c",
+      "brand": "YOUR BUSINESS",
+      "hook": "A portfolio\nwith\npresence.",
+      "description": "The projects and the point of view behind your design business.",
+      "cta": "Discover the shape of your work",
+      "script": "Meet the person behind our business. The projects and the point of view behind your design business. Discover the shape of your work.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-030-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        41.99714693295293,
+        9.000000000000002,
+        13.0046362339515,
+        13
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.3,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.3,
+          "end": 9.07,
+          "text": "The projects and the point of view behind your design business."
+        },
+        {
+          "start": 9.07,
+          "end": 12,
+          "text": "Discover the shape of your work."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-editorial-130452",
+        "masthead": "FOLIO",
+        "kicker": "THE DESIGN BUSINESS JOURNAL",
+        "issue": "FORM / MATERIAL / PERSPECTIVE",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE WORK\nIN CONTEXT",
+            "body": "Introduce the ideas behind your portfolio."
+          },
+          {
+            "title": "A CONSIDERED\nEXPRESSION",
+            "body": "Your practice, your projects and your perspective."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-editorial-130452"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#967a4c",
+        "secondary": "#d7ccbb",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130553",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130553",
+    "sourceNumber": 31,
+    "sourceLabel": "Previous P031",
+    "catalogueNo": 84,
+    "name": "Glow Theory",
+    "category": "Beauty & skincare",
+    "niche": "Beauty & skincare magazine",
+    "purpose": "promotion",
+    "tags": [
+      "130553",
+      "individually composed",
+      "reference study",
+      "beauty & skincare",
+      "previous",
+      "Previous P031",
+      "Glow Theory",
+      "GLOW THEORY"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A bright pink close portrait with integrated full-size product props; lime and white condensed lettering, small left benefits and an oversized lower-corner campaign shape.",
+    "reviewStatus": "selected",
+    "background": "#e8538e",
+    "ink": "#fff4e7",
+    "accent": "#d0eb38",
+    "brand": "YOUR SKINCARE BRAND",
+    "hook": "YOUR DAILY\nDOSE OF\nBRILLIANCE.",
+    "description": "The people, the products and the thinking behind your skincare story.",
+    "cta": "Find your daily ritual",
+    "script": "Meet the person behind our business. The people, the products and the thinking behind your skincare story. Find your daily ritual.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      36,
+      10.5,
+      40,
+      40
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130553",
+      "masthead": "GLOW THEORY",
+      "kicker": "THE SKINCARE BUSINESS EDIT",
+      "issue": "THE DAILY RITUAL / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A CONSIDERED\nFORMULA",
+          "body": "Introduce the ingredients and the purpose behind them."
+        },
+        {
+          "title": "A ROUTINE\nWITH INTENTION",
+          "body": "Show how your collection fits into everyday life."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130553"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-031-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130553",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Glow Theory",
+      "templateId": "previous:reference-campaign-130553",
+      "niche": "Beauty & skincare magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#e8538e",
+      "ink": "#fff4e7",
+      "accent": "#d0eb38",
+      "brand": "YOUR SKINCARE BRAND",
+      "hook": "YOUR DAILY\nDOSE OF\nBRILLIANCE.",
+      "description": "The people, the products and the thinking behind your skincare story.",
+      "cta": "Find your daily ritual",
+      "script": "Meet the person behind our business. The people, the products and the thinking behind your skincare story. Find your daily ritual.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-031-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        35.995007132667624,
+        10.500000000000002,
+        40.01426533523537,
+        40
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.38,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.38,
+          "end": 9.84,
+          "text": "The people, the products and the thinking behind your skincare story."
+        },
+        {
+          "start": 9.84,
+          "end": 12,
+          "text": "Find your daily ritual."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130553",
+        "masthead": "GLOW THEORY",
+        "kicker": "THE SKINCARE BUSINESS EDIT",
+        "issue": "THE DAILY RITUAL / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A CONSIDERED\nFORMULA",
+            "body": "Introduce the ingredients and the purpose behind them."
+          },
+          {
+            "title": "A ROUTINE\nWITH INTENTION",
+            "body": "Show how your collection fits into everyday life."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130553"
+      },
+      "brandKit": {
+        "name": "YOUR SKINCARE BRAND",
+        "primary": "#d0eb38",
+        "secondary": "#e8538e",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130603",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130603",
+    "sourceNumber": 32,
+    "sourceLabel": "Previous P032",
+    "catalogueNo": 85,
+    "name": "Rouge Reverie",
+    "category": "Beauty & cosmetics",
+    "niche": "Beauty & cosmetics magazine",
+    "purpose": "promotion",
+    "tags": [
+      "130603",
+      "individually composed",
+      "reference study",
+      "beauty & cosmetics",
+      "previous",
+      "Previous P032",
+      "Rouge Reverie",
+      "ROUGE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large speaking beauty portrait and integrated lip-product props on a stone ledge. Sparse pale pink type follows the satin scene, with the mouth unobstructed.",
+    "reviewStatus": "selected",
+    "background": "#8c0b2d",
+    "ink": "#f4d7d2",
+    "accent": "#dba0b6",
+    "brand": "YOUR LIP COLOUR BRAND",
+    "hook": "Make an\nunforgettable\nimpression.",
+    "description": "Meet the person and the perspective behind your beauty collection.",
+    "cta": "Discover your signature shade",
+    "script": "Meet the person behind our business. Meet the person and the perspective behind your beauty collection. Discover your signature shade.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      34,
+      23.5,
+      35,
+      38
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130603",
+      "masthead": "ROUGE",
+      "kicker": "COLOUR / TEXTURE / EXPRESSION",
+      "issue": "THE SATIN EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE COLOUR\nCONVERSATION",
+          "body": "Tell the story behind your palette."
+        },
+        {
+          "title": "THE FINISHING\nTOUCH",
+          "body": "Introduce the details of your collection."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130603"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-032-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130603",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Rouge Reverie",
+      "templateId": "previous:reference-campaign-130603",
+      "niche": "Beauty & cosmetics magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#8c0b2d",
+      "ink": "#f4d7d2",
+      "accent": "#dba0b6",
+      "brand": "YOUR LIP COLOUR BRAND",
+      "hook": "Make an\nunforgettable\nimpression.",
+      "description": "Meet the person and the perspective behind your beauty collection.",
+      "cta": "Discover your signature shade",
+      "script": "Meet the person behind our business. Meet the person and the perspective behind your beauty collection. Discover your signature shade.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-032-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        33.99429386590585,
+        23.5,
+        35.012482168330955,
+        38
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.27,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.27,
+          "end": 9.27,
+          "text": "Meet the person and the perspective behind your beauty collection."
+        },
+        {
+          "start": 9.27,
+          "end": 12,
+          "text": "Discover your signature shade."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130603",
+        "masthead": "ROUGE",
+        "kicker": "COLOUR / TEXTURE / EXPRESSION",
+        "issue": "THE SATIN EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE COLOUR\nCONVERSATION",
+            "body": "Tell the story behind your palette."
+          },
+          {
+            "title": "THE FINISHING\nTOUCH",
+            "body": "Introduce the details of your collection."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130603"
+      },
+      "brandKit": {
+        "name": "YOUR LIP COLOUR BRAND",
+        "primary": "#dba0b6",
+        "secondary": "#8c0b2d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130201",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130201",
+    "sourceNumber": 33,
+    "sourceLabel": "Previous P033",
+    "catalogueNo": 86,
+    "name": "The Founder Dispatch",
+    "category": "Founder & editorial",
+    "niche": "Founder & editorial magazine",
+    "purpose": "service",
+    "tags": [
+      "130201",
+      "individually composed",
+      "reference study",
+      "founder & editorial",
+      "previous",
+      "Previous P033",
+      "The Founder Dispatch",
+      "DISPATCH"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A complete reclining founder with a newspaper held below the face, burgundy double exposure, small left editorial marker and a large lower serif story.",
+    "reviewStatus": "selected",
+    "background": "#43112a",
+    "ink": "#f1e7eb",
+    "accent": "#d4a6bc",
+    "brand": "YOUR BUSINESS",
+    "hook": "The person\nbehind the\nenterprise.",
+    "description": "An inside view of the work, the decisions and the next chapter.",
+    "cta": "Read the founder story",
+    "script": "Meet the person behind our business. An inside view of the work, the decisions and the next chapter. Read the founder story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      73,
+      23,
+      13,
+      12
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130201",
+      "masthead": "DISPATCH",
+      "kicker": "A BUSINESS STORY WORTH READING",
+      "issue": "THE FOUNDER EDIT / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "FROM AN IDEA\nTO A BUSINESS",
+          "body": "Introduce the beginnings behind your work."
+        },
+        {
+          "title": "THE NEXT\nCHAPTER",
+          "body": "Share what you are building towards."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130201"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-033-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130201",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Founder Dispatch",
+      "templateId": "previous:reference-campaign-130201",
+      "niche": "Founder & editorial magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#43112a",
+      "ink": "#f1e7eb",
+      "accent": "#d4a6bc",
+      "brand": "YOUR BUSINESS",
+      "hook": "The person\nbehind the\nenterprise.",
+      "description": "An inside view of the work, the decisions and the next chapter.",
+      "cta": "Read the founder story",
+      "script": "Meet the person behind our business. An inside view of the work, the decisions and the next chapter. Read the founder story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-033-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        73.00820256776034,
+        23,
+        13.004636233951496,
+        12
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.54,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.54,
+          "end": 9.73,
+          "text": "An inside view of the work, the decisions and the next chapter."
+        },
+        {
+          "start": 9.73,
+          "end": 12,
+          "text": "Read the founder story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130201",
+        "masthead": "DISPATCH",
+        "kicker": "A BUSINESS STORY WORTH READING",
+        "issue": "THE FOUNDER EDIT / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "FROM AN IDEA\nTO A BUSINESS",
+            "body": "Introduce the beginnings behind your work."
+          },
+          {
+            "title": "THE NEXT\nCHAPTER",
+            "body": "Share what you are building towards."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130201"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#d4a6bc",
+        "secondary": "#43112a",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130041",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130041",
+    "sourceNumber": 40,
+    "sourceLabel": "Previous P040",
+    "catalogueNo": 87,
+    "name": "The Momentum Profile",
+    "category": "Leadership & expertise",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "130041",
+      "individually composed",
+      "reference study",
+      "leadership & expertise",
+      "previous",
+      "Previous P040",
+      "The Momentum Profile",
+      "MOMENTUM"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The seated burgundy-suit portrait stays large against a smoky grey studio. The masthead ends in bright red, with a compact left statement and an oversized white serif lower story.",
+    "reviewStatus": "selected",
+    "background": "#505251",
+    "ink": "#f5f2ee",
+    "accent": "#ec2028",
+    "brand": "YOUR BUSINESS",
+    "hook": "Your vision.\nYour next move.",
+    "description": "Meet the thinking, the experience and the ambitions behind the business.",
+    "cta": "Discover the business behind the vision",
+    "script": "Meet the person behind our business. Meet the thinking, the experience and the ambitions behind the business. Discover the business behind the vision.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      61.5,
+      27.5,
+      15.5,
+      17
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130041",
+      "masthead": "MOMENTUM",
+      "kicker": "THE BUSINESS ACHIEVEMENT EDIT",
+      "issue": "THE LEADERSHIP PROFILE / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE WORK\nTHAT MATTERS",
+          "body": "Introduce your approach and the people behind it."
+        },
+        {
+          "title": "A STEP\nTOWARDS TOMORROW",
+          "body": "Share the direction of your next chapter."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130041"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-040-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130041",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Momentum Profile",
+      "templateId": "previous:reference-campaign-130041",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#505251",
+      "ink": "#f5f2ee",
+      "accent": "#ec2028",
+      "brand": "YOUR BUSINESS",
+      "hook": "Your vision.\nYour next move.",
+      "description": "Meet the thinking, the experience and the ambitions behind the business.",
+      "cta": "Discover the business behind the vision",
+      "script": "Meet the person behind our business. Meet the thinking, the experience and the ambitions behind the business. Discover the business behind the vision.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-040-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        61.50410128388016,
+        27.500000000000004,
+        15.505527817403706,
+        17
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.92,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 2.92,
+          "end": 8.75,
+          "text": "Meet the thinking, the experience and the ambitions behind the business."
+        },
+        {
+          "start": 8.75,
+          "end": 12,
+          "text": "Discover the business behind the vision."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130041",
+        "masthead": "MOMENTUM",
+        "kicker": "THE BUSINESS ACHIEVEMENT EDIT",
+        "issue": "THE LEADERSHIP PROFILE / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE WORK\nTHAT MATTERS",
+            "body": "Introduce your approach and the people behind it."
+          },
+          {
+            "title": "A STEP\nTOWARDS TOMORROW",
+            "body": "Share the direction of your next chapter."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130041"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#ec2028",
+        "secondary": "#505251",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130057",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130057",
+    "sourceNumber": 41,
+    "sourceLabel": "Previous P041",
+    "catalogueNo": 88,
+    "name": "The Catalyst Profile",
+    "category": "Leadership & expertise",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "130057",
+      "individually composed",
+      "reference study",
+      "leadership & expertise",
+      "previous",
+      "Previous P041",
+      "The Catalyst Profile",
+      "CATALYST"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large waist-up founder fills the page naturally. A soft graduated grey studio fades towards black under a large two-line serif feature and a narrow supporting deck.",
+    "reviewStatus": "selected",
+    "background": "#2f3232",
+    "ink": "#ffffff",
+    "accent": "#d7dcda",
+    "brand": "YOUR BUSINESS",
+    "hook": "IDEAS THAT\nMOVE US.",
+    "description": "The experience and the perspective behind a business with purpose.",
+    "cta": "Read the leadership story",
+    "script": "Meet the person behind our business. The experience and the perspective behind a business with purpose. Read the leadership story.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      38.5,
+      13.5,
+      21,
+      22
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130057",
+      "masthead": "CATALYST",
+      "kicker": "THE PEOPLE SHAPING BUSINESS",
+      "issue": "THE FOUNDER PROFILE / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A POINT\nOF VIEW",
+          "body": "Introduce the person behind your expertise."
+        },
+        {
+          "title": "THE BUSINESS\nOF PROGRESS",
+          "body": "Show the thinking that informs your work."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130057"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-041-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130057",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Catalyst Profile",
+      "templateId": "previous:reference-campaign-130057",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#2f3232",
+      "ink": "#ffffff",
+      "accent": "#d7dcda",
+      "brand": "YOUR BUSINESS",
+      "hook": "IDEAS THAT\nMOVE US.",
+      "description": "The experience and the perspective behind a business with purpose.",
+      "cta": "Read the leadership story",
+      "script": "Meet the person behind our business. The experience and the perspective behind a business with purpose. Read the leadership story.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-041-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.49589871611983,
+        13.5,
+        21.00748930099857,
+        22
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.38,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.38,
+          "end": 9.56,
+          "text": "The experience and the perspective behind a business with purpose."
+        },
+        {
+          "start": 9.56,
+          "end": 12,
+          "text": "Read the leadership story."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130057",
+        "masthead": "CATALYST",
+        "kicker": "THE PEOPLE SHAPING BUSINESS",
+        "issue": "THE FOUNDER PROFILE / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A POINT\nOF VIEW",
+            "body": "Introduce the person behind your expertise."
+          },
+          {
+            "title": "THE BUSINESS\nOF PROGRESS",
+            "body": "Show the thinking that informs your work."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130057"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#d7dcda",
+        "secondary": "#2f3232",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-onyx-executive",
+    "sourceCollection": "previous",
+    "sourceId": "reference-onyx-executive",
+    "sourceNumber": 42,
+    "sourceLabel": "Previous P042",
+    "catalogueNo": 89,
+    "name": "Onyx Enterprise",
+    "category": "Leadership & expertise",
+    "niche": "Leadership & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "executive-onyx",
+      "individually composed",
+      "reference study",
+      "leadership & expertise",
+      "previous",
+      "Previous P042",
+      "Onyx Enterprise",
+      "ENTERPRISE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Adapts the confident tailored executive reference: a full standing figure in a rich architectural environment, narrow side notes and bold lower typography. No product box.",
+    "reviewStatus": "selected",
+    "background": "#171c21",
+    "ink": "#f2eadb",
+    "accent": "#c6a46e",
+    "brand": "YOUR BUSINESS",
+    "hook": "DECISIONS.\nWITH DIRECTION.",
+    "description": "The experience, the discipline and the person behind the business.",
+    "cta": "Explore our expertise",
+    "script": "Meet the people behind our business. The experience, the discipline and the person behind the business. Explore our expertise. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      43,
+      10,
+      11,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-onyx-executive",
+      "masthead": "ENTERPRISE",
+      "kicker": "THE BUSINESS LEADERSHIP EDIT",
+      "issue": "THE EXECUTIVE PROFILE / 01",
+      "font": "modern",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A LONGER\nVIEW",
+          "body": "Your approach, your priorities and your purpose."
+        },
+        {
+          "title": "BEHIND\nTHE DECISIONS",
+          "body": "Introduce the work and the people who make it possible."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-onyx-executive"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-042-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-onyx-executive",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Onyx Enterprise",
+      "templateId": "previous:reference-onyx-executive",
+      "niche": "Leadership & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#171c21",
+      "ink": "#f2eadb",
+      "accent": "#c6a46e",
+      "brand": "YOUR BUSINESS",
+      "hook": "DECISIONS.\nWITH DIRECTION.",
+      "description": "The experience, the discipline and the person behind the business.",
+      "cta": "Explore our expertise",
+      "script": "Meet the people behind our business. The experience, the discipline and the person behind the business. Explore our expertise. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-042-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        42.99750356633381,
+        10,
+        11.00392296718973,
+        11
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.77,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.77,
+          "end": 7.84,
+          "text": "The experience, the discipline and the person behind the business."
+        },
+        {
+          "start": 7.84,
+          "end": 9.54,
+          "text": "Explore our expertise."
+        },
+        {
+          "start": 9.54,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-onyx-executive",
+        "masthead": "ENTERPRISE",
+        "kicker": "THE BUSINESS LEADERSHIP EDIT",
+        "issue": "THE EXECUTIVE PROFILE / 01",
+        "font": "modern",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A LONGER\nVIEW",
+            "body": "Your approach, your priorities and your purpose."
+          },
+          {
+            "title": "BEHIND\nTHE DECISIONS",
+            "body": "Introduce the work and the people who make it possible."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-onyx-executive"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#c6a46e",
+        "secondary": "#171c21",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130123",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130123",
+    "sourceNumber": 43,
+    "sourceLabel": "Previous P043",
+    "catalogueNo": 90,
+    "name": "The Principal Edit",
+    "category": "Consulting & expertise",
+    "niche": "Consulting & expertise magazine",
+    "purpose": "service",
+    "tags": [
+      "130123",
+      "individually composed",
+      "reference study",
+      "consulting & expertise",
+      "previous",
+      "Previous P043",
+      "The Principal Edit",
+      "PRINCIPAL"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The complete burgundy-suited founder stands against warm chocolate with one hand on a pale plinth. An airy editorial role list and a right-side quote complement a large lower identity.",
+    "reviewStatus": "selected",
+    "background": "#50382c",
+    "ink": "#fff3e9",
+    "accent": "#edc0bc",
+    "brand": "YOUR SERVICE BUSINESS",
+    "hook": "A clear voice.\nA considered\nperspective.",
+    "description": "Meet the person who brings your service and your business story to life.",
+    "cta": "Discover our perspective",
+    "script": "Meet the person behind our business. Meet the person who brings your service and your business story to life. Discover our perspective.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.5,
+      15.5,
+      11,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130123",
+      "masthead": "PRINCIPAL",
+      "kicker": "EXPERTISE / PERSPECTIVE / PURPOSE",
+      "issue": "THE PROFESSIONAL EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "STRATEGY.\nEXPERIENCE.\nDIRECTION.",
+          "body": "Introduce the services at the heart of your work."
+        },
+        {
+          "title": "YOUR WORK\nHAS A POINT OF VIEW",
+          "body": "Share the thinking that makes your approach distinct."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130123"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-043-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130123",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Principal Edit",
+      "templateId": "previous:reference-campaign-130123",
+      "niche": "Consulting & expertise magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#50382c",
+      "ink": "#fff3e9",
+      "accent": "#edc0bc",
+      "brand": "YOUR SERVICE BUSINESS",
+      "hook": "A clear voice.\nA considered\nperspective.",
+      "description": "Meet the person who brings your service and your business story to life.",
+      "cta": "Discover our perspective",
+      "script": "Meet the person behind our business. Meet the person who brings your service and your business story to life. Discover our perspective.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-043-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.49875178316691,
+        15.5,
+        11.003922967189727,
+        11
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.25,
+          "end": 9.74,
+          "text": "Meet the person who brings your service and your business story to life."
+        },
+        {
+          "start": 9.74,
+          "end": 12,
+          "text": "Discover our perspective."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130123",
+        "masthead": "PRINCIPAL",
+        "kicker": "EXPERTISE / PERSPECTIVE / PURPOSE",
+        "issue": "THE PROFESSIONAL EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "STRATEGY.\nEXPERIENCE.\nDIRECTION.",
+            "body": "Introduce the services at the heart of your work."
+          },
+          {
+            "title": "YOUR WORK\nHAS A POINT OF VIEW",
+            "body": "Share the thinking that makes your approach distinct."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130123"
+      },
+      "brandKit": {
+        "name": "YOUR SERVICE BUSINESS",
+        "primary": "#edc0bc",
+        "secondary": "#50382c",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130135",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130135",
+    "sourceNumber": 44,
+    "sourceLabel": "Previous P044",
+    "catalogueNo": 91,
+    "name": "The Open Chapter",
+    "category": "Founder & personal business",
+    "niche": "Founder & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "130135",
+      "individually composed",
+      "reference study",
+      "founder & personal business",
+      "previous",
+      "Previous P044",
+      "The Open Chapter",
+      "ORIGIN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large smiling burgundy-suited founder gestures naturally against taupe. The last section of the masthead is reversed on a burgundy block, with an elegant stacked lower story.",
+    "reviewStatus": "selected",
+    "background": "#746b61",
+    "ink": "#f1ece1",
+    "accent": "#781d2b",
+    "brand": "YOUR BUSINESS",
+    "hook": "Hello,\npossibility.",
+    "description": "A personal introduction to the business you are building.",
+    "cta": "Meet the person behind the business",
+    "script": "Meet the person behind our business. A personal introduction to the business you are building. Meet the person behind the business.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      45.5,
+      8,
+      16,
+      15.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130135",
+      "masthead": "ORIGIN",
+      "kicker": "THE PERSONABLE BUSINESS EDIT",
+      "issue": "THE OPEN CHAPTER / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "IT STARTS\nWITH A PERSON",
+          "body": "Tell the story behind your work."
+        },
+        {
+          "title": "LOOKING\nFORWARD",
+          "body": "Introduce the next chapter of your business."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130135"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-044-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130135",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Open Chapter",
+      "templateId": "previous:reference-campaign-130135",
+      "niche": "Founder & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#746b61",
+      "ink": "#f1ece1",
+      "accent": "#781d2b",
+      "brand": "YOUR BUSINESS",
+      "hook": "Hello,\npossibility.",
+      "description": "A personal introduction to the business you are building.",
+      "cta": "Meet the person behind the business",
+      "script": "Meet the person behind our business. A personal introduction to the business you are building. Meet the person behind the business.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-044-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.49839514978602,
+        8,
+        16.00570613409415,
+        15.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.35,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.35,
+          "end": 8.65,
+          "text": "A personal introduction to the business you are building."
+        },
+        {
+          "start": 8.65,
+          "end": 12,
+          "text": "Meet the person behind the business."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130135",
+        "masthead": "ORIGIN",
+        "kicker": "THE PERSONABLE BUSINESS EDIT",
+        "issue": "THE OPEN CHAPTER / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "IT STARTS\nWITH A PERSON",
+            "body": "Tell the story behind your work."
+          },
+          {
+            "title": "LOOKING\nFORWARD",
+            "body": "Introduce the next chapter of your business."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130135"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#781d2b",
+        "secondary": "#746b61",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130148",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130148",
+    "sourceNumber": 45,
+    "sourceLabel": "Previous P045",
+    "catalogueNo": 92,
+    "name": "The Practice Journal",
+    "category": "Professional practice",
+    "niche": "Professional practice magazine",
+    "purpose": "service",
+    "tags": [
+      "130148",
+      "individually composed",
+      "reference study",
+      "professional practice",
+      "previous",
+      "Previous P045",
+      "The Practice Journal",
+      "PRACTICE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "The full burgundy-clad professional stands in a richly textured gold setting. A split-colour serif heading and elegant script lower feature balance concise service descriptions; credentials are creator-editable.",
+    "reviewStatus": "selected",
+    "background": "#b59661",
+    "ink": "#f7f1df",
+    "accent": "#73102d",
+    "brand": "YOUR PROFESSIONAL PRACTICE",
+    "hook": "Care with\na point of view.",
+    "description": "The people and the approach behind your professional practice.",
+    "cta": "Get to know our practice",
+    "script": "Meet the person behind our business. The people and the approach behind your professional practice. Get to know our practice.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46.5,
+      13,
+      8.5,
+      9.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130148",
+      "masthead": "PRACTICE",
+      "kicker": "PEOPLE / PURPOSE / PROFESSIONALISM",
+      "issue": "THE PROFESSIONAL JOURNAL / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE APPROACH\nBEHIND THE CARE",
+          "body": "Explain the services and values behind your work."
+        },
+        {
+          "title": "EXPERIENCE.\nWITH EMPATHY.",
+          "body": "Introduce the person behind your professional service."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130148"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-045-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130148",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Practice Journal",
+      "templateId": "previous:reference-campaign-130148",
+      "niche": "Professional practice magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#b59661",
+      "ink": "#f7f1df",
+      "accent": "#73102d",
+      "brand": "YOUR PROFESSIONAL PRACTICE",
+      "hook": "Care with\na point of view.",
+      "description": "The people and the approach behind your professional practice.",
+      "cta": "Get to know our practice",
+      "script": "Meet the person behind our business. The people and the approach behind your professional practice. Get to know our practice.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-045-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        46.49875178316691,
+        13,
+        8.503031383737516,
+        9.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.51,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.51,
+          "end": 9.56,
+          "text": "The people and the approach behind your professional practice."
+        },
+        {
+          "start": 9.56,
+          "end": 12,
+          "text": "Get to know our practice."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130148",
+        "masthead": "PRACTICE",
+        "kicker": "PEOPLE / PURPOSE / PROFESSIONALISM",
+        "issue": "THE PROFESSIONAL JOURNAL / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE APPROACH\nBEHIND THE CARE",
+            "body": "Explain the services and values behind your work."
+          },
+          {
+            "title": "EXPERIENCE.\nWITH EMPATHY.",
+            "body": "Introduce the person behind your professional service."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130148"
+      },
+      "brandKit": {
+        "name": "YOUR PROFESSIONAL PRACTICE",
+        "primary": "#73102d",
+        "secondary": "#b59661",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-campaign-130213",
+    "sourceCollection": "previous",
+    "sourceId": "reference-campaign-130213",
+    "sourceNumber": 46,
+    "sourceLabel": "Previous P046",
+    "catalogueNo": 93,
+    "name": "The Audacious Edit",
+    "category": "Fashion & personal business",
+    "niche": "Fashion & personal business magazine",
+    "purpose": "service",
+    "tags": [
+      "130213",
+      "individually composed",
+      "reference study",
+      "fashion & personal business",
+      "previous",
+      "Previous P046",
+      "The Audacious Edit",
+      "AUDACIOUS"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A richly styled close-up with a black bob, pinstripes and statement rings fills the cover. Sparse script accents and large lower type leave the speaking face and mouth clear.",
+    "reviewStatus": "selected",
+    "background": "#790b0d",
+    "ink": "#e8c7a0",
+    "accent": "#ed4c58",
+    "brand": "YOUR BUSINESS",
+    "hook": "Own your\npresence.",
+    "description": "Your point of view deserves a distinctive business story.",
+    "cta": "Meet the voice behind the vision",
+    "script": "Meet the person behind our business. Your point of view deserves a distinctive business story. Meet the voice behind the vision.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      38,
+      8,
+      35,
+      44
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-campaign-130213",
+      "masthead": "AUDACIOUS",
+      "kicker": "THE ART OF MAKING AN IMPRESSION",
+      "issue": "THE CONFIDENCE EDIT / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "A DISTINCT\nPOINT OF VIEW",
+          "body": "Introduce the person behind your business."
+        },
+        {
+          "title": "THE DETAILS\nTHAT DEFINE YOU",
+          "body": "Share what makes your approach your own."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-campaign-130213"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-046-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-campaign-130213",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Audacious Edit",
+      "templateId": "previous:reference-campaign-130213",
+      "niche": "Fashion & personal business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#790b0d",
+      "ink": "#e8c7a0",
+      "accent": "#ed4c58",
+      "brand": "YOUR BUSINESS",
+      "hook": "Own your\npresence.",
+      "description": "Your point of view deserves a distinctive business story.",
+      "cta": "Meet the voice behind the vision",
+      "script": "Meet the person behind our business. Your point of view deserves a distinctive business story. Meet the voice behind the vision.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-046-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        37.99572039942939,
+        8,
+        35.012482168330955,
+        44
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 3.43,
+          "text": "Meet the person behind our business."
+        },
+        {
+          "start": 3.43,
+          "end": 8.86,
+          "text": "Your point of view deserves a distinctive business story."
+        },
+        {
+          "start": 8.86,
+          "end": 12,
+          "text": "Meet the voice behind the vision."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-campaign-130213",
+        "masthead": "AUDACIOUS",
+        "kicker": "THE ART OF MAKING AN IMPRESSION",
+        "issue": "THE CONFIDENCE EDIT / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "A DISTINCT\nPOINT OF VIEW",
+            "body": "Introduce the person behind your business."
+          },
+          {
+            "title": "THE DETAILS\nTHAT DEFINE YOU",
+            "body": "Share what makes your approach your own."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-campaign-130213"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#ed4c58",
+        "secondary": "#790b0d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-peach-muse",
+    "sourceCollection": "previous",
+    "sourceId": "reference-peach-muse",
+    "sourceNumber": 47,
+    "sourceLabel": "Previous P047",
+    "catalogueNo": 94,
+    "name": "The Peach Muse",
+    "category": "Luxury & lifestyle",
+    "niche": "Luxury & lifestyle magazine",
+    "purpose": "service",
+    "tags": [
+      "luxury & lifestyle",
+      "reference 130222",
+      "individually composed",
+      "previous",
+      "Previous P047",
+      "The Peach Muse",
+      "MUSE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Reference 130222: a warm close-up, expressive face, statement gold jewellery and tactile peach fur. The masthead sits high above the face, restrained side notes frame it, and the personal lower headline sits on the fur. No product box.",
+    "reviewStatus": "selected",
+    "background": "#7a422e",
+    "ink": "#fff2dd",
+    "accent": "#4d201d",
+    "brand": "YOUR BUSINESS",
+    "hook": "A signature\nall your own.",
+    "description": "An introduction to your expertise, your presence and your purpose.",
+    "cta": "Meet the person behind the brand",
+    "script": "Meet the people behind our business. An introduction to your expertise, your presence and your purpose. Meet the person behind the brand. Visit our website to find out more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      36.5,
+      8.4,
+      28.5,
+      25.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-peach-muse",
+      "masthead": "MUSE",
+      "kicker": "THE BUSINESS OF BEING MEMORABLE",
+      "issue": "THE WARMTH EDITION / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "YOUR PERSPECTIVE.\nBEAUTIFULLY EXPRESSED.",
+          "body": "Bring the person and the business into the same story."
+        },
+        {
+          "title": "CONSIDERED\nFROM THE START",
+          "body": "The details, decisions and care behind your work."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-peach-muse"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-047-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-peach-muse",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Peach Muse",
+      "templateId": "previous:reference-peach-muse",
+      "niche": "Luxury & lifestyle magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#7a422e",
+      "ink": "#fff2dd",
+      "accent": "#4d201d",
+      "brand": "YOUR BUSINESS",
+      "hook": "A signature\nall your own.",
+      "description": "An introduction to your expertise, your presence and your purpose.",
+      "cta": "Meet the person behind the brand",
+      "script": "Meet the people behind our business. An introduction to your expertise, your presence and your purpose. Meet the person behind the brand. Visit our website to find out more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-047-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        36.49518544935806,
+        8.4,
+        28.510164051355208,
+        25.5
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.54,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.54,
+          "end": 7.2,
+          "text": "An introduction to your expertise, your presence and your purpose."
+        },
+        {
+          "start": 7.2,
+          "end": 9.53,
+          "text": "Meet the person behind the brand."
+        },
+        {
+          "start": 9.53,
+          "end": 12,
+          "text": "Visit our website to find out more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-peach-muse",
+        "masthead": "MUSE",
+        "kicker": "THE BUSINESS OF BEING MEMORABLE",
+        "issue": "THE WARMTH EDITION / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "YOUR PERSPECTIVE.\nBEAUTIFULLY EXPRESSED.",
+            "body": "Bring the person and the business into the same story."
+          },
+          {
+            "title": "CONSIDERED\nFROM THE START",
+            "body": "The details, decisions and care behind your work."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-peach-muse"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#4d201d",
+        "secondary": "#7a422e",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:beauty-atelier",
+    "sourceCollection": "previous",
+    "sourceId": "beauty-atelier",
+    "sourceNumber": 48,
+    "sourceLabel": "Previous P048",
+    "catalogueNo": 95,
+    "name": "The Beauty Glow",
+    "category": "Beauty & wellness",
+    "niche": "Beauty business magazine",
+    "purpose": "promotion",
+    "tags": [
+      "beauty",
+      "skincare",
+      "wellness",
+      "cosmetics",
+      "previous",
+      "Previous P048",
+      "The Beauty Glow",
+      "GLOW"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The foreground product is an independent, replaceable image.",
+    "reviewStatus": "selected",
+    "background": "#ca5477",
+    "ink": "#fff4d8",
+    "accent": "#d6ef5c",
+    "brand": "YOUR PRODUCT BRAND",
+    "hook": "BEAUTY.\nWITH A VOICE.",
+    "description": "Introduce your collection, its details and the people behind the brand.",
+    "cta": "Explore the collection",
+    "script": "Meet the people behind your product brand. Introduce your collection, its details and the people behind the brand. Explore the collection. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      46,
+      18,
+      29,
+      30
+    ],
+    "product": [
+      9.875,
+      73,
+      41.25,
+      22
+    ],
+    "editorial": {
+      "masthead": "GLOW",
+      "kicker": "THE PRODUCT & PEOPLE EDITION",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "BEHIND\nTHE FORMULA",
+          "body": "The story and the details of your collection."
+        },
+        {
+          "title": "MEET THE\nFOUNDER",
+          "body": "The perspective behind the brand."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "beauty-atelier"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-048-v1.png",
+      "product": "/assets/templates/skincare-product.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:beauty-atelier",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Beauty Glow",
+      "templateId": "previous:beauty-atelier",
+      "niche": "Beauty business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#ca5477",
+      "ink": "#fff4d8",
+      "accent": "#d6ef5c",
+      "brand": "YOUR PRODUCT BRAND",
+      "hook": "BEAUTY.\nWITH A VOICE.",
+      "description": "Introduce your collection, its details and the people behind the brand.",
+      "cta": "Explore the collection",
+      "script": "Meet the people behind your product brand. Introduce your collection, its details and the people behind the brand. Explore the collection. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-048-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        },
+        {
+          "id": "product",
+          "type": "image",
+          "role": "product",
+          "src": "/assets/templates/skincare-product.png",
+          "crop": null,
+          "box": [
+            9.875,
+            73,
+            41.25,
+            22
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        45.99857346647646,
+        18.000000000000004,
+        29.010342368045645,
+        30
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.65,
+          "text": "Meet the people behind your product brand."
+        },
+        {
+          "start": 2.65,
+          "end": 7.13,
+          "text": "Introduce your collection, its details and the people behind the brand."
+        },
+        {
+          "start": 7.13,
+          "end": 8.59,
+          "text": "Explore the collection."
+        },
+        {
+          "start": 8.59,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "GLOW",
+        "kicker": "THE PRODUCT & PEOPLE EDITION",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "BEHIND\nTHE FORMULA",
+            "body": "The story and the details of your collection."
+          },
+          {
+            "title": "MEET THE\nFOUNDER",
+            "body": "The perspective behind the brand."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "beauty-atelier"
+      },
+      "brandKit": {
+        "name": "YOUR PRODUCT BRAND",
+        "primary": "#d6ef5c",
+        "secondary": "#ca5477",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:executive-profile",
+    "sourceCollection": "previous",
+    "sourceId": "executive-profile",
+    "sourceNumber": 49,
+    "sourceLabel": "Previous P049",
+    "catalogueNo": 96,
+    "name": "The City Authority",
+    "category": "Leadership & expertise",
+    "niche": "Executive business magazine",
+    "purpose": "service",
+    "tags": [
+      "executive",
+      "leadership",
+      "consulting",
+      "finance",
+      "previous",
+      "Previous P049",
+      "The City Authority",
+      "INFLUENCE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#342a28",
+    "ink": "#fff0dc",
+    "accent": "#deb7a2",
+    "brand": "YOUR BUSINESS",
+    "hook": "BUILD YOUR\nOWN LEGACY.",
+    "description": "A closer look at the leadership, experience and decisions behind the business.",
+    "cta": "Meet our team",
+    "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0,
+      128,
+      1024,
+      1280
+    ],
+    "face": [
+      40.5,
+      14,
+      11,
+      9
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "INFLUENCE",
+      "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LONG\nVIEW",
+          "body": "Ideas that guide the next chapter."
+        },
+        {
+          "title": "INSIDE THE\nBUSINESS",
+          "body": "People, process and perspective."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "executive-profile"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-049-v1.png"
+    },
+    "sampleSize": [
+      1024,
+      1536
+    ],
+    "aiSample": "previous:executive-profile",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The City Authority",
+      "templateId": "previous:executive-profile",
+      "niche": "Executive business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#342a28",
+      "ink": "#fff0dc",
+      "accent": "#deb7a2",
+      "brand": "YOUR BUSINESS",
+      "hook": "BUILD YOUR\nOWN LEGACY.",
+      "description": "A closer look at the leadership, experience and decisions behind the business.",
+      "cta": "Meet our team",
+      "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-049-v1.png",
+          "crop": [
+            0,
+            128,
+            1024,
+            1280
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        40.5,
+        6.799999999999999,
+        11,
+        10.8
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.43,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.43,
+          "end": 7.54,
+          "text": "A closer look at the leadership, experience and decisions behind the business."
+        },
+        {
+          "start": 7.54,
+          "end": 8.46,
+          "text": "Meet our team."
+        },
+        {
+          "start": 8.46,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "INFLUENCE",
+        "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LONG\nVIEW",
+            "body": "Ideas that guide the next chapter."
+          },
+          {
+            "title": "INSIDE THE\nBUSINESS",
+            "body": "People, process and perspective."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "executive-profile"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#deb7a2",
+        "secondary": "#342a28",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:product-sculpture",
+    "sourceCollection": "previous",
+    "sourceId": "product-sculpture",
+    "sourceNumber": 50,
+    "sourceLabel": "Previous P050",
+    "catalogueNo": 97,
+    "name": "The Fragrance Salon",
+    "category": "Products & design",
+    "niche": "Product design magazine",
+    "purpose": "promotion",
+    "tags": [
+      "product",
+      "fragrance",
+      "design",
+      "luxury",
+      "home",
+      "previous",
+      "Previous P050",
+      "The Fragrance Salon",
+      "ESSENCE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The foreground product is an independent, replaceable image.",
+    "reviewStatus": "selected",
+    "background": "#3c2820",
+    "ink": "#fff0d4",
+    "accent": "#d8b16d",
+    "brand": "YOUR PRODUCT BRAND",
+    "hook": "THE ART\nOF DISTINCTION.",
+    "description": "The product, the craftsmanship and the point of view behind your brand.",
+    "cta": "Discover the details",
+    "script": "Meet the people behind your product brand. The product, the craftsmanship and the point of view behind your brand. Discover the details. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      43,
+      14,
+      14,
+      14
+    ],
+    "product": [
+      5.416666666666666,
+      52,
+      19.166666666666668,
+      23
+    ],
+    "editorial": {
+      "masthead": "ESSENCE",
+      "kicker": "THE PRODUCT & PEOPLE EDITION",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE DETAIL\nEDIT",
+          "body": "An editorial look at your featured product."
+        },
+        {
+          "title": "THE MAKER’S\nPERSPECTIVE",
+          "body": "The people and the ideas behind it."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "product-sculpture"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-050-v1.png",
+      "product": "/assets/templates/perfume-product.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:product-sculpture",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Fragrance Salon",
+      "templateId": "previous:product-sculpture",
+      "niche": "Product design magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#3c2820",
+      "ink": "#fff0d4",
+      "accent": "#d8b16d",
+      "brand": "YOUR PRODUCT BRAND",
+      "hook": "THE ART\nOF DISTINCTION.",
+      "description": "The product, the craftsmanship and the point of view behind your brand.",
+      "cta": "Discover the details",
+      "script": "Meet the people behind your product brand. The product, the craftsmanship and the point of view behind your brand. Discover the details. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-050-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        },
+        {
+          "id": "product",
+          "type": "image",
+          "role": "product",
+          "src": "/assets/templates/perfume-product.png",
+          "crop": null,
+          "box": [
+            5.416666666666666,
+            52,
+            19.166666666666668,
+            23
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        42.997503566333805,
+        14.000000000000002,
+        14.00499286733238,
+        14
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.68,
+          "text": "Meet the people behind your product brand."
+        },
+        {
+          "start": 2.68,
+          "end": 7.21,
+          "text": "The product, the craftsmanship and the point of view behind your brand."
+        },
+        {
+          "start": 7.21,
+          "end": 8.56,
+          "text": "Discover the details."
+        },
+        {
+          "start": 8.56,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "promotion",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "ESSENCE",
+        "kicker": "THE PRODUCT & PEOPLE EDITION",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE DETAIL\nEDIT",
+            "body": "An editorial look at your featured product."
+          },
+          {
+            "title": "THE MAKER’S\nPERSPECTIVE",
+            "body": "The people and the ideas behind it."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "product-sculpture"
+      },
+      "brandKit": {
+        "name": "YOUR PRODUCT BRAND",
+        "primary": "#d8b16d",
+        "secondary": "#3c2820",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:expertise-dossier",
+    "sourceCollection": "previous",
+    "sourceId": "expertise-dossier",
+    "sourceNumber": 51,
+    "sourceLabel": "Previous P051",
+    "catalogueNo": 98,
+    "name": "The Creative Alchemist",
+    "category": "Creative services",
+    "niche": "Service business magazine",
+    "purpose": "service",
+    "tags": [
+      "creative",
+      "studio",
+      "agency",
+      "photography",
+      "technology",
+      "previous",
+      "Previous P051",
+      "The Creative Alchemist",
+      "CREATOR"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#d8dcdb",
+    "ink": "#182622",
+    "accent": "#226454",
+    "brand": "YOUR BUSINESS",
+    "hook": "THE MIND\nBEHIND THE MAGIC.",
+    "description": "The ideas, the process and the people behind your creative business.",
+    "cta": "Explore our services",
+    "script": "Meet the people behind your business. The ideas, the process and the people behind your creative business. Explore our services. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39,
+      21,
+      20,
+      20
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "CREATOR",
+      "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "HOW WE\nWORK",
+          "body": "From the first conversation to the final detail."
+        },
+        {
+          "title": "A CLEAR\nPERSPECTIVE",
+          "body": "Meet the team behind your services."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "expertise-dossier"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-051-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:expertise-dossier",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Creative Alchemist",
+      "templateId": "previous:expertise-dossier",
+      "niche": "Service business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#d8dcdb",
+      "ink": "#182622",
+      "accent": "#226454",
+      "brand": "YOUR BUSINESS",
+      "hook": "THE MIND\nBEHIND THE MAGIC.",
+      "description": "The ideas, the process and the people behind your creative business.",
+      "cta": "Explore our services",
+      "script": "Meet the people behind your business. The ideas, the process and the people behind your creative business. Explore our services. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-051-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        38.99607703281027,
+        21.000000000000004,
+        20.007132667617686,
+        20
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.47,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.47,
+          "end": 7,
+          "text": "The ideas, the process and the people behind your creative business."
+        },
+        {
+          "start": 7,
+          "end": 8.4,
+          "text": "Explore our services."
+        },
+        {
+          "start": 8.4,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "CREATOR",
+        "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "HOW WE\nWORK",
+            "body": "From the first conversation to the final detail."
+          },
+          {
+            "title": "A CLEAR\nPERSPECTIVE",
+            "body": "Meet the team behind your services."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "expertise-dossier"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#226454",
+        "secondary": "#d8dcdb",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:studio-power",
+    "sourceCollection": "previous",
+    "sourceId": "studio-power",
+    "sourceNumber": 53,
+    "sourceLabel": "Previous P053",
+    "catalogueNo": 99,
+    "name": "The Studio Power",
+    "category": "Leadership & expertise",
+    "niche": "Executive business magazine",
+    "purpose": "service",
+    "tags": [
+      "red",
+      "tailoring",
+      "executive",
+      "studio",
+      "professional",
+      "previous",
+      "Previous P053",
+      "The Studio Power",
+      "AURA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#3f4349",
+    "ink": "#f7eee3",
+    "accent": "#e98c81",
+    "brand": "YOUR BUSINESS",
+    "hook": "OWN YOUR\nPERSPECTIVE.",
+    "description": "A closer look at the leadership, experience and decisions behind the business.",
+    "cta": "Meet our team",
+    "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0,
+      128,
+      1024,
+      1280
+    ],
+    "face": [
+      40,
+      22,
+      20,
+      18
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "AURA",
+      "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LONG\nVIEW",
+          "body": "Ideas that guide the next chapter."
+        },
+        {
+          "title": "INSIDE THE\nBUSINESS",
+          "body": "People, process and perspective."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "studio-power"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-053-v1.png"
+    },
+    "sampleSize": [
+      1024,
+      1536
+    ],
+    "aiSample": "previous:studio-power",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Studio Power",
+      "templateId": "previous:studio-power",
+      "niche": "Executive business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#3f4349",
+      "ink": "#f7eee3",
+      "accent": "#e98c81",
+      "brand": "YOUR BUSINESS",
+      "hook": "OWN YOUR\nPERSPECTIVE.",
+      "description": "A closer look at the leadership, experience and decisions behind the business.",
+      "cta": "Meet our team",
+      "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-053-v1.png",
+          "crop": [
+            0,
+            128,
+            1024,
+            1280
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        40,
+        16.400000000000002,
+        20,
+        21.6
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.43,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.43,
+          "end": 7.54,
+          "text": "A closer look at the leadership, experience and decisions behind the business."
+        },
+        {
+          "start": 7.54,
+          "end": 8.46,
+          "text": "Meet our team."
+        },
+        {
+          "start": 8.46,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "AURA",
+        "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LONG\nVIEW",
+            "body": "Ideas that guide the next chapter."
+          },
+          {
+            "title": "INSIDE THE\nBUSINESS",
+            "body": "People, process and perspective."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "studio-power"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#e98c81",
+        "secondary": "#3f4349",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:azure-founder",
+    "sourceCollection": "previous",
+    "sourceId": "azure-founder",
+    "sourceNumber": 54,
+    "sourceLabel": "Previous P054",
+    "catalogueNo": 100,
+    "name": "The Urban Visionary",
+    "category": "Founders & modern style",
+    "niche": "Executive business magazine",
+    "purpose": "service",
+    "tags": [
+      "menswear",
+      "male",
+      "turquoise",
+      "urban",
+      "city",
+      "previous",
+      "Previous P054",
+      "The Urban Visionary",
+      "VISION"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A prominent camera-facing presenter fills a complete photographic scene. Magazine typography is editable and stays clear of the face. The outfit and environment are part of the sample cover photograph.",
+    "reviewStatus": "selected",
+    "background": "#40585d",
+    "ink": "#fff9e9",
+    "accent": "#80e0df",
+    "brand": "YOUR BUSINESS",
+    "hook": "MAKE YOUR\nNEXT MOVE.",
+    "description": "A closer look at the leadership, experience and decisions behind the business.",
+    "cta": "Meet our team",
+    "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0,
+      145,
+      1024,
+      1280
+    ],
+    "face": [
+      44.5,
+      18,
+      11,
+      8.5
+    ],
+    "product": null,
+    "editorial": {
+      "masthead": "VISION",
+      "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+      "issue": "VOL. 01 / BUSINESS EDIT",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "THE LONG\nVIEW",
+          "body": "Ideas that guide the next chapter."
+        },
+        {
+          "title": "INSIDE THE\nBUSINESS",
+          "body": "People, process and perspective."
+        }
+      ],
+      "layout": "scene",
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "azure-founder"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-054-v1.png"
+    },
+    "sampleSize": [
+      1024,
+      1536
+    ],
+    "aiSample": "previous:azure-founder",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "The Urban Visionary",
+      "templateId": "previous:azure-founder",
+      "niche": "Executive business magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#40585d",
+      "ink": "#fff9e9",
+      "accent": "#80e0df",
+      "brand": "YOUR BUSINESS",
+      "hook": "MAKE YOUR\nNEXT MOVE.",
+      "description": "A closer look at the leadership, experience and decisions behind the business.",
+      "cta": "Meet our team",
+      "script": "Meet the people behind your business. A closer look at the leadership, experience and decisions behind the business. Meet our team. Visit our website to learn more and speak to our team.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-054-v1.png",
+          "crop": [
+            0,
+            145,
+            1024,
+            1280
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        44.5,
+        10.271875000000001,
+        11,
+        10.2
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.43,
+          "text": "Meet the people behind your business."
+        },
+        {
+          "start": 2.43,
+          "end": 7.54,
+          "text": "A closer look at the leadership, experience and decisions behind the business."
+        },
+        {
+          "start": 7.54,
+          "end": 8.46,
+          "text": "Meet our team."
+        },
+        {
+          "start": 8.46,
+          "end": 12,
+          "text": "Visit our website to learn more and speak to our team."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "masthead": "VISION",
+        "kicker": "THE PEOPLE BEHIND THE BUSINESS",
+        "issue": "VOL. 01 / BUSINESS EDIT",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "THE LONG\nVIEW",
+            "body": "Ideas that guide the next chapter."
+          },
+          {
+            "title": "INSIDE THE\nBUSINESS",
+            "body": "People, process and perspective."
+          }
+        ],
+        "layout": "scene",
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "azure-founder"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#80e0df",
+        "secondary": "#40585d",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "previous:reference-teal-sculpture",
+    "sourceCollection": "previous",
+    "sourceId": "reference-teal-sculpture",
+    "sourceNumber": 56,
+    "sourceLabel": "Previous P056",
+    "catalogueNo": 101,
+    "name": "Forme in Teal",
+    "category": "Surreal & sculptural",
+    "niche": "Surreal & sculptural magazine",
+    "purpose": "service",
+    "tags": [
+      "teal-gold-couture",
+      "individually composed",
+      "reference study",
+      "surreal & sculptural",
+      "previous",
+      "Previous P056",
+      "Forme in Teal",
+      "FORME"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Inspired by the teal-and-gold flowing-gown composition: the full figure and sculptural background lead, with a small left story and carefully separated right-side editorial notes. No product box.",
+    "reviewStatus": "selected",
+    "background": "#073c42",
+    "ink": "#f4ecd1",
+    "accent": "#dbb86c",
+    "brand": "YOUR BUSINESS",
+    "hook": "Vision in\nfull flow.",
+    "description": "Your ideas, shaped into an unmistakable business presence.",
+    "cta": "Discover your expression",
+    "script": "Meet the people behind our business. Your ideas, shaped into an unmistakable business presence. Discover your expression. Visit our website to learn more.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.2,
+      0,
+      1121.6,
+      1402
+    ],
+    "face": [
+      42.5,
+      15,
+      11,
+      11
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "reference-teal-sculpture",
+      "masthead": "FORME",
+      "kicker": "THE SCULPTURAL BUSINESS EDIT",
+      "issue": "TEAL & GOLD / 01",
+      "font": "editorial",
+      "titleScale": 1,
+      "coverLines": [
+        {
+          "title": "SHAPED BY\nINTENTION",
+          "body": "A closer look at the thinking behind the details."
+        },
+        {
+          "title": "THE NEXT\nEXPRESSION",
+          "body": "Introduce the person and the purpose behind your brand."
+        }
+      ],
+      "mastheadBehindModel": true,
+      "sourceTemplateId": "reference-teal-sculpture"
+    },
+    "assets": {
+      "person": "/assets/model-replacements/previous-056-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "previous:reference-teal-sculpture",
+    "artDirectionNotes": [],
+    "seedProject": {
+      "version": 1,
+      "name": "Forme in Teal",
+      "templateId": "previous:reference-teal-sculpture",
+      "niche": "Surreal & sculptural magazine",
+      "width": 1080,
+      "height": 1350,
+      "background": "#073c42",
+      "ink": "#f4ecd1",
+      "accent": "#dbb86c",
+      "brand": "YOUR BUSINESS",
+      "hook": "Vision in\nfull flow.",
+      "description": "Your ideas, shaped into an unmistakable business presence.",
+      "cta": "Discover your expression",
+      "script": "Meet the people behind our business. Your ideas, shaped into an unmistakable business presence. Discover your expression. Visit our website to learn more.",
+      "brief": "",
+      "layers": [
+        {
+          "id": "person",
+          "type": "image",
+          "role": "person",
+          "src": "/assets/model-replacements/previous-056-v1.png",
+          "crop": [
+            0.2,
+            0,
+            1121.6,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "face": [
+        42.497325249643374,
+        15,
+        11.00392296718973,
+        11
+      ],
+      "audio": null,
+      "duration": 12,
+      "captions": true,
+      "cues": [
+        {
+          "start": 0,
+          "end": 2.86,
+          "text": "Meet the people behind our business."
+        },
+        {
+          "start": 2.86,
+          "end": 7.46,
+          "text": "Your ideas, shaped into an unmistakable business presence."
+        },
+        {
+          "start": 7.46,
+          "end": 9.45,
+          "text": "Discover your expression."
+        },
+        {
+          "start": 9.45,
+          "end": 12,
+          "text": "Visit our website to learn more."
+        }
+      ],
+      "selected": "person",
+      "purpose": "service",
+      "pageKind": "cover",
+      "editorial": {
+        "layout": "curated",
+        "designKey": "reference-teal-sculpture",
+        "masthead": "FORME",
+        "kicker": "THE SCULPTURAL BUSINESS EDIT",
+        "issue": "TEAL & GOLD / 01",
+        "font": "editorial",
+        "titleScale": 1,
+        "coverLines": [
+          {
+            "title": "SHAPED BY\nINTENTION",
+            "body": "A closer look at the thinking behind the details."
+          },
+          {
+            "title": "THE NEXT\nEXPRESSION",
+            "body": "Introduce the person and the purpose behind your brand."
+          }
+        ],
+        "mastheadBehindModel": true,
+        "sourceTemplateId": "reference-teal-sculpture"
+      },
+      "brandKit": {
+        "name": "YOUR BUSINESS",
+        "primary": "#dbb86c",
+        "secondary": "#073c42",
+        "logo": null,
+        "website": ""
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  }
+];

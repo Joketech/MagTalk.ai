@@ -1,0 +1,410 @@
+[
+  {
+    "key": "current:couture-founder",
+    "src": "/assets/couture/couture-founder-framed.png"
+  },
+  {
+    "key": "current:scarlet-couture",
+    "src": "/assets/couture/scarlet-couture-framed.png"
+  },
+  {
+    "key": "current:beauty-atelier",
+    "src": "/assets/couture/beauty-atelier-framed.png"
+  },
+  {
+    "key": "current:executive-profile",
+    "src": "/assets/couture/executive-profile-framed.png"
+  },
+  {
+    "key": "current:product-sculpture",
+    "src": "/assets/couture/product-sculpture-framed.png"
+  },
+  {
+    "key": "current:expertise-dossier",
+    "src": "/assets/couture/expertise-dossier-framed.png"
+  },
+  {
+    "key": "current:taste-enterprise",
+    "src": "/assets/couture/taste-enterprise-framed.png"
+  },
+  {
+    "key": "current:paris-muse",
+    "src": "/assets/couture/paris-muse-framed.png"
+  },
+  {
+    "key": "current:midnight-gold",
+    "src": "/assets/couture/midnight-gold-polished.png"
+  },
+  {
+    "key": "current:studio-power",
+    "src": "/assets/couture/studio-power-framed.png"
+  },
+  {
+    "key": "current:azure-founder",
+    "src": "/assets/couture/azure-founder-framed.png"
+  },
+  {
+    "key": "current:plum-atelier",
+    "src": "/assets/couture/plum-atelier-framed.png"
+  },
+  {
+    "key": "current:reference-runway",
+    "src": "/assets/couture/reference-runway-polished.png"
+  },
+  {
+    "key": "current:reference-paper-room",
+    "src": "/assets/couture/reference-paper-room-polished.png"
+  },
+  {
+    "key": "current:reference-blue-lounge",
+    "src": "/assets/couture/reference-blue-lounge-framed.png"
+  },
+  {
+    "key": "current:reference-cultural-authority",
+    "src": "/assets/couture/reference-cultural-authority-polished.png"
+  },
+  {
+    "key": "current:reference-monochrome-lime",
+    "src": "/assets/couture/reference-monochrome-lime-framed.png"
+  },
+  {
+    "key": "current:reference-ivory-salon",
+    "src": "/assets/couture/reference-ivory-salon-polished.png"
+  },
+  {
+    "key": "current:reference-onyx-executive",
+    "src": "/assets/couture/reference-onyx-executive-framed.png"
+  },
+  {
+    "key": "current:reference-teal-sculpture",
+    "src": "/assets/couture/reference-teal-sculpture-polished.png"
+  },
+  {
+    "key": "current:reference-paparazzi-focus",
+    "src": "/assets/couture/reference-paparazzi-focus-framed.png"
+  },
+  {
+    "key": "current:reference-rose-window",
+    "src": "/assets/couture/reference-rose-window-polished.png"
+  },
+  {
+    "key": "current:reference-rouge-leather",
+    "src": "/assets/couture/reference-rouge-leather-framed.png"
+  },
+  {
+    "key": "current:reference-opera-velvet",
+    "src": "/assets/couture/reference-opera-velvet-framed.png"
+  },
+  {
+    "key": "current:reference-heirloom-gold",
+    "src": "/assets/couture/reference-heirloom-gold-polished.png"
+  },
+  {
+    "key": "current:reference-aurelle-duality",
+    "src": "/assets/couture/reference-aurelle-duality-framed.png"
+  },
+  {
+    "key": "current:reference-peach-muse",
+    "src": "/assets/couture/reference-peach-muse-polished.png"
+  },
+  {
+    "key": "current:reference-burgundy-command",
+    "src": "/assets/couture/reference-burgundy-command-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130553",
+    "src": "/assets/couture/reference-campaign-130553-reframed.png"
+  },
+  {
+    "key": "current:reference-campaign-130603",
+    "src": "/assets/couture/reference-campaign-130603-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130201",
+    "src": "/assets/couture/reference-campaign-130201-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130301",
+    "src": "/assets/couture/reference-campaign-130301-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130317",
+    "src": "/assets/couture/reference-campaign-130317-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130332",
+    "src": "/assets/couture/reference-campaign-130332-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130343",
+    "src": "/assets/couture/reference-campaign-130343-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130358",
+    "src": "/assets/couture/reference-campaign-130358-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130041",
+    "src": "/assets/couture/reference-campaign-130041-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130057",
+    "src": "/assets/couture/reference-campaign-130057-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130123",
+    "src": "/assets/couture/reference-campaign-130123-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130135",
+    "src": "/assets/couture/reference-campaign-130135-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130148",
+    "src": "/assets/couture/reference-campaign-130148-framed.png"
+  },
+  {
+    "key": "current:reference-campaign-130213",
+    "src": "/assets/couture/reference-campaign-130213-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145930",
+    "src": "/assets/couture/reference-editorial-145930-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-150015",
+    "src": "/assets/couture/reference-editorial-150015-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145712",
+    "src": "/assets/couture/reference-editorial-145712-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145727",
+    "src": "/assets/couture/reference-editorial-145727-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145738",
+    "src": "/assets/couture/reference-editorial-145738-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145755",
+    "src": "/assets/couture/reference-editorial-145755-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145841",
+    "src": "/assets/couture/reference-editorial-145841-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145447",
+    "src": "/assets/couture/reference-editorial-145447-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145514",
+    "src": "/assets/couture/reference-editorial-145514-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-145527",
+    "src": "/assets/couture/reference-editorial-145527-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-130411",
+    "src": "/assets/couture/reference-editorial-130411-framed.png"
+  },
+  {
+    "key": "current:reference-editorial-130452",
+    "src": "/assets/couture/reference-editorial-130452-framed.png"
+  },
+  {
+    "key": "previous:reference-runway",
+    "src": "/assets/library/runway-silver.png"
+  },
+  {
+    "key": "previous:reference-editorial-145910",
+    "src": "/assets/references/r-145910.png"
+  },
+  {
+    "key": "previous:paris-muse",
+    "src": "/assets/collection/paris-muse.png"
+  },
+  {
+    "key": "previous:reference-editorial-145930",
+    "src": "/assets/references/r-145930.png"
+  },
+  {
+    "key": "previous:reference-paparazzi-focus",
+    "src": "/assets/references/r-145953-v3.png"
+  },
+  {
+    "key": "previous:reference-monochrome-lime",
+    "src": "/assets/library/monochrome-lime.png"
+  },
+  {
+    "key": "previous:reference-editorial-150015",
+    "src": "/assets/references/r-150015.png"
+  },
+  {
+    "key": "previous:scarlet-couture",
+    "src": "/assets/collection/scarlet-couture.png"
+  },
+  {
+    "key": "previous:reference-editorial-145712",
+    "src": "/assets/references/r-145712.png"
+  },
+  {
+    "key": "previous:reference-editorial-145727",
+    "src": "/assets/references/r-145727-v3.png"
+  },
+  {
+    "key": "previous:reference-editorial-145738",
+    "src": "/assets/references/r-145738.png"
+  },
+  {
+    "key": "previous:reference-editorial-145755",
+    "src": "/assets/references/r-145755.png"
+  },
+  {
+    "key": "previous:reference-ivory-salon",
+    "src": "/assets/library/ivory-salon.png"
+  },
+  {
+    "key": "previous:reference-opera-velvet",
+    "src": "/assets/references/r-145816.png"
+  },
+  {
+    "key": "previous:reference-heirloom-gold",
+    "src": "/assets/references/r-145827.png"
+  },
+  {
+    "key": "previous:reference-editorial-145841",
+    "src": "/assets/references/r-145841.png"
+  },
+  {
+    "key": "previous:reference-cultural-authority",
+    "src": "/assets/library/gold-heritage.png"
+  },
+  {
+    "key": "previous:reference-editorial-145447",
+    "src": "/assets/references/r-145447.png"
+  },
+  {
+    "key": "previous:reference-editorial-145514",
+    "src": "/assets/references/r-145514.png"
+  },
+  {
+    "key": "previous:reference-editorial-145527",
+    "src": "/assets/references/r-145527.png"
+  },
+  {
+    "key": "previous:reference-rose-window",
+    "src": "/assets/references/r-145543-v3.png"
+  },
+  {
+    "key": "previous:reference-rouge-leather",
+    "src": "/assets/references/r-145555-v3.png"
+  },
+  {
+    "key": "previous:couture-founder",
+    "src": "/assets/emerald-camera-model.png"
+  },
+  {
+    "key": "previous:midnight-gold",
+    "src": "/assets/collection/midnight-gold.png"
+  },
+  {
+    "key": "previous:reference-blue-lounge",
+    "src": "/assets/library/sapphire-lounge.png"
+  },
+  {
+    "key": "previous:reference-aurelle-duality",
+    "src": "/assets/references/r-130248.png"
+  },
+  {
+    "key": "previous:reference-editorial-130411",
+    "src": "/assets/references/r-130411.png"
+  },
+  {
+    "key": "previous:reference-editorial-130422",
+    "src": "/assets/references/r-130422.png"
+  },
+  {
+    "key": "previous:reference-paper-room",
+    "src": "/assets/library/newspaper-couture.png"
+  },
+  {
+    "key": "previous:reference-editorial-130452",
+    "src": "/assets/references/r-130452.png"
+  },
+  {
+    "key": "previous:reference-campaign-130553",
+    "src": "/assets/references/r-130553.png"
+  },
+  {
+    "key": "previous:reference-campaign-130603",
+    "src": "/assets/references/r-130603-v3.png"
+  },
+  {
+    "key": "previous:reference-campaign-130201",
+    "src": "/assets/references/r-130201.png"
+  },
+  {
+    "key": "previous:reference-campaign-130041",
+    "src": "/assets/references/r-130041.png"
+  },
+  {
+    "key": "previous:reference-campaign-130057",
+    "src": "/assets/references/r-130057.png"
+  },
+  {
+    "key": "previous:reference-onyx-executive",
+    "src": "/assets/library/executive-onyx.png"
+  },
+  {
+    "key": "previous:reference-campaign-130123",
+    "src": "/assets/references/r-130123-v3.png"
+  },
+  {
+    "key": "previous:reference-campaign-130135",
+    "src": "/assets/references/r-130135.png"
+  },
+  {
+    "key": "previous:reference-campaign-130148",
+    "src": "/assets/references/r-130148.png"
+  },
+  {
+    "key": "previous:reference-campaign-130213",
+    "src": "/assets/references/r-130213.png"
+  },
+  {
+    "key": "previous:reference-peach-muse",
+    "src": "/assets/references/r-130222.png"
+  },
+  {
+    "key": "previous:beauty-atelier",
+    "src": "/assets/collection/beauty-glow.png"
+  },
+  {
+    "key": "previous:executive-profile",
+    "src": "/assets/collection/city-authority.png"
+  },
+  {
+    "key": "previous:product-sculpture",
+    "src": "/assets/collection/fragrance-noir.png"
+  },
+  {
+    "key": "previous:expertise-dossier",
+    "src": "/assets/collection/creative-alchemist.png"
+  },
+  {
+    "key": "previous:studio-power",
+    "src": "/assets/collection/studio-power.png"
+  },
+  {
+    "key": "previous:azure-founder",
+    "src": "/assets/collection/azure-founder.png"
+  },
+  {
+    "key": "previous:reference-teal-sculpture",
+    "src": "/assets/library/teal-gold-couture.png"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "reference-blue-lounge",
+  "n": 25,
+  "src": "/assets/library/sapphire-lounge.png",
+  "inputPath": "/assets/library/sapphire-lounge.png",
+  "filename": "920c6b8b51cd76e99c.png",
+  "maskSrc": "/assets/portrait-masks/920c6b8b51cd76e99c.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "2ab5cbda7e7c5be4bd57660430bb249b80e288c31085b880a4d39b995f88bd3c",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 799200,
+  "transparentPixels": 709457
+}

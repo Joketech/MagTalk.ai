@@ -1,0 +1,16 @@
+{
+  "id": "reference-teal-sculpture",
+  "n": 56,
+  "src": "/assets/library/teal-gold-couture.png",
+  "inputPath": "/assets/library/teal-gold-couture.png",
+  "filename": "9f67b4db78b069c74b.png",
+  "maskSrc": "/assets/portrait-masks/9f67b4db78b069c74b.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "f7aea6d41c59245eee13a5dfa816be488fe6fa09c0880f72bc8b1bfe8a983e2b",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 781378,
+  "transparentPixels": 714665
+}

@@ -1,0 +1,16 @@
+{
+  "id": "midnight-gold",
+  "n": 24,
+  "src": "/assets/model-replacements/previous-024-v1.png",
+  "inputPath": "/assets/model-replacements/previous-024-v1.png",
+  "filename": "a3f3eeb8940a34a2ce.png",
+  "maskSrc": "/assets/portrait-masks/a3f3eeb8940a34a2ce.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "140e26b508923de74895102e5e01fb47910bb1e712def361b6a5c595c91aac53",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 551142,
+  "transparentPixels": 993278
+}

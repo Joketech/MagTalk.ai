@@ -1,0 +1,16 @@
+{
+  "id": "reference-blue-lounge",
+  "n": 25,
+  "src": "/assets/model-replacements/previous-025-v1.png",
+  "inputPath": "/assets/model-replacements/previous-025-v1.png",
+  "filename": "fa3a02adc632ecc62d.png",
+  "maskSrc": "/assets/portrait-masks/fa3a02adc632ecc62d.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "edb78ea6abb5c8dccaa43257a0c5aaf9cef7b5fed34c9fd1c7ff60a63463e7f9",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 785476,
+  "transparentPixels": 736630
+}

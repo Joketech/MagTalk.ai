@@ -1,0 +1,16 @@
+{
+  "id": "expertise-dossier",
+  "n": 51,
+  "src": "/assets/collection/creative-alchemist.png",
+  "inputPath": "/assets/collection/creative-alchemist.png",
+  "filename": "6fbd5b4cacefd797a1.png",
+  "maskSrc": "/assets/portrait-masks/6fbd5b4cacefd797a1.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "101f63413fb4fa92a67671b52badf088d5b045bfc136c938cf348926e5007e05",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 584140,
+  "transparentPixels": 976006
+}

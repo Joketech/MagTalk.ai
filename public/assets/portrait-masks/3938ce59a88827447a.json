@@ -1,0 +1,16 @@
+{
+  "id": "reference-campaign-130553",
+  "n": 31,
+  "src": "/assets/model-replacements/previous-031-v1.png",
+  "inputPath": "/assets/model-replacements/previous-031-v1.png",
+  "filename": "3938ce59a88827447a.png",
+  "maskSrc": "/assets/portrait-masks/3938ce59a88827447a.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "3a55f2d4bcc5267bfb31a92259c725c535989645081f9e13f6c7a16efd2ccf0a",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 837103,
+  "transparentPixels": 539967
+}

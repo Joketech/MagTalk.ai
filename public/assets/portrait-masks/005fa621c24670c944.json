@@ -1,0 +1,16 @@
+{
+  "id": "reference-monochrome-lime",
+  "n": 6,
+  "src": "/assets/library/monochrome-lime.png",
+  "inputPath": "/assets/library/monochrome-lime.png",
+  "filename": "005fa621c24670c944.png",
+  "maskSrc": "/assets/portrait-masks/005fa621c24670c944.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "cb17c41acc60f83cd3651653942cf7cd93b723e62b2282e9f111f616f76ff80e",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 472415,
+  "transparentPixels": 1067380
+}

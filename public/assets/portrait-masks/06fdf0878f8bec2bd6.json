@@ -1,0 +1,16 @@
+{
+  "id": "reference-onyx-executive",
+  "n": 42,
+  "src": "/assets/model-replacements/previous-042-v1.png",
+  "inputPath": "/assets/model-replacements/previous-042-v1.png",
+  "filename": "06fdf0878f8bec2bd6.png",
+  "maskSrc": "/assets/portrait-masks/06fdf0878f8bec2bd6.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "101f5bcb54f2aefdfc870c30c7b94418b665663bc36f5a9e7eba60c4e32d49b1",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 245867,
+  "transparentPixels": 1297363
+}

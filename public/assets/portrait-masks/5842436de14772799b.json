@@ -1,0 +1,16 @@
+{
+  "id": "reference-editorial-145930",
+  "n": 4,
+  "src": "/assets/model-replacements/previous-004-v1.png",
+  "inputPath": "/assets/model-replacements/previous-004-v1.png",
+  "filename": "5842436de14772799b.png",
+  "maskSrc": "/assets/portrait-masks/5842436de14772799b.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "b86038361d9d37a2be512430ca0bc8dcd889d919a44838ae7798783532306e69",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 224044,
+  "transparentPixels": 1321950
+}

@@ -1,0 +1,16 @@
+{
+  "id": "studio-power",
+  "n": 53,
+  "src": "/assets/collection/studio-power.png",
+  "inputPath": "/assets/collection/studio-power.png",
+  "filename": "d6933f3eb6d60c6036.png",
+  "maskSrc": "/assets/portrait-masks/d6933f3eb6d60c6036.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "0e654ac6bbb3a2555edc8a7c434e20e3577a2c66d3e12e7116a0026a6412eb21",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 729543,
+  "transparentPixels": 828906
+}

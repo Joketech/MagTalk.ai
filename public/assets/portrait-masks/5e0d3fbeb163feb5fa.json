@@ -1,0 +1,16 @@
+{
+  "id": "studio-power",
+  "n": 53,
+  "src": "/assets/model-replacements/previous-053-v1.png",
+  "inputPath": "/assets/model-replacements/previous-053-v1.png",
+  "filename": "5e0d3fbeb163feb5fa.png",
+  "maskSrc": "/assets/portrait-masks/5e0d3fbeb163feb5fa.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "ddf89d03f67bc8f0486573c259ba6836d7febd221fd399b3b21c93cb0cd2a333",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 695849,
+  "transparentPixels": 859857
+}

@@ -1,0 +1,16 @@
+{
+  "id": "reference-teal-sculpture",
+  "n": 56,
+  "src": "/assets/model-replacements/previous-056-v1.png",
+  "inputPath": "/assets/model-replacements/previous-056-v1.png",
+  "filename": "449d9c12b70ec0b4bb.png",
+  "maskSrc": "/assets/portrait-masks/449d9c12b70ec0b4bb.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "3e5ff96e1423052b1d7da98a784b2a9aa44622dd5a23b2ccbdc1e5b2e0ee8081",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 798859,
+  "transparentPixels": 697691
+}

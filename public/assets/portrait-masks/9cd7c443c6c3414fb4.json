@@ -1,0 +1,16 @@
+{
+  "id": "reference-cultural-authority",
+  "n": 17,
+  "src": "/assets/library/gold-heritage.png",
+  "inputPath": "/assets/library/gold-heritage.png",
+  "filename": "9cd7c443c6c3414fb4.png",
+  "maskSrc": "/assets/portrait-masks/9cd7c443c6c3414fb4.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "4e28328fefd420272783dacdfdc9ae874a43efcc346f7ca6eee19d15b9898323",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 795229,
+  "transparentPixels": 697177
+}

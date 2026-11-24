@@ -1,0 +1,16 @@
+{
+  "id": "azure-founder",
+  "n": 54,
+  "src": "/assets/collection/azure-founder.png",
+  "inputPath": "/assets/collection/azure-founder.png",
+  "filename": "6c143958c90b5c9882.png",
+  "maskSrc": "/assets/portrait-masks/6c143958c90b5c9882.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "239353c655f7425ca658a0ff8902764065acefd8e992bd6fed66427a31a0edae",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 230510,
+  "transparentPixels": 1322189
+}

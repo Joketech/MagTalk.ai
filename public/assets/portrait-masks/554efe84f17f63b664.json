@@ -1,0 +1,16 @@
+{
+  "id": "reference-rouge-leather",
+  "n": 22,
+  "src": "/assets/model-replacements/previous-022-v1.png",
+  "inputPath": "/assets/model-replacements/previous-022-v1.png",
+  "filename": "554efe84f17f63b664.png",
+  "maskSrc": "/assets/portrait-masks/554efe84f17f63b664.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "359b87c04bff805e97fc6a3ac1d3006bad62e82b2a7d601fee9f659cc33b2b16",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 864465,
+  "transparentPixels": 683510
+}

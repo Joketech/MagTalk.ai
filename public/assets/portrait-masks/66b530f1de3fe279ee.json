@@ -1,0 +1,16 @@
+{
+  "id": "expertise-dossier",
+  "n": 51,
+  "src": "/assets/model-replacements/previous-051-v1.png",
+  "inputPath": "/assets/model-replacements/previous-051-v1.png",
+  "filename": "66b530f1de3fe279ee.png",
+  "maskSrc": "/assets/portrait-masks/66b530f1de3fe279ee.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "fa6854f6af75201a079948d52f8a20724192987ec617b99d002e45671f37dbf6",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 613774,
+  "transparentPixels": 945733
+}

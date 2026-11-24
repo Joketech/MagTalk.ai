@@ -1,0 +1,16 @@
+{
+  "id": "reference-cultural-authority",
+  "n": 17,
+  "src": "/assets/model-replacements/previous-017-v3.png",
+  "inputPath": "/assets/model-replacements/previous-017-v3.png",
+  "filename": "87c0d0c720c8180f68.png",
+  "maskSrc": "/assets/portrait-masks/87c0d0c720c8180f68.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "2cf4417361f5227a0f0788d652ca18ff0dedfc44d7aa12304a1b89697e0b4f53",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 799005,
+  "transparentPixels": 684203
+}

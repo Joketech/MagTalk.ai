@@ -1,0 +1,16 @@
+{
+  "id": "plum-atelier",
+  "n": 55,
+  "src": "/assets/collection/plum-atelier.png",
+  "inputPath": "/assets/collection/plum-atelier.png",
+  "filename": "0344b24fb605f4258e.png",
+  "maskSrc": "/assets/portrait-masks/0344b24fb605f4258e.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "820d33d9c44e47fdbb77c7419400ab6b3b963d8bbfe9cf7daa249f600760ef81",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 391223,
+  "transparentPixels": 924602
+}

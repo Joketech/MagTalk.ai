@@ -1,0 +1,16 @@
+{
+  "id": "reference-heirloom-gold",
+  "n": 15,
+  "src": "/assets/references/r-145827.png",
+  "inputPath": "/assets/references/r-145827.png",
+  "filename": "a593defa605b310d5d.png",
+  "maskSrc": "/assets/portrait-masks/a593defa605b310d5d.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "ae66551f45b91008b90f20fe796f4ca68fa896ab4ab642c46e58897c7e037c69",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 326980,
+  "transparentPixels": 1136615
+}

@@ -1,0 +1,16 @@
+{
+  "id": "scarlet-couture",
+  "n": 8,
+  "src": "/assets/collection/scarlet-couture.png",
+  "inputPath": "/assets/collection/scarlet-couture.png",
+  "filename": "29294ff973c7b9e704.png",
+  "maskSrc": "/assets/portrait-masks/29294ff973c7b9e704.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "c62ea4d06583c4a3f5c2daab1b4dd253ace7dfef7b6e12dd0c5eba955be9437c",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 186271,
+  "transparentPixels": 1306117
+}

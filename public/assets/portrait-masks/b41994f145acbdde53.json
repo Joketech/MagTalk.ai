@@ -1,0 +1,16 @@
+{
+  "id": "reference-runway",
+  "n": 1,
+  "src": "/assets/model-replacements/previous-001-v1.png",
+  "inputPath": "/assets/model-replacements/previous-001-v1.png",
+  "filename": "b41994f145acbdde53.png",
+  "maskSrc": "/assets/portrait-masks/b41994f145acbdde53.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "5e54b3f0078c1b3a66573cafc97c3f3113dfccfc0bfef1e28d793638de379048",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 234152,
+  "transparentPixels": 1299839
+}

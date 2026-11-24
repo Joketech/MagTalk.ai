@@ -1,0 +1,21 @@
+/* MagTalk.ai interface identity. Magazine canvases have their own saved palettes. */
+:root {
+  --brand-primary: #FA754E;
+  --brand-primary-hover: #E2593A;
+  --brand-ink: #2a1a14;
+  --brand-action-ink: #2a1a14;
+  --brand-muted: #6b564b;
+  --brand-accent-text: #a83a23;
+  --brand-cream: #fff7ef;
+  --brand-paper: #fffbf6;
+  --brand-surface: #ffffff;
+  --brand-soft: #ffede4;
+  --brand-line: #ead8cc;
+  --brand-border-strong: #bc9b88;
+  --brand-workspace: #eee4dc;
+  --brand-night: #2a1a14;
+  --brand-night-raised: #422c23;
+  --brand-night-text: #f0ded0;
+  --brand-night-muted: #c5a795;
+  --brand-coral-light: #ffc9b6;
+}

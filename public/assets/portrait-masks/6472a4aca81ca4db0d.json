@@ -1,0 +1,16 @@
+{
+  "id": "reference-editorial-150015",
+  "n": 7,
+  "src": "/assets/references/r-150015.png",
+  "inputPath": "/assets/references/r-150015.png",
+  "filename": "6472a4aca81ca4db0d.png",
+  "maskSrc": "/assets/portrait-masks/6472a4aca81ca4db0d.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "ea28d1928db793b6aa5517b961abcc59076af709b65485a914d77f097f050b72",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 286981,
+  "transparentPixels": 1262283
+}

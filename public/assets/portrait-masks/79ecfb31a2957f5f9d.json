@@ -1,0 +1,16 @@
+{
+  "id": "azure-founder",
+  "n": 54,
+  "src": "/assets/model-replacements/previous-054-v1.png",
+  "inputPath": "/assets/model-replacements/previous-054-v1.png",
+  "filename": "79ecfb31a2957f5f9d.png",
+  "maskSrc": "/assets/portrait-masks/79ecfb31a2957f5f9d.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "5cd57f1db9513f614c9f94f280ad7fa6a058660ccb5e2dc34c337ec08372436b",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 224873,
+  "transparentPixels": 1325859
+}

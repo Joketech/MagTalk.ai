@@ -1,0 +1,16 @@
+{
+  "id": "executive-profile",
+  "n": 49,
+  "src": "/assets/collection/city-authority.png",
+  "inputPath": "/assets/collection/city-authority.png",
+  "filename": "24b02f1c7f580593e5.png",
+  "maskSrc": "/assets/portrait-masks/24b02f1c7f580593e5.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "4d86d7b46918320ab476ae3c512e5a4fe8bfd952ad4cf544f22221b6bbf8c0e8",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 274606,
+  "transparentPixels": 1279418
+}

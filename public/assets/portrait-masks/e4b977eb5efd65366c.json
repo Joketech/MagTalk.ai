@@ -1,0 +1,16 @@
+{
+  "id": "midnight-gold",
+  "n": 24,
+  "src": "/assets/collection/midnight-gold.png",
+  "inputPath": "/assets/collection/midnight-gold.png",
+  "filename": "e4b977eb5efd65366c.png",
+  "maskSrc": "/assets/portrait-masks/e4b977eb5efd65366c.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "986c372f19a8e8c887e2f67e49d1abc231b14d9db69514c2e79670a652410526",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 531123,
+  "transparentPixels": 982521
+}

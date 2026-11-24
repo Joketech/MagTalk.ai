@@ -1,0 +1,16 @@
+{
+  "id": "couture-founder",
+  "n": 23,
+  "src": "/assets/emerald-camera-model.png",
+  "inputPath": "/assets/emerald-camera-model.png",
+  "filename": "00121237a53192315b.png",
+  "maskSrc": "/assets/portrait-masks/00121237a53192315b.png",
+  "sourceSize": [
+    1024,
+    1536
+  ],
+  "sourceSha256": "6a31d12a78a363b4eca182094582859e145d3c0ffe8f5b2709de66925a4043f7",
+  "method": "existing-subject-alpha",
+  "opaquePixels": 1115271,
+  "transparentPixels": 452672
+}

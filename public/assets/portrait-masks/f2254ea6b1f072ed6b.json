@@ -1,0 +1,16 @@
+{
+  "id": "taste-enterprise",
+  "n": 52,
+  "src": "/assets/collection/restaurant-scene.png",
+  "inputPath": "/assets/collection/restaurant-scene.png",
+  "filename": "f2254ea6b1f072ed6b.png",
+  "maskSrc": "/assets/portrait-masks/f2254ea6b1f072ed6b.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "0a50c91992d04ebf80b4ed3bb5e275815f67d2b3e2e78ea0dbdcc7986f551156",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 472088,
+  "transparentPixels": 1072672
+}

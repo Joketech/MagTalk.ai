@@ -1,0 +1,16 @@
+{
+  "id": "reference-paparazzi-focus",
+  "n": 5,
+  "src": "/assets/model-replacements/previous-005-v1.png",
+  "inputPath": "/assets/model-replacements/previous-005-v1.png",
+  "filename": "9d96d7b49f6af0c34a.png",
+  "maskSrc": "/assets/portrait-masks/9d96d7b49f6af0c34a.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "fa545de290ecfab6c029e880028110feefa6ff308ae7d22158a22ba8abbda9e4",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 491444,
+  "transparentPixels": 984310
+}

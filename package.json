@@ -1,0 +1,17 @@
+{
+  "name": "magtalk-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone business magazine design studio with a curated high-fashion cover collection.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

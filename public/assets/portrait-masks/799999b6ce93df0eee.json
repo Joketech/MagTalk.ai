@@ -1,0 +1,16 @@
+{
+  "id": "reference-peach-muse",
+  "n": 47,
+  "src": "/assets/model-replacements/previous-047-v1.png",
+  "inputPath": "/assets/model-replacements/previous-047-v1.png",
+  "filename": "799999b6ce93df0eee.png",
+  "maskSrc": "/assets/portrait-masks/799999b6ce93df0eee.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "cfc6dd587aa7f5626d883dc250860cf9fed587d289232174bb6de89268725cb4",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 807023,
+  "transparentPixels": 717525
+}

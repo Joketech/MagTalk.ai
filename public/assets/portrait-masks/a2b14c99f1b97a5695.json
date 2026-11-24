@@ -1,0 +1,16 @@
+{
+  "id": "reference-rose-window",
+  "n": 21,
+  "src": "/assets/model-replacements/previous-021-v1.png",
+  "inputPath": "/assets/model-replacements/previous-021-v1.png",
+  "filename": "a2b14c99f1b97a5695.png",
+  "maskSrc": "/assets/portrait-masks/a2b14c99f1b97a5695.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "008ae0312b2f23e6deca4a5a2cc514a727259dd10845b100f0ec4b7fc06dc2c3",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 854081,
+  "transparentPixels": 681909
+}

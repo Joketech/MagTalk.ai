@@ -1,0 +1,16 @@
+{
+  "id": "reference-monochrome-lime",
+  "n": 6,
+  "src": "/assets/model-replacements/previous-006-v1.png",
+  "inputPath": "/assets/model-replacements/previous-006-v1.png",
+  "filename": "395592f14aac585050.png",
+  "maskSrc": "/assets/portrait-masks/395592f14aac585050.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "c452200e3e26290cd558cc941763b0f2738e0438e2326eb4a544e00989a56d03",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 445575,
+  "transparentPixels": 1102942
+}

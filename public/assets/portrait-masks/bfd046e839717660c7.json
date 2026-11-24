@@ -1,0 +1,16 @@
+{
+  "id": "beauty-atelier",
+  "n": 48,
+  "src": "/assets/collection/beauty-glow.png",
+  "inputPath": "/assets/collection/beauty-glow.png",
+  "filename": "bfd046e839717660c7.png",
+  "maskSrc": "/assets/portrait-masks/bfd046e839717660c7.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "dbf05f9f7e431cb5a5309eb596845d6f46fbb0438a123f59549eaf999ddb1847",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 690103,
+  "transparentPixels": 846841
+}

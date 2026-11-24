@@ -1,0 +1,16 @@
+{
+  "id": "reference-runway",
+  "n": 1,
+  "src": "/assets/library/runway-silver.png",
+  "inputPath": "/assets/library/runway-silver.png",
+  "filename": "3a1fee1b67fd8a9efd.png",
+  "maskSrc": "/assets/portrait-masks/3a1fee1b67fd8a9efd.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "952aea8ca7ad1ebd8dd1e86eb9becf6bc69fcb636d0d0efa4446975ebcb606df",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 246975,
+  "transparentPixels": 1303320
+}

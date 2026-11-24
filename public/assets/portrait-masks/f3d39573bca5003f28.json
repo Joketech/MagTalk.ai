@@ -1,0 +1,16 @@
+{
+  "id": "reference-burgundy-command",
+  "n": 39,
+  "src": "/assets/references/r-130026.png",
+  "inputPath": "/assets/references/r-130026.png",
+  "filename": "f3d39573bca5003f28.png",
+  "maskSrc": "/assets/portrait-masks/f3d39573bca5003f28.png",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "sourceSha256": "d24f227932e0e868d1c28234192d69d72271f3519172b9818076b04bc2d77907",
+  "method": "u2netp-local-silhouette-analysis",
+  "opaquePixels": 581974,
+  "transparentPixels": 945466
+}

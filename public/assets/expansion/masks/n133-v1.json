@@ -1,0 +1,125 @@
+{
+  "id": "n133",
+  "sourceSrc": "/assets/expansion/n133-v1.png",
+  "maskSrc": "/assets/expansion/masks/n133-v1.png",
+  "sourceSha256": "ed350001cbd216c0a98a377b985fdd212e0408e1737f299c37632a187cfb4517",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 868914,
+  "transparentPixels": 664245,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        536,
+        136
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        596,
+        135
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        570,
+        204
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        555,
+        35
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bareLeftArm": {
+      "point": [
+        280,
+        310
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bareRightArm": {
+      "point": [
+        835,
+        391
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bronzeShoulder": {
+      "point": [
+        704,
+        315
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundSandstone": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundColumn": {
+      "point": [
+        800,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundStoneChair": {
+      "point": [
+        100,
+        550
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "08be3863322fa84df5672c1afd472c178e1e1ba9f529a0fda0bf271392102f47"
+}

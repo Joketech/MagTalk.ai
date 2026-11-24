@@ -1,0 +1,117 @@
+{
+  "id": "n134",
+  "sourceSrc": "/assets/expansion/n134-v1.png",
+  "maskSrc": "/assets/expansion/masks/n134-v1.png",
+  "sourceSha256": "bf932d77e5c99fae8d7b4561c1567d7a1fecc66cf7eea24f318618e1120746d6",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 890291,
+  "transparentPixels": 641417,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        488,
+        192
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        588,
+        188
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        544,
+        291
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        510,
+        40
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightSilverCollar": {
+      "point": [
+        900,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftSilverShoulder": {
+      "point": [
+        225,
+        430
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundGraphiteWall": {
+      "point": [
+        160,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundMirrorCurve": {
+      "point": [
+        920,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundSilverSetPanel": {
+      "point": [
+        60,
+        700
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "4acc2268ea2d313233488e78db935a738a8bf98da335757f2d1077a23f6da695"
+}

@@ -1103,6 +1103,406 @@ export const expansionDrafts=[
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
     }
+  },
+  {
+    "id": "n130",
+    "number": 130,
+    "batch": 4,
+    "name": "Garnet Atelier",
+    "status": "review",
+    "photo": "/assets/expansion/n130-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.8,
+      5.3,
+      13.5,
+      13.5
+    ],
+    "background": "#451722",
+    "ink": "#fff0dc",
+    "accent": "#dbb092",
+    "font": "editorial",
+    "framing": "A complete prominent seated portrait in sculptural wine-red velvet on a lacquer lounge; keep natural hands, both shoes and the full seated line.",
+    "description": "A low-left three-line italic statement is balanced by a slim lower-right deck and a compact high-right modern story, leaving the central velvet pose open.",
+    "copy": {
+      "editorial.masthead": "VELORIN",
+      "editorial.kicker": "DEPTH / DETAIL / PRESENCE",
+      "editorial.issue": "THE GARNET ATELIER / 01",
+      "hook": "A deeper\nkind of\npresence.",
+      "description": "A point of view with depth. Discover the care, craft and character behind your signature.",
+      "editorial.coverLines.0.title": "THE DETAILS\nTHAT SET\nYOU APART",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n131",
+    "number": 131,
+    "batch": 4,
+    "name": "Alabaster Muse",
+    "status": "review",
+    "photo": "/assets/expansion/n131-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      35.2,
+      10.5,
+      37.3,
+      37.4
+    ],
+    "background": "#d8ddd0",
+    "ink": "#20382f",
+    "accent": "#8c7552",
+    "font": "editorial",
+    "framing": "A dominant intentional beauty close-up with long wet-look dark hair, ivory couture and a diamond collar against carved limestone and soft green light.",
+    "description": "A wide centred lower serif feature balances a short mid-left paragraph and a narrow high-left statement. Keep the large central face completely open.",
+    "copy": {
+      "editorial.masthead": "ALABRA",
+      "editorial.kicker": "THE POWER OF QUIET CONFIDENCE",
+      "editorial.issue": "THE ALABASTER PORTRAIT / 02",
+      "hook": "THE ART\nOF STILLNESS.",
+      "description": "Let the detail do the talking. A clear perspective, expressed with confidence.",
+      "editorial.coverLines.0.title": "BEAUTY.\nWITH A\nPOINT\nOF VIEW.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n132",
+    "number": 132,
+    "batch": 4,
+    "name": "Cobalt Salon",
+    "status": "review",
+    "photo": "/assets/expansion/n132-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.4,
+      4.2,
+      11.3,
+      11.2
+    ],
+    "background": "#143a77",
+    "ink": "#fff2e3",
+    "accent": "#b9d4ee",
+    "font": "modern",
+    "framing": "A complete standing figure in opulent cobalt feather couture and textile columns; retain the rounded short bob, clear mouth, natural hands and shoes.",
+    "description": "A high-right condensed three-word feature contrasts with a quiet low-left deck and a low-right italic story. The middle remains photographic and sculptural.",
+    "copy": {
+      "editorial.masthead": "COBALTA",
+      "editorial.kicker": "COLOUR / BEYOND THE EXPECTED",
+      "editorial.issue": "THE COBALT SALON / 03",
+      "hook": "MORE\nTHAN\nEXPECTED.",
+      "description": "A new perspective changes everything. Introduce the ideas and imagination behind your work.",
+      "editorial.coverLines.0.title": "A BOLD\nPOINT\nOF VIEW",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n133",
+    "number": 133,
+    "batch": 4,
+    "name": "Desert Nocturne",
+    "status": "review",
+    "photo": "/assets/expansion/n133-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.4,
+      4.3,
+      13.8,
+      13.8
+    ],
+    "background": "#c8a984",
+    "ink": "#332a25",
+    "accent": "#865b39",
+    "font": "editorial",
+    "framing": "A complete seated bronze-embellished couture portrait at a sandstone desert edge, with a long dark braid and prominent adult proportions.",
+    "description": "A substantial broad lower-left serif feature meets a high-left paragraph and a narrow low-right modern story. Warm dark ink sits against the textured desert light.",
+    "copy": {
+      "editorial.masthead": "VESPERIN",
+      "editorial.kicker": "THE WORLD / THROUGH YOUR EYES",
+      "editorial.issue": "THE DESERT NOCTURNE / 04",
+      "hook": "BEYOND\nTHE FAMILIAR.",
+      "description": "Originality begins with a different perspective. Tell the story of the thinking, skill and care behind your business.",
+      "editorial.coverLines.0.title": "A WORLD\nOF YOUR\nOWN",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n134",
+    "number": 134,
+    "batch": 4,
+    "name": "Silver Echo",
+    "status": "review",
+    "photo": "/assets/expansion/n134-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      37.1,
+      5.8,
+      22.1,
+      20.9
+    ],
+    "background": "#242a31",
+    "ink": "#f4f0e6",
+    "accent": "#c1c9df",
+    "font": "modern",
+    "framing": "An intentional medium portrait in metallic silver tailoring and black sculptural couture, with a short auburn pixie and dark curved glass set.",
+    "description": "Four emphatic modern left-hand lines are balanced by a generous lower-right deck and an upper-right classic italic statement. The face stays clear above the feature.",
+    "copy": {
+      "editorial.masthead": "ARGENTA",
+      "editorial.kicker": "A CLEAR STATEMENT / YOUR OWN",
+      "editorial.issue": "THE SILVER ECHO / 05",
+      "hook": "CLEAR.\nBOLD.\nENTIRELY\nYOUR OWN.",
+      "description": "Your ideas deserve a distinctive expression. Meet the person and purpose behind the statement.",
+      "editorial.coverLines.0.title": "THE SHAPE\nOF A FRESH\nIDEA.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n135",
+    "number": 135,
+    "batch": 4,
+    "name": "Orchid Sovereign",
+    "status": "review",
+    "photo": "/assets/expansion/n135-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.8,
+      4.1,
+      10.8,
+      10.1
+    ],
+    "background": "#cec0df",
+    "ink": "#35243e",
+    "accent": "#9b507e",
+    "font": "editorial",
+    "framing": "A complete standing plum-orchid gown portrait with a sculpted natural updo in a bright dimensional set of suspended lavender folds.",
+    "description": "A sweeping centred italic lower feature sits beneath the full gown. A mid-left paragraph and a high-right modern note create a clear, open photographic middle.",
+    "copy": {
+      "editorial.masthead": "ORCHIVA",
+      "editorial.kicker": "IMAGINATION / WITH PRESENCE",
+      "editorial.issue": "THE ORCHID SOVEREIGN / 06",
+      "hook": "A world\nof your own.",
+      "description": "A distinct vision brings new possibilities. Discover the imagination behind your signature.",
+      "editorial.coverLines.0.title": "MADE\nTO STAND\nAPART",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n136",
+    "number": 136,
+    "batch": 4,
+    "name": "Ivory Élan",
+    "status": "review",
+    "photo": "/assets/expansion/n136-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      41.7,
+      5.6,
+      19,
+      17.6
+    ],
+    "background": "#202524",
+    "ink": "#fff2dd",
+    "accent": "#8b653a",
+    "font": "editorial",
+    "framing": "A strong intentional three-quarter ivory-tailoring portrait with long brown waves, clear eyes and mouth, black marble and an ivory sculptural element.",
+    "description": "A measured right-side serif hero balances a long lower-left paragraph and an elevated left modern statement. Preserve the tailoring and natural body frame.",
+    "copy": {
+      "editorial.masthead": "ELORIA",
+      "editorial.kicker": "IN THE DETAILS / IN YOUR OWN WAY",
+      "editorial.issue": "THE IVORY ELAN / 07",
+      "hook": "THE\nPERSON\nBEHIND IT.",
+      "description": "The difference is in the detail. Introduce the people, principles and considered choices behind your business.",
+      "editorial.coverLines.0.title": "THE DETAIL\nTHAT MAKES\nTHE DIFFERENCE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n137",
+    "number": 137,
+    "batch": 4,
+    "name": "Midnight Bloom",
+    "status": "review",
+    "photo": "/assets/expansion/n137-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.5,
+      5.6,
+      12.5,
+      13.6
+    ],
+    "background": "#211f30",
+    "ink": "#fff0dc",
+    "accent": "#bda1d3",
+    "font": "editorial",
+    "framing": "A complete seated black-couture portrait with warm red waves in a dark botanical conservatory and violet flowers, keeping the chair pose natural.",
+    "description": "An elevated right italic feature anchors the upper body area below the masthead. Low left prose and a low-right modern note leave the seated couture line visible.",
+    "copy": {
+      "editorial.masthead": "NOCTELLE",
+      "editorial.kicker": "PRESENCE / IN FULL BLOOM",
+      "editorial.issue": "THE MIDNIGHT BLOOM / 08",
+      "hook": "The art\nof being\nseen.",
+      "description": "Your presence is part of your story. Discover the care and character that make your work your own.",
+      "editorial.coverLines.0.title": "ROOTED\nIN A CLEAR\nVISION",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n138",
+    "number": 138,
+    "batch": 4,
+    "name": "Coral Command",
+    "status": "review",
+    "photo": "/assets/expansion/n138-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.3,
+      10.3,
+      23.1,
+      22.7
+    ],
+    "background": "#173f40",
+    "ink": "#fff1da",
+    "accent": "#faa07f",
+    "font": "modern",
+    "framing": "A dominant beauty and upper-body portrait in a coral pleated architectural gown, sleek black chin-length bob and a rich teal lacquer room.",
+    "description": "A wide low modern feature sits below the commanding beauty portrait. Short left-side prose and a narrow high-right note protect the large speaking face.",
+    "copy": {
+      "editorial.masthead": "CORALIS",
+      "editorial.kicker": "CONFIDENCE / IN FULL COLOUR",
+      "editorial.issue": "THE CORAL COMMAND / 09",
+      "hook": "PRESENCE.\nIN FULL COLOUR.",
+      "description": "An original voice deserves a clear expression. Share the perspective behind your signature.",
+      "editorial.coverLines.0.title": "YOUR\nBOLD\nPOINT\nOF VIEW.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
+  },
+  {
+    "id": "n139",
+    "number": 139,
+    "batch": 4,
+    "name": "Emerald Pavilion",
+    "status": "review",
+    "photo": "/assets/expansion/n139-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      42.3,
+      3.3,
+      11,
+      10.7
+    ],
+    "background": "#b6c2ad",
+    "ink": "#193d32",
+    "accent": "#855c38",
+    "font": "editorial",
+    "framing": "A complete standing emerald feather-and-silk couture figure with long dark curls in a modern stone garden at dawn; preserve hands, shoes and human prominence.",
+    "description": "A tall upper-left serif statement pairs with a low-left modern story and a low-right broad paragraph. Deep green typography echoes the rich physical garden set.",
+    "copy": {
+      "editorial.masthead": "VERDANE",
+      "editorial.kicker": "A FRESH PERSPECTIVE / WITH PURPOSE",
+      "editorial.issue": "THE EMERALD PAVILION / 10",
+      "hook": "FRESH\nVISION.\nLASTING\nIMPACT.",
+      "description": "Every lasting idea begins with a fresh perspective. Tell the story of yours.",
+      "editorial.coverLines.0.title": "THE ROOTS\nOF A\nSIGNATURE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    }
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.map(d=>[d.photo,{maskSrc:'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}]));

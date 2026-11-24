@@ -1,5 +1,6 @@
 import {expansionBatch002Compositions} from './expansion-batch-002.mjs';
 import {expansionBatch003Compositions} from './expansion-batch-003.mjs';
+import {expansionBatch004Compositions} from './expansion-batch-004.mjs';
 // Independent native expansion arrangements; the selected catalogue controls approval.
 const W=1080,H=1350;
 const F={display:"'Baskerville Old Face','Times New Roman',Georgia,serif",classic:"Georgia,'Times New Roman',serif",sans:"'Segoe UI',Arial,sans-serif",condensed:"'Arial Narrow','Bahnschrift Condensed',Arial,sans-serif"};
@@ -39,7 +40,8 @@ export const expansionCompositions={
   s('h',[65,1030,950,164],77,'display',{weight:700,maxLines:2,lineHeight:1.03,align:'center'}),s('d',[216,1211,648,57],24,'classic',{maxLines:2,lineHeight:1.14,align:'center'}),s('t',[68,485,279,172],34,'classic',{maxLines:4,color:'accent'}),
   s('n',[66,1295,580,25],17,'sans',{weight:700,maxLines:1}),s('u',[698,1295,316,25],15,'sans',{align:'right',maxLines:1})]},
  ...expansionBatch002Compositions,
- ...expansionBatch003Compositions
+ ...expansionBatch003Compositions,
+ ...expansionBatch004Compositions
 };
 const clone=x=>structuredClone(x);
 const overlap=(a,b,gap=0)=>a[0]<b[0]+b[2]+gap&&a[0]+a[2]+gap>b[0]&&a[1]<b[1]+b[3]+gap&&a[1]+a[3]+gap>b[1];

@@ -1,0 +1,109 @@
+{
+  "id": "n135",
+  "sourceSrc": "/assets/expansion/n135-v1.png",
+  "maskSrc": "/assets/expansion/masks/n135-v1.png",
+  "sourceSha256": "41fe379a5d68daf66cba5a61a819f41250bb32b5575e79aa34b40c102b9a072f",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 666028,
+  "transparentPixels": 884308,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        536,
+        114
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        588,
+        111
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        565,
+        156
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        555,
+        40
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "shoulder": {
+      "point": [
+        670,
+        280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlumCouture": {
+      "point": [
+        380,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundLavenderLeft": {
+      "point": [
+        70,
+        70
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundLavenderRight": {
+      "point": [
+        1000,
+        400
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "49b6c73a3b2fc4be6e508023923a8e760c4856492c044ed8f78d5171151e07e1"
+}

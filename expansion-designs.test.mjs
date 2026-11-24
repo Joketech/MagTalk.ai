@@ -51,7 +51,7 @@ test('eight new review drafts use eight distinct local AI photographs with accur
 test('the eight approved expansion designs expose exactly eight editable fields and preserve all 101 original selections',()=>{
  const before=hash(JSON.stringify(selectedTemplates)),original=selectedTemplates.filter(s=>s.sourceCollection!=='expansion');
  assert.equal(original.length,101);assert.equal(hash(JSON.stringify(canonical(original))),'7c72543635b2674bfe5c97937a4138877766f7d02704e9d8887607031e47e315','every original selected record and seed project stays unchanged');
- assert.equal(selectedTemplates.length,119);assert.equal(selectionSnapshot.total,119);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,18);assert.equal(starters.length,119);
+ assert.equal(selectedTemplates.length,129);assert.equal(selectionSnapshot.total,129);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,28);assert.equal(starters.length,129);
  const arrangements=new Set();
  for(const d of expansionDrafts){
   const p=projectForExpansionDraft(d),composition=expansionComposition(p);

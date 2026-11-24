@@ -1,0 +1,133 @@
+{
+  "id": "n139",
+  "sourceSrc": "/assets/expansion/n139-v1.png",
+  "maskSrc": "/assets/expansion/masks/n139-v1.png",
+  "sourceSha256": "5f7ed31b1c77e588a539d729fd82139c320e3da9c74c3d5907ddc9241653bd52",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component+source-traced-human-clothing-boundary",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 693022,
+  "transparentPixels": 822170,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        504,
+        102
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        555,
+        102
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        533,
+        154
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hair": {
+      "point": [
+        500,
+        25
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "emeraldFeatherShoulder": {
+      "point": [
+        705,
+        270
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "emeraldBodice": {
+      "point": [
+        470,
+        365
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBareArm": {
+      "point": [
+        350,
+        360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundLimestoneArch": {
+      "point": [
+        100,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundColumn": {
+      "point": [
+        840,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundGardenFoliage": {
+      "point": [
+        970,
+        270
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundMonsteraProp": {
+      "point": [
+        120,
+        680
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "f3a1fe04749ac34bc5b48d81a690cf51ce19a94c10d5061b3e3be49464b988b1"
+}

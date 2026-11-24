@@ -10,7 +10,9 @@ import {expansionCompositions,expansionComposition,expansionVisibleFields,drawEx
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {paintMastheadBehindSubject} from './public/subject-masthead-layer.mjs';
 import {selectedTemplates,selectionSnapshot} from './public/selected-template-data.mjs';
-import {starters} from './public/model.mjs';
+import {starters,createProject,validateProject} from './public/model.mjs';
+import {packProject,unpackProject} from './public/project-io.mjs';
+import {paintCreative} from './public/render.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350,drafts=expansionDrafts.filter(d=>d.batch===3);
 const fields=['editorial.masthead','editorial.kicker','editorial.issue','hook','description','editorial.coverLines.0.title','brandKit.name','brandKit.website'];
 const bodyFields=new Set(['hook','description','editorial.coverLines.0.title']);
@@ -33,7 +35,7 @@ function textRecords(p){const c=createCanvas(W,H).getContext('2d'),records=[],fi
 
 test('ten new photographs are unique among all approved images, with natural full-background crops and valid source faces',async()=>{
  assert.equal(drafts.length,10);assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,i)=>'n'+(120+i)));
- const priorHashes=new Set();for(const s of selectedTemplates){const photo=s.seedProject.layers.find(l=>l.id==='person');priorHashes.add(hash(await fs.readFile(asset(photo.src))))}
+ const batchKeys=new Set(drafts.map(d=>'expansion:'+d.id)),priorHashes=new Set();for(const s of selectedTemplates.filter(s=>!batchKeys.has(s.id))){const photo=s.seedProject.layers.find(l=>l.id==='person');priorHashes.add(hash(await fs.readFile(asset(photo.src))))}
  const actualHashes=new Set(),map=await images(),provenance=(await readJson(asset('/assets/expansion/provenance.json'))).images;
  for(const d of drafts){
   const actual=hash(await fs.readFile(asset(d.photo))),meta=provenance.find(p=>p.id===d.id);assert.equal(priorHashes.has(actual),false,d.id+' reuses a previously selected photo');actualHashes.add(actual);assert.equal(meta.sha256,actual);assert.ok(meta.prompt&&meta.generation&&meta.method==='built-in image_gen',d.id+' needs full published generation provenance');
@@ -45,10 +47,17 @@ test('ten new photographs are unique among all approved images, with natural ful
  assert.equal(actualHashes.size,10);const edited=provenance.find(p=>p.id==='n124');assert.ok(edited.editPrompt&&edited.generation==='exec-df106fb4-b90b-497d-8367-f0ebfbfdf007.png','keep n124 complete-hand framing correction provenance');
 });
 
-test('the 119 approved records stay frozen and ten new drafts remain outside the active native collection',()=>{
- assert.equal(selectedTemplates.length,119);assert.equal(selectionSnapshot.total,119);assert.equal(starters.length,119);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,18);assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),PRIOR_RECORD_HASH);
- for(const d of drafts){assert.equal(selectedTemplates.some(s=>s.id==='expansion:'+d.id),false);assert.equal(starters.some(s=>s.id==='expansion:'+d.id),false);assert.deepEqual(expansionVisibleFields(projectForExpansionDraft(d)),fields);assert.deepEqual(Object.keys(d.copy),fields)}
+test('the 129 selected templates preserve all earlier 119 records and activate the ten approved native covers',()=>{
+ assert.equal(selectedTemplates.length,129);assert.equal(selectionSnapshot.total,129);assert.equal(starters.length,129);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,28);assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,119)))),PRIOR_RECORD_HASH);
+ for(const d of drafts){const selected=selectedTemplates.find(s=>s.id==='expansion:'+d.id);assert.ok(selected);assert.equal(selected.reviewStatus,'selected');assert.ok(starters.some(s=>s.id===selected.id));assert.deepEqual(selected.seedProject,projectForExpansionDraft(d));assert.deepEqual(createProject(selected.id),selected.seedProject);assert.deepEqual(expansionVisibleFields(projectForExpansionDraft(d)),fields);assert.deepEqual(Object.keys(d.copy),fields)}
+ for(const s of starters){const p=createProject(s.id);validateProject(p);assert.deepEqual(unpackProject(packProject(p)),p)}
  const signatures=new Set(drafts.map(d=>JSON.stringify(expansionComposition(projectForExpansionDraft(d)).slots.slice(3,6).map(s=>({box:s.box,font:s.font,weight:s.weight,italic:s.italic,align:s.align})))));assert.equal(signatures.size,10,'ten independent editorial arrangements');
+});
+
+test('all ten newly approved studio covers keep their exact reviewed pixels and blank photo guides',async()=>{
+ const map=await images(),previous=globalThis.OffscreenCanvas;globalThis.OffscreenCanvas=class{constructor(w,h){return createCanvas(w,h)}};
+ try{for(const d of drafts){const p=createProject('expansion:'+d.id),native=createCanvas(W,H);paintCreative(native.getContext('2d'),p,{images:map});assert.equal(pixelHash(native),pixelHash(render(projectForExpansionDraft(d),map,1)),d.id+' studio changed selected review pixels');const blank=createProject(p.templateId,{sampleImages:false});validateProject(blank);assert.doesNotThrow(()=>paintCreative(createCanvas(W,H).getContext('2d'),blank,{images:new Map()}))}}
+ finally{if(previous===undefined)delete globalThis.OffscreenCanvas;else globalThis.OffscreenCanvas=previous}
 });
 
 test('new text boxes and actual glyphs avoid speaking faces, other words and page edges',()=>{

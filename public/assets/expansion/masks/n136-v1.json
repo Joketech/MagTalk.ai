@@ -1,0 +1,125 @@
+{
+  "id": "n136",
+  "sourceSrc": "/assets/expansion/n136-v1.png",
+  "maskSrc": "/assets/expansion/masks/n136-v1.png",
+  "sourceSha256": "d1027622fa13e3685806f8f4d54f7aabd1ecd7e964ac56ba18974a837475f131",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component+source-traced-human-clothing-boundary",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 840335,
+  "transparentPixels": 702781,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        518,
+        174
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        604,
+        171
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        562,
+        258
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crownHair": {
+      "point": [
+        560,
+        40
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHair": {
+      "point": [
+        350,
+        360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftIvoryShoulder": {
+      "point": [
+        185,
+        435
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightIvoryShoulder": {
+      "point": [
+        930,
+        440
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundStoneLeft": {
+      "point": [
+        70,
+        70
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundMarbleRight": {
+      "point": [
+        1000,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundIvorySculpture": {
+      "point": [
+        80,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "b723c211ae15646656d087a17c772b59198ce01ff3c1b9c96a7628930a1a9cb2"
+}

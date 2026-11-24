@@ -81,3 +81,5 @@ The first three expansion batches add twenty-eight separately generated fashion 
 The next ten covers (New 130–139) are available for review at /expansion.html?batch=4. Each has its own AI photograph, fictional adult model and editable arrangement. The batch selector preserves the earlier approved batches and keeps each batch's choices and edited words separate. These ten pending review designs are not included in the 129 selected total.
 
 Batch 4 anatomy revisions update only the lower-body poses in 130, 132, 133, 135 and 139. The same faces, couture settings and editable layouts remain. Covers 131, 134, 136, 137 and 138 are unchanged. Original photographs and their matching masks remain available for saved-project compatibility; current review photos use versioned replacements without changing design IDs or saved choices.
+
+Orchid Sovereign (135) now uses a further pose revision with a grounded support leg, a controlled forward step and purposeful hand gestures. Earlier versions remain available for saved projects. Future cover direction combines editorial character with natural, balanced standing and seated poses.

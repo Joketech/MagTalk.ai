@@ -1343,7 +1343,7 @@ export const expansionDrafts=[
     "batch": 4,
     "name": "Orchid Sovereign",
     "status": "review",
-    "photo": "/assets/expansion/n135-v2.png",
+    "photo": "/assets/expansion/n135-v3.png",
     "size": [
       1122,
       1402
@@ -1355,10 +1355,10 @@ export const expansionDrafts=[
       1402
     ],
     "sourceFace": [
-      44.8,
-      4.1,
-      10.8,
-      10.1
+      42.5,
+      4.6,
+      13,
+      11.7
     ],
     "background": "#cec0df",
     "ink": "#35243e",
@@ -1376,11 +1376,19 @@ export const expansionDrafts=[
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
     },
-    "maskSrc": "/assets/expansion/masks/n135-v2.png",
+    "maskSrc": "/assets/expansion/masks/n135-v3.png",
     "previousPhotos": [
       {
         "src": "/assets/expansion/n135-v1.png",
         "maskSrc": "/assets/expansion/masks/n135-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      {
+        "src": "/assets/expansion/n135-v2.png",
+        "maskSrc": "/assets/expansion/masks/n135-v2.png",
         "size": [
           1122,
           1402

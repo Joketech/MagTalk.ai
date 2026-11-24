@@ -1,0 +1,109 @@
+{
+  "id": "n135-v3",
+  "designId": "n135",
+  "sourceSrc": "/assets/expansion/n135-v3.png",
+  "maskSrc": "/assets/expansion/masks/n135-v3.png",
+  "sourceSha256": "13f08108f5704a6d3d868c5e0b309a84b6e4e6fa10bd8a0d890f6a6a35319e49",
+  "maskSha256": "70424bba32ff45be8fd82d52f86c995920c6f473d7a977360f7c0aa80f363111",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-v3-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 252.91485998193315,
+      "opaqueFraction": 0.9818202348690154,
+      "over240Fraction": 0.982836495031617
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        521,
+        123
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        572,
+        122
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        548,
+        167
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "sculptedHair": {
+      "point": [
+        540,
+        40
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlumShoulder": {
+      "point": [
+        375,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPlumShoulder": {
+      "point": [
+        716,
+        330
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundLavenderLeft": {
+      "point": [
+        100,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundLavenderRight": {
+      "point": [
+        1000,
+        350
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "repairRecord": "work/design-goal/leg-fixes/n135-v3.json"
+}

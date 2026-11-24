@@ -1,4 +1,4 @@
-import {drawExpansionTypography,drawExpansionMasthead,expansionMastheadBox} from './expansion-layouts.mjs';
+import {drawExpansionTypography,drawExpansionMasthead,expansionMastheadBox,expansionComposition} from './expansion-layouts.mjs';
 import {expansionMaskIndex} from './expansion-data.mjs';
 import {paintMastheadBehindSubject} from './subject-masthead-layer.mjs';
 import {withReadableText} from './layout-engine.mjs';
@@ -12,8 +12,14 @@ export function paintExpansionCover(c,p,{images,canvasFactory}={}){
   c.clearRect(0,0,1080,1350);c.fillStyle=p.background;c.fillRect(0,0,1080,1350);
   const crop=person.crop||[0,0,photo.naturalWidth||photo.width,photo.naturalHeight||photo.height];
   c.drawImage(photo,...crop,0,0,1080,1350);
+  const title=()=>{
+   const painted=paintMastheadBehindSubject(c,p,{images,drawMasthead:drawExpansionMasthead,box:expansionMastheadBox(p),maskIndex:expansionMaskIndex,...(canvasFactory?{canvasFactory}:{})});
+   if(!painted)throw Error('The cover silhouette is still loading.');
+  };
+  // A derived initial is part of the background artwork; body words paint over it.
+  const monogram=Boolean(expansionComposition(p)?.monogram);
+  if(monogram)title();
   withReadableText(c,p,()=>drawExpansionTypography(c,p,{skipMasthead:true}));
-  const painted=paintMastheadBehindSubject(c,p,{images,drawMasthead:drawExpansionMasthead,box:expansionMastheadBox(p),maskIndex:expansionMaskIndex,...(canvasFactory?{canvasFactory}:{})});
-  if(!painted)throw Error('The cover silhouette is still loading.');
+  if(!monogram)title();
  }finally{c.restore()}
 }

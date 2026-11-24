@@ -5,13 +5,14 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {createCanvas,loadImage} from '@napi-rs/canvas';
-import {expansionDrafts,projectForExpansionDraft,expansionMaskIndex} from './public/expansion-data.mjs';
+import {expansionDrafts as allExpansionDrafts,projectForExpansionDraft,expansionMaskIndex} from './public/expansion-data.mjs';
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {expansionComposition,expansionVisibleFields,drawExpansionTypography,drawExpansionMasthead,expansionMastheadBox} from './public/expansion-layouts.mjs';
 import {paintMastheadBehindSubject} from './public/subject-masthead-layer.mjs';
 import {selectedTemplates,selectionSnapshot} from './public/selected-template-data.mjs';
 import {starters} from './public/model.mjs';
 
+const expansionDrafts=allExpansionDrafts.filter(d=>d.number>=102&&d.number<=109);
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const fields=['editorial.masthead','editorial.kicker','editorial.issue','hook','description','editorial.coverLines.0.title','brandKit.name','brandKit.website'];
 const bodyFields=new Set(['hook','description','editorial.coverLines.0.title']);

@@ -77,3 +77,5 @@ A job contains the flattened creative PNG, speaker crop and pixel rectangle, nar
 Before releasing talking video, review identity, lip sync, teeth, seams, narration timing, captions and unchanged surrounding artwork. Review model and weight licences when choosing a GPU adapter.
 
 The first expansion batch adds eight newly generated fashion photographs and eight editable compositions (New 102–109), selected in the live review. They are available in the native studio and at /expansion.html. The collection now contains 109 selected designs, with 391 remaining toward the 500 target.
+
+The next ten covers (New 110–119) are available for review at /expansion.html?batch=2. The batch selector preserves the approved first expansion batch and keeps each batch's choices and edited words separate. These ten review designs are not included in the 109 selected total.

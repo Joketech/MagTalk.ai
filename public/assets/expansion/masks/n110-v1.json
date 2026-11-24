@@ -1,0 +1,92 @@
+{
+  "id": "n110",
+  "sourceSrc": "/assets/expansion/n110-v1.png",
+  "maskSrc": "/assets/expansion/masks/n110-v1.png",
+  "sourceSha256": "f70103804281518c8c52d690cc85ad9a3788f4b1ed264645255f706cf21e048a",
+  "maskSha256": "befe1ed0ad35d83fe83544ac7121aeb0a837eb8e0f19c900872c006d8c8dbc41",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-local-silhouette-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "opaquePixels": 497848,
+  "transparentPixels": 1022441,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 253.35902172306783,
+      "opaqueFraction": 0.9804196837594207,
+      "over240Fraction": 0.983079651248707
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "sourceUnchanged": true,
+  "headerPointChecks": {
+    "humanFace": {
+      "point": [
+        690,
+        190
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "humanHair": {
+      "point": [
+        690,
+        80
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCoutureShoulder": {
+      "point": [
+        520,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCoutureShoulder": {
+      "point": [
+        830,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundWall": {
+      "point": [
+        150,
+        190
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundDrape": {
+      "point": [
+        1000,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  }
+}

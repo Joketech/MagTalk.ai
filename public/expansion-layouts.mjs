@@ -1,3 +1,4 @@
+import {expansionBatch002Compositions} from './expansion-batch-002.mjs';
 // Eight independently authored expansion studies. Drafts are not active catalogue entries.
 const W=1080,H=1350;
 const F={display:"'Baskerville Old Face','Times New Roman',Georgia,serif",classic:"Georgia,'Times New Roman',serif",sans:"'Segoe UI',Arial,sans-serif",condensed:"'Arial Narrow','Bahnschrift Condensed',Arial,sans-serif"};
@@ -35,7 +36,8 @@ export const expansionCompositions={
  n109:{id:'n109',name:'Pearl Dominion',defaultFont:'editorial',tone:'dark',logoBox:[923,1236,92,45],slots:[
   s('m',[60,112,960,224],238,'display',{weight:700,maxLines:1,align:'center'}),s('k',[66,72,650,24],16,'sans',{tracking:1,maxLines:1}),s('i',[792,74,222,24],16,'classic',{align:'right',maxLines:1}),
   s('h',[65,1030,950,164],77,'display',{weight:700,maxLines:2,lineHeight:1.03,align:'center'}),s('d',[216,1211,648,57],24,'classic',{maxLines:2,lineHeight:1.14,align:'center'}),s('t',[68,485,279,172],34,'classic',{maxLines:4,color:'accent'}),
-  s('n',[66,1295,580,25],17,'sans',{weight:700,maxLines:1}),s('u',[698,1295,316,25],15,'sans',{align:'right',maxLines:1})]}
+  s('n',[66,1295,580,25],17,'sans',{weight:700,maxLines:1}),s('u',[698,1295,316,25],15,'sans',{align:'right',maxLines:1})]},
+ ...expansionBatch002Compositions
 };
 const clone=x=>structuredClone(x);
 const overlap=(a,b,gap=0)=>a[0]<b[0]+b[2]+gap&&a[0]+a[2]+gap>b[0]&&a[1]<b[1]+b[3]+gap&&a[1]+a[3]+gap>b[1];
@@ -58,11 +60,19 @@ export function expansionComposition(p){
  return composition;
 }
 export const expansionVisibleFields=p=>expansionComposition(p)?.slots.map(x=>x.field)||[];
-export const expansionMastheadBox=p=>[...(expansionComposition(p)?.slots.find(x=>x.field==='editorial.masthead')?.box||[60,112,960,224])];
+export const expansionMastheadBox=p=>{const composition=expansionComposition(p);return composition?.monogram?[0,0,W,H]:[...(composition?.slots.find(x=>x.field==='editorial.masthead')?.box||[60,112,960,224])]};
 const valueAt=(p,key)=>key==='brandKit.name'?(p.brandKit?.name||p.brand||''):key==='brandKit.website'?(p.brandKit?.website||''):key.split('.').reduce((v,k)=>v?.[k],p)||'';
 const colour=(p,s)=>s.color?.startsWith('#')?s.color:p[s.color]||p.ink;
+export function drawExpansionMonogram(c,p,config,text=String(p.editorial?.masthead||'')){
+ const initial=Array.from(text).find(ch=>/[\p{L}\p{N}]/u.test(ch));if(!initial||!config)return null;
+ const glyph=Array.from(initial.toUpperCase())[0],[x,y,w,h]=config.box,size=config.size||1200,font=F[config.font]||F.display,weight=config.weight||700;
+ c.save();c.font=weight+' '+size+'px '+font;c.textBaseline='alphabetic';c.textAlign='left';c.fillStyle=colour(p,config);
+ const metric=c.measureText(glyph),ascent=metric.actualBoundingBoxAscent||size*.75,descent=metric.actualBoundingBoxDescent||0,width=metric.width,scaleY=h/Math.max(1,ascent+descent),opacity=Math.max(0,Math.min(1,config.opacity??.18));
+ c.globalAlpha=(Number.isFinite(c.globalAlpha)?c.globalAlpha:1)*opacity;c.shadowBlur=0;c.shadowOffsetX=0;c.shadowOffsetY=0;c.translate(x,y+ascent*scaleY);c.scale(w/Math.max(1,width),scaleY);c.fillText(glyph,0,0);c.restore();return {glyph,box:[...config.box],opacity};
+}
 export function drawExpansionMasthead(c,p){
  const composition=expansionComposition(p);if(!composition)return null;const slot=composition.slots[0],text=String(valueAt(p,slot.field)).replace(/\s*\n\s*/g,' ').trim();if(!text)return null;
+ if(composition.monogram)drawExpansionMonogram(c,p,composition.monogram,text);
  const modern=(p.editorial?.font||composition.defaultFont)==='modern',font=modern?'sans':'display',weight=modern?800:700,[x,y,w,h]=slot.box;
  let size=304*Math.max(.8,Math.min(1.2,Number(p.editorial?.titleScale)||1)),ascent=0,descent=0,width=0;
  const measure=()=>{c.font=weight+' '+size+'px '+F[font];const m=c.measureText(text);ascent=m.actualBoundingBoxAscent||size*.75;descent=m.actualBoundingBoxDescent||size*.1;width=m.width};

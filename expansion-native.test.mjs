@@ -7,9 +7,10 @@ import {createProject,validateProject,createPublication,EMPTY_IMAGE,starters} fr
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {paintCreative} from './public/render.mjs';
 import {paintExpansionCover} from './public/expansion-painter.mjs';
-import {expansionDrafts,projectForExpansionDraft} from './public/expansion-data.mjs';
+import {expansionDrafts as allExpansionDrafts,projectForExpansionDraft} from './public/expansion-data.mjs';
 import {maskSourcesForProject,retainPortablePortraitMask} from './public/subject-masthead-layer.mjs';
 
+const expansionDrafts=allExpansionDrafts.filter(d=>d.number>=102&&d.number<=109);
 const digest=canvas=>createHash('sha256').update(canvas.getContext('2d').getImageData(0,0,1080,1350).data).digest('hex');
 async function artwork(p){
  const images=new Map();

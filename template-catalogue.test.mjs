@@ -35,7 +35,9 @@ test('the public collection contains the 109 captured selections and excludes al
  assert.deepEqual(starters.filter(s=>s.sourceCollection==='previous').map(s=>s.sourceNumber),numbers.filter(n=>![23,34,35,36,37,38,39,52,55].includes(n)));
  assert.deepEqual(starters.filter(s=>s.sourceCollection==='expansion').map(s=>s.sourceNumber),[102,103,104,105,106,107,108,109]);
  const reviewed=[...reviewCovers.map(s=>'current:'+s.id),...previousReviewCovers.map(s=>'previous:'+s.id),...expansionDrafts.map(s=>'expansion:'+s.id)];
- assert.deepEqual(new Set([...ids,...selectionSnapshot.excluded.map(s=>s.key)]),new Set(reviewed));
+ const pendingExpansion=expansionDrafts.filter(s=>!selectedTemplateKeys.includes('expansion:'+s.id)).map(s=>'expansion:'+s.id);
+ assert.deepEqual(new Set([...ids,...selectionSnapshot.excluded.map(s=>s.key),...pendingExpansion]),new Set(reviewed));
+ for(const pending of pendingExpansion)assert.equal(ids.includes(pending),false,'a new review draft is not a selected design');
  for(const excluded of selectionSnapshot.excluded)assert.equal(ids.includes(excluded.key),false,excluded.key+' must not return to browsing');
  assert.equal(ids.includes('previous:couture-founder'),false,'deselected P023 stays removed');
  for(const source of starters){

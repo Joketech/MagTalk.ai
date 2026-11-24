@@ -4,13 +4,13 @@
 <body>
 <header class="top"><a class="brand" href="/"><img src="/assets/magtalk-mark.svg" alt="" width="32" height="32"><span>MagTalk.ai</span></a><a href="/review.html">Your selected collection</a></header>
 <main>
-<section class="intro"><p class="eyebrow">THE NEXT CHAPTER</p><h1>New looks. Your choice.</h1><p>Explore the next original fashion directions. Keep the looks you want, or open a cover to make the words your own.</p><p id="goal-status" class="goal-status" role="status">101 selected · 8 new designs to review · Goal 500</p></section>
-<section class="controls" aria-label="New design controls"><label class="search-label">Find a design<input type="search" id="draft-search" placeholder="Name, magazine title or design number" aria-label="Find a new design"></label><label class="only-kept"><input type="checkbox" id="only-kept">Only my kept designs</label><button id="show-kept" aria-expanded="false">My kept designs (<span id="kept-count">0</span>)</button></section>
+<section class="intro"><p class="eyebrow">THE NEXT CHAPTER</p><h1>New looks. Your choice.</h1><p>Explore the next original fashion directions. Keep the looks you want, or open a cover to make the words your own.</p><p id="goal-status" class="goal-status" role="status">Preparing your progress toward 500…</p></section>
+<section class="controls" aria-label="New design controls"><label class="batch-label">Design batch<select id="batch-select" aria-label="Design batch"></select></label><label class="search-label">Find a design<input type="search" id="draft-search" placeholder="Name, magazine title or design number" aria-label="Find a new design"></label><label class="only-kept"><input type="checkbox" id="only-kept">Only my kept designs</label><button id="show-kept" aria-expanded="false">My kept designs (<span id="kept-count">0</span>)</button></section>
 <p id="save-message" class="save-message" role="alert" hidden></p>
 <section id="kept-panel" class="kept-panel" hidden><h2>Your choices from this batch</h2><p>Your existing selected collection stays preserved while you review these new designs.</p><textarea id="kept-text" readonly aria-label="Your kept new cover names"></textarea><button id="download-kept">Download my choices</button></section>
 <div class="results"><p id="draft-status" role="status">Preparing the new designs…</p><nav class="pages" aria-label="New design pages"><button id="page-first">First</button><button id="page-prev">Previous</button><span id="page-label">Page 1</span><button id="page-next">Next</button><button id="page-last">Last</button></nav></div>
 <section id="draft-grid" class="draft-grid" aria-label="New fashion designs" aria-busy="true"></section>
-<footer><span>MAGTALK.AI · BUSINESS, WITH A VOICE.</span><span>New designs remain separate from your selected collection until review is complete.</span></footer>
+<footer><span>MAGTALK.AI · BUSINESS, WITH A VOICE.</span><span id="batch-footer">Your selected collection stays preserved while you review.</span></footer>
 </main>
 <dialog id="edit-dialog" aria-labelledby="edit-title">
 <div class="dialog-heading"><div><p id="edit-number" class="eyebrow"></p><h2 id="edit-title"></h2></div><button id="close-editor" class="close-editor" aria-label="Close word editor">Close</button></div>

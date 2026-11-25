@@ -1,0 +1,239 @@
+{
+  "id": "n173",
+  "sourceSrc": "/assets/expansion/n173-v1.png",
+  "maskSrc": "/assets/expansion/masks/n173-v1.png",
+  "sourceSha256": "00183258955e58d7508edb0c874ab912232de060b43df1eabe9acdf23370d256",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch8-source-analysis+speaker-connected-component",
+  "sourceCorrections": [],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 674767,
+  "transparentPixels": 871071,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        523,
+        224
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        610,
+        221
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        565,
+        329
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        560,
+        157
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        564,
+        398
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        555,
+        18
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPonytail": {
+      "point": [
+        386,
+        373
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        650,
+        166
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftGoldEarring": {
+      "point": [
+        461,
+        316
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightGoldEarring": {
+      "point": [
+        656,
+        321
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        561,
+        424
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        361,
+        490
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulder": {
+      "point": [
+        786,
+        465
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "laceBodice": {
+      "point": [
+        560,
+        654
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftForearm": {
+      "point": [
+        242,
+        1010
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportPalm": {
+      "point": [
+        150,
+        1263
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "waistHand": {
+      "point": [
+        643,
+        901
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "goldCuff": {
+      "point": [
+        771,
+        856
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleWall": {
+      "point": [
+        131,
+        158
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleWall": {
+      "point": [
+        955,
+        173
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftWall": {
+      "point": [
+        120,
+        670
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightWall": {
+      "point": [
+        1029,
+        615
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "column": {
+      "point": [
+        274,
+        1312
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightWaistOutside": {
+      "point": [
+        1040,
+        1000
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "8598726e00b104efbe85aca1146a05dc667a120bfa1d2320fc2707d3a588626c"
+}

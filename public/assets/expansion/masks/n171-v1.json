@@ -1,0 +1,249 @@
+{
+  "id": "n171",
+  "sourceSrc": "/assets/expansion/n171-v1.png",
+  "maskSrc": "/assets/expansion/masks/n171-v1.png",
+  "sourceSha256": "ed8a1769100e692ff87a06d210f631f468a5a3f07861ac8e0cbbd09709d9cb38",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch8-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-low-supported-velvet-glove-excludes-plinth-and-finger-gaps"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 709973,
+  "transparentPixels": 821129,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 186,
+      "mean": 254.99412119384988,
+      "opaqueFraction": 0.9998191136569189,
+      "over240Fraction": 0.9998794091046126
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        445,
+        194
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        555,
+        194
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        509,
+        318
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        510,
+        384
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        500,
+        30
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftFingerwaves": {
+      "point": [
+        385,
+        140
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightFingerwaves": {
+      "point": [
+        620,
+        140
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftRubyOnyx": {
+      "point": [
+        391,
+        333
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightRubyOnyx": {
+      "point": [
+        615,
+        332
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        505,
+        438
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBareShoulder": {
+      "point": [
+        271,
+        465
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "patentShoulder": {
+      "point": [
+        795,
+        530
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "patentBodice": {
+      "point": [
+        600,
+        850
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowSupportedGlove": {
+      "point": [
+        297,
+        1120
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedVelvetForearm": {
+      "point": [
+        167,
+        907
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowWaistHand": {
+      "point": [
+        824,
+        1052
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "waistGloveForearm": {
+      "point": [
+        945,
+        968
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderStage": {
+      "point": [
+        150,
+        130
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderStage": {
+      "point": [
+        950,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "lowStage": {
+      "point": [
+        1030,
+        1100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "garnetPlinth": {
+      "point": [
+        70,
+        1050
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "innerElbowStage": {
+      "point": [
+        870,
+        865
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "supportedRingFinger": {
+      "point": [
+        307,
+        1250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedIndexFinger": {
+      "point": [
+        248,
+        1190
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "gloveFingerGap": {
+      "point": [
+        290,
+        1238
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "e8170ecde3f6002ce8886b90954fdf4e48c90bb4b988adb781ed68c707439bd4"
+}

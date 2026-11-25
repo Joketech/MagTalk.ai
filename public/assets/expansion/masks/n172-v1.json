@@ -1,0 +1,241 @@
+{
+  "id": "n172",
+  "sourceSrc": "/assets/expansion/n172-v1.png",
+  "maskSrc": "/assets/expansion/masks/n172-v1.png",
+  "sourceSha256": "daf31e91f9d2ae1bda037e01632ce091b0cb283637e1a771b4dfa57949a6ec54",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch8-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-platinum-drop-earrings"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 694738,
+  "transparentPixels": 761692,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 131,
+      "mean": 254.86753188632804,
+      "opaqueFraction": 0.9973148355336764,
+      "over240Fraction": 0.9976504810919669
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        564,
+        142
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        621,
+        142
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        595,
+        198
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        595,
+        232
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        592,
+        35
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlatinumDrop": {
+      "point": [
+        531,
+        196
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPlatinumDrop": {
+      "point": [
+        655,
+        190
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        595,
+        261
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "sculptedRuffle": {
+      "point": [
+        395,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ivoryBodice": {
+      "point": [
+        581,
+        474
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedPalm": {
+      "point": [
+        212,
+        776
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportCuff": {
+      "point": [
+        285,
+        748
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "thighHand": {
+      "point": [
+        666,
+        701
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftIvoryShoe": {
+      "point": [
+        811,
+        1360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightIvoryShoe": {
+      "point": [
+        972,
+        1350
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "layeredTrain": {
+      "point": [
+        200,
+        1240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportingArm": {
+      "point": [
+        334,
+        620
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightForearm": {
+      "point": [
+        747,
+        565
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderOak": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderOak": {
+      "point": [
+        950,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftOakSet": {
+      "point": [
+        100,
+        600
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "benchFront": {
+      "point": [
+        142,
+        840
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "ivoryFloor": {
+      "point": [
+        1070,
+        1360
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightBench": {
+      "point": [
+        1070,
+        820
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "52c1b14b801011753db5d780a80bfeafde12e7fdfb76d9de6c5ee54f9671a6e1"
+}

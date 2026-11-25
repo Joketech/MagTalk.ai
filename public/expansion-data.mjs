@@ -2788,6 +2788,406 @@ export const expansionDrafts=[
       10.9,
       10.2
     ]
+  },
+  {
+    "id": "n170",
+    "number": 170,
+    "batch": 8,
+    "name": "Rose Allegro",
+    "status": "review",
+    "background": "#783d4b",
+    "ink": "#fff0df",
+    "accent": "#f1b0c6",
+    "font": "editorial",
+    "framing": "A dominant intentional medium portrait in original rose satin ruffles, with uncovered classic waves, a supported low palm and natural seam hand. Keep both complete hands, frontal eyes and full speaking mouth clear; preserve the ribbed rose-glass depth and natural continuation through the lower frame.",
+    "description": "A tall italic left feature faces a compact bold side note and a centred low deck between the hands. Rose glamour inspires the mood without a bubble, lip prop or copied scene.",
+    "copy": {
+      "editorial.masthead": "ROSE",
+      "editorial.kicker": "CHARACTER IN FULL EXPRESSION",
+      "editorial.issue": "VOLUME 08 / 01",
+      "hook": "A rare\nkind of\ngrace.",
+      "description": "An individual vision. A considered approach. A signature only you can bring.",
+      "editorial.coverLines.0.title": "BOLD\nBY\nNATURE.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n170-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.5,
+      6.5,
+      19,
+      20.5
+    ]
+  },
+  {
+    "id": "n171",
+    "number": 171,
+    "batch": 8,
+    "name": "Scarlet Rhetoric",
+    "status": "review",
+    "background": "#480b18",
+    "ink": "#fff1dc",
+    "accent": "#f0adb1",
+    "font": "modern",
+    "framing": "A prominent medium portrait in asymmetric black patent couture and low crimson velvet gloves, with a supported plinth forearm and a waist hand. Preserve both whole gloved hands, uncovered fingerwaves, direct eyes and full unobstructed speaking lips.",
+    "description": "A strong condensed left lead and small airy italic right story balance a low opposite deck; the gloves stay below the main words.",
+    "copy": {
+      "editorial.masthead": "RHETORIC",
+      "editorial.kicker": "IDEAS WITH A VOICE",
+      "editorial.issue": "VOLUME 08 / 02",
+      "hook": "OWN\nYOUR\nVOICE.",
+      "description": "Meet the personality and purpose behind your business.",
+      "editorial.coverLines.0.title": "Bold ideas.\nA clear\nsignature.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n171-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      32.6,
+      5.5,
+      24.6,
+      23.2
+    ]
+  },
+  {
+    "id": "n172",
+    "number": 172,
+    "batch": 8,
+    "name": "Ivory Verite",
+    "status": "review",
+    "background": "#44392f",
+    "ink": "#fff3de",
+    "accent": "#e4ca97",
+    "font": "editorial",
+    "framing": "A complete supported seated couture portrait in opaque ivory mikado ruffles on an original dark-wood bench. Keep the supporting palm, thigh hand, naturally aligned legs and both whole heels on the floor; preserve uncovered hair, frontal eyes and speaking mouth.",
+    "description": "A large stepped left serif lead is paired with a small high-right bold note. Lower text stays left of both complete shoes.",
+    "copy": {
+      "editorial.masthead": "VERITE",
+      "editorial.kicker": "PRESENCE WITH INTENTION",
+      "editorial.issue": "VOLUME 08 / 03",
+      "hook": "A quiet\nkind of\ncommand.",
+      "description": "A thoughtful vision and the confidence to give it a place of its own.",
+      "editorial.coverLines.0.title": "THE ART\nOF\nPRESENCE.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n172-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      46.1,
+      5.6,
+      13.1,
+      11.8
+    ]
+  },
+  {
+    "id": "n173",
+    "number": 173,
+    "batch": 8,
+    "name": "Onyx Overture",
+    "status": "review",
+    "background": "#231b16",
+    "ink": "#e6bc67",
+    "accent": "#e6bc67",
+    "font": "editorial",
+    "framing": "Intentional upper-thigh medium portrait in sculptural opaque black evening couture and bold original gold jewellery. Preserve the complete low hands, uncovered ponytail, direct speaking face and dimensional walnut-and-bronze stage.",
+    "description": "A crisp ivory left feature and gold italic right column answer a centred lower deck, keeping the low hand shapes open.",
+    "copy": {
+      "editorial.masthead": "OVERTURE",
+      "editorial.kicker": "THE CONFIDENCE OF A SIGNATURE",
+      "editorial.issue": "VOLUME 08 / 04",
+      "hook": "Power.\nWith\npurpose.",
+      "description": "Discover the person, the care and the clear perspective behind your work.",
+      "editorial.coverLines.0.title": "The person.\nThe vision.\nThe signature.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n173-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.2,
+      8.8,
+      20,
+      19.5
+    ]
+  },
+  {
+    "id": "n174",
+    "number": 174,
+    "batch": 8,
+    "name": "Crimson Sculpt",
+    "status": "review",
+    "background": "#610d1c",
+    "ink": "#fff0df",
+    "accent": "#f3b2b5",
+    "font": "editorial",
+    "framing": "A complete prominent couture figure takes a natural supported half-step in sculptural oxblood pleats against original red glass ribbons. Retain both whole hands and shoes, coherent walking support, uncovered hair, direct eyes and the entire speaking mouth.",
+    "description": "A broad two-line low serif lead contrasts with a left narrative and a numbered right stack; the entire forward step stays below clear type.",
+    "copy": {
+      "editorial.masthead": "SCULPT",
+      "editorial.kicker": "A STRONG POINT OF VIEW",
+      "editorial.issue": "VOLUME 08 / 05",
+      "hook": "SHAPED BY\nCONFIDENCE.",
+      "description": "Your choices. Your vision. The distinctive character that gives your business its own shape.",
+      "editorial.coverLines.0.title": "01\nTHE ART\nOF BEING\nSEEN.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n174-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.5,
+      3.8,
+      9.8,
+      10.4
+    ]
+  },
+  {
+    "id": "n175",
+    "number": 175,
+    "batch": 8,
+    "name": "Clay and Carmine",
+    "status": "review",
+    "background": "#9d6753",
+    "ink": "#491e1a",
+    "accent": "#8a2e2d",
+    "font": "editorial",
+    "framing": "Intentional prominent crown-to-upper-thigh portrait in sculptural red tailoring with both relaxed low hands entirely inside the frame. Preserve the direct clear speaking face, uncovered long hair, opalescent jewels and original nested clay-arc set.",
+    "description": "A three-line right classic lead answers a high-left bold note and a lower-left narrative, creating a tailored editorial hierarchy without a border grid.",
+    "copy": {
+      "editorial.masthead": "CARMINE",
+      "editorial.kicker": "YOUR NEXT CHAPTER IN COLOUR",
+      "editorial.issue": "VOLUME 08 / 06",
+      "hook": "Colour.\nWith\nconviction.",
+      "description": "The person, the ideas and the thoughtful details behind your work.",
+      "editorial.coverLines.0.title": "THE NEXT\nCHAPTER\nIS YOURS.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n175-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.1,
+      6.3,
+      19.6,
+      20.2
+    ]
+  },
+  {
+    "id": "n176",
+    "number": 176,
+    "batch": 8,
+    "name": "Rouge Voltage",
+    "status": "review",
+    "background": "#3a282b",
+    "ink": "#fff1e2",
+    "accent": "#edb6bb",
+    "font": "modern",
+    "framing": "A dominant intentional medium portrait in oversized scarlet tailoring, low leather gloves and layered silver jewellery against dimensional concrete and red light panels. Keep both hands inside the crop, uncovered platinum bob, clear frontal eyes and full speaking lips.",
+    "description": "A tall condensed manifesto sits opposite a small classic story and a low clean deck; low gloves and the speaking face stay visible.",
+    "copy": {
+      "editorial.masthead": "ROUGE",
+      "editorial.kicker": "A DISTINCTIVE WAY FORWARD",
+      "editorial.issue": "VOLUME 08 / 07",
+      "hook": "WRITE\nYOUR\nOWN\nRULES.",
+      "description": "A clear perspective and the confidence to make your work your own.",
+      "editorial.coverLines.0.title": "A clear\npoint\nof view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n176-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43,
+      7.8,
+      23.3,
+      24
+    ]
+  },
+  {
+    "id": "n177",
+    "number": 177,
+    "batch": 8,
+    "name": "Shadow Axiom",
+    "status": "review",
+    "background": "#dedbd3",
+    "ink": "#17181b",
+    "accent": "#8d7448",
+    "font": "editorial",
+    "framing": "A complete supported seated adult in black silk tailoring on an original asymmetric stone chair. Preserve the rested forearm and thigh hand, natural uncrossed knees and ankles, both whole heels on the floor, uncovered bun and clear direct speaking face.",
+    "description": "A bold low-left serif statement contrasts with a clean high-left note and a restrained opposite italic story; directional window shadows remain part of the photograph.",
+    "copy": {
+      "editorial.masthead": "AXIOM",
+      "editorial.kicker": "PURPOSE WITH PRESENCE",
+      "editorial.issue": "VOLUME 08 / 08",
+      "hook": "COMMAND\nTHE\nMOMENT.",
+      "description": "An individual vision. A considered approach. A story worth knowing.",
+      "editorial.coverLines.0.title": "Quiet strength.\nLasting\nimpression.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n177-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      34.8,
+      6,
+      14.1,
+      14.7
+    ]
+  },
+  {
+    "id": "n178",
+    "number": 178,
+    "batch": 8,
+    "name": "Noire Muse",
+    "status": "review",
+    "background": "#2c2d30",
+    "ink": "#dfc27d",
+    "accent": "#fff0dd",
+    "font": "editorial",
+    "framing": "A dominant intentional monochrome beauty close-up with polished curls, black velvet and diamond jewellery against layered gray folds. Preserve both frontal eyes and the full clear speaking mouth, real hair edges and natural chest continuation through the frame.",
+    "description": "A centred two-line classic lead balances a numbered side story and tiny lower deck. Gold native type brings controlled colour to an independently generated monochrome portrait.",
+    "copy": {
+      "editorial.masthead": "NOIRE",
+      "editorial.kicker": "DISTINCTION IN EVERY DETAIL",
+      "editorial.issue": "VOLUME 08 / 09",
+      "hook": "BEYOND\nTHE ORDINARY.",
+      "description": "The personality, care and perspective that make your work unmistakable.",
+      "editorial.coverLines.0.title": "01\nTHE POWER\nOF A\nSIGNATURE.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n178-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      34.3,
+      13.2,
+      39.9,
+      47.5
+    ]
+  },
+  {
+    "id": "n179",
+    "number": 179,
+    "batch": 8,
+    "name": "Metro Lime",
+    "status": "review",
+    "background": "#313438",
+    "ink": "#d7f35a",
+    "accent": "#d7f35a",
+    "font": "editorial",
+    "framing": "A complete supported seated urban fashion portrait with sculptural technical couture, silver jewels and entire statement sneakers. Preserve normal aligned legs and supported low hands, a prominent direct speaking face, uncovered cropped hair and dimensional monochrome city architecture.",
+    "description": "An assertive lime modern lead and a small opposite classic column frame the seated figure; the lower-left deck leaves both sneakers clear.",
+    "copy": {
+      "editorial.masthead": "METRO",
+      "editorial.kicker": "A FRESH POINT OF VIEW",
+      "editorial.issue": "VOLUME 08 / 10",
+      "hook": "A NEW\nPOINT OF\nVIEW.",
+      "description": "An original outlook. A clear voice. The story behind your name.",
+      "editorial.coverLines.0.title": "THE CITY\nIS YOUR\nCANVAS.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n179-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      45,
+      2.9,
+      14.9,
+      12.4
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

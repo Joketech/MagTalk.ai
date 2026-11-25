@@ -1,3 +1,4 @@
+import {expectedSelection,batch5ApprovedIds,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -10,7 +11,7 @@ import {expansionCompositions,expansionComposition,expansionVisibleFields,drawEx
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {paintMastheadBehindSubject,maskSourcesForProject,retainPortablePortraitMask} from './public/subject-masthead-layer.mjs';
 import {selectedTemplates,selectionSnapshot} from './public/selected-template-data.mjs';
-import {starters,validateProject} from './public/model.mjs';
+import {starters,validateProject,createProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350,drafts=expansionDrafts.filter(d=>d.batch===5),asset=src=>path.join(root,'public',src);
@@ -27,12 +28,12 @@ function render(p,images,scale=.4){const c=createCanvas(W*scale,H*scale),ctx=c.g
 function setAt(p,key,value){const parts=key.split('.');let at=p;for(const part of parts.slice(0,-1))at=at[part];at[parts.at(-1)]=value}
 function textRecords(p){const c=createCanvas(W,H).getContext('2d'),records=[],fill=c.fillText;c.fillText=function(value,x,y,...rest){const m=c.measureText(String(value));records.push({text:String(value),font:c.font,box:[x-m.actualBoundingBoxLeft,y-m.actualBoundingBoxAscent,m.actualBoundingBoxLeft+m.actualBoundingBoxRight,m.actualBoundingBoxAscent+m.actualBoundingBoxDescent]});return fill.call(c,value,x,y,...rest)};drawExpansionTypography(c,p,{skipMasthead:true});return records}
 
-test('batch five adds ten original review-only photographs while preserving the 129 selected records and all prior draft records',async()=>{
+test('batch five keeps ten original photographs and activates only captured picks while preserving the earlier 129 records',async()=>{
  assert.equal(drafts.length,10);assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,i)=>'n'+(140+i)));
- assert.equal(selectedTemplates.length,129);assert.equal(selectionSnapshot.total,129);assert.equal(starters.length,129);assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),baseline.selectedRecordHash);
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,129)))),baseline.selectedRecordHash);
  for(const b of baseline.expansions){const d=expansionDrafts.find(d=>d.id===b.id);assert.equal(hash(JSON.stringify(canonical(d))),b.recordHash,b.id+' prior draft changed');assert.equal(hash(JSON.stringify(expansionCompositions[d.id])),b.compositionHash,b.id+' prior typography changed')}
  const provenance=(await readJson(asset('/assets/expansion/provenance.json'))).images,oldHashes=new Set(Object.entries(baseline.assets).filter(([src])=>!/\/masks\//.test(src)).map(([,h])=>h)),photoHashes=new Set(),map=await imagesFor(drafts);
- for(const d of drafts){const actual=hash(await fs.readFile(asset(d.photo))),meta=provenance.find(p=>p.id===d.id),photo=map.get(d.photo).i,mask=map.get(expansionMaskIndex[d.photo].maskSrc).i;assert.equal(oldHashes.has(actual),false,d.id+' reuses a prior photo');photoHashes.add(actual);assert.equal(meta.sha256,actual);assert.ok(meta.prompt&&meta.generation&&meta.method==='built-in image_gen');assert.equal(d.status,'review');assert.equal(selectedTemplates.some(s=>s.id==='expansion:'+d.id),false);assert.equal(starters.some(s=>s.id==='expansion:'+d.id),false);assert.deepEqual([photo.width,photo.height],d.size);assert.deepEqual([mask.width,mask.height],d.size);assert.ok(photo.width>=1080&&photo.height>=1350);
+ for(const d of drafts){const actual=hash(await fs.readFile(asset(d.photo))),meta=provenance.find(p=>p.id===d.id),photo=map.get(d.photo).i,mask=map.get(expansionMaskIndex[d.photo].maskSrc).i;assert.equal(oldHashes.has(actual),false,d.id+' reuses a prior photo');photoHashes.add(actual);assert.equal(meta.sha256,actual);assert.ok(meta.prompt&&meta.generation&&meta.method==='built-in image_gen');assert.equal(d.status,'review');const approved=batch5ApprovedIds.includes(d.id);assert.equal(selectedTemplates.some(s=>s.id==='expansion:'+d.id),approved);assert.equal(starters.some(s=>s.id==='expansion:'+d.id),approved);if(approved){const entry=selectedTemplates.find(s=>s.id==='expansion:'+d.id),expected=applyCapturedWords(projectForExpansionDraft(d),d.id);assert.equal(entry.reviewStatus,'selected');assert.deepEqual(entry.seedProject,expected);assert.deepEqual(createProject(entry.id),expected)}assert.deepEqual([photo.width,photo.height],d.size);assert.deepEqual([mask.width,mask.height],d.size);assert.ok(photo.width>=1080&&photo.height>=1350);
   assert.ok(contained(d.crop,[0,0,photo.width,photo.height],1e-7));assert.ok(Math.abs(d.crop[2]/d.crop[3]-.8)<1e-9);assert.ok(d.crop[2]*d.crop[3]/(photo.width*photo.height)>.999);const p=projectForExpansionDraft(d);assert.deepEqual(p.layers[0].box,[0,0,100,100]);assert.deepEqual(p.layers[0].crop,d.crop);assert.ok(contained(d.sourceFace,[0,0,100,100]));assert.ok(contained(faceBox(p),[0,0,W,H]));assert.deepEqual(Object.keys(d.copy),fields);assert.deepEqual(expansionVisibleFields(p),fields);
  }assert.equal(photoHashes.size,10);
  const signatures=new Set(drafts.map(d=>JSON.stringify(expansionComposition(projectForExpansionDraft(d)).slots.slice(3,6).map(s=>({box:s.box,font:s.font,weight:s.weight,italic:s.italic,align:s.align,dropCap:s.dropCap})))));assert.equal(signatures.size,10,'ten independently arranged native body treatments');

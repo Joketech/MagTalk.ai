@@ -7,13 +7,15 @@ const $=id=>document.getElementById(id),PAGE_SIZE=24;
 const batchOf=d=>Number.isInteger(Number(d.batch))&&Number(d.batch)>0?Number(d.batch):1;
 const availableBatches=[...new Set(expansionDrafts.map(batchOf))].sort((a,b)=>a-b),requestedBatch=Number(new URLSearchParams(location.search).get('batch'));
 const batch=availableBatches.includes(requestedBatch)?requestedBatch:availableBatches.at(-1)||1,batchLabel=String(batch).padStart(3,'0');
-const batchDrafts=expansionDrafts.filter(d=>batchOf(d)===batch),selectedKeys=new Set(selectedTemplateKeys),batchAlreadySelected=batchDrafts.length>0&&batchDrafts.every(d=>selectedKeys.has('expansion:'+d.id));
+const selectedKeys=new Set(selectedTemplateKeys),batchFinalized=selectionSnapshot.reviewedExpansionBatches?.includes(batch)===true;
+const batchDrafts=expansionDrafts.filter(d=>batchOf(d)===batch&&(!batchFinalized||selectedKeys.has('expansion:'+d.id)));
+const batchSelectedCount=batchDrafts.filter(d=>selectedKeys.has('expansion:'+d.id)).length,batchPendingCount=batchDrafts.length-batchSelectedCount,batchAlreadySelected=batchDrafts.length>0&&batchPendingCount===0;
 const KEPT_KEY='magtalk-kept-expansion-'+batchLabel+'-v1',EDITS_KEY='magtalk-expansion-'+batchLabel+'-edits';
 const images=new Map(),cardCanvases=new Map(),records=new Map(batchDrafts.map(d=>[d.id,d]));
 for(const value of availableBatches){const rows=expansionDrafts.filter(d=>batchOf(d)===value),numbers=rows.map(d=>d.number),option=document.createElement('option');option.value=value;option.textContent='Batch '+value+' · '+Math.min(...numbers)+'–'+Math.max(...numbers);$('batch-select').append(option)}
 $('batch-select').value=batch;
 $('batch-select').onchange=()=>{const address=new URL(location.href);address.searchParams.set('batch',$('batch-select').value);location.assign(address.href)};
-$('batch-footer').textContent=batchAlreadySelected?'This batch is already in your selected collection. Your approved covers stay preserved.':'New designs remain separate from your selected collection until review is complete.';
+$('batch-footer').textContent=batchAlreadySelected?'This batch is already in your selected collection. Your approved covers stay preserved.':batchSelectedCount?'Your selected covers stay preserved. The remaining designs are available for review.':'New designs remain separate from your selected collection until review is complete.';
 const fieldDefinitions=[
  {key:'editorial.masthead',label:'Magazine title',max:24},
  {key:'editorial.kicker',label:'Edition line',max:100,wide:true},
@@ -60,11 +62,11 @@ function preload(src){
 }
 async function prepare(p){await Promise.all([...p.layers.map(l=>l.src),...maskSourcesForProject(p,{maskIndex:expansionMaskIndex}),...(p.brandKit?.logo?[p.brandKit.logo]:[])].filter(Boolean).map(preload))}
 function paint(canvas,p){const c=canvas.getContext('2d');c.setTransform(canvas.width/1080,0,0,canvas.height/1350,0,0);paintExpansionCover(c,p,{images})}
-const number=d=>(batchAlreadySelected?'Design ':'New ')+String(d.number).padStart(3,'0');
+const number=d=>(selectedKeys.has('expansion:'+d.id)?'Design ':'New ')+String(d.number).padStart(3,'0');
 const batchKept=()=>batchDrafts.filter(d=>kept.has(d.id));
 function keptText(){const rows=batchKept();return rows.length?rows.map(d=>number(d)+' — '+d.name).join('\n'):'No new designs kept yet.'}
 function updateSummary(){
- $('goal-status').textContent=selectionSnapshot.total+' selected · '+batchDrafts.length+(batchAlreadySelected?' designs in this batch (already selected)':' new designs to review')+' · '+Math.max(0,500-selectionSnapshot.total)+' to reach 500';
+ $('goal-status').textContent=selectionSnapshot.total+' selected · '+(batchAlreadySelected?batchDrafts.length+' designs in this batch (already selected)':batchSelectedCount?batchSelectedCount+' selected + '+batchPendingCount+' to review in this batch':batchDrafts.length+' new designs to review')+' · '+Math.max(0,500-selectionSnapshot.total)+' to reach 500';
  $('kept-count').textContent=batchKept().length;
  if(!$('kept-panel').hidden)$('kept-text').value=keptText();
 }

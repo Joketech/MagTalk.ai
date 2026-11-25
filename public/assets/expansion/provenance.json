@@ -2,7 +2,7 @@
   "version": 1,
   "createdAt": "2026-11-24",
   "batch": 1,
-  "status": "129 selected designs; 20 additional review designs",
+  "status": "138 selected designs; 10 additional review designs",
   "images": [
     {
       "id": "n102",
@@ -1151,6 +1151,25 @@
         "checked": true,
         "note": "Distinct beautiful young adult Black woman with luminous deep brown skin and short polished uncovered finger waves. Dominant close-up beauty portrait with large clear direct eyes and complete speaking lips, confident lifted chin. Extraordinary citrine and blackened-gold jewels, chartreuse sculptural silk neckline, richly dimensional amber-lit terracotta tadelakt set. Natural detailed skin texture, no visible facial distortion, no eyewear/headwrap or text; upper chest continues naturally through lower edge."
       }
+    }
+  ],
+  "approvals": [
+    {
+      "batch": 5,
+      "date": "2026-11-25",
+      "ids": [
+        "n140",
+        "n141",
+        "n142",
+        "n143",
+        "n144",
+        "n146",
+        "n147",
+        "n148",
+        "n149"
+      ],
+      "choiceSha256": "f2ad61d8d298ee12b81fcac7d64cf5cd05553be66c29c5e0160f8ef4a490d8f2",
+      "preservedEarlierSelections": 129
     }
   ]
 }

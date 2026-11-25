@@ -1,3 +1,4 @@
+import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -43,8 +44,8 @@ test('ten newly selected photographs are distinct from one another and the earli
  assert.equal(newHashes.size,10);const all=new Set();for(const d of expansionDrafts.filter(d=>d.number<=119))all.add(hash(await fs.readFile(asset(d.photo))));assert.equal(all.size,18,'all eighteen selected expansion-source photographs remain separate');
 });
 
-test('the ten approved native templates extend the collection to 129 while all earlier 109 records stay unchanged',()=>{
- assert.equal(selectedTemplates.length,129);assert.equal(selectionSnapshot.total,129);assert.equal(starters.length,129);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,28);assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,109)))),'bf552b342389eb4460b10c76674bd3954700864018e6025a08907d6946e9f9d0','all previously selected records and exact seeds stay frozen');
+test('the ten approved native templates remain active while all earlier 109 records stay unchanged',()=>{
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,expectedSelection.expansion);assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,109)))),'bf552b342389eb4460b10c76674bd3954700864018e6025a08907d6946e9f9d0','all previously selected records and exact seeds stay frozen');
  for(const d of drafts){const id='expansion:'+d.id,entry=selectedTemplates.find(s=>s.id===id);assert.ok(entry);assert.equal(entry.reviewStatus,'selected');assert.ok(starters.some(s=>s.id===id));assert.deepEqual(entry.seedProject,projectForExpansionDraft(d));assert.deepEqual(createProject(id),entry.seedProject)}
  for(const s of starters){const p=createProject(s.id);validateProject(p);assert.deepEqual(unpackProject(packProject(p)),p)}
  for(const old of OLD_EIGHT)assert.equal(hash(JSON.stringify(expansionCompositions[old.id])),old.composition,old.id+' approved type layout changed');

@@ -4,7 +4,7 @@ MagTalk.ai is a standalone magazine studio for product and service business owne
 
 ## Selected collection
 
-The active collection contains **129 user-selected covers: 54 current looks, 47 previous designs and 28 newly created covers**. The studio, lookbook and review use the captured selection. Unpicked covers are removed from browsing. Historical assets, styles and IDs remain for saved-project compatibility without adding to gallery totals.
+The active collection contains **138 user-selected covers: 54 current looks, 47 previous designs and 37 newly created covers**. The studio, lookbook and review use the captured selection. Unpicked covers are removed from browsing. Historical assets, styles and IDs remain for saved-project compatibility without adding to gallery totals.
 
 Current and previous editions have independent collection-qualified IDs, preserving both when the user picked both versions. The selection snapshot records the chosen cover numbers and eleven excluded entries. Previous P023 is excluded. Selected covers use versioned AI person replacements while retaining the chosen backgrounds, layouts and framing.
 
@@ -76,12 +76,12 @@ A job contains the flattened creative PNG, speaker crop and pixel rectangle, nar
 
 Before releasing talking video, review identity, lip sync, teeth, seams, narration timing, captions and unchanged surrounding artwork. Review model and weight licences when choosing a GPU adapter.
 
-The first three expansion batches add twenty-eight separately generated fashion photographs and twenty-eight editable compositions (New 102–129), selected in the live review. They are available in the native studio and at /expansion.html?batch=1, ?batch=2 and ?batch=3. The collection contains 129 selected designs, with 371 remaining toward the 500 target.
+The first three expansion batches add twenty-eight separately generated fashion photographs and twenty-eight editable compositions (New 102–129), selected in the live review. They are available in the native studio and at /expansion.html?batch=1, ?batch=2 and ?batch=3. With the nine later Batch 5 selections, the collection contains 138 selected designs, with 362 remaining toward the 500 target.
 
-The next ten covers (New 130–139) are available for review at /expansion.html?batch=4. Each has its own AI photograph, fictional adult model and editable arrangement. The batch selector preserves the earlier approved batches and keeps each batch's choices and edited words separate. These ten pending review designs are not included in the 129 selected total.
+The next ten covers (New 130–139) are available for review at /expansion.html?batch=4. Each has its own AI photograph, fictional adult model and editable arrangement. The batch selector preserves the earlier approved batches and keeps each batch's choices and edited words separate. These ten pending review designs are not included in the selected total.
 
 Batch 4 anatomy revisions update only the lower-body poses in 130, 132, 133, 135 and 139. The same faces, couture settings and editable layouts remain. Covers 131, 134, 136, 137 and 138 are unchanged. Original photographs and their matching masks remain available for saved-project compatibility; current review photos use versioned replacements without changing design IDs or saved choices.
 
 Orchid Sovereign (135) now uses a further pose revision with a grounded support leg, a controlled forward step and purposeful hand gestures. Earlier versions remain available for saved projects. Future cover direction combines editorial character with natural, balanced standing and seated poses.
 
-Batch 5 adds New 140–149 for review at /expansion.html?batch=5: ten separate AI fashion shoots and ten editable native covers, combining close-ups, medium portraits, full-length couture and supported seated poses. Large mastheads remain behind the photographic subject. All 129 selected covers, earlier review designs and saved choices are preserved. The twenty pending covers across batches 4 and 5 do not increase the selected total.
+Batch 5 contains ten separate AI fashion shoots and editable native covers, combining close-ups, medium portraits, full-length couture and supported seated poses. The user chose nine: New 140–144 and 146–149. These are active in the studio and at /expansion.html?batch=5 with their exact reviewed artwork preserved. New 145 Saffron Atelier is excluded from browsing and retained only for saved-project compatibility. Large mastheads remain behind the photographic subject. All earlier 129 selected covers, Batch 4 review designs and saved choices are preserved.

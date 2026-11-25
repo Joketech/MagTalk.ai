@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "batch": "expansion-005",
+  "batchNumber": 5,
+  "existingSelected": 129,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n140",
+      "number": 140,
+      "name": "Merlot Equilibrium"
+    },
+    {
+      "id": "n141",
+      "number": 141,
+      "name": "Porcelain Voltage"
+    },
+    {
+      "id": "n142",
+      "number": 142,
+      "name": "Fuchsia Cadence"
+    },
+    {
+      "id": "n143",
+      "number": 143,
+      "name": "Ink Reverie"
+    },
+    {
+      "id": "n144",
+      "number": 144,
+      "name": "Pearl Tension"
+    },
+    {
+      "id": "n146",
+      "number": 146,
+      "name": "Garnet Mirage"
+    },
+    {
+      "id": "n147",
+      "number": 147,
+      "name": "Azure Tempo"
+    },
+    {
+      "id": "n148",
+      "number": 148,
+      "name": "Onyx Bloom"
+    },
+    {
+      "id": "n149",
+      "number": 149,
+      "name": "Citrine Nocturne"
+    }
+  ],
+  "words": {}
+}

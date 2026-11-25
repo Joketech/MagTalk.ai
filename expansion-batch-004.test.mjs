@@ -1,3 +1,4 @@
+import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -48,7 +49,7 @@ test('ten new photographs are unique among all approved images, with natural ful
 });
 
 test('the 129 approved records stay frozen and ten new drafts remain outside the active native collection',()=>{
- assert.equal(selectedTemplates.length,129);assert.equal(selectionSnapshot.total,129);assert.equal(starters.length,129);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,28);assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),PRIOR_RECORD_HASH);
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,expectedSelection.expansion);assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,129)))),PRIOR_RECORD_HASH);
  for(const d of drafts){assert.equal(selectedTemplates.some(s=>s.id==='expansion:'+d.id),false);assert.equal(starters.some(s=>s.id==='expansion:'+d.id),false);assert.deepEqual(expansionVisibleFields(projectForExpansionDraft(d)),fields);assert.deepEqual(Object.keys(d.copy),fields)}
  const signatures=new Set(drafts.map(d=>JSON.stringify(expansionComposition(projectForExpansionDraft(d)).slots.slice(3,6).map(s=>({box:s.box,font:s.font,weight:s.weight,italic:s.italic,align:s.align})))));assert.equal(signatures.size,10,'ten independent editorial arrangements');
 });

@@ -1,3 +1,4 @@
+import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {once} from 'node:events';
@@ -5,7 +6,7 @@ import http from 'node:http';
 import {createProject,validateProject,makeCues,faceBox,srt,renderValidation,starters,EMPTY_IMAGE,ensureStudio,createDirections,applyDirection,publicationPages,createPublication,switchPage,addPage,removePage,movePage} from './public/model.mjs';
 import {createServer,validateJob} from './server.mjs';
 import {selectedTemplateKeys,selectionSnapshot} from './public/selected-template-data.mjs';
-test('published catalogue starters have bounded independent speaker/product layers and valid editable copy',()=>{assert.equal(starters.length,129);for(const s of starters){const p=createProject(s.id);validateProject(p);assert.ok(p.script.length>30);const originalProduct=structuredClone(p.layers.find(l=>l.id==='product')),originalBackground=structuredClone(p.layers.find(l=>l.id==='background'));p.layers.find(l=>l.id==='person').src='data:image/png;base64,AA==';assert.deepEqual(p.layers.find(l=>l.id==='product'),originalProduct);assert.deepEqual(p.layers.find(l=>l.id==='background'),originalBackground);const b=faceBox(p);assert.ok(b[0]>=0&&b[1]>=0&&b[0]+b[2]<=100&&b[1]+b[3]<=100)}});
+test('published catalogue starters have bounded independent speaker/product layers and valid editable copy',()=>{assert.equal(starters.length,expectedSelection.total);for(const s of starters){const p=createProject(s.id);validateProject(p);assert.ok(p.script.length>30);const originalProduct=structuredClone(p.layers.find(l=>l.id==='product')),originalBackground=structuredClone(p.layers.find(l=>l.id==='background'));p.layers.find(l=>l.id==='person').src='data:image/png;base64,AA==';assert.deepEqual(p.layers.find(l=>l.id==='product'),originalProduct);assert.deepEqual(p.layers.find(l=>l.id==='background'),originalBackground);const b=faceBox(p);assert.ok(b[0]>=0&&b[1]>=0&&b[0]+b[2]<=100&&b[1]+b[3]<=100)}});
 
 test('new catalogue defaults use revised fashion artwork while retaining business workflows',()=>{
  assert.equal(starters.length,selectionSnapshot.total);assert.deepEqual(starters.map(s=>s.id),selectedTemplateKeys);

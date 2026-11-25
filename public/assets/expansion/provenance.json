@@ -2,7 +2,7 @@
   "version": 1,
   "createdAt": "2026-11-24",
   "batch": 1,
-  "status": "138 selected designs; 20 additional review designs",
+  "status": "157 selected designs; Tidal Eclat standing revision available for review",
   "images": [
     {
       "id": "n102",
@@ -1156,28 +1156,68 @@
       "id": "n150",
       "batch": 6,
       "method": "built-in image_gen",
-      "intent": "original fictional adult high-fashion photograph",
-      "src": "/assets/expansion/n150-v1.png",
+      "intent": "targeted pose edit preserving fictional identity, couture and blue-green underwater setting",
+      "src": "/assets/expansion/n150-v2.png",
       "size": [
         1122,
         1402
       ],
-      "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely expensive high-fashion cover photograph, full-bleed portrait 4:5, PHOTOGRAPH ONLY without lettering or graphics.\nScene: a deep blue-green underwater world with visible refracted water surface near the upper edge, angled silver light shafts, soft particles and rich dark depth. No shallow flat aqua studio background, no architecture or palace.\nSubject: one entirely fictional beautiful young adult woman aged 27, warm fair freckled skin, a distinctive long elegant face, wide-set pale hazel eyes, defined cupid's bow and short sculpted copper curls moving softly in the water. Uncovered polished hair, exquisite editorial makeup and substantial pale moonstone-and-platinum earrings and cuff. Both eyes and full speaking lips clear and directed to camera.\nWardrobe: astonishing graphite-and-pearl couture beaded gown with an architectural fitted bodice and a long translucent iridescent train streaming diagonally across the lower-right half. Fine individual beading and fabric movement, adult glamour.\nPose and camera: show a COMPLETE prominent floating woman from full crown to both entire feet, gently upright with a controlled 12-degree diagonal body axis, NOT a static planted front portrait. Head near the upper edge naturally and body fills most of frame height; do not create title headroom or a distant miniature person. Calm confident lifted chin to camera. One forearm floats naturally outward, the other hand lower beside the gown, all fingers believable and complete. Her legs float close with a coherent small stagger and both feet visible beneath the gown, natural buoyancy without tangled ankles, split legs or invented standing support. The streaming diagonal couture train is a major compositional shape.\nLighting: sharply controlled luxurious beauty key on the face, natural detailed skin, silver caustics and couture shimmer, sculptural deep water contrast.\nConstraints: one new fictional adult identity and independently conceived arrangement, not a real person or recreation of a specific magazine. NO text, publication names, logos, border, watermark, glasses, sunglasses, hats, crowns, gele, scarf or headwrap. No bubbles or fabric crossing eyes/mouth. No cropped hands/feet or deformed limbs. Native oversized masthead will later be layered behind the actual hair; do not move or shrink model for it.",
-      "generation": "exec-b3ff9de3-3b9d-4310-824e-00d66f2c5d63.png",
-      "sha256": "016568b82bffd24bcf4b5ca1359e0017464d1eca57cbe4a2adef7eeade2137d7",
+      "prompt": "Use case: identity-preserve image edit.\nEdit target: the supplied original Tidal Eclat photograph. Preserve the SAME fictional adult woman exactly: her recognizable freckled face, pale hazel eyes, short sculpted copper curls, polished makeup, moonstone-and-platinum earrings and cuff. Preserve her graphite-and-pearl beaded couture gown and its long translucent train, the luxurious blue-green underwater world, the overhead refracted surface, silver light shafts, photographic colour, rich lighting and fashion polish. Keep the original portrait 4:5 framing, camera distance and prominent full-size model; do not shrink or move her down for later typography. Photograph only, no lettering.\nChange only her pose and the minimal necessary supporting floor. She must now be unmistakably STANDING UPRIGHT and GROUNDED, ready to speak directly to camera, rather than floating or leaning/falling sideways. Add a low broad flat dark slate stone plinth on the underwater seabed along the bottom of the photograph, with clear physical contact under BOTH entire bare feet. The plinth top is horizontal and visible around her feet; it is submerged within the same blue-green scene, not a separate room. Her two feet are flat, planted, approximately hip-width apart or a modest natural close stagger on their own sides. Both heels and toes supported, five natural toes per foot. Knees and ankles align sensibly beneath the pelvis; no crossed ankles, toe-pointing, split legs or suspended feet. Hips, ribcage, shoulders and head form a confident nearly vertical supported line over the feet. Both soles stay on the platform, with a small visible stone margin below. Her whole body, both complete feet and both whole hands fit naturally in the same frame.\nRetain editorial charisma: an assured lifted head looking straight into the lens, subtle controlled shoulder/hip articulation without tilting the body off balance. One forearm makes a restrained natural open gesture at lower-waist height, elbow softly bent; the other hand lightly controls a low fold of the train beside her thigh. Hands elegant and anatomically plausible, not rigid standing at attention, no splayed fingers, no arm crossing eyes or mouth. Her torso and speaking face are steady and upright. Both eyes and her complete speaking lips are fully visible and directed to camera.\nThe train may continue streaming to the side in the water, but her body itself must not float, slant or appear to be falling. Preserve the model identity, clothes, jewels, background atmosphere, framing and luxury look. No new people, no glasses, headwraps, hats, crowns, text, logos, border or watermark. Do not cut feet, hands, hair crown or gown silhouette off. Do not alter her face or generate a different model.",
+      "generation": "exec-1fc65de3-fe4e-4b59-b69b-f833a0b17204.png",
+      "sha256": "da7e5877b8e5994402fb2a256f3f160e645f1bcf127ead3e13d675b71ebecd93",
       "createdAt": "2026-11-25",
       "face": [
-        33.6,
-        2.8,
-        12.2,
-        10.9
+        30.2,
+        3.5,
+        12.9,
+        10.7
       ],
       "noEyewear": true,
       "noHeadwrap": true,
       "visualCheck": {
         "checked": true,
-        "note": "Prominent complete fictional copper-curled adult floats with natural close-staggered legs and both full feet, one forearm buoyant outward and lower relaxed hand. Face direct, eyes and lips clear. True deep-water surface and diagonal beaded transparent train materially change prior front-medium aquatic arrangement. Gown translucent below waist while beaded bodice and skirt remain couture-covered; visible ankles and toes look plausible. No eyewear/headcover/lettering."
-      }
+        "note": "The same recognizable freckled fictional adult with short copper curls, moonstone/platinum jewels and graphite-pearl beading now stands upright on a visible broad slate plinth. Both complete bare feet have flat contact and normal close spacing under a nearly vertical torso. Direct eyes and full speaking mouth remain clear. Open forearm gesture and low train hold add character without imbalance. Both whole hands, feet and crown fit the unchanged full-height framing; a small stone margin remains below feet. The train still streams right in the same blue-green water, light shafts and refracted surface. No eyewear, head covering or text. Knees partly concealed by beaded skirt, so hidden geometry is not fully assessable."
+      },
+      "editPrompt": "Use case: identity-preserve image edit.\nEdit target: the supplied original Tidal Eclat photograph. Preserve the SAME fictional adult woman exactly: her recognizable freckled face, pale hazel eyes, short sculpted copper curls, polished makeup, moonstone-and-platinum earrings and cuff. Preserve her graphite-and-pearl beaded couture gown and its long translucent train, the luxurious blue-green underwater world, the overhead refracted surface, silver light shafts, photographic colour, rich lighting and fashion polish. Keep the original portrait 4:5 framing, camera distance and prominent full-size model; do not shrink or move her down for later typography. Photograph only, no lettering.\nChange only her pose and the minimal necessary supporting floor. She must now be unmistakably STANDING UPRIGHT and GROUNDED, ready to speak directly to camera, rather than floating or leaning/falling sideways. Add a low broad flat dark slate stone plinth on the underwater seabed along the bottom of the photograph, with clear physical contact under BOTH entire bare feet. The plinth top is horizontal and visible around her feet; it is submerged within the same blue-green scene, not a separate room. Her two feet are flat, planted, approximately hip-width apart or a modest natural close stagger on their own sides. Both heels and toes supported, five natural toes per foot. Knees and ankles align sensibly beneath the pelvis; no crossed ankles, toe-pointing, split legs or suspended feet. Hips, ribcage, shoulders and head form a confident nearly vertical supported line over the feet. Both soles stay on the platform, with a small visible stone margin below. Her whole body, both complete feet and both whole hands fit naturally in the same frame.\nRetain editorial charisma: an assured lifted head looking straight into the lens, subtle controlled shoulder/hip articulation without tilting the body off balance. One forearm makes a restrained natural open gesture at lower-waist height, elbow softly bent; the other hand lightly controls a low fold of the train beside her thigh. Hands elegant and anatomically plausible, not rigid standing at attention, no splayed fingers, no arm crossing eyes or mouth. Her torso and speaking face are steady and upright. Both eyes and her complete speaking lips are fully visible and directed to camera.\nThe train may continue streaming to the side in the water, but her body itself must not float, slant or appear to be falling. Preserve the model identity, clothes, jewels, background atmosphere, framing and luxury look. No new people, no glasses, headwraps, hats, crowns, text, logos, border or watermark. Do not cut feet, hands, hair crown or gown silhouette off. Do not alter her face or generate a different model.",
+      "maskSrc": "/assets/expansion/masks/n150-v2.png",
+      "generationHistory": [
+        {
+          "id": "n150",
+          "batch": 6,
+          "method": "built-in image_gen",
+          "intent": "original fictional adult high-fashion photograph",
+          "src": "/assets/expansion/n150-v1.png",
+          "size": [
+            1122,
+            1402
+          ],
+          "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely expensive high-fashion cover photograph, full-bleed portrait 4:5, PHOTOGRAPH ONLY without lettering or graphics.\nScene: a deep blue-green underwater world with visible refracted water surface near the upper edge, angled silver light shafts, soft particles and rich dark depth. No shallow flat aqua studio background, no architecture or palace.\nSubject: one entirely fictional beautiful young adult woman aged 27, warm fair freckled skin, a distinctive long elegant face, wide-set pale hazel eyes, defined cupid's bow and short sculpted copper curls moving softly in the water. Uncovered polished hair, exquisite editorial makeup and substantial pale moonstone-and-platinum earrings and cuff. Both eyes and full speaking lips clear and directed to camera.\nWardrobe: astonishing graphite-and-pearl couture beaded gown with an architectural fitted bodice and a long translucent iridescent train streaming diagonally across the lower-right half. Fine individual beading and fabric movement, adult glamour.\nPose and camera: show a COMPLETE prominent floating woman from full crown to both entire feet, gently upright with a controlled 12-degree diagonal body axis, NOT a static planted front portrait. Head near the upper edge naturally and body fills most of frame height; do not create title headroom or a distant miniature person. Calm confident lifted chin to camera. One forearm floats naturally outward, the other hand lower beside the gown, all fingers believable and complete. Her legs float close with a coherent small stagger and both feet visible beneath the gown, natural buoyancy without tangled ankles, split legs or invented standing support. The streaming diagonal couture train is a major compositional shape.\nLighting: sharply controlled luxurious beauty key on the face, natural detailed skin, silver caustics and couture shimmer, sculptural deep water contrast.\nConstraints: one new fictional adult identity and independently conceived arrangement, not a real person or recreation of a specific magazine. NO text, publication names, logos, border, watermark, glasses, sunglasses, hats, crowns, gele, scarf or headwrap. No bubbles or fabric crossing eyes/mouth. No cropped hands/feet or deformed limbs. Native oversized masthead will later be layered behind the actual hair; do not move or shrink model for it.",
+          "generation": "exec-b3ff9de3-3b9d-4310-824e-00d66f2c5d63.png",
+          "sha256": "016568b82bffd24bcf4b5ca1359e0017464d1eca57cbe4a2adef7eeade2137d7",
+          "createdAt": "2026-11-25",
+          "face": [
+            33.6,
+            2.8,
+            12.2,
+            10.9
+          ],
+          "noEyewear": true,
+          "noHeadwrap": true,
+          "visualCheck": {
+            "checked": true,
+            "note": "Prominent complete fictional copper-curled adult floats with natural close-staggered legs and both full feet, one forearm buoyant outward and lower relaxed hand. Face direct, eyes and lips clear. True deep-water surface and diagonal beaded transparent train materially change prior front-medium aquatic arrangement. Gown translucent below waist while beaded bodice and skirt remain couture-covered; visible ankles and toes look plausible. No eyewear/headcover/lettering."
+          }
+        },
+        {
+          "src": "/assets/expansion/n150-v2.png",
+          "sha256": "da7e5877b8e5994402fb2a256f3f160e645f1bcf127ead3e13d675b71ebecd93",
+          "generation": "exec-1fc65de3-fe4e-4b59-b69b-f833a0b17204.png",
+          "method": "built-in image_gen",
+          "editPrompt": "Use case: identity-preserve image edit.\nEdit target: the supplied original Tidal Eclat photograph. Preserve the SAME fictional adult woman exactly: her recognizable freckled face, pale hazel eyes, short sculpted copper curls, polished makeup, moonstone-and-platinum earrings and cuff. Preserve her graphite-and-pearl beaded couture gown and its long translucent train, the luxurious blue-green underwater world, the overhead refracted surface, silver light shafts, photographic colour, rich lighting and fashion polish. Keep the original portrait 4:5 framing, camera distance and prominent full-size model; do not shrink or move her down for later typography. Photograph only, no lettering.\nChange only her pose and the minimal necessary supporting floor. She must now be unmistakably STANDING UPRIGHT and GROUNDED, ready to speak directly to camera, rather than floating or leaning/falling sideways. Add a low broad flat dark slate stone plinth on the underwater seabed along the bottom of the photograph, with clear physical contact under BOTH entire bare feet. The plinth top is horizontal and visible around her feet; it is submerged within the same blue-green scene, not a separate room. Her two feet are flat, planted, approximately hip-width apart or a modest natural close stagger on their own sides. Both heels and toes supported, five natural toes per foot. Knees and ankles align sensibly beneath the pelvis; no crossed ankles, toe-pointing, split legs or suspended feet. Hips, ribcage, shoulders and head form a confident nearly vertical supported line over the feet. Both soles stay on the platform, with a small visible stone margin below. Her whole body, both complete feet and both whole hands fit naturally in the same frame.\nRetain editorial charisma: an assured lifted head looking straight into the lens, subtle controlled shoulder/hip articulation without tilting the body off balance. One forearm makes a restrained natural open gesture at lower-waist height, elbow softly bent; the other hand lightly controls a low fold of the train beside her thigh. Hands elegant and anatomically plausible, not rigid standing at attention, no splayed fingers, no arm crossing eyes or mouth. Her torso and speaking face are steady and upright. Both eyes and her complete speaking lips are fully visible and directed to camera.\nThe train may continue streaming to the side in the water, but her body itself must not float, slant or appear to be falling. Preserve the model identity, clothes, jewels, background atmosphere, framing and luxury look. No new people, no glasses, headwraps, hats, crowns, text, logos, border or watermark. Do not cut feet, hands, hair crown or gown silhouette off. Do not alter her face or generate a different model.",
+          "maskSrc": "/assets/expansion/masks/n150-v2.png",
+          "maskSha256": "546bcf77248f83290d41da3576413c674a7daa8561a312a1705e29b6fd37b3ad"
+        }
+      ]
     },
     {
       "id": "n151",
@@ -1464,6 +1504,41 @@
       ],
       "choiceSha256": "f2ad61d8d298ee12b81fcac7d64cf5cd05553be66c29c5e0160f8ef4a490d8f2",
       "preservedEarlierSelections": 129
+    },
+    {
+      "batch": 4,
+      "date": "2026-11-25",
+      "ids": [
+        "n130",
+        "n131",
+        "n132",
+        "n133",
+        "n134",
+        "n135",
+        "n136",
+        "n137",
+        "n138",
+        "n139"
+      ],
+      "session": "selection-session-004-006",
+      "preservedEarlierSelections": 138
+    },
+    {
+      "batch": 6,
+      "date": "2026-11-25",
+      "ids": [
+        "n151",
+        "n152",
+        "n153",
+        "n154",
+        "n155",
+        "n156",
+        "n157",
+        "n158",
+        "n159"
+      ],
+      "session": "selection-session-004-006",
+      "preservedEarlierSelections": 138
     }
   ]
 }

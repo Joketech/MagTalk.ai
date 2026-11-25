@@ -1977,7 +1977,7 @@ export const expansionDrafts=[
     "ink": "#fff1d8",
     "accent": "#b9dbdf",
     "font": "modern",
-    "framing": "A prominent complete fictional adult model floats naturally on a diagonal in dimensional deep water, with a long graphite-and-pearl couture train, coherent buoyancy, full hands and feet and a clear camera-facing speaking face.",
+    "framing": "A prominent complete fictional adult stands upright on a broad submerged slate platform, both entire feet planted beneath her torso, with a restrained speaking gesture and streaming graphite-and-pearl couture train. Keep the clear camera-facing eyes and speaking lips, complete hands and feet, identity, underwater setting and model prominence.",
     "description": "A broad condensed lower headline and a tiny centred deck anchor the fluid diagonal photograph; one small italic edge story stays subordinate.",
     "copy": {
       "editorial.masthead": "TIDAL",
@@ -1989,7 +1989,7 @@ export const expansionDrafts=[
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
     },
-    "photo": "/assets/expansion/n150-v1.png",
+    "photo": "/assets/expansion/n150-v2.png",
     "size": [
       1122,
       1402
@@ -2001,10 +2001,21 @@ export const expansionDrafts=[
       1402
     ],
     "sourceFace": [
-      33.6,
-      2.8,
-      12.2,
-      10.9
+      30.2,
+      3.5,
+      12.9,
+      10.7
+    ],
+    "maskSrc": "/assets/expansion/masks/n150-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n150-v1.png",
+        "maskSrc": "/assets/expansion/masks/n150-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
     ]
   },
   {

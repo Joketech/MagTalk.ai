@@ -1,25 +1,50 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 
-// Approval exports are independent evidence; do not derive expected membership
-// from the production catalogue being tested. Add later approval files here.
-const promotionManifest=[{file:'expansion-batch-005-approval.json',reviewedIds:Array.from({length:10},(_,index)=>'n'+(140+index))}];
-const promotions=await Promise.all(promotionManifest.map(async entry=>({...JSON.parse((await readFile(new URL(entry.file,import.meta.url),'utf8')).replace(/^\uFEFF/,'')),reviewedIds:entry.reviewedIds})));
-const originalExpansionIds=Array.from({length:28},(_,index)=>'n'+(102+index));
-const approvedExpansionIds=[...originalExpansionIds];
-let total=129;
-for(const approval of promotions){
- assert.equal(approval.existingSelected,total,'approval must extend the previously captured collection');
- assert.ok(Array.isArray(approval.kept)&&approval.kept.length>0,'use an actual exported kept list');
- for(const {id,number} of approval.kept){assert.match(id,/^n\d+$/);assert.equal(id,'n'+number);assert.ok(approval.reviewedIds.includes(id),'picked ID must belong to its reviewed batch');assert.equal(approvedExpansionIds.includes(id),false,'approval IDs must be unique');approvedExpansionIds.push(id);total++}
+const read=async name=>JSON.parse((await readFile(new URL(name,import.meta.url),'utf8')).replace(/^\uFEFF/,''));
+const reviewedIdsForBatch=batch=>Array.from({length:batch===1?8:10},(_,index)=>'n'+((batch===1?102:batch===2?110:batch===3?120:batch===4?130:batch===5?140:150)+index));
+export const batch5Approval={...await read('expansion-batch-005-approval.json'),reviewedIds:reviewedIdsForBatch(5),finalized:true};
+export const selectionSession=await read('selection-session-004-006.json');
+export const sessionCaptures=await Promise.all(selectionSession.captures.map(async entry=>{
+ const capture=await read(entry.file);assert.equal(capture.batchNumber,entry.batchNumber,'capture file must match its manifest batch');
+ assert.ok(Array.isArray(entry.reviewedIds)&&entry.reviewedIds.length>0,'a capture manifest must identify the reviewed IDs');
+ assert.equal(new Set(entry.reviewedIds).size,entry.reviewedIds.length,'reviewed IDs must be unique');
+ return {...capture,reviewedIds:[...entry.reviewedIds],finalized:entry.finalized===true};
+}));
+
+// Captured exports are independent evidence. A session's exports share one
+// pre-promotion total, and existing picks remain immutable when checked again.
+export function deriveSelectionContract(history,sessions){
+ const expansionIds=Array.from({length:28},(_,index)=>'n'+(102+index)),selected=new Set(expansionIds),finalized=new Set(),reviewedFinalIds=new Set();
+ let total=129;
+ function apply(capture){
+  assert.ok(Array.isArray(capture.kept)&&capture.kept.length>0,'use an actual exported kept list');
+  const local=new Set();
+  for(const {id,number}of capture.kept){assert.match(id,/^n\d+$/);assert.equal(id,'n'+number);assert.ok(capture.reviewedIds.includes(id),'picked ID must belong to its reviewed batch');assert.equal(local.has(id),false,'one capture must not repeat IDs');local.add(id);if(!selected.has(id)){selected.add(id);expansionIds.push(id);total++}}
+  if(capture.finalized){finalized.add(capture.batchNumber);for(const id of capture.reviewedIds)reviewedFinalIds.add(id)}
+ }
+ for(const approval of history){assert.equal(approval.existingSelected,total,'historical approval must extend its captured total');apply(approval)}
+ const sessionAdditions=[];
+ for(const session of sessions){
+  assert.equal(session.existingSelected,total,'a new session must start at its captured collection total');
+  const start=expansionIds.length;
+  for(const capture of session.captures){assert.equal(capture.existingSelected,session.existingSelected,'all exports in one session must share the same capture total');apply(capture)}
+  const additions=expansionIds.slice(start);if(session.expectedAddedIds)assert.deepEqual(additions,session.expectedAddedIds,'session additions must match the captured order');if(session.expectedTotal!==undefined)assert.equal(total,session.expectedTotal);
+  sessionAdditions.push(additions);
+ }
+ const excludedExpansionIds=[...reviewedFinalIds].filter(id=>!selected.has(id));
+ return {total,current:54,previous:47,expansion:expansionIds.length,expansionIds,expansionNumbers:expansionIds.map(id=>Number(id.slice(1))),excludedCount:11+excludedExpansionIds.length,excludedExpansionIds,reviewedExpansionBatches:[...finalized].sort((a,b)=>a-b),sessionAdditions};
 }
-const excludedExpansionIds=promotions.flatMap(approval=>approval.reviewedIds).filter(id=>!approvedExpansionIds.includes(id));
-export const expectedSelection=Object.freeze({total,current:54,previous:47,expansion:approvedExpansionIds.length,expansionIds:Object.freeze(approvedExpansionIds),expansionNumbers:Object.freeze(approvedExpansionIds.map(id=>Number(id.slice(1)))),excludedCount:11+excludedExpansionIds.length,excludedExpansionIds:Object.freeze(excludedExpansionIds),reviewedExpansionBatches:Object.freeze(promotions.map(approval=>approval.batchNumber))});
-export const batch5Approval=promotions.find(approval=>approval.batchNumber===5);
+const derived=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures}]);
+export const expectedSelection=Object.freeze(derived);
+export const sessionAddedIds=Object.freeze(derived.sessionAdditions.at(-1));
+export const sessionAddedKeys=Object.freeze(sessionAddedIds.map(id=>'expansion:'+id));
 export const batch5ApprovedIds=Object.freeze(batch5Approval.kept.map(row=>row.id));
 export const batch5ApprovedKeys=Object.freeze(batch5ApprovedIds.map(id=>'expansion:'+id));
+export const approvedIdsForBatch=batch=>reviewedIdsForBatch(batch).filter(id=>derived.expansionIds.includes(id));
+export const approvalForId=id=>[...sessionCaptures,batch5Approval].find(approval=>approval.kept.some(choice=>choice.id===id));
 const wordLimits={'editorial.masthead':24,'editorial.kicker':100,'editorial.issue':70,hook:150,description:500,'editorial.coverLines.0.title':80,'brandKit.name':70,'brandKit.website':150};
-export function applyCapturedWords(project,id,approval=batch5Approval){
+export function applyCapturedWords(project,id,approval=approvalForId(id)||batch5Approval){
  const result=structuredClone(project);
  for(const [field,max] of Object.entries(wordLimits)){
   const value=approval.words?.[id]?.[field];if(typeof value!=='string')continue;

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "batch": "expansion-006",
+  "batchNumber": 6,
+  "existingSelected": 138,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n151",
+      "number": 151,
+      "name": "Petal Nocturne"
+    },
+    {
+      "id": "n152",
+      "number": 152,
+      "name": "Nacre Continuum"
+    },
+    {
+      "id": "n153",
+      "number": 153,
+      "name": "Reflective Edge"
+    },
+    {
+      "id": "n154",
+      "number": 154,
+      "name": "Lotus Atlas"
+    },
+    {
+      "id": "n155",
+      "number": 155,
+      "name": "Liquid Contour"
+    },
+    {
+      "id": "n156",
+      "number": 156,
+      "name": "Crimson Contour"
+    },
+    {
+      "id": "n157",
+      "number": 157,
+      "name": "Feral Atelier"
+    },
+    {
+      "id": "n158",
+      "number": 158,
+      "name": "Obsidian Duet"
+    },
+    {
+      "id": "n159",
+      "number": 159,
+      "name": "Botanical Sovereign"
+    }
+  ],
+  "words": {}
+}

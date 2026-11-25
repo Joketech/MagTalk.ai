@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "batch": "expansion-004",
+  "batchNumber": 4,
+  "existingSelected": 138,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n130",
+      "number": 130,
+      "name": "Garnet Atelier"
+    },
+    {
+      "id": "n131",
+      "number": 131,
+      "name": "Alabaster Muse"
+    },
+    {
+      "id": "n132",
+      "number": 132,
+      "name": "Cobalt Salon"
+    },
+    {
+      "id": "n133",
+      "number": 133,
+      "name": "Desert Nocturne"
+    },
+    {
+      "id": "n134",
+      "number": 134,
+      "name": "Silver Echo"
+    },
+    {
+      "id": "n135",
+      "number": 135,
+      "name": "Orchid Sovereign"
+    },
+    {
+      "id": "n136",
+      "number": 136,
+      "name": "Ivory Élan"
+    },
+    {
+      "id": "n137",
+      "number": 137,
+      "name": "Midnight Bloom"
+    },
+    {
+      "id": "n138",
+      "number": 138,
+      "name": "Coral Command"
+    },
+    {
+      "id": "n139",
+      "number": 139,
+      "name": "Emerald Pavilion"
+    }
+  ],
+  "words": {}
+}

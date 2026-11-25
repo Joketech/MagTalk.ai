@@ -36,10 +36,15 @@ test('all eight promoted studio covers use the exact selected draft painter with
 
 test('new selections preserve editable copy, source geometry and cover masking through project and publication saves',()=>{
  for(const source of starters.filter(s=>s.sourceCollection==='expansion')){
+  const draft=allExpansionDrafts.find(d=>d.id===source.sourceId);assert.ok(draft);
+  const expectedMask=draft.maskSrc||'/assets/expansion/masks/'+draft.id+'-v1.png';
   const p=createProject(source.id);p.editorial.masthead='MY BRAND';p.hook='My own headline';p.editorial.coverLines[0].title='My own story';p.brandKit.website='mybrand.example';
+  assert.equal(p.layers.find(l=>l.id==='person').src,draft.photo,source.id+' must retain the active approved photo revision');
+  assert.deepEqual(p.layers.find(l=>l.id==='person').crop,draft.crop);
   const reopened=unpackProject(packProject(p));assert.deepEqual(reopened,p);validateProject(reopened);
-  assert.deepEqual(maskSourcesForProject(reopened),['/assets/expansion/masks/'+source.sourceId+'-v1.png']);
+  assert.deepEqual(maskSourcesForProject(reopened),[expectedMask]);
   const publication=createPublication(reopened),restored=unpackProject(packProject(publication));assert.deepEqual(restored,publication);
+  assert.deepEqual(maskSourcesForProject(restored.pages[0]),[expectedMask],'the publication cover retains its own revised photo silhouette');
   for(const page of restored.pages.slice(1)){assert.equal(page.layers.find(l=>l.id==='person').crop,null);assert.deepEqual(page.face,source.face)}
  }
 });

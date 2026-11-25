@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "existingSelected": 138,
+  "capturedAt": "2026-11-25",
+  "captures": [
+    {"batchNumber": 4, "file": "expansion-batch-004-approval.json", "finalized": true, "reviewedIds": ["n130", "n131", "n132", "n133", "n134", "n135", "n136", "n137", "n138", "n139"]},
+    {"batchNumber": 6, "file": "expansion-batch-006-approval.json", "finalized": false, "reviewedIds": ["n150", "n151", "n152", "n153", "n154", "n155", "n156", "n157", "n158", "n159"]}
+  ],
+  "expectedAddedIds": ["n130", "n131", "n132", "n133", "n134", "n135", "n136", "n137", "n138", "n139", "n151", "n152", "n153", "n154", "n155", "n156", "n157", "n158", "n159"],
+  "expectedTotal": 157,
+  "pendingReviewIds": ["n150"],
+  "earlierBatchChecks": {"1": 8, "2": 10, "3": 10, "5": 9},
+  "request": "Add the additional picked earlier designs and correct New 150 to proper standing for a camera-facing talking magazine."
+}

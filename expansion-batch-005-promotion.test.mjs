@@ -12,7 +12,7 @@ import {paintCreative} from './public/render.mjs';
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {maskSourcesForProject} from './public/subject-masthead-layer.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
-import {expectedSelection,batch5Approval,batch5ApprovedIds,batch5ApprovedKeys,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
+import {expectedSelection,batch5Approval,batch5ApprovedIds,batch5ApprovedKeys,applyCapturedWords,approvedIdsForBatch} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 const before=JSON.parse(await fs.readFile(new URL('./qa-fixtures/expansion-batch-005-baseline.json',import.meta.url),'utf8'));
@@ -33,7 +33,7 @@ test('the collection contains exactly the nine exported Batch 5 picks after the 
  assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,129)))),before.selectedRecordHash,'every earlier record and complete seed remains frozen');
  assert.equal(selectedById.has('expansion:n145'),false,'the unpicked Saffron Atelier must not become public');
- for(const draft of expansionDrafts.filter(draft=>draft.batch===4))assert.equal(selectedById.has('expansion:'+draft.id),false,'Batch 4 remains pending: '+draft.id);
+ for(const draft of expansionDrafts.filter(draft=>draft.batch===4))assert.equal(selectedById.has('expansion:'+draft.id),approvedIdsForBatch(4).includes(draft.id),'Batch 4 must follow later captured choices: '+draft.id);
 });
 
 test('each picked template freezes its captured words and current photo in an independent portable studio project',()=>{

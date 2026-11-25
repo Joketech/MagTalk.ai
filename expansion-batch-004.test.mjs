@@ -1,4 +1,4 @@
-import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
+import {expectedSelection,approvedIdsForBatch,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -48,9 +48,9 @@ test('ten new photographs are unique among all approved images, with natural ful
  assert.equal(actualHashes.size,10);const edited=provenance.find(p=>p.id==='n134');assert.ok(edited.editPrompt&&edited.generation==='exec-83e5c59f-283a-4809-903e-81dc8dbbd98d.png','keep n134 complete-hand framing correction provenance');
 });
 
-test('the 129 approved records stay frozen and ten new drafts remain outside the active native collection',()=>{
+test('the earlier 129 approved records stay frozen and Batch 4 follows only the captured picks',()=>{
  assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);assert.equal(selectionSnapshot.current,54);assert.equal(selectionSnapshot.previous,47);assert.equal(selectionSnapshot.expansion,expectedSelection.expansion);assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,129)))),PRIOR_RECORD_HASH);
- for(const d of drafts){assert.equal(selectedTemplates.some(s=>s.id==='expansion:'+d.id),false);assert.equal(starters.some(s=>s.id==='expansion:'+d.id),false);assert.deepEqual(expansionVisibleFields(projectForExpansionDraft(d)),fields);assert.deepEqual(Object.keys(d.copy),fields)}
+ for(const d of drafts){const approved=approvedIdsForBatch(4).includes(d.id);assert.equal(selectedTemplates.some(s=>s.id==='expansion:'+d.id),approved);assert.equal(starters.some(s=>s.id==='expansion:'+d.id),approved);if(approved)assert.deepEqual(selectedTemplates.find(s=>s.id==='expansion:'+d.id).seedProject,applyCapturedWords(projectForExpansionDraft(d),d.id));assert.deepEqual(expansionVisibleFields(projectForExpansionDraft(d)),fields);assert.deepEqual(Object.keys(d.copy),fields)}
  const signatures=new Set(drafts.map(d=>JSON.stringify(expansionComposition(projectForExpansionDraft(d)).slots.slice(3,6).map(s=>({box:s.box,font:s.font,weight:s.weight,italic:s.italic,align:s.align})))));assert.equal(signatures.size,10,'ten independent editorial arrangements');
 });
 

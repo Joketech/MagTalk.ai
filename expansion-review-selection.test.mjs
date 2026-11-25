@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import vm from 'node:vm';
 import {expansionDrafts,projectForExpansionDraft} from './public/expansion-data.mjs';
 import {selectedTemplateKeys,selectionSnapshot} from './public/selected-template-data.mjs';
-import {batch5ApprovedIds} from './qa-fixtures/selection-contract.mjs';
+import {batch5ApprovedIds,expectedSelection,approvedIdsForBatch} from './qa-fixtures/selection-contract.mjs';
 
 const source=await fs.readFile(new URL('./public/expansion-review.mjs',import.meta.url),'utf8');
 const html=await fs.readFile(new URL('./public/expansion.html',import.meta.url),'utf8');
@@ -35,7 +35,7 @@ test('finalized Batch 5 shows exactly the nine picked covers and preserves every
  const map=storage(),before=[...map],ui=await boot(5,map);
  assert.deepEqual(ui.cards().map(card=>card.dataset.draftId),batch5ApprovedIds);
  assert.equal(ui.cards().some(card=>card.dataset.draftId==='n145'),false);
- assert.match(ui.nodes['goal-status'].textContent,/138 selected · 9 designs in this batch \(already selected\) · 362 to reach 500/);
+ assert.equal(ui.nodes['goal-status'].textContent,expectedSelection.total+' selected · 9 designs in this batch (already selected) · '+(500-expectedSelection.total)+' to reach 500');
  assert.match(ui.nodes['batch-footer'].textContent,/already in your selected collection/);
  assert.equal(ui.nodes['kept-count'].textContent,9);
  assert.ok(ui.cards().every(card=>card.children[0].children[0].textContent.startsWith('Design ')));
@@ -49,7 +49,7 @@ test('finalized Batch 5 shows exactly the nine picked covers and preserves every
  assert.equal(ui.nodes['kept-text'].value.includes('145'),false);
  const exported=await ui.download();
  assert.equal(exported.filename,'MagTalk-batch-005-choices.json');
- assert.equal(exported.data.existingSelected,138);
+ assert.equal(exported.data.existingSelected,expectedSelection.total);
  assert.deepEqual(exported.data.kept.map(choice=>choice.id),batch5ApprovedIds);
  assert.equal(exported.data.words.n140['editorial.masthead'],'MY MERLOT');
  assert.equal(Object.hasOwn(exported.data.words,'n145'),false,'an archived cover is not offered as a current choice');
@@ -57,7 +57,7 @@ test('finalized Batch 5 shows exactly the nine picked covers and preserves every
 });
 
 test('unfinalized Batch 4 retains ten review covers and its five earlier kept choices',async()=>{
- const map=storage(),before=[...map],ui=await boot(4,map);
+ const map=storage(),before=[...map],ui=await boot(4,map,{...selectionSnapshot,total:138,reviewedExpansionBatches:[5]},selectedTemplateKeys.slice(0,138));
  assert.deepEqual(ui.cards().map(card=>card.dataset.draftId),Array.from({length:10},(_,index)=>'n'+(130+index)));
  assert.equal(ui.nodes['kept-count'].textContent,5);
  assert.match(ui.nodes['goal-status'].textContent,/138 selected · 10 new designs to review · 362 to reach 500/);
@@ -71,11 +71,31 @@ test('unfinalized Batch 4 retains ten review covers and its five earlier kept ch
 
 test('a partly selected unfinished batch distinguishes activated covers from remaining review drafts',async()=>{
  const map=storage(),before=[...map];
- const ui=await boot(4,map,{...selectionSnapshot,total:139},[...selectedTemplateKeys,'expansion:n130']);
+ const ui=await boot(4,map,{...selectionSnapshot,total:139,reviewedExpansionBatches:[5]},[...selectedTemplateKeys.slice(0,138),'expansion:n130']);
  assert.equal(ui.cards().length,10);
  assert.match(ui.nodes['goal-status'].textContent,/139 selected · 1 selected \+ 9 to review in this batch · 361 to reach 500/);
  assert.equal(ui.cards()[0].children[0].children[0].textContent,'Design 130');
  assert.equal(ui.cards()[1].children[0].children[0].textContent,'New 131');
  assert.match(ui.nodes['batch-footer'].textContent,/remaining designs are available for review/);
  assert.deepEqual([...map],before);
+});
+
+test('the current collection finalizes the ten additional Batch 4 picks while New 150 remains available beside nine selected Batch 6 covers',async()=>{
+ const map=storage();map.set(K4,JSON.stringify(approvedIdsForBatch(4)));map.set('magtalk-kept-expansion-006-v1',JSON.stringify(approvedIdsForBatch(6)));
+ const before=[...map],four=await boot(4,map),six=await boot(6,map);
+ assert.equal(selectionSnapshot.total,157);assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,[4,5]);
+ assert.deepEqual(four.cards().map(card=>card.dataset.draftId),approvedIdsForBatch(4));
+ assert.equal(four.nodes['kept-count'].textContent,10);
+ assert.ok(four.cards().every(card=>card.children[0].children[0].textContent.startsWith('Design ')));
+ assert.ok(four.cards().every(card=>card.children[2].children[0].children[0].checked));
+ assert.equal(six.cards().length,10);
+ assert.equal(six.cards()[0].dataset.draftId,'n150');
+ assert.equal(six.cards()[0].children[0].children[0].textContent,'New 150');
+ assert.equal(six.cards()[0].children[2].children[0].children[0].checked,false);
+ assert.ok(six.cards().slice(1).every(card=>card.children[0].children[0].textContent.startsWith('Design ')));
+ assert.ok(six.cards().slice(1).every(card=>card.children[2].children[0].children[0].checked));
+ assert.equal(six.nodes['goal-status'].textContent,'157 selected · 9 selected + 1 to review in this batch · 343 to reach 500');
+ assert.match(six.nodes['batch-footer'].textContent,/remaining designs are available for review/);
+ assert.deepEqual((await six.download()).data.kept.map(choice=>choice.id),approvedIdsForBatch(6));
+ assert.deepEqual([...map],before,'opening both current batches and exporting must preserve every captured choice and word');
 });

@@ -3,7 +3,7 @@
 export const selectionSnapshot={
   "version": 1,
   "selectedAt": "2026-11-25",
-  "total": 138,
+  "total": 157,
   "current": 54,
   "previous": 47,
   "excluded": [
@@ -68,8 +68,9 @@ export const selectionSnapshot={
       "name": "Saffron Atelier"
     }
   ],
-  "expansion": 37,
+  "expansion": 56,
   "reviewedExpansionBatches": [
+    4,
     5
   ]
 };
@@ -211,7 +212,26 @@ export const selectedTemplateKeys=[
   "expansion:n146",
   "expansion:n147",
   "expansion:n148",
-  "expansion:n149"
+  "expansion:n149",
+  "expansion:n130",
+  "expansion:n131",
+  "expansion:n132",
+  "expansion:n133",
+  "expansion:n134",
+  "expansion:n135",
+  "expansion:n136",
+  "expansion:n137",
+  "expansion:n138",
+  "expansion:n139",
+  "expansion:n151",
+  "expansion:n152",
+  "expansion:n153",
+  "expansion:n154",
+  "expansion:n155",
+  "expansion:n156",
+  "expansion:n157",
+  "expansion:n158",
+  "expansion:n159"
 ];
 export const selectedTemplates=[
   {
@@ -25120,6 +25140,3008 @@ export const selectedTemplates=[
         "website": "yourbrand.com",
         "primary": "#d9e974",
         "secondary": "#7b3923",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n130",
+    "sourceCollection": "expansion",
+    "sourceId": "n130",
+    "sourceNumber": 130,
+    "sourceLabel": "New 130",
+    "catalogueNo": 130,
+    "name": "Garnet Atelier",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n130",
+      "Garnet Atelier",
+      "VELORIN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A low-left three-line italic statement is balanced by a slim lower-right deck and a compact high-right modern story, leaving the central velvet pose open.",
+    "reviewStatus": "selected",
+    "background": "#451722",
+    "ink": "#fff0dc",
+    "accent": "#dbb092",
+    "brand": "YOUR BRAND",
+    "hook": "A deeper\nkind of\npresence.",
+    "description": "A point of view with depth. Discover the care, craft and character behind your signature.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39.5,
+      5.3,
+      13,
+      14.2
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n130",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "VELORIN",
+      "kicker": "DEPTH / DETAIL / PRESENCE",
+      "issue": "THE GARNET ATELIER / 01",
+      "coverLines": [
+        {
+          "title": "THE DETAILS\nTHAT SET\nYOU APART",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n130-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n130",
+    "artDirectionNotes": [
+      "A complete prominent seated portrait in sculptural wine-red velvet on a lacquer lounge; keep natural hands, both shoes and the full seated line."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n130",
+      "name": "Garnet Atelier",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#451722",
+      "ink": "#fff0dc",
+      "accent": "#dbb092",
+      "brand": "YOUR BRAND",
+      "hook": "A deeper\nkind of\npresence.",
+      "description": "A point of view with depth. Discover the care, craft and character behind your signature.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A low-left three-line italic statement is balanced by a slim lower-right deck and a compact high-right modern story, leaving the central velvet pose open.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        39.496255349500714,
+        5.3,
+        13.004636233951496,
+        14.2
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n130-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n130",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "VELORIN",
+        "kicker": "DEPTH / DETAIL / PRESENCE",
+        "issue": "THE GARNET ATELIER / 01",
+        "coverLines": [
+          {
+            "title": "THE DETAILS\nTHAT SET\nYOU APART",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#dbb092",
+        "secondary": "#451722",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n131",
+    "sourceCollection": "expansion",
+    "sourceId": "n131",
+    "sourceNumber": 131,
+    "sourceLabel": "New 131",
+    "catalogueNo": 131,
+    "name": "Alabaster Muse",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n131",
+      "Alabaster Muse",
+      "ALABRA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A wide centred lower serif feature balances a short mid-left paragraph and a narrow high-left statement. Keep the large central face completely open.",
+    "reviewStatus": "selected",
+    "background": "#d8ddd0",
+    "ink": "#20382f",
+    "accent": "#8c7552",
+    "brand": "YOUR BRAND",
+    "hook": "THE ART\nOF STILLNESS.",
+    "description": "Let the detail do the talking. A clear perspective, expressed with confidence.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      35.2,
+      10.5,
+      37.3,
+      37.4
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n131",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "ALABRA",
+      "kicker": "THE POWER OF QUIET CONFIDENCE",
+      "issue": "THE ALABASTER PORTRAIT / 02",
+      "coverLines": [
+        {
+          "title": "BEAUTY.\nWITH A\nPOINT\nOF VIEW.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n131-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n131",
+    "artDirectionNotes": [
+      "A dominant intentional beauty close-up with long wet-look dark hair, ivory couture and a diamond collar against carved limestone and soft green light."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n131",
+      "name": "Alabaster Muse",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#d8ddd0",
+      "ink": "#20382f",
+      "accent": "#8c7552",
+      "brand": "YOUR BRAND",
+      "hook": "THE ART\nOF STILLNESS.",
+      "description": "Let the detail do the talking. A clear perspective, expressed with confidence.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A wide centred lower serif feature balances a short mid-left paragraph and a narrow high-left statement. Keep the large central face completely open.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        35.194721825962915,
+        10.500000000000002,
+        37.31330242510698,
+        37.4
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n131-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n131",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "ALABRA",
+        "kicker": "THE POWER OF QUIET CONFIDENCE",
+        "issue": "THE ALABASTER PORTRAIT / 02",
+        "coverLines": [
+          {
+            "title": "BEAUTY.\nWITH A\nPOINT\nOF VIEW.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#8c7552",
+        "secondary": "#d8ddd0",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n132",
+    "sourceCollection": "expansion",
+    "sourceId": "n132",
+    "sourceNumber": 132,
+    "sourceLabel": "New 132",
+    "catalogueNo": 132,
+    "name": "Cobalt Salon",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n132",
+      "Cobalt Salon",
+      "COBALTA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A high-right condensed three-word feature contrasts with a quiet low-left deck and a low-right italic story. The middle remains photographic and sculptural.",
+    "reviewStatus": "selected",
+    "background": "#143a77",
+    "ink": "#fff2e3",
+    "accent": "#b9d4ee",
+    "brand": "YOUR BRAND",
+    "hook": "MORE\nTHAN\nEXPECTED.",
+    "description": "A new perspective changes everything. Introduce the ideas and imagination behind your work.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44.3,
+      4.7,
+      11.5,
+      11.4
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n132",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "COBALTA",
+      "kicker": "COLOUR / BEYOND THE EXPECTED",
+      "issue": "THE COBALT SALON / 03",
+      "coverLines": [
+        {
+          "title": "A BOLD\nPOINT\nOF VIEW",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n132-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n132",
+    "artDirectionNotes": [
+      "A complete standing figure in opulent cobalt feather couture and textile columns; retain the rounded short bob, clear mouth, natural hands and shoes."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n132",
+      "name": "Cobalt Salon",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#143a77",
+      "ink": "#fff2e3",
+      "accent": "#b9d4ee",
+      "brand": "YOUR BRAND",
+      "hook": "MORE\nTHAN\nEXPECTED.",
+      "description": "A new perspective changes everything. Introduce the ideas and imagination behind your work.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A high-right condensed three-word feature contrasts with a quiet low-left deck and a low-right italic story. The middle remains photographic and sculptural.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        44.29796718972896,
+        4.700000000000001,
+        11.50410128388017,
+        11.4
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n132-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n132",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "COBALTA",
+        "kicker": "COLOUR / BEYOND THE EXPECTED",
+        "issue": "THE COBALT SALON / 03",
+        "coverLines": [
+          {
+            "title": "A BOLD\nPOINT\nOF VIEW",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#b9d4ee",
+        "secondary": "#143a77",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n133",
+    "sourceCollection": "expansion",
+    "sourceId": "n133",
+    "sourceNumber": 133,
+    "sourceLabel": "New 133",
+    "catalogueNo": 133,
+    "name": "Desert Nocturne",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n133",
+      "Desert Nocturne",
+      "VESPERIN"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A substantial broad lower-left serif feature meets a high-left paragraph and a narrow low-right modern story. Warm dark ink sits against the textured desert light.",
+    "reviewStatus": "selected",
+    "background": "#c8a984",
+    "ink": "#332a25",
+    "accent": "#865b39",
+    "brand": "YOUR BRAND",
+    "hook": "BEYOND\nTHE FAMILIAR.",
+    "description": "Originality begins with a different perspective. Tell the story of the thinking, skill and care behind your business.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      44,
+      4.8,
+      12.5,
+      12.8
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n133",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "VESPERIN",
+      "kicker": "THE WORLD / THROUGH YOUR EYES",
+      "issue": "THE DESERT NOCTURNE / 04",
+      "coverLines": [
+        {
+          "title": "A WORLD\nOF YOUR\nOWN",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n133-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n133",
+    "artDirectionNotes": [
+      "A complete seated bronze-embellished couture portrait at a sandstone desert edge, with a long dark braid and prominent adult proportions."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n133",
+      "name": "Desert Nocturne",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#c8a984",
+      "ink": "#332a25",
+      "accent": "#865b39",
+      "brand": "YOUR BRAND",
+      "hook": "BEYOND\nTHE FAMILIAR.",
+      "description": "Originality begins with a different perspective. Tell the story of the thinking, skill and care behind your business.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A substantial broad lower-left serif feature meets a high-left paragraph and a narrow low-right modern story. Warm dark ink sits against the textured desert light.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        43.997860199714694,
+        4.8,
+        12.504457917261053,
+        12.8
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n133-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n133",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "VESPERIN",
+        "kicker": "THE WORLD / THROUGH YOUR EYES",
+        "issue": "THE DESERT NOCTURNE / 04",
+        "coverLines": [
+          {
+            "title": "A WORLD\nOF YOUR\nOWN",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#865b39",
+        "secondary": "#c8a984",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n134",
+    "sourceCollection": "expansion",
+    "sourceId": "n134",
+    "sourceNumber": 134,
+    "sourceLabel": "New 134",
+    "catalogueNo": 134,
+    "name": "Silver Echo",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n134",
+      "Silver Echo",
+      "ARGENTA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "Four emphatic modern left-hand lines are balanced by a generous lower-right deck and an upper-right classic italic statement. The face stays clear above the feature.",
+    "reviewStatus": "selected",
+    "background": "#242a31",
+    "ink": "#f4f0e6",
+    "accent": "#c1c9df",
+    "brand": "YOUR BRAND",
+    "hook": "CLEAR.\nBOLD.\nENTIRELY\nYOUR OWN.",
+    "description": "Your ideas deserve a distinctive expression. Meet the person and purpose behind the statement.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      37.1,
+      5.8,
+      22.1,
+      20.9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n134",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "ARGENTA",
+      "kicker": "A CLEAR STATEMENT / YOUR OWN",
+      "issue": "THE SILVER ECHO / 05",
+      "coverLines": [
+        {
+          "title": "THE SHAPE\nOF A FRESH\nIDEA.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n134-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n134",
+    "artDirectionNotes": [
+      "An intentional medium portrait in metallic silver tailoring and black sculptural couture, with a short auburn pixie and dark curved glass set."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n134",
+      "name": "Silver Echo",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#242a31",
+      "ink": "#f4f0e6",
+      "accent": "#c1c9df",
+      "brand": "YOUR BRAND",
+      "hook": "CLEAR.\nBOLD.\nENTIRELY\nYOUR OWN.",
+      "description": "Your ideas deserve a distinctive expression. Meet the person and purpose behind the statement.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "Four emphatic modern left-hand lines are balanced by a generous lower-right deck and an upper-right classic italic statement. The face stays clear above the feature.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        37.0953994293866,
+        5.799999999999999,
+        22.107881597717544,
+        20.9
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n134-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n134",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "ARGENTA",
+        "kicker": "A CLEAR STATEMENT / YOUR OWN",
+        "issue": "THE SILVER ECHO / 05",
+        "coverLines": [
+          {
+            "title": "THE SHAPE\nOF A FRESH\nIDEA.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#c1c9df",
+        "secondary": "#242a31",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n135",
+    "sourceCollection": "expansion",
+    "sourceId": "n135",
+    "sourceNumber": 135,
+    "sourceLabel": "New 135",
+    "catalogueNo": 135,
+    "name": "Orchid Sovereign",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n135",
+      "Orchid Sovereign",
+      "ORCHIVA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A sweeping centred italic lower feature sits beneath the full gown. A mid-left paragraph and a high-right modern note create a clear, open photographic middle.",
+    "reviewStatus": "selected",
+    "background": "#cec0df",
+    "ink": "#35243e",
+    "accent": "#9b507e",
+    "brand": "YOUR BRAND",
+    "hook": "A world\nof your own.",
+    "description": "A distinct vision brings new possibilities. Discover the imagination behind your signature.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      42.5,
+      4.6,
+      13,
+      11.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n135",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "ORCHIVA",
+      "kicker": "IMAGINATION / WITH PRESENCE",
+      "issue": "THE ORCHID SOVEREIGN / 06",
+      "coverLines": [
+        {
+          "title": "MADE\nTO STAND\nAPART",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n135-v3.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n135",
+    "artDirectionNotes": [
+      "A complete standing plum-orchid gown portrait with a sculpted natural updo in a bright dimensional set of suspended lavender folds."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n135",
+      "name": "Orchid Sovereign",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#cec0df",
+      "ink": "#35243e",
+      "accent": "#9b507e",
+      "brand": "YOUR BRAND",
+      "hook": "A world\nof your own.",
+      "description": "A distinct vision brings new possibilities. Discover the imagination behind your signature.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A sweeping centred italic lower feature sits beneath the full gown. A mid-left paragraph and a high-right modern note create a clear, open photographic middle.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        42.49732524964337,
+        4.6000000000000005,
+        13.004636233951496,
+        11.7
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n135-v3.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n135",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "ORCHIVA",
+        "kicker": "IMAGINATION / WITH PRESENCE",
+        "issue": "THE ORCHID SOVEREIGN / 06",
+        "coverLines": [
+          {
+            "title": "MADE\nTO STAND\nAPART",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#9b507e",
+        "secondary": "#cec0df",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n136",
+    "sourceCollection": "expansion",
+    "sourceId": "n136",
+    "sourceNumber": 136,
+    "sourceLabel": "New 136",
+    "catalogueNo": 136,
+    "name": "Ivory Élan",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n136",
+      "Ivory Élan",
+      "ELORIA"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A measured right-side serif hero balances a long lower-left paragraph and an elevated left modern statement. Preserve the tailoring and natural body frame.",
+    "reviewStatus": "selected",
+    "background": "#202524",
+    "ink": "#fff2dd",
+    "accent": "#8b653a",
+    "brand": "YOUR BRAND",
+    "hook": "THE\nPERSON\nBEHIND IT.",
+    "description": "The difference is in the detail. Introduce the people, principles and considered choices behind your business.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      41.7,
+      5.6,
+      19,
+      17.6
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n136",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "ELORIA",
+      "kicker": "IN THE DETAILS / IN YOUR OWN WAY",
+      "issue": "THE IVORY ELAN / 07",
+      "coverLines": [
+        {
+          "title": "THE DETAIL\nTHAT MAKES\nTHE DIFFERENCE",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n136-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n136",
+    "artDirectionNotes": [
+      "A strong intentional three-quarter ivory-tailoring portrait with long brown waves, clear eyes and mouth, black marble and an ivory sculptural element."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n136",
+      "name": "Ivory Élan",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#202524",
+      "ink": "#fff2dd",
+      "accent": "#8b653a",
+      "brand": "YOUR BRAND",
+      "hook": "THE\nPERSON\nBEHIND IT.",
+      "description": "The difference is in the detail. Introduce the people, principles and considered choices behind your business.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A measured right-side serif hero balances a long lower-left paragraph and an elevated left modern statement. Preserve the tailoring and natural body frame.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        41.697039942938666,
+        5.6000000000000005,
+        19.006776034236804,
+        17.6
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n136-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n136",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "ELORIA",
+        "kicker": "IN THE DETAILS / IN YOUR OWN WAY",
+        "issue": "THE IVORY ELAN / 07",
+        "coverLines": [
+          {
+            "title": "THE DETAIL\nTHAT MAKES\nTHE DIFFERENCE",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#8b653a",
+        "secondary": "#202524",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n137",
+    "sourceCollection": "expansion",
+    "sourceId": "n137",
+    "sourceNumber": 137,
+    "sourceLabel": "New 137",
+    "catalogueNo": 137,
+    "name": "Midnight Bloom",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n137",
+      "Midnight Bloom",
+      "NOCTELLE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An elevated right italic feature anchors the upper body area below the masthead. Low left prose and a low-right modern note leave the seated couture line visible.",
+    "reviewStatus": "selected",
+    "background": "#211f30",
+    "ink": "#fff0dc",
+    "accent": "#bda1d3",
+    "brand": "YOUR BRAND",
+    "hook": "The art\nof being\nseen.",
+    "description": "Your presence is part of your story. Discover the care and character that make your work your own.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      43.5,
+      5.6,
+      12.5,
+      13.6
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n137",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "NOCTELLE",
+      "kicker": "PRESENCE / IN FULL BLOOM",
+      "issue": "THE MIDNIGHT BLOOM / 08",
+      "coverLines": [
+        {
+          "title": "ROOTED\nIN A CLEAR\nVISION",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n137-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n137",
+    "artDirectionNotes": [
+      "A complete seated black-couture portrait with warm red waves in a dark botanical conservatory and violet flowers, keeping the chair pose natural."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n137",
+      "name": "Midnight Bloom",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#211f30",
+      "ink": "#fff0dc",
+      "accent": "#bda1d3",
+      "brand": "YOUR BRAND",
+      "hook": "The art\nof being\nseen.",
+      "description": "Your presence is part of your story. Discover the care and character that make your work your own.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "An elevated right italic feature anchors the upper body area below the masthead. Low left prose and a low-right modern note leave the seated couture line visible.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        43.497681883024256,
+        5.6000000000000005,
+        12.504457917261053,
+        13.6
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n137-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n137",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "NOCTELLE",
+        "kicker": "PRESENCE / IN FULL BLOOM",
+        "issue": "THE MIDNIGHT BLOOM / 08",
+        "coverLines": [
+          {
+            "title": "ROOTED\nIN A CLEAR\nVISION",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#bda1d3",
+        "secondary": "#211f30",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n138",
+    "sourceCollection": "expansion",
+    "sourceId": "n138",
+    "sourceNumber": 138,
+    "sourceLabel": "New 138",
+    "catalogueNo": 138,
+    "name": "Coral Command",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n138",
+      "Coral Command",
+      "CORALIS"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A wide low modern feature sits below the commanding beauty portrait. Short left-side prose and a narrow high-right note protect the large speaking face.",
+    "reviewStatus": "selected",
+    "background": "#173f40",
+    "ink": "#fff1da",
+    "accent": "#faa07f",
+    "brand": "YOUR BRAND",
+    "hook": "PRESENCE.\nIN FULL COLOUR.",
+    "description": "An original voice deserves a clear expression. Share the perspective behind your signature.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      39.3,
+      10.3,
+      23.1,
+      22.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n138",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "CORALIS",
+      "kicker": "CONFIDENCE / IN FULL COLOUR",
+      "issue": "THE CORAL COMMAND / 09",
+      "coverLines": [
+        {
+          "title": "YOUR\nBOLD\nPOINT\nOF VIEW.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n138-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n138",
+    "artDirectionNotes": [
+      "A dominant beauty and upper-body portrait in a coral pleated architectural gown, sleek black chin-length bob and a rich teal lacquer room."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n138",
+      "name": "Coral Command",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#173f40",
+      "ink": "#fff1da",
+      "accent": "#faa07f",
+      "brand": "YOUR BRAND",
+      "hook": "PRESENCE.\nIN FULL COLOUR.",
+      "description": "An original voice deserves a clear expression. Share the perspective behind your signature.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A wide low modern feature sits below the commanding beauty portrait. Short left-side prose and a narrow high-right note protect the large speaking face.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        39.29618402282454,
+        10.3,
+        23.10823823109843,
+        22.7
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n138-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n138",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "CORALIS",
+        "kicker": "CONFIDENCE / IN FULL COLOUR",
+        "issue": "THE CORAL COMMAND / 09",
+        "coverLines": [
+          {
+            "title": "YOUR\nBOLD\nPOINT\nOF VIEW.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#faa07f",
+        "secondary": "#173f40",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n139",
+    "sourceCollection": "expansion",
+    "sourceId": "n139",
+    "sourceNumber": 139,
+    "sourceLabel": "New 139",
+    "catalogueNo": 139,
+    "name": "Emerald Pavilion",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n139",
+      "Emerald Pavilion",
+      "VERDANE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A tall upper-left serif statement pairs with a low-left modern story and a low-right broad paragraph. Deep green typography echoes the rich physical garden set.",
+    "reviewStatus": "selected",
+    "background": "#b6c2ad",
+    "ink": "#193d32",
+    "accent": "#855c38",
+    "brand": "YOUR BRAND",
+    "hook": "FRESH\nVISION.\nLASTING\nIMPACT.",
+    "description": "Every lasting idea begins with a fresh perspective. Tell the story of yours.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      42.3,
+      3.3,
+      11,
+      10.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n139",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "VERDANE",
+      "kicker": "A FRESH PERSPECTIVE / WITH PURPOSE",
+      "issue": "THE EMERALD PAVILION / 10",
+      "coverLines": [
+        {
+          "title": "THE ROOTS\nOF A\nSIGNATURE",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n139-v2.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n139",
+    "artDirectionNotes": [
+      "A complete standing emerald feather-and-silk couture figure with long dark curls in a modern stone garden at dawn; preserve hands, shoes and human prominence."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n139",
+      "name": "Emerald Pavilion",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#b6c2ad",
+      "ink": "#193d32",
+      "accent": "#855c38",
+      "brand": "YOUR BRAND",
+      "hook": "FRESH\nVISION.\nLASTING\nIMPACT.",
+      "description": "Every lasting idea begins with a fresh perspective. Tell the story of yours.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A tall upper-left serif statement pairs with a low-left modern story and a low-right broad paragraph. Deep green typography echoes the rich physical garden set.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        42.297253922967194,
+        3.2999999999999994,
+        11.003922967189727,
+        10.7
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n139-v2.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n139",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "VERDANE",
+        "kicker": "A FRESH PERSPECTIVE / WITH PURPOSE",
+        "issue": "THE EMERALD PAVILION / 10",
+        "coverLines": [
+          {
+            "title": "THE ROOTS\nOF A\nSIGNATURE",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#855c38",
+        "secondary": "#b6c2ad",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n151",
+    "sourceCollection": "expansion",
+    "sourceId": "n151",
+    "sourceNumber": 151,
+    "sourceLabel": "New 151",
+    "catalogueNo": 151,
+    "name": "Petal Nocturne",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n151",
+      "Petal Nocturne",
+      "FLEUR"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An expansive low italic lead contrasts with a narrow high-left bold note and a short centred lower deck, leaving the floral planes and shoulder axis prominent.",
+    "reviewStatus": "selected",
+    "background": "#172d30",
+    "ink": "#fff0dc",
+    "accent": "#e4bdba",
+    "brand": "YOUR BRAND",
+    "hook": "An original\nkind of beauty.",
+    "description": "The story behind a signature worth knowing.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      43.3,
+      6.5,
+      28.4,
+      28
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n151",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "FLEUR",
+      "kicker": "IMAGINATION / IN FULL EXPRESSION",
+      "issue": "VOLUME 06 / 02",
+      "coverLines": [
+        {
+          "title": "CREATE\nWITH\nFEELING.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n151-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n151",
+    "artDirectionNotes": [
+      "An intentional waist-up portrait with microbraids, ivory embroidered organza and violet jewels among layered submerged flowers. Keep the open speaking-face window, natural shoulder turn and controlled low garment gesture."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n151",
+      "name": "Petal Nocturne",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#172d30",
+      "ink": "#fff0dc",
+      "accent": "#e4bdba",
+      "brand": "YOUR BRAND",
+      "hook": "An original\nkind of beauty.",
+      "description": "The story behind a signature worth knowing.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "An expansive low italic lead contrasts with a narrow high-left bold note and a short centred lower deck, leaving the floral planes and shoulder axis prominent.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        43.29761055634807,
+        6.5,
+        28.410128388017114,
+        28
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n151-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n151",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "FLEUR",
+        "kicker": "IMAGINATION / IN FULL EXPRESSION",
+        "issue": "VOLUME 06 / 02",
+        "coverLines": [
+          {
+            "title": "CREATE\nWITH\nFEELING.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#e4bdba",
+        "secondary": "#172d30",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n152",
+    "sourceCollection": "expansion",
+    "sourceId": "n152",
+    "sourceNumber": 152,
+    "sourceLabel": "New 152",
+    "catalogueNo": 152,
+    "name": "Nacre Continuum",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n152",
+      "Nacre Continuum",
+      "NACRE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A restrained giant native initial sits behind the subject. A short lower-left serif lead and two compact subordinate details give the photograph a distinct graphic plane.",
+    "reviewStatus": "selected",
+    "background": "#31323c",
+    "ink": "#fff1d8",
+    "accent": "#d0bbc9",
+    "brand": "YOUR BRAND",
+    "hook": "A rare\npoint of view.",
+    "description": "Meet the craft, care and character behind your name.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      28.2,
+      5.7,
+      14.8,
+      14.4
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n152",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "NACRE",
+      "kicker": "THE SHAPE OF A PERSONAL SIGNATURE",
+      "issue": "VOLUME 06 / 03",
+      "coverLines": [
+        {
+          "title": "THE PERSON\nBEHIND\nTHE WORK",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n152-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n152",
+    "artDirectionNotes": [
+      "A complete supported adult couture figure sits diagonally against original nacre-ribbon architecture on a wet coastal stone set; preserve the seat support, whole footwear, hands and clear camera-facing mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n152",
+      "name": "Nacre Continuum",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#31323c",
+      "ink": "#fff1d8",
+      "accent": "#d0bbc9",
+      "brand": "YOUR BRAND",
+      "hook": "A rare\npoint of view.",
+      "description": "Meet the craft, care and character behind your name.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A restrained giant native initial sits behind the subject. A short lower-left serif lead and two compact subordinate details give the photograph a distinct graphic plane.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        28.19222539229672,
+        5.7,
+        14.80527817403709,
+        14.4
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n152-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n152",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "NACRE",
+        "kicker": "THE SHAPE OF A PERSONAL SIGNATURE",
+        "issue": "VOLUME 06 / 03",
+        "coverLines": [
+          {
+            "title": "THE PERSON\nBEHIND\nTHE WORK",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d0bbc9",
+        "secondary": "#31323c",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n153",
+    "sourceCollection": "expansion",
+    "sourceId": "n153",
+    "sourceNumber": 153,
+    "sourceLabel": "New 153",
+    "catalogueNo": 153,
+    "name": "Reflective Edge",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n153",
+      "Reflective Edge",
+      "PRISME"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A large upper-left modern headline faces a deliberately tall narrow manifesto column; the opposing short story and low deck make the geometry legible without a rule grid.",
+    "reviewStatus": "selected",
+    "background": "#858b8e",
+    "ink": "#17212a",
+    "accent": "#4a535d",
+    "brand": "YOUR BRAND",
+    "hook": "SHAPE\nTHE FUTURE.",
+    "description": "Begin with a point of view. Follow the choices, ideas and careful details that give your business a character of its own.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      49.5,
+      3.6,
+      11,
+      10.4
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n153",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "PRISME",
+      "kicker": "A STRONG IDEA / CLEARLY EXPRESSED",
+      "issue": "VOLUME 06 / 04",
+      "coverLines": [
+        {
+          "title": "A NEW\nANGLE\nON YOU.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n153-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n153",
+    "artDirectionNotes": [
+      "A complete ivory couture trouser-and-coat figure makes a grounded paused pivot on shallow mirror water beside staggered silver fins and an angular dark portal. Retain both whole heels, hands and the long directional train."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n153",
+      "name": "Reflective Edge",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#858b8e",
+      "ink": "#17212a",
+      "accent": "#4a535d",
+      "brand": "YOUR BRAND",
+      "hook": "SHAPE\nTHE FUTURE.",
+      "description": "Begin with a point of view. Follow the choices, ideas and careful details that give your business a character of its own.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A large upper-left modern headline faces a deliberately tall narrow manifesto column; the opposing short story and low deck make the geometry legible without a rule grid.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        49.499821683309555,
+        3.6000000000000005,
+        11.003922967189727,
+        10.4
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n153-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n153",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "PRISME",
+        "kicker": "A STRONG IDEA / CLEARLY EXPRESSED",
+        "issue": "VOLUME 06 / 04",
+        "coverLines": [
+          {
+            "title": "A NEW\nANGLE\nON YOU.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#4a535d",
+        "secondary": "#858b8e",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n154",
+    "sourceCollection": "expansion",
+    "sourceId": "n154",
+    "sourceNumber": 154,
+    "sourceLabel": "New 154",
+    "catalogueNo": 154,
+    "name": "Lotus Atlas",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n154",
+      "Lotus Atlas",
+      "ATLAS"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A stepped right-hand serif lead meets a low-left broad deck and a compact number-led story in clear water; the overhead diagonal remains the main composition.",
+    "reviewStatus": "selected",
+    "background": "#102f2d",
+    "ink": "#fff2d9",
+    "accent": "#b8d6e6",
+    "brand": "YOUR BRAND",
+    "hook": "MAKE\nYOUR OWN\nWAY.",
+    "description": "An original direction begins with a clear sense of who you are.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      24.8,
+      7.7,
+      12.6,
+      12.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n154",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "ATLAS",
+      "kicker": "YOUR OWN COURSE / YOUR OWN VOICE",
+      "issue": "VOLUME 06 / 05",
+      "coverLines": [
+        {
+          "title": "01\nA FRESH\nDIRECTION",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n154-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n154",
+    "artDirectionNotes": [
+      "A nearly overhead complete adult couture portrait reclines on a supported insert in a dark boat crossing lotus leaves; retain the diagonal body axis, natural face toward the camera and coherent legs, hands and complete footwear where visible."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n154",
+      "name": "Lotus Atlas",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#102f2d",
+      "ink": "#fff2d9",
+      "accent": "#b8d6e6",
+      "brand": "YOUR BRAND",
+      "hook": "MAKE\nYOUR OWN\nWAY.",
+      "description": "An original direction begins with a clear sense of who you are.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A stepped right-hand serif lead meets a low-left broad deck and a compact number-led story in clear water; the overhead diagonal remains the main composition.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        24.79101283880172,
+        7.7,
+        12.604493580599142,
+        12.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n154-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n154",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "ATLAS",
+        "kicker": "YOUR OWN COURSE / YOUR OWN VOICE",
+        "issue": "VOLUME 06 / 05",
+        "coverLines": [
+          {
+            "title": "01\nA FRESH\nDIRECTION",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#b8d6e6",
+        "secondary": "#102f2d",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n155",
+    "sourceCollection": "expansion",
+    "sourceId": "n155",
+    "sourceNumber": 155,
+    "sourceLabel": "New 155",
+    "catalogueNo": 155,
+    "name": "Liquid Contour",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n155",
+      "Liquid Contour",
+      "LIQUID"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A restrained low serif statement is paired with a large number-led side story and a small opposite deck; the dark liquid and facial light remain uncluttered.",
+    "reviewStatus": "selected",
+    "background": "#0a151c",
+    "ink": "#f3eee6",
+    "accent": "#cbd5df",
+    "brand": "YOUR BRAND",
+    "hook": "A clear\nsignature.",
+    "description": "A closer look at the ideas and care that shape your work.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      30.5,
+      8.8,
+      49.5,
+      47.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n155",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "LIQUID",
+      "kicker": "PERSONALITY / WITH DEFINITION",
+      "issue": "VOLUME 06 / 06",
+      "coverLines": [
+        {
+          "title": "01\nA BOLD\nPERSPECTIVE",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n155-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n155",
+    "artDirectionNotes": [
+      "A dominant beauty portrait with short polished platinum hair and black-silver jewellery, full clear face above a low dark waterline and sculpted silver caustics. Keep both eyes, uncovered hair and the entire speaking mouth."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n155",
+      "name": "Liquid Contour",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#0a151c",
+      "ink": "#f3eee6",
+      "accent": "#cbd5df",
+      "brand": "YOUR BRAND",
+      "hook": "A clear\nsignature.",
+      "description": "A closer look at the ideas and care that shape your work.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A restrained low serif statement is paired with a large number-led side story and a small opposite deck; the dark liquid and facial light remain uncluttered.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        30.49304564907275,
+        8.8,
+        49.517653352353776,
+        47.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n155-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n155",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "LIQUID",
+        "kicker": "PERSONALITY / WITH DEFINITION",
+        "issue": "VOLUME 06 / 06",
+        "coverLines": [
+          {
+            "title": "01\nA BOLD\nPERSPECTIVE",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#cbd5df",
+        "secondary": "#0a151c",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n156",
+    "sourceCollection": "expansion",
+    "sourceId": "n156",
+    "sourceNumber": 156,
+    "sourceLabel": "New 156",
+    "catalogueNo": 156,
+    "name": "Crimson Contour",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n156",
+      "Crimson Contour",
+      "CONTOUR"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A sweeping wide italic lower headline contrasts with a high-left condensed stack and a quiet right-hand deck, replacing the repeated upright waist-hand cover rhythm.",
+    "reviewStatus": "selected",
+    "background": "#343336",
+    "ink": "#fff0df",
+    "accent": "#d9b3bb",
+    "brand": "YOUR BRAND",
+    "hook": "Presence,\non your terms.",
+    "description": "The person. The purpose. The unmistakable character of your work.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      23.1,
+      7.8,
+      20.8,
+      20.7
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n156",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "CONTOUR",
+      "kicker": "CONFIDENCE / IN YOUR OWN FORM",
+      "issue": "VOLUME 06 / 07",
+      "coverLines": [
+        {
+          "title": "OWN\nYOUR\nEXPRESSION",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n156-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n156",
+    "artDirectionNotes": [
+      "An intentional medium reclining portrait in oxblood leather, with a visibly supported elbow and torso on charcoal upholstery, nearly upright camera-facing head and a broad sleeve arc continuing naturally through the frame."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n156",
+      "name": "Crimson Contour",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#343336",
+      "ink": "#fff0df",
+      "accent": "#d9b3bb",
+      "brand": "YOUR BRAND",
+      "hook": "Presence,\non your terms.",
+      "description": "The person. The purpose. The unmistakable character of your work.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A sweeping wide italic lower headline contrasts with a high-left condensed stack and a quiet right-hand deck, replacing the repeated upright waist-hand cover rhythm.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        23.090406562054213,
+        7.8,
+        20.807417974322394,
+        20.7
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n156-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n156",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "CONTOUR",
+        "kicker": "CONFIDENCE / IN YOUR OWN FORM",
+        "issue": "VOLUME 06 / 07",
+        "coverLines": [
+          {
+            "title": "OWN\nYOUR\nEXPRESSION",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#d9b3bb",
+        "secondary": "#343336",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n157",
+    "sourceCollection": "expansion",
+    "sourceId": "n157",
+    "sourceNumber": 157,
+    "sourceLabel": "New 157",
+    "catalogueNo": 157,
+    "name": "Feral Atelier",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n157",
+      "Feral Atelier",
+      "FERAL"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "An oversized numbered story brings a beauty-editorial rhythm; a short low modern feature and narrow companion deck leave the expressive hand framing clear.",
+    "reviewStatus": "selected",
+    "background": "#3d2839",
+    "ink": "#fff0df",
+    "accent": "#dab6be",
+    "brand": "YOUR BRAND",
+    "hook": "BOLDLY\nYOURSELF.",
+    "description": "An original signature begins with the confidence to be you.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      38.5,
+      9.5,
+      32.9,
+      34.3
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n157",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "FERAL",
+      "kicker": "CHARACTER / IN EVERY DETAIL",
+      "issue": "VOLUME 06 / 08",
+      "coverLines": [
+        {
+          "title": "17\nWAYS TO\nBE YOU",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n157-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n157",
+    "artDirectionNotes": [
+      "A dominant adult medium-close portrait with auburn curls, original black-pearl rosette jacquard and asymmetrically placed gloved hands beside hair and shoulder. Preserve natural complete fingers and an entirely open camera-facing speaking face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n157",
+      "name": "Feral Atelier",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#3d2839",
+      "ink": "#fff0df",
+      "accent": "#dab6be",
+      "brand": "YOUR BRAND",
+      "hook": "BOLDLY\nYOURSELF.",
+      "description": "An original signature begins with the confidence to be you.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "An oversized numbered story brings a beauty-editorial rhythm; a short low modern feature and narrow companion deck leave the expressive hand framing clear.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        38.49589871611983,
+        9.5,
+        32.91173323823109,
+        34.3
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n157-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n157",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "FERAL",
+        "kicker": "CHARACTER / IN EVERY DETAIL",
+        "issue": "VOLUME 06 / 08",
+        "coverLines": [
+          {
+            "title": "17\nWAYS TO\nBE YOU",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#dab6be",
+        "secondary": "#3d2839",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n158",
+    "sourceCollection": "expansion",
+    "sourceId": "n158",
+    "sourceNumber": 158,
+    "sourceLabel": "New 158",
+    "catalogueNo": 158,
+    "name": "Obsidian Duet",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n158",
+      "Obsidian Duet",
+      "DUET"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A tall right-side serif lead and a short broad bottom deck face a compact opposite note; the animal remains a photographic counterform rather than the speaker.",
+    "reviewStatus": "selected",
+    "background": "#172c42",
+    "ink": "#fff2dd",
+    "accent": "#bad8e8",
+    "brand": "YOUR BRAND",
+    "hook": "A RARE\nPOINT\nOF VIEW.",
+    "description": "Meet the personality and purpose behind an extraordinary signature.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      43,
+      10.3,
+      26.4,
+      26.5
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n158",
+      "mastheadBehindModel": true,
+      "font": "editorial",
+      "titleScale": 1,
+      "masthead": "DUET",
+      "kicker": "DISTINCTION / IN GOOD COMPANY",
+      "issue": "VOLUME 06 / 09",
+      "coverLines": [
+        {
+          "title": "THE POWER\nOF\nPRESENCE",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n158-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n158",
+    "artDirectionNotes": [
+      "A prominent waist-up adult couture portrait beside a glossy black horse counterform in a dimensional slate-blue physical set. Keep the human large, her eyes and speaking lips clear, and the natural hand on the animal below the face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n158",
+      "name": "Obsidian Duet",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#172c42",
+      "ink": "#fff2dd",
+      "accent": "#bad8e8",
+      "brand": "YOUR BRAND",
+      "hook": "A RARE\nPOINT\nOF VIEW.",
+      "description": "Meet the personality and purpose behind an extraordinary signature.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A tall right-side serif lead and a short broad bottom deck face a compact opposite note; the animal remains a photographic counterform rather than the speaker.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        42.997503566333805,
+        10.3,
+        26.409415121255346,
+        26.5
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n158-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n158",
+        "mastheadBehindModel": true,
+        "font": "editorial",
+        "titleScale": 1,
+        "masthead": "DUET",
+        "kicker": "DISTINCTION / IN GOOD COMPANY",
+        "issue": "VOLUME 06 / 09",
+        "coverLines": [
+          {
+            "title": "THE POWER\nOF\nPRESENCE",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#bad8e8",
+        "secondary": "#172c42",
+        "logo": null
+      },
+      "campaign": {
+        "subject": "",
+        "details": "",
+        "offer": "",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "id": "expansion:n159",
+    "sourceCollection": "expansion",
+    "sourceId": "n159",
+    "sourceNumber": 159,
+    "sourceLabel": "New 159",
+    "catalogueNo": 159,
+    "name": "Botanical Sovereign",
+    "category": "High fashion",
+    "niche": "High fashion",
+    "purpose": "service",
+    "tags": [
+      "high fashion",
+      "couture",
+      "new",
+      "n159",
+      "Botanical Sovereign",
+      "VERDURE"
+    ],
+    "summary": "An AI fashion portrait with replaceable magazine words and photography.",
+    "layoutDescription": "A broad two-line modern statement sits low over dark water, with a small italic shoulder-level story and a compact centred description; no chair, boat, crown or interior gallery repeats.",
+    "reviewStatus": "selected",
+    "background": "#11281c",
+    "ink": "#fff0d3",
+    "accent": "#dabf8c",
+    "brand": "YOUR BRAND",
+    "hook": "NATURE.\nWITH ATTITUDE.",
+    "description": "A strong point of view. A story only you can tell.",
+    "cta": "",
+    "script": "Introduce your brand and the story behind it.",
+    "person": [
+      0,
+      0,
+      100,
+      100
+    ],
+    "personCrop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "face": [
+      49.7,
+      4.6,
+      16.7,
+      15.9
+    ],
+    "product": null,
+    "editorial": {
+      "layout": "curated",
+      "designKey": "expansion-n159",
+      "mastheadBehindModel": true,
+      "font": "modern",
+      "titleScale": 1,
+      "masthead": "VERDURE",
+      "kicker": "ORIGINALITY / WITH ROOTS",
+      "issue": "VOLUME 06 / 10",
+      "coverLines": [
+        {
+          "title": "The art\nof a fresh\nperspective.",
+          "body": ""
+        }
+      ]
+    },
+    "assets": {
+      "person": "/assets/expansion/n159-v1.png"
+    },
+    "sampleSize": [
+      1122,
+      1402
+    ],
+    "aiSample": "expansion:n159",
+    "artDirectionNotes": [
+      "A prominent knee-up adult couture figure stands in a richly lit shallow forest pool, with bronze-emerald beadwork, uncovered long raven hair, a low waterline and a naturally spread skirt. Preserve the controlled open-arm rhythm and speaking face."
+    ],
+    "seedProject": {
+      "version": 1,
+      "width": 1080,
+      "height": 1350,
+      "templateId": "expansion:n159",
+      "name": "Botanical Sovereign",
+      "niche": "High fashion",
+      "purpose": "service",
+      "pageKind": "cover",
+      "background": "#11281c",
+      "ink": "#fff0d3",
+      "accent": "#dabf8c",
+      "brand": "YOUR BRAND",
+      "hook": "NATURE.\nWITH ATTITUDE.",
+      "description": "A strong point of view. A story only you can tell.",
+      "cta": "",
+      "script": "Introduce your brand and the story behind it.",
+      "brief": "A broad two-line modern statement sits low over dark water, with a small italic shoulder-level story and a compact centred description; no chair, boat, crown or interior gallery repeats.",
+      "audio": null,
+      "duration": 12,
+      "captions": false,
+      "cues": [],
+      "selected": "person",
+      "face": [
+        49.699893009985736,
+        4.6000000000000005,
+        16.705955777460765,
+        15.9
+      ],
+      "layers": [
+        {
+          "id": "person",
+          "role": "person",
+          "type": "image",
+          "src": "/assets/expansion/n159-v1.png",
+          "crop": [
+            0.1999999999999318,
+            0,
+            1121.6000000000001,
+            1402
+          ],
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "opacity": 1,
+          "demo": true
+        }
+      ],
+      "editorial": {
+        "layout": "curated",
+        "designKey": "expansion-n159",
+        "mastheadBehindModel": true,
+        "font": "modern",
+        "titleScale": 1,
+        "masthead": "VERDURE",
+        "kicker": "ORIGINALITY / WITH ROOTS",
+        "issue": "VOLUME 06 / 10",
+        "coverLines": [
+          {
+            "title": "The art\nof a fresh\nperspective.",
+            "body": ""
+          }
+        ]
+      },
+      "brandKit": {
+        "name": "YOUR BRAND",
+        "website": "yourbrand.com",
+        "primary": "#dabf8c",
+        "secondary": "#11281c",
         "logo": null
       },
       "campaign": {

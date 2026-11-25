@@ -1,0 +1,113 @@
+{
+  "id": "n157",
+  "sourceSrc": "/assets/expansion/n157-v1.png",
+  "maskSrc": "/assets/expansion/masks/n157-v1.png",
+  "sourceSha256": "6ce4303c4e5ce0b750aaa6e42d4c78fccb557b871664e2232b06b6097c148eca",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch6-source-analysis+human-only-speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-jacquard-and-neckline"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 1215151,
+  "transparentPixels": 325462,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        521,
+        323
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        690,
+        313
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        608,
+        505
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "copperHair": {
+      "point": [
+        350,
+        150
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "raisedJacquardGlove": {
+      "point": [
+        950,
+        560
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rosetteCouture": {
+      "point": [
+        500,
+        1170
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "aubergineWallLeft": {
+      "point": [
+        100,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "aubergineWallRight": {
+      "point": [
+        1050,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "b195eccaf8fb47abec35040a5804c703d2078cf94fa23c5d1b60ddc7263cb875"
+}

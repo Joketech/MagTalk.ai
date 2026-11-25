@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "repairs": [
+    {
+      "id": "n151",
+      "photoSrc": "/assets/expansion/n151-v1.png",
+      "sourceSha256": "03722e95e9a9d3078a0eaf867318546921eecb550230d13863e1cecf799814ad",
+      "previousMaskSrc": "/assets/expansion/masks/n151-v1.png",
+      "previousMaskSha256": "8b93320ffaa6a0e7db3ed900e4e6a2e1f4cf4df0e5d006f88a997fe8aa505cc2",
+      "previousSidecarSha256": "2ffd7f87cb23c5be7704d162b2d28a7d8a1f4e7a90355c0aa5eb6b021a2d2704",
+      "maskSrc": "/assets/expansion/masks/n151-v2.png",
+      "maskSha256": "dcba9381e3d524af81d1a48a948f2e97a79d37fc7c2c08186aeb9c13691609c0",
+      "probes": {
+        "denseTempleBraids": {
+          "point": [
+            470,
+            230
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 0
+        },
+        "leftBraidLetterStroke": {
+          "point": [
+            452,
+            205
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 139
+        },
+        "lowerDenseBraidStroke": {
+          "point": [
+            435,
+            310
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 0
+        },
+        "denseBraidsBesideEar": {
+          "point": [
+            490,
+            320
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 0
+        },
+        "upperVioletEarring": {
+          "point": [
+            510,
+            365
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 0
+        },
+        "lowerVioletEarring": {
+          "point": [
+            516,
+            445
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 57
+        },
+        "nearbyOpenWater": {
+          "point": [
+            380,
+            145
+          ],
+          "expectedAlpha": 0,
+          "alpha": 0,
+          "previousAlpha": 0
+        }
+      }
+    },
+    {
+      "id": "n157",
+      "photoSrc": "/assets/expansion/n157-v1.png",
+      "sourceSha256": "6ce4303c4e5ce0b750aaa6e42d4c78fccb557b871664e2232b06b6097c148eca",
+      "previousMaskSrc": "/assets/expansion/masks/n157-v1.png",
+      "previousMaskSha256": "b195eccaf8fb47abec35040a5804c703d2078cf94fa23c5d1b60ddc7263cb875",
+      "previousSidecarSha256": "eb714ab4c0c903e8732ea725b031dac433c249e4b8ad88abef0c859ee0a3ab8a",
+      "maskSrc": "/assets/expansion/masks/n157-v2.png",
+      "maskSha256": "64a93e850cc7b06ca0c6b60c72a7ecc090e589677a0dff3a1b886cdc89eae84f",
+      "probes": {
+        "hairBelowGloveFinger": {
+          "point": [
+            810,
+            286
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 255
+        },
+        "hairBesideKnuckle": {
+          "point": [
+            815,
+            325
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 182
+        },
+        "glovedFingersBehindEar": {
+          "point": [
+            835,
+            301
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 146
+        },
+        "glovedKnuckle": {
+          "point": [
+            850,
+            315
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 254
+        },
+        "upperGloveBend": {
+          "point": [
+            881,
+            325
+          ],
+          "expectedAlpha": 255,
+          "alpha": 255,
+          "previousAlpha": 255
+        },
+        "nearbyAubergineBackground": {
+          "point": [
+            930,
+            300
+          ],
+          "expectedAlpha": 0,
+          "alpha": 0,
+          "previousAlpha": 0
+        }
+      }
+    }
+  ]
+}

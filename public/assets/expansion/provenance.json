@@ -2,7 +2,7 @@
   "version": 1,
   "createdAt": "2026-11-24",
   "batch": 1,
-  "status": "138 selected designs; 10 additional review designs",
+  "status": "138 selected designs; 20 additional review designs",
   "images": [
     {
       "id": "n102",
@@ -1150,6 +1150,300 @@
       "visualCheck": {
         "checked": true,
         "note": "Distinct beautiful young adult Black woman with luminous deep brown skin and short polished uncovered finger waves. Dominant close-up beauty portrait with large clear direct eyes and complete speaking lips, confident lifted chin. Extraordinary citrine and blackened-gold jewels, chartreuse sculptural silk neckline, richly dimensional amber-lit terracotta tadelakt set. Natural detailed skin texture, no visible facial distortion, no eyewear/headwrap or text; upper chest continues naturally through lower edge."
+      }
+    },
+    {
+      "id": "n150",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n150-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely expensive high-fashion cover photograph, full-bleed portrait 4:5, PHOTOGRAPH ONLY without lettering or graphics.\nScene: a deep blue-green underwater world with visible refracted water surface near the upper edge, angled silver light shafts, soft particles and rich dark depth. No shallow flat aqua studio background, no architecture or palace.\nSubject: one entirely fictional beautiful young adult woman aged 27, warm fair freckled skin, a distinctive long elegant face, wide-set pale hazel eyes, defined cupid's bow and short sculpted copper curls moving softly in the water. Uncovered polished hair, exquisite editorial makeup and substantial pale moonstone-and-platinum earrings and cuff. Both eyes and full speaking lips clear and directed to camera.\nWardrobe: astonishing graphite-and-pearl couture beaded gown with an architectural fitted bodice and a long translucent iridescent train streaming diagonally across the lower-right half. Fine individual beading and fabric movement, adult glamour.\nPose and camera: show a COMPLETE prominent floating woman from full crown to both entire feet, gently upright with a controlled 12-degree diagonal body axis, NOT a static planted front portrait. Head near the upper edge naturally and body fills most of frame height; do not create title headroom or a distant miniature person. Calm confident lifted chin to camera. One forearm floats naturally outward, the other hand lower beside the gown, all fingers believable and complete. Her legs float close with a coherent small stagger and both feet visible beneath the gown, natural buoyancy without tangled ankles, split legs or invented standing support. The streaming diagonal couture train is a major compositional shape.\nLighting: sharply controlled luxurious beauty key on the face, natural detailed skin, silver caustics and couture shimmer, sculptural deep water contrast.\nConstraints: one new fictional adult identity and independently conceived arrangement, not a real person or recreation of a specific magazine. NO text, publication names, logos, border, watermark, glasses, sunglasses, hats, crowns, gele, scarf or headwrap. No bubbles or fabric crossing eyes/mouth. No cropped hands/feet or deformed limbs. Native oversized masthead will later be layered behind the actual hair; do not move or shrink model for it.",
+      "generation": "exec-b3ff9de3-3b9d-4310-824e-00d66f2c5d63.png",
+      "sha256": "016568b82bffd24bcf4b5ca1359e0017464d1eca57cbe4a2adef7eeade2137d7",
+      "createdAt": "2026-11-25",
+      "face": [
+        33.6,
+        2.8,
+        12.2,
+        10.9
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Prominent complete fictional copper-curled adult floats with natural close-staggered legs and both full feet, one forearm buoyant outward and lower relaxed hand. Face direct, eyes and lips clear. True deep-water surface and diagonal beaded transparent train materially change prior front-medium aquatic arrangement. Gown translucent below waist while beaded bodice and skirt remain couture-covered; visible ankles and toes look plausible. No eyewear/headcover/lettering."
+      }
+    },
+    {
+      "id": "n151",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n151-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: a wholly original expensive high-fashion editorial photograph, portrait 4:5 full bleed, PHOTOGRAPH ONLY, no text or graphic overlays.\nScene: a deep dark botanical water world, an actual suspended corridor of wet pale peach flowers and fine long stems on different depth planes, warm peach highlights, cool silver rim and soft moving water shafts. Floating blossoms drift well behind and around shoulders leaving an open unobstructed face window. Not a printed floral studio backdrop or ordinary glossy room. The subtle water surface lies above the crown.\nSubject: one beautiful entirely fictional young adult Black woman aged 28, deep espresso skin, long narrow elegant face, strong cheekbones, wide-set dark eyes, full sculpted lips and long polished uncovered microbraids swept back and flowing behind her in the water. Distinct fictional facial architecture. Immaculate editorial makeup and substantial violet-gem and platinum drop earrings and broad cuff. Both eyes and the full speaking mouth directly engage the lens and remain crystal clear.\nWardrobe: extraordinary warm-ivory embroidered organza couture with an asymmetric sculptural shoulder, layered transparent petal folds and exquisite silver floral threadwork over an opaque fashion bodice. Luxurious material, tailored waist, sophisticated grown-up glamour.\nCamera and pose: intentional WAIST-UP fashion portrait continuing naturally through the lower edge. The torso rotates about30degrees in a sculptural three-quarter line, head faces the camera naturally; use unequal shoulder heights with controlled upright balance rather than a falling torso. One hand lightly gathers one organza fold LOW at the lower chest, well away from the face, the other arm angles down and naturally continues along the garment through the lower frame. Show all fingers of the visible gesture. Strong poised expression with attitude, no passive stare, no hand on hip/waist, no symmetrical frontal bust. The model fills most of the picture, crown near upper edge naturally, no artificial blank masthead headroom. Flowing microbraids and blossoms shape a real three-dimensional diagonal around the torso.\nLighting: precise luxurious beauty key preserves rich dark skin and realistic pores, cool water depth, warm flowers and fine ivory embroidery, dramatic layered physical richness.\nConstraints: one fictional adult only, independently imagined scene, clothes and face, not any real person or exact magazine. No lettering, brands, logos, watermark, borders, headwrap, gele, scarf, hat, crown, glasses or sunglasses. Never put flowers, bubbles, hair, fingers or fabric across either eye or mouth. No extra limbs or malformed hands. Native large lettering will later be behind the actual hair; do not shrink the person for it.",
+      "generation": "exec-f6e94254-0034-431f-b589-dcb347d3ea17.png",
+      "sha256": "03722e95e9a9d3078a0eaf867318546921eecb550230d13863e1cecf799814ad",
+      "createdAt": "2026-11-25",
+      "face": [
+        43.3,
+        6.5,
+        28.4,
+        28
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Distinct dark-skinned fictional adult with streaming uncovered microbraids in a genuinely layered underwater flower corridor. Intentional waist-up 3/4 torso, asymmetrical ivory embroidered organza, low fold-gathering hand with plausible fingers; other arm naturally continues through bottom edge. Both eyes and complete speaking lips face camera unobstructed. Rich dark water, peach flowers at varied distances, silver rim and detailed embroidery; no letter/eyewear/head covering."
+      },
+      "maskSrc": "/assets/expansion/masks/n151-v2.png",
+      "maskVersions": [
+        {
+          "src": "/assets/expansion/masks/n151-v1.png",
+          "sha256": "8b93320ffaa6a0e7db3ed900e4e6a2e1f4cf4df0e5d006f88a997fe8aa505cc2"
+        },
+        {
+          "src": "/assets/expansion/masks/n151-v2.png",
+          "sha256": "dcba9381e3d524af81d1a48a948f2e97a79d37fc7c2c08186aeb9c13691609c0",
+          "reason": "Protect source-inspected dense hair, jewellery and glove edges from masthead lettering."
+        }
+      ]
+    },
+    {
+      "id": "n152",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n152-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: independently conceived extraordinary high-fashion cover photograph, portrait 4:5 full bleed, no lettering or graphics.\nScene: a sculptural nacre RIBBON, an original tall twisting open S-shaped mother-of-pearl architectural plane, curls behind a low sculptural charcoal shore seat on wet black shoreline stone. The ribbon has carved iridescent ribs and open spaces, NOT a literal oyster, clam, seashell bowl, shell chair or throne. Beyond it, storm-soft silver coastal light, dark sea horizon and low sea mist. Rich tactile black wet rock and reflected pearl light, no interior gallery or palace.\nSubject: one entirely fictional beautiful young adult olive-skinned Mediterranean woman aged29, distinctive angular face with strong aquiline nose, dark gray-green eyes, full softly arched lips and an uncovered polished short dark pixie crop. Lavish pearl-and-onyx earrings and bold sculpted bracelet, polished glamorous makeup and authentic luminous skin. Her face directly addresses the camera with confident calm attitude; both eyes and speaking lips unobstructed.\nWardrobe: an exquisite architectural platinum sculpted couture bodice with fine woven metallic structure, a long fluid smoke-lilac silk skirt, a controlled asymmetrical train spreading over the rock, elegant moderate-height silver pointed heels. Fashion couture, not mermaid costume.\nPose/composition: COMPLETE large seated model from entire crown to both whole shoes. Seat and body are on a gentle diagonal about25degrees to camera, pelvic support on a real low seat unmistakable, spine elongated and assured, one bent elbow relaxed and visibly supported on the seat's shallow arm ridge. Head turned naturally straight toward lens. One hand rests along the low seat edge, the other lightly gathers a single low skirt fold. Both natural hands complete. Legs stay close in a small natural stagger, knees and ankles coherent, both entire footwear resting securely on wet rock with a small margin below. No thigh-crossing, scattered legs, dangling feet, twisted knees, impossible hip or falling torso. The full seated human fills about85percent of picture height, crown naturally close to upper edge; keep her dominant against the ribbon, no distant landscape person and no empty masthead space.\nCamera/light: close fashion camera at seated chest height, three-dimensional couture folds and nacre ribbing, soft silver beauty key and deeper storm contrast. Expensive editorial realism with fine skin and silk texture.\nConstraints: one fictional adult, invent all facial architecture and scene arrangement, do not reproduce any real model or existing cover. No text, publication mark, logo, watermark, frame, glasses, sunglasses, hat, crown, scarf, headwrap or gele. No cropped hands or shoes, no extra fingers/limbs. The native huge masthead will be behind the real hair, so do not shrink/move the model to leave letters clear.",
+      "generation": "exec-cca140dc-7f32-416e-97f1-54b444d75d66.png",
+      "sha256": "e4cd4dc7bc20957b4b433be3751436a2a8a498dbb7c5281d0c3a47499489b2c7",
+      "createdAt": "2026-11-25",
+      "face": [
+        28.2,
+        5.7,
+        14.8,
+        14.4
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Distinct olive-skinned adult with short dark pixie, visible direct eyes and lips. Supported complete seated figure on charcoal shore seat, both natural hands and entire silver heels. Knees concealed by long lilac couture; visible lower legs/ankles coherent and close-staggered. Sculptural platinum bodice and bold pearl/onyx jewellery. Large OPEN nacre ribbon behind, black wet coastal rocks and sea; not a literal oyster-shell bowl. Entire crown and shoes have margins, no eyewear/headwrap/letters."
+      }
+    },
+    {
+      "id": "n153",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n153-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: independently invented expensive high-fashion cover shoot, full-bleed 4:5 vertical photograph only, absolutely no text.\nPhysical scene: a shallow mirror-water fashion runway under an overcast silver sky, with several tall OFFSET vertical brushed-silver fins and one asymmetrical angular matte-black open portal behind the model. Flat low dark runway slabs sit just above the shallow water, with ripples and clean reflections around them. No circular globe, shell, royal palace, gold roof, gallery room or red backdrop. The geometry has depth and open sky, a contemporary outdoor fashion installation.\nModel: one wholly fictional beautiful fair young adult woman aged27 with long sleek polished raven hair, distinctive heart-shaped face, widely spaced blue-gray eyes, sculpted arched brows, a narrow elegant nose and softly full mauve lips. Uncovered hair swept behind shoulders. Strong direct-to-camera expression and beautifully polished editorial makeup. Both eyes and the complete speaking mouth fully visible. Bold black-onyx and sculpted silver drop earrings and substantial silver cuffs.\nCouture: extraordinary MATTE IVORY sculptural trouser suit with sharply tailored shoulders, a precise asymmetric lapel and fluid wide-leg trousers; an attached long ivory coat train sweeps powerfully on a diagonal across the lower left water runway. Black-and-silver small hardware, extravagant fine tailoring, complete pointed ivory moderate-height heels.\nPose/camera: COMPLETE highly prominent figure, crown near upper edge naturally and both whole shoes with a small platform margin below. Close natural-height fashion camera, model takes most of picture height. Pause in a controlled fashion pivot: one clearly supporting right leg aligned under hip/torso, other foot a short deliberate forward step on its own side, both entire heels resting securely on the dry low runway slab. Hips subtly angle, shoulders articulate controlled attitude without leaning off balance. One hand adjusts the low lapel near sternum and the other lightly holds the coat train fold low beside the thigh. No hand on waist. Both hands/fingers fully visible and plausible. Head turns naturally straight toward lens. Elegant motion contained in coat/train rather than scattered limbs. No crossed, tangled or splayed legs, no minuscule model, no huge blank masthead space.\nLight: pale silver outdoor atmosphere with precise editorial face fill, strong sculptural tailoring shadows, brushed-metal highlights and black mirror-water reflections. Expensive natural skin, couture textures and precise depth.\nConstraints: ONE fictional adult identity, original set and wardrobe, no actual person or exact cover recreation. No glasses, sunglasses, headwrap, scarf, gele, crown or hat. No typography, logos, watermarks, borders or product props. No cropped limbs/feet, extra fingers or twisted joints. Native huge title later goes behind actual hair; do not shrink or reposition the human to preserve letters.",
+      "generation": "exec-588df252-baa0-4091-ab1e-601712b6eb16.png",
+      "sha256": "8c6f079467af7ebf6ca690507aca0e836d92458d80220be18d3996d01ac44786",
+      "createdAt": "2026-11-25",
+      "face": [
+        49.5,
+        3.6,
+        11,
+        10.4
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Full prominent fictional fair raven-haired adult in fine ivory architectural wide-leg suit and long diagonal train, bold silver/onyx jewellery. Both natural hands hold low lapel/train, no automatic waist hand. Complete heels clearly on low solid runway slab above water, controlled short forward step and stable torso. Knees covered by trousers; visible footwear/ankles coherent. Angular open portal and offset silver fins on mirror water, pale sky, no red circular sculpture/goldroof. Direct clear face, uncovered hair, no lettering."
+      }
+    },
+    {
+      "id": "n154",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n154-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: an original very expensive high-fashion cover photograph, portrait4:5 full bleed, PHOTOGRAPH ONLY, no text or graphic overlay.\nCamera/composition MUST differ from a standing or seated front portrait: use a NEARLY VERTICAL OVERHEAD camera looking down into a narrow dark walnut boat among a field of large natural lotus leaves in deep jade water. The boat runs on a gentle diagonal from upper-left to lower-right through the tall frame. The complete prominent fashion model RECLINES securely on a fitted dark upholstered insert with her body diagonal from head aroundupper15percent to fullfeet nearbottom90percent. Her body and train fill most of the boat/frame; do not make a tiny landscape passenger. Show both full shoes and natural hands, no limb cutoffs. The boat edges and dark jade water/leaf veining form graphic planes, a few small restrained pinklotus blooms adddepth. No whiteboat, upright poling pose, green two-piece outfit or ivorybridal copy.\nSubject: one entirely fictional gorgeous young adult Latina woman aged26 with warm tan skin, a distinctive soft-square face, large gray-hazel eyes, elegant high cheekbones, a gently curved narrow nose, full copper-rose lips and long perfectly glossy uncovered dark brown hair spread over the cushion. Sophisticated luminous makeup, large sculpted white-metal earrings and geometric whitegemstone cuff. Beautiful confident adult glamour and direct eyes to overheadcamera, full speaking mouth clear.\nWardrobe: an extraordinary vivid CERULEAN pleated couture evening gown with a precise sculptural asymmetric bodice, fine dense pleats and long flowing skirt artfully arranged along the boat. Bold white-metal jewels, full pointed silver moderate heels visible beneath arranged lowerhem. Invent own garment architecture, no copied fashion reference pattern.\nPose: the back, pelvis and head are visibly supported by the insert; face naturally points upward directly to the overhead lens, without any twisted neck. One bent forearm rests comfortably above the head ON the cushion with hand at its upper edge, while the other complete hand lies low along the pleated skirt. All natural fingers and wrists coherent, no arm crossing face or speaking mouth. Knees and ankles in a small relaxed offset beneath draped silk; whole heels rest naturally on the lower cushion, no tangled ankles or scattered legs. Composed expressive character and poised expression, not limp sleeping, not hand-on-waist.\nLight: broad soft overhead daylight from reflected sky and narrow warm lateral highlights, real wet leaf texture, luxurious blue pleats and natural detailed skin, deep blacks with luminous jade water. Beautiful layered environmental editorial richness.\nConstraints: one new fictional adultidentity; independently conceived face, boatarrangement and couture. Absolutely no typography, brands, publicationmarks, watermark, border, glasses, sunglasses, hat, crown, headwrap, scarf or gele. Eyes and lips unobstructed. No extra limbs or fingers. Large native masthead will later layer behind the actual hair where it intersects; preserve prominent figure and do not reserve empty title space.",
+      "generation": "exec-15d9159d-641e-4ced-8639-f30864cf418d.png",
+      "sha256": "21f99625552930f2efee4ce4b1228e12ac4401675df4f456cda4274d73013bbf",
+      "createdAt": "2026-11-25",
+      "face": [
+        24.8,
+        7.7,
+        12.6,
+        12.5
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Nearly vertical overhead complete reclining adult in dark wood boat, with large blue pleated sculptural gown, dark cushion supporting back/pelvis/head and full clear direct face. One complete arm/hand rests above hair on insert, other hand low on skirt; no face obstruction. Both entire silver pointed shoes visible at lower edge, left toe has only a small but intact margin. Coherent small ankle offset; knees mostly hidden by pleats. Real dark jade water, veined leaves and restrained pinklotus blooms. No eyewear/headwrap/letters."
+      }
+    },
+    {
+      "id": "n155",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n155-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: a completely original luxury high-fashion magazine cover photograph, portrait 4:5, full bleed, no lettering.\nScene: almost-black clear water at a fashion shoot, deep dark rippling reflections, narrow cool ivory light and intricate moving silver caustic light tracing the cheek, shoulder and neck. Soft distant leaves only at the far background edges. The real low waterline lies below the upper chest, never across face or lips. Rich physical liquid texture and cinematic depth, no flat studio gradient.\nSubject: one entirely fictional stunning young adult white woman aged 27 with cool fair skin, a visibly distinctive long angular face, pale gray-blue almond eyes, sharp cheekbones, small straight nose and full mauve lips. Very short polished platinum hair sculpted back, uncovered. A luxurious long sculptural silver and black gemstone collar and matching bold earrings, with a black couture folded neckline continuing naturally into the lower water edge. Beautiful polished editorial makeup and realistic skin texture.\nComposition: dominant close beauty portrait from whole crown to upper chest, camera close, face slightly right of centre, controlled shoulder turn about 20 degrees, head almost upright and both eyes directly engaging the lens. Chin slightly lowered, self-possessed attitude. Both complete eyes and entire speaking mouth clear. Crown naturally close to the top edge; do not create empty masthead headroom or shrink the model. Native huge lettering will later sit behind her actual hair.\nStyle: exceptionally expensive contemporary fashion beauty photography, strong black/silver tonal world, exquisite jewellery, controlled high-contrast light and sophisticated character. Distinct from an ordinary centred front-facing pool portrait or a warm gold/chartreuse close-up.\nConstraints: independently conceived fictional adult face, wardrobe and scene. One person. No text, letters, logos, brands, watermark, borders, graphic overlays, glasses, sunglasses, hat, gele, scarf or headwrap. No leaves or bubbles across eyes or mouth; no facial distortion, extra limbs or plastic metallic skin. Photograph fills every edge.",
+      "generation": "exec-b14a62b1-2805-4c3a-9417-ce155e5cacfa.png",
+      "sha256": "810a656075f73eaca152b0cfc09d536e2b8158b5a578f3c4d2eec5aafa59279c",
+      "createdAt": "2026-11-25",
+      "face": [
+        30.5,
+        8.8,
+        49.5,
+        47.5
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Dominant cool-toned close beauty portrait with very short platinum hair, independently conceived angular adult face, direct clear eyes/full speaking lips, black couture and silver-black gemstone collar. Dark waterline is below chest; realistic caustics on face/neck. Intentional upper-chest crop, no hands or legs in frame to distort. Fine tips of high hair touch upper edge naturally."
+      }
+    },
+    {
+      "id": "n156",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n156-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely expensive high-fashion cover photograph, portrait 4:5 full bleed, no words.\nScene and camera: a low sculptural matte charcoal chaise with a broad slanted support, set against tactile gray limestone planes and crisp slashes of hard daylight. Camera at seated eye height, closer than a full-body view. A clearly supported model reclines along the chaise on a striking diagonal across the image, upper body angled but face nearly upright and directly addressing the lens. This is a deliberate intentional medium fashion composition, from whole head to below the hips; the continuing skirt exits naturally through the bottom-right edge. Show the supporting left elbow and forearm actually resting on the chaise's upper edge; no unsupported sideways-falling body.\nSubject: one entirely fictional beautiful young adult woman aged28, warm medium-brown skin, distinctive heart-shaped face, wide dark brown eyes, straight defined nose and expressive full berry lips. Long glossy black hair swept behind uncovered shoulders, polished fashionable makeup with natural skin detail. Very different face from a platinum beauty close-up.\nWardrobe: extraordinary structured oxblood burgundy leather couture gown, with one broad sculptural sleeve forming an architectural curved arc across the lower picture, fitted elegant bodice and fluid lower leather panels. Dramatic silver articulated arm cuffs and sculptural silver ear jewellery. Expensive tactile leather with restrained sheen; no ordinary leather jacket.\nPose and charisma: pelvis and torso supported on the charcoal chaise; a purposeful softly bent supporting elbow visible, opposite wrist rests lightly on the leather garment with a natural complete hand. Controlled shoulders, assured direct camera eyes, entire speaking mouth unobstructed. Head naturally high near upper edge, not tiny or distant. Keep the model large, no empty title strip; native large masthead will later pass behind her hair.\nLighting: hard-edged daylight plus precise soft beauty fill, cool gray limestone and charcoal contrast against rich oxblood leather, cinematic sculpted shadows, impeccable couture finish.\nConstraints: independently invented adult person, outfit and furniture arrangement. Photo only, no text, logo, publication names, brands, watermarks, borders or graphic overlays. No glasses, sunglasses, headwrap, scarf, hat, gele. No crossed arms around the face, no collapsed neck, no deformed wrist/fingers or scattered legs. Do not mimic a complete red-leather figure on a stone plinth; this is a close supported diagonal medium portrait.",
+      "generation": "exec-4d89aa30-d0c0-4016-8baa-a8dd180ac4fd.png",
+      "sha256": "be22939aad78a9adba78cf9e7f53e9aff8edb0011b07a6e8379b58e27e338fa8",
+      "createdAt": "2026-11-25",
+      "face": [
+        23.1,
+        7.8,
+        20.8,
+        20.7
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Intentional prominent medium fashion portrait with a supported diagonal torso on a matte charcoal sculptural seat. Warm-brown fictional adult, long uncovered polished black hair, confident direct eyes and fully clear speaking lips. Supporting left elbow/forearm meets chaise edge; hand at temple stays outside facial features; complete opposite hand rests naturally on leather. Oxblood architectural leather, bold silver cuffs, textured gray limestone and hard daylight. Lower figure continues naturally through bottom/right edge, not a cutout."
+      }
+    },
+    {
+      "id": "n157",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n157-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: completely new luxury high-fashion magazine photograph, portrait4:5, full bleed, no lettering.\nScene: dimensional aubergine mineral plaster planes with a soft curved recess, sliced daylight and a restrained silver reflector. Physical tactile purple-gray walls, rich directional shadow, no glossy gallery or gold palace.\nSubject: an entirely fictional extremely beautiful young adult woman aged26, luminous fair skin with elegant natural freckles, a distinctive long oval face, amber almond eyes, high cheekbones, softly broad lips and a slightly upturned small nose. Deep copper-auburn curls polished into sculptural waves, whole uncovered crown near top edge. Exquisite expensive editorial makeup, lively confident gaze directly into camera with both eyes and complete speaking mouth open and unobstructed.\nWardrobe and gesture: custom black-and-pearl rosette jacquard couture with a sculptural raised shoulder and elegant neckline. Matching long fitted patterned gloves; bold deep-violet gemstone earrings and a few extraordinary violet-stone rings. Original abstract woven rosettes, NOT leopard print or any designer pattern. Two purposeful gloved hands frame the upper body at distinctly different heights: one hand lightly touches hair BEHIND her ear, the other rests on the opposite upper shoulder. Show natural complete fingers and relaxed wrists, coherent arms, no crossed or tangled hands, no hand on face or mouth. Face large, nearly upright, subtle assertive shoulder angle and self-possessed fashion attitude. No waist-hand pose.\nComposition: dominant medium-close portrait from whole hair crown to midtorso continuing naturally through lower cover edge; human fills the image, hands inside edges, no empty masthead headroom. The two asymmetric hand heights and woven pattern create the visual structure before any native title is added. Camera at eyeheight, direct expressive eyes, no passport pose.\nLighting: exceptional expensive high-fashion photography, cool dimensional aubergine backdrop with precise warm skin and copper hair light, beautiful jacquard microtexture, polished gemstone highlights and natural skin detail.\nConstraints: one independently invented fictional adult identity; no source model or exact published composition. No text, letters, logos, brands, watermarks, borders, graphics, eyewear, sunglasses, hats, gele, scarves or headwraps. No animal coactor, no ordinary coat, no fingers across lips, no extra limbs or malformed fingers.",
+      "generation": "exec-0941cf7b-a1c6-415f-ba86-dc979dc4f699.png",
+      "sha256": "6ce4303c4e5ce0b750aaa6e42d4c78fccb557b871664e2232b06b6097c148eca",
+      "createdAt": "2026-11-25",
+      "face": [
+        38.5,
+        9.5,
+        32.9,
+        34.3
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Distinct freckled copper-haired fictional young adult, dominant medium-close portrait with both eyes and full lips clear and directed to lens. Asymmetric patterned gloves at shoulder and behind ear, natural visible fingers and wrist relationships; one shoulder/ear hand lies outside facial features. Original black/pearl/violet rosette jacquard couture and deep-violet jewels, tactile aubergine curved plaster. Head/hair naturally reaches upper image edge; medium figure continues through bottom."
+      },
+      "maskSrc": "/assets/expansion/masks/n157-v2.png",
+      "maskVersions": [
+        {
+          "src": "/assets/expansion/masks/n157-v1.png",
+          "sha256": "b195eccaf8fb47abec35040a5804c703d2078cf94fa23c5d1b60ddc7263cb875"
+        },
+        {
+          "src": "/assets/expansion/masks/n157-v2.png",
+          "sha256": "64a93e850cc7b06ca0c6b60c72a7ecc090e589677a0dff3a1b886cdc89eae84f",
+          "reason": "Protect source-inspected dense hair, jewellery and glove edges from masthead lettering."
+        }
+      ]
+    },
+    {
+      "id": "n158",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n158-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: independently conceived luxurious high-fashion magazine cover photograph, portrait4:5 full bleed, no lettering.\nScene and composition: cinematic slate-blue physical sculpture set with deep texture and controlled cool silver rim lighting. A glossy black HORSE's graceful head and neck are a sculptural counterform occupying only the lower-left foreground, angling slightly toward the model. The model's large human face is unobstructed above and to the right of the horse, absolutely the obvious main subject. Intentional waist-up medium couture portrait, human shoulders turn gently toward the horse, but her head directly addresses the camera. Camera fashion distance, NOT a tiny model behind a large animal. Whole human crown naturally near top edge, human torso continues naturally through lower edge, no empty artificial title strip.\nSubject: one entirely fictional exceptionally beautiful young adult Black woman aged29, deep luminous brown skin, distinctive broad high cheekbones, a refined strong nose, almond dark brown eyes and softly full defined lips. Polished uncovered braided updo, no headgear. Impeccable glamorous makeup and realistic skin.\nCouture: extraordinary architectural white silk neckline with a sharply folded sculptural shape and tailored bodice, large sapphire and white-metal earrings, a bold sapphire/diamond collar and sculptural silver bracelet. Expensive refined high-fashion styling.\nPose: assertive direct lens gaze, full unobstructed eyes and entire speaking mouth. One complete hand rests lightly and naturally on the horse's neck at LOWER CHEST level, well below both faces, with natural fingers. The other arm continues naturally along the white garment. Horse and human limbs do not intertwine or merge. Controlled confident shoulders and elegant calm rapport, no head tilt falling sideways.\nLight: precise luminous beauty key on the dark-skinned human face, rich slate-blue shadows, deep black horse coat sheen and cool silver edges. Tactile silk and gemstone finish, expensive editorial photographic realism.\nConstraints: invent every facial feature, scene arrangement and garment independently. One adult human and one black horse only; no panther, jungle cat, throne, royal wallpaper, palace or gold roof. No text, logos, publication names, brands, watermark, border, graphic overlays, glasses, sunglasses, hat, gele, scarf or headwrap. Horse must not cover any part of the human eyes or mouth. No extra limbs, malformed hands, distorted animal anatomy or copied composition.",
+      "generation": "exec-06c6054a-e67f-4005-bc1a-25ea912b0ffd.png",
+      "sha256": "aa1209fe71d16bbff2e3bdf0b738148964f8326311b7f694df09d384318ed201",
+      "createdAt": "2026-11-25",
+      "face": [
+        43,
+        10.3,
+        26.4,
+        26.5
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Prominent fictional deep-brown adult with uncovered braided updo, strong clear direct camera eyes and full speaking lips. Architectural white silk, sapphire/diamond collar and earrings, sculpted silver cuff. Black horse head/neck is the lower-left counterform; neither animal nor human hand crosses human face. Complete natural hand rests low on horse neck. Waist-up body continues naturally through bottom edge. Rich slate-blue textured physical set and cool luminous key; no visible anatomy contradiction."
+      }
+    },
+    {
+      "id": "n159",
+      "batch": 6,
+      "method": "built-in image_gen",
+      "intent": "original fictional adult high-fashion photograph",
+      "src": "/assets/expansion/n159-v1.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original expensive high-fashion magazine cover photograph, portrait4:5 full bleed, no typography.\nScene: a shallow forest pool with green-black water, subtle concentric ripples, real wet moss and richly layered large dark leaves receding into depth. A narrow warm forest shaft catches precision gemstone highlights, with controlled cool beauty fill on the person. No interior gallery, chair, boat, throne or palace.\nSubject: one entirely fictional exceptionally beautiful young adult woman aged27, warm olive skin, a distinctive strong square jaw with refined cheekbones, clear hazel almond eyes, elegant straight nose and full softly sculpted lips. Long perfectly polished raven-black hair, uncovered and swept behind shoulders. Exquisite expensive fashion makeup and realistic luminous skin, direct assured camera expression.\nCouture: extraordinary bronze-and-emerald beaded structured couture bodice, sculptural but fully clothed, with a flowing black-and-bronze-gold silk skirt spreading expansively across the dark water. Bold bronze/emerald shoulder jewellery, gemstone earrings and substantial cuffs. No crown, headdress, traditional costume or copied ornate goddess outfit.\nPose and composition: intentional dominant knee-up fashion tableau, face large and naturally high near the upper edge, both eyes and whole speaking mouth directly toward lens. Controlled upright torso, one forearm extends gently outward at lower-chest height with a relaxed open natural hand; the other complete hand gathers a silk fold low near the hip, not a hand-on-waist power pose. The shallow waterline lies BELOW HER KNEES, visible lower in frame, so the flowing spread skirt and physical water explain the lower-body framing. Face, torso and both complete hands remain cleanly visible. She occupies most of the portrait height, with strongly dimensional foliage behind rather than a distant landscape person. Balanced natural anatomy, no twisted shoulders or scattered legs.\nLight and mood: costly cinematic high fashion in nature, rich wet leaf textures, bronze-green jewels, controlled warm lightshaft and dark jewel-tone water. Empowered modern editorial character and beautiful couture finish.\nConstraints: wholly new fictional adult identity and independently designed costume/set. One person, no text, letters, publication marks, brands, logos, watermarks, borders, graphics. No glasses, sunglasses, hat, scarf, gele, headwrap or crown. No branches across face, no extra hands/fingers/limbs, no exposed torso gaps or strange limb joints, no floating half-body cutout.",
+      "generation": "exec-398a4103-a9de-4429-bf34-0b38f2919789.png",
+      "sha256": "19a75fa91fc416118fa0c2d99f2d73d23dfd5b0680b79d035b16619cc5b560ca",
+      "createdAt": "2026-11-25",
+      "face": [
+        49.7,
+        4.6,
+        16.7,
+        15.9
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Distinct warm-olive fictional adult with long uncovered polished raven hair, confident direct hazel eyes and clear full speaking lips. Bronze/emerald beaded fully clothed couture, substantial shoulder jewels/cuffs. Purposeful relaxed open forearm/complete hand extended outward; other hand gathers a low black-gold skirt fold. Torso upright and balanced. Flowing skirt spreads into shallow reflective forest water; lower legs naturally hidden by dress/water, not a floating half-body cutout. Rich wet moss, layered leaves, warm shaft and cool beauty fill. Visible wrists/fingers coherent."
       }
     }
   ],

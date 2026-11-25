@@ -1,0 +1,130 @@
+{
+  "id": "n154",
+  "sourceSrc": "/assets/expansion/n154-v1.png",
+  "maskSrc": "/assets/expansion/masks/n154-v1.png",
+  "sourceSha256": "21f99625552930f2efee4ce4b1228e12ac4401675df4f456cda4274d73013bbf",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch6-source-analysis+human-only-speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-human-contour-excludes-boat-cushion-lotus",
+    "source-traced-blue-pleats-and-hair"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 631340,
+  "transparentPixels": 916767,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        320,
+        166
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        371,
+        162
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        351,
+        223
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "darkHair": {
+      "point": [
+        252,
+        209
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "raisedForearm": {
+      "point": [
+        170,
+        135
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bluePleats": {
+      "point": [
+        510,
+        500
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "darkCushionRight": {
+      "point": [
+        530,
+        130
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "woodBoat": {
+      "point": [
+        840,
+        800
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "lotusLeaf": {
+      "point": [
+        950,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "underArmCushionGap": {
+      "point": [
+        200,
+        130
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "5621bf0650652b70bfc311329b1136257ed9e60ff3d29b642850454ce5d69c26"
+}

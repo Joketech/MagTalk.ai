@@ -1,0 +1,122 @@
+{
+  "id": "n156",
+  "sourceSrc": "/assets/expansion/n156-v1.png",
+  "maskSrc": "/assets/expansion/masks/n156-v1.png",
+  "sourceSha256": "be22939aad78a9adba78cf9e7f53e9aff8edb0011b07a6e8379b58e27e338fa8",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch6-source-analysis+human-only-speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-leather-and-silver-arm",
+    "source-traced-charcoal-seat-exclusion"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 911360,
+  "transparentPixels": 638480,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        308,
+        220
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        410,
+        214
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        367,
+        329
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "blackHair": {
+      "point": [
+        332,
+        70
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverCuff": {
+      "point": [
+        80,
+        360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "oxbloodLeather": {
+      "point": [
+        475,
+        750
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "limestoneLeft": {
+      "point": [
+        80,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "limestoneRight": {
+      "point": [
+        950,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "charcoalSeat": {
+      "point": [
+        100,
+        1000
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "b3790a52383ae21d11a3d3235e03104e263381fb61e08a2f328170afd08324af"
+}

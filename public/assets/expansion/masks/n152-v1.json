@@ -1,0 +1,145 @@
+{
+  "id": "n152",
+  "sourceSrc": "/assets/expansion/n152-v1.png",
+  "maskSrc": "/assets/expansion/masks/n152-v1.png",
+  "sourceSha256": "e4cd4dc7bc20957b4b433be3751436a2a8a498dbb7c5281d0c3a47499489b2c7",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch6-source-analysis+human-only-speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-chair-exclusion"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 665134,
+  "transparentPixels": 837034,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 253.08747675640714,
+      "opaqueFraction": 0.9878729080766432,
+      "over240Fraction": 0.9884388390330665
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        354,
+        150
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        424,
+        147
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        394,
+        222
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "shortCrop": {
+      "point": [
+        380,
+        40
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        260,
+        333
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "platinumBodice": {
+      "point": [
+        480,
+        520
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lilacSkirt": {
+      "point": [
+        600,
+        1000
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHand": {
+      "point": [
+        238,
+        710
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nacreRibbon": {
+      "point": [
+        100,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "stormSky": {
+      "point": [
+        1000,
+        230
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "charcoalSeat": {
+      "point": [
+        100,
+        780
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "seatUnderElbow": {
+      "point": [
+        285,
+        570
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "6369a51d23e5e3f873c613757dfe743c83f1d008f8933acd4eeb507ba0d77186"
+}

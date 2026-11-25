@@ -1966,6 +1966,408 @@ export const expansionDrafts=[
       40.3,
       44.2
     ]
+  },
+  {
+    "id": "n150",
+    "number": 150,
+    "batch": 6,
+    "name": "Tidal Eclat",
+    "status": "review",
+    "background": "#092f42",
+    "ink": "#fff1d8",
+    "accent": "#b9dbdf",
+    "font": "modern",
+    "framing": "A prominent complete fictional adult model floats naturally on a diagonal in dimensional deep water, with a long graphite-and-pearl couture train, coherent buoyancy, full hands and feet and a clear camera-facing speaking face.",
+    "description": "A broad condensed lower headline and a tiny centred deck anchor the fluid diagonal photograph; one small italic edge story stays subordinate.",
+    "copy": {
+      "editorial.masthead": "TIDAL",
+      "editorial.kicker": "THE NEW DIMENSION",
+      "editorial.issue": "VOLUME 06 / 01",
+      "hook": "VISION.\nIN MOTION.",
+      "description": "A distinctive perspective can take your business somewhere new.",
+      "editorial.coverLines.0.title": "The courage\nto go deeper.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n150-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      33.6,
+      2.8,
+      12.2,
+      10.9
+    ]
+  },
+  {
+    "id": "n151",
+    "number": 151,
+    "batch": 6,
+    "name": "Petal Nocturne",
+    "status": "review",
+    "background": "#172d30",
+    "ink": "#fff0dc",
+    "accent": "#e4bdba",
+    "font": "editorial",
+    "framing": "An intentional waist-up portrait with microbraids, ivory embroidered organza and violet jewels among layered submerged flowers. Keep the open speaking-face window, natural shoulder turn and controlled low garment gesture.",
+    "description": "An expansive low italic lead contrasts with a narrow high-left bold note and a short centred lower deck, leaving the floral planes and shoulder axis prominent.",
+    "copy": {
+      "editorial.masthead": "FLEUR",
+      "editorial.kicker": "IMAGINATION / IN FULL EXPRESSION",
+      "editorial.issue": "VOLUME 06 / 02",
+      "hook": "An original\nkind of beauty.",
+      "description": "The story behind a signature worth knowing.",
+      "editorial.coverLines.0.title": "CREATE\nWITH\nFEELING.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n151-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.3,
+      6.5,
+      28.4,
+      28
+    ],
+    "maskSrc": "/assets/expansion/masks/n151-v2.png"
+  },
+  {
+    "id": "n152",
+    "number": 152,
+    "batch": 6,
+    "name": "Nacre Continuum",
+    "status": "review",
+    "background": "#31323c",
+    "ink": "#fff1d8",
+    "accent": "#d0bbc9",
+    "font": "editorial",
+    "framing": "A complete supported adult couture figure sits diagonally against original nacre-ribbon architecture on a wet coastal stone set; preserve the seat support, whole footwear, hands and clear camera-facing mouth.",
+    "description": "A restrained giant native initial sits behind the subject. A short lower-left serif lead and two compact subordinate details give the photograph a distinct graphic plane.",
+    "copy": {
+      "editorial.masthead": "NACRE",
+      "editorial.kicker": "THE SHAPE OF A PERSONAL SIGNATURE",
+      "editorial.issue": "VOLUME 06 / 03",
+      "hook": "A rare\npoint of view.",
+      "description": "Meet the craft, care and character behind your name.",
+      "editorial.coverLines.0.title": "THE PERSON\nBEHIND\nTHE WORK",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n152-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.2,
+      5.7,
+      14.8,
+      14.4
+    ]
+  },
+  {
+    "id": "n153",
+    "number": 153,
+    "batch": 6,
+    "name": "Reflective Edge",
+    "status": "review",
+    "background": "#858b8e",
+    "ink": "#17212a",
+    "accent": "#4a535d",
+    "font": "modern",
+    "framing": "A complete ivory couture trouser-and-coat figure makes a grounded paused pivot on shallow mirror water beside staggered silver fins and an angular dark portal. Retain both whole heels, hands and the long directional train.",
+    "description": "A large upper-left modern headline faces a deliberately tall narrow manifesto column; the opposing short story and low deck make the geometry legible without a rule grid.",
+    "copy": {
+      "editorial.masthead": "PRISME",
+      "editorial.kicker": "A STRONG IDEA / CLEARLY EXPRESSED",
+      "editorial.issue": "VOLUME 06 / 04",
+      "hook": "SHAPE\nTHE FUTURE.",
+      "description": "Begin with a point of view. Follow the choices, ideas and careful details that give your business a character of its own.",
+      "editorial.coverLines.0.title": "A NEW\nANGLE\nON YOU.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n153-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      49.5,
+      3.6,
+      11,
+      10.4
+    ]
+  },
+  {
+    "id": "n154",
+    "number": 154,
+    "batch": 6,
+    "name": "Lotus Atlas",
+    "status": "review",
+    "background": "#102f2d",
+    "ink": "#fff2d9",
+    "accent": "#b8d6e6",
+    "font": "editorial",
+    "framing": "A nearly overhead complete adult couture portrait reclines on a supported insert in a dark boat crossing lotus leaves; retain the diagonal body axis, natural face toward the camera and coherent legs, hands and complete footwear where visible.",
+    "description": "A stepped right-hand serif lead meets a low-left broad deck and a compact number-led story in clear water; the overhead diagonal remains the main composition.",
+    "copy": {
+      "editorial.masthead": "ATLAS",
+      "editorial.kicker": "YOUR OWN COURSE / YOUR OWN VOICE",
+      "editorial.issue": "VOLUME 06 / 05",
+      "hook": "MAKE\nYOUR OWN\nWAY.",
+      "description": "An original direction begins with a clear sense of who you are.",
+      "editorial.coverLines.0.title": "01\nA FRESH\nDIRECTION",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n154-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      24.8,
+      7.7,
+      12.6,
+      12.5
+    ]
+  },
+  {
+    "id": "n155",
+    "number": 155,
+    "batch": 6,
+    "name": "Liquid Contour",
+    "status": "review",
+    "background": "#0a151c",
+    "ink": "#f3eee6",
+    "accent": "#cbd5df",
+    "font": "editorial",
+    "framing": "A dominant beauty portrait with short polished platinum hair and black-silver jewellery, full clear face above a low dark waterline and sculpted silver caustics. Keep both eyes, uncovered hair and the entire speaking mouth.",
+    "description": "A restrained low serif statement is paired with a large number-led side story and a small opposite deck; the dark liquid and facial light remain uncluttered.",
+    "copy": {
+      "editorial.masthead": "LIQUID",
+      "editorial.kicker": "PERSONALITY / WITH DEFINITION",
+      "editorial.issue": "VOLUME 06 / 06",
+      "hook": "A clear\nsignature.",
+      "description": "A closer look at the ideas and care that shape your work.",
+      "editorial.coverLines.0.title": "01\nA BOLD\nPERSPECTIVE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n155-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      30.5,
+      8.8,
+      49.5,
+      47.5
+    ]
+  },
+  {
+    "id": "n156",
+    "number": 156,
+    "batch": 6,
+    "name": "Crimson Contour",
+    "status": "review",
+    "background": "#343336",
+    "ink": "#fff0df",
+    "accent": "#d9b3bb",
+    "font": "editorial",
+    "framing": "An intentional medium reclining portrait in oxblood leather, with a visibly supported elbow and torso on charcoal upholstery, nearly upright camera-facing head and a broad sleeve arc continuing naturally through the frame.",
+    "description": "A sweeping wide italic lower headline contrasts with a high-left condensed stack and a quiet right-hand deck, replacing the repeated upright waist-hand cover rhythm.",
+    "copy": {
+      "editorial.masthead": "CONTOUR",
+      "editorial.kicker": "CONFIDENCE / IN YOUR OWN FORM",
+      "editorial.issue": "VOLUME 06 / 07",
+      "hook": "Presence,\non your terms.",
+      "description": "The person. The purpose. The unmistakable character of your work.",
+      "editorial.coverLines.0.title": "OWN\nYOUR\nEXPRESSION",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n156-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      23.1,
+      7.8,
+      20.8,
+      20.7
+    ]
+  },
+  {
+    "id": "n157",
+    "number": 157,
+    "batch": 6,
+    "name": "Feral Atelier",
+    "status": "review",
+    "background": "#3d2839",
+    "ink": "#fff0df",
+    "accent": "#dab6be",
+    "font": "modern",
+    "framing": "A dominant adult medium-close portrait with auburn curls, original black-pearl rosette jacquard and asymmetrically placed gloved hands beside hair and shoulder. Preserve natural complete fingers and an entirely open camera-facing speaking face.",
+    "description": "An oversized numbered story brings a beauty-editorial rhythm; a short low modern feature and narrow companion deck leave the expressive hand framing clear.",
+    "copy": {
+      "editorial.masthead": "FERAL",
+      "editorial.kicker": "CHARACTER / IN EVERY DETAIL",
+      "editorial.issue": "VOLUME 06 / 08",
+      "hook": "BOLDLY\nYOURSELF.",
+      "description": "An original signature begins with the confidence to be you.",
+      "editorial.coverLines.0.title": "17\nWAYS TO\nBE YOU",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n157-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.5,
+      9.5,
+      32.9,
+      34.3
+    ],
+    "maskSrc": "/assets/expansion/masks/n157-v2.png"
+  },
+  {
+    "id": "n158",
+    "number": 158,
+    "batch": 6,
+    "name": "Obsidian Duet",
+    "status": "review",
+    "background": "#172c42",
+    "ink": "#fff2dd",
+    "accent": "#bad8e8",
+    "font": "editorial",
+    "framing": "A prominent waist-up adult couture portrait beside a glossy black horse counterform in a dimensional slate-blue physical set. Keep the human large, her eyes and speaking lips clear, and the natural hand on the animal below the face.",
+    "description": "A tall right-side serif lead and a short broad bottom deck face a compact opposite note; the animal remains a photographic counterform rather than the speaker.",
+    "copy": {
+      "editorial.masthead": "DUET",
+      "editorial.kicker": "DISTINCTION / IN GOOD COMPANY",
+      "editorial.issue": "VOLUME 06 / 09",
+      "hook": "A RARE\nPOINT\nOF VIEW.",
+      "description": "Meet the personality and purpose behind an extraordinary signature.",
+      "editorial.coverLines.0.title": "THE POWER\nOF\nPRESENCE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n158-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43,
+      10.3,
+      26.4,
+      26.5
+    ]
+  },
+  {
+    "id": "n159",
+    "number": 159,
+    "batch": 6,
+    "name": "Botanical Sovereign",
+    "status": "review",
+    "background": "#11281c",
+    "ink": "#fff0d3",
+    "accent": "#dabf8c",
+    "font": "modern",
+    "framing": "A prominent knee-up adult couture figure stands in a richly lit shallow forest pool, with bronze-emerald beadwork, uncovered long raven hair, a low waterline and a naturally spread skirt. Preserve the controlled open-arm rhythm and speaking face.",
+    "description": "A broad two-line modern statement sits low over dark water, with a small italic shoulder-level story and a compact centred description; no chair, boat, crown or interior gallery repeats.",
+    "copy": {
+      "editorial.masthead": "VERDURE",
+      "editorial.kicker": "ORIGINALITY / WITH ROOTS",
+      "editorial.issue": "VOLUME 06 / 10",
+      "hook": "NATURE.\nWITH ATTITUDE.",
+      "description": "A strong point of view. A story only you can tell.",
+      "editorial.coverLines.0.title": "The art\nof a fresh\nperspective.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n159-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      49.7,
+      4.6,
+      16.7,
+      15.9
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

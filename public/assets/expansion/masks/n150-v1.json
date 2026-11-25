@@ -1,0 +1,113 @@
+{
+  "id": "n150",
+  "sourceSrc": "/assets/expansion/n150-v1.png",
+  "maskSrc": "/assets/expansion/masks/n150-v1.png",
+  "sourceSha256": "016568b82bffd24bcf4b5ca1359e0017464d1eca57cbe4a2adef7eeade2137d7",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch6-source-analysis+human-only-speaker-connected-component",
+  "sourceCorrections": [
+    "source-traced-translucent-couture-train"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 275527,
+  "transparentPixels": 821769,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 108,
+      "mean": 253.46020316317345,
+      "opaqueFraction": 0.9696541082679696,
+      "over240Fraction": 0.974025974025974
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        402,
+        82
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        450,
+        80
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        430,
+        122
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "copperCurls": {
+      "point": [
+        340,
+        70
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        300,
+        245
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "beadedBodice": {
+      "point": [
+        400,
+        350
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "deepWaterLeft": {
+      "point": [
+        150,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "deepWaterRight": {
+      "point": [
+        900,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "6629ed2bc28f0510f1f39f1e251eed1399e35b236baed693c0976715570a9f08"
+}

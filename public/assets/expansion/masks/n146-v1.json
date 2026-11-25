@@ -1,0 +1,102 @@
+{
+  "id": "n146",
+  "sourceSrc": "/assets/expansion/n146-v1.png",
+  "maskSrc": "/assets/expansion/masks/n146-v1.png",
+  "sourceSha256": "ed6717dc0a8b49af6ff35f39631468a862b63663814ac7e50901d7f029646427",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch5-source-analysis+speaker-connected-component+source-traced-saturated-silk-contours",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 931190,
+  "transparentPixels": 587290,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        435,
+        150
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        548,
+        153
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        485,
+        262
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "sleekBob": {
+      "point": [
+        310,
+        240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "garnetShoulder": {
+      "point": [
+        925,
+        430
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundResinLeft": {
+      "point": [
+        100,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundResinRight": {
+      "point": [
+        1000,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "9c039ba9f32b774d853a792b06510db0bf10c40fdd9b08bd3e8233e0d51a1987"
+}

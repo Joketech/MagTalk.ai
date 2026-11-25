@@ -1566,6 +1566,406 @@ export const expansionDrafts=[
         ]
       }
     ]
+  },
+  {
+    "id": "n140",
+    "number": 140,
+    "batch": 5,
+    "name": "Merlot Equilibrium",
+    "status": "review",
+    "background": "#3e101e",
+    "ink": "#fff0dc",
+    "accent": "#d3b6bc",
+    "font": "editorial",
+    "framing": "Complete commanding seated merlot silk portrait in a richly textured burgundy lacquer and velvet gallery. Preserve the supported pose, camera-facing speaking face, full hands and both shoes.",
+    "description": "An asymmetric lower-left italic lead, narrow upper-left modern story and restrained right-hand paragraph keep the confident seated silhouette prominent.",
+    "copy": {
+      "editorial.masthead": "MERLOT",
+      "editorial.kicker": "THE PRESENCE EDIT / PERSONAL BRAND",
+      "editorial.issue": "VOLUME 05 / 01",
+      "hook": "The art\nof allure.",
+      "description": "Meet the mind behind the signature. A closer look at the care, skill and unmistakable character of your work.",
+      "editorial.coverLines.0.title": "THE PERSON.\nTHE PURPOSE.\nTHE PRESENCE.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n140-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      37,
+      3.5,
+      16.8,
+      15.5
+    ]
+  },
+  {
+    "id": "n141",
+    "number": 141,
+    "batch": 5,
+    "name": "Porcelain Voltage",
+    "status": "review",
+    "background": "#c6d4db",
+    "ink": "#142733",
+    "accent": "#7b2f13",
+    "font": "modern",
+    "framing": "A dominant intentional beauty close-up with orange organza, polished silver jewellery, a sculpted black bob and dimensional frost-blue glass. The face remains large and clear; the shoulders continue naturally through the lower edge.",
+    "description": "A bold wide modern lower feature, short left paragraph and delicate right italic story create contrasting scales around the beauty portrait.",
+    "copy": {
+      "editorial.masthead": "VOLTÉ",
+      "editorial.kicker": "A NEW WAY TO MAKE AN IMPRESSION",
+      "editorial.issue": "VOLUME 05 / 02",
+      "hook": "INSTANT\nEXPRESSION.",
+      "description": "A clear idea. A considered approach. Discover the details that give your brand its own unmistakable energy.",
+      "editorial.coverLines.0.title": "THE BEAUTY\nOF A\nFRESH IDEA",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n141-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      32,
+      5.5,
+      38,
+      39
+    ]
+  },
+  {
+    "id": "n142",
+    "number": 142,
+    "batch": 5,
+    "name": "Fuchsia Cadence",
+    "status": "review",
+    "background": "#3e191b",
+    "ink": "#fff1de",
+    "accent": "#edb4ce",
+    "font": "editorial",
+    "framing": "A complete prominent fuchsia taffeta couture figure takes a controlled paused step through a richly shadowed rosewood corridor. Retain full hands, whole heels, grounded weight transfer and direct camera expression.",
+    "description": "A tall right serif statement faces a low-left drop-cap paragraph and compact high-left bold story; the large gown remains the photographic centre.",
+    "copy": {
+      "editorial.masthead": "FUCHSIA",
+      "editorial.kicker": "CONFIDENCE / WITHOUT COMPROMISE",
+      "editorial.issue": "VOLUME 05 / 03",
+      "hook": "OWN\nYOUR\nMOMENT.",
+      "description": "Behind every signature is a point of view. Introduce the choices and imagination that make your business distinctive.",
+      "editorial.coverLines.0.title": "MADE\nWITH\nINTENTION",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n142-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      45.8,
+      3,
+      10.3,
+      10.5
+    ]
+  },
+  {
+    "id": "n143",
+    "number": 143,
+    "batch": 5,
+    "name": "Ink Reverie",
+    "status": "review",
+    "background": "#112b30",
+    "ink": "#fff1de",
+    "accent": "#e5cf87",
+    "font": "editorial",
+    "framing": "An intentional waist-up Black fashion portrait in black feather and satin couture with pearl and citrine jewels, set against deep teal velvet and rippled glass. Clear camera-facing eyes and mouth; the body continues naturally through the bottom edge.",
+    "description": "A substantial three-line lower serif headline contrasts with an airy mid-left italic story and a compact right paragraph.",
+    "copy": {
+      "editorial.masthead": "INK",
+      "editorial.kicker": "CHARACTER / IN EVERY DETAIL",
+      "editorial.issue": "VOLUME 05 / 04",
+      "hook": "A STUDY\nIN PRESENCE.",
+      "description": "The distinction is in the details. Meet the creative mind, the considered choices and the craft behind your name.",
+      "editorial.coverLines.0.title": "The details\nmake the\ndifference.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n143-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      41,
+      3.2,
+      20.2,
+      20
+    ]
+  },
+  {
+    "id": "n144",
+    "number": 144,
+    "batch": 5,
+    "name": "Pearl Tension",
+    "status": "review",
+    "background": "#d5c8b8",
+    "ink": "#302b31",
+    "accent": "#6e3f68",
+    "font": "editorial",
+    "framing": "A complete charismatic seated olive-skinned brunette in ivory silk and pearls against travertine and a deep violet gallery setting. Keep the seated support, natural limbs and complete shoes.",
+    "description": "A right-aligned lower italic hero is balanced by a long left serif paragraph and a compact bold lower-left story.",
+    "copy": {
+      "editorial.masthead": "PERLA",
+      "editorial.kicker": "A CONSIDERED POINT OF VIEW",
+      "editorial.issue": "VOLUME 05 / 05",
+      "hook": "Quiet\nconfidence.",
+      "description": "The most compelling stories begin with a clear point of view. Share the thinking, skill and care that shape your business.",
+      "editorial.coverLines.0.title": "A SIGNATURE\nWITH SUBSTANCE",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n144-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43,
+      4.5,
+      17,
+      14
+    ]
+  },
+  {
+    "id": "n145",
+    "number": 145,
+    "batch": 5,
+    "name": "Saffron Atelier",
+    "status": "review",
+    "background": "#25231f",
+    "ink": "#fff3de",
+    "accent": "#e5bd71",
+    "font": "modern",
+    "framing": "A complete prominent blonde model in an architectural saffron coatdress, with a supported fashion pivot, purposeful hands and both whole heels. Dimensional charcoal concrete and bronze sculptures frame a subtle reflective stone floor.",
+    "description": "A bold condensed left-hand feature contrasts with a right italic note and a clean low-right modern paragraph.",
+    "copy": {
+      "editorial.masthead": "ATELLA",
+      "editorial.kicker": "THE MAKING OF A DISTINCTIVE BRAND",
+      "editorial.issue": "VOLUME 05 / 06",
+      "hook": "SHAPE\nYOUR\nSTORY.",
+      "description": "Start with a vision. Follow the ideas, decisions and fine details that turn an ambition into work worth knowing.",
+      "editorial.coverLines.0.title": "A clearer\npoint\nof view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n145-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.4,
+      3.5,
+      13.1,
+      10.3
+    ]
+  },
+  {
+    "id": "n146",
+    "number": 146,
+    "batch": 5,
+    "name": "Garnet Mirage",
+    "status": "review",
+    "background": "#541222",
+    "ink": "#fff1e1",
+    "accent": "#ddab9e",
+    "font": "editorial",
+    "framing": "An intentional hip-up East Asian fashion portrait with a sleek bob, sculptural garnet gown and opera gloves in dimensional garnet resin panels. The speaking face stays clear; the hip-up frame continues naturally through the edge.",
+    "description": "A broad centred lower serif hero anchors narrow asymmetric stories: a short left paragraph and right bold modern statement.",
+    "copy": {
+      "editorial.masthead": "GARNET",
+      "editorial.kicker": "THE GARNET EDIT",
+      "editorial.issue": "VOLUME 05 / 07",
+      "hook": "DISTINCTLY\nYOUR OWN.",
+      "description": "Every detail has a reason. Discover the people and principles that make your signature impossible to confuse.",
+      "editorial.coverLines.0.title": "THE VISION\nBEHIND\nTHE WORK",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n146-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      32.8,
+      2.1,
+      26.4,
+      23.4
+    ]
+  },
+  {
+    "id": "n147",
+    "number": 147,
+    "batch": 5,
+    "name": "Azure Tempo",
+    "status": "review",
+    "background": "#17363e",
+    "ink": "#fff0dc",
+    "accent": "#c7e7f2",
+    "font": "editorial",
+    "framing": "A complete charismatic seated Latina model in azure taffeta and diamonds on a basalt bench beside a reflecting pool and slate stairs. Preserve the grounded seated line, coherent legs, full hands and whole shoes.",
+    "description": "Four flowing italic lower-left lines balance a high-right serif paragraph and a compact low-right modern story.",
+    "copy": {
+      "editorial.masthead": "AZURÉ",
+      "editorial.kicker": "A NEW PERSPECTIVE / A LASTING IMPRESSION",
+      "editorial.issue": "VOLUME 05 / 08",
+      "hook": "Find\nyour own\nrhythm.",
+      "description": "A fresh perspective changes the conversation. Meet the personality, passion and purpose behind your business.",
+      "editorial.coverLines.0.title": "A VOICE\nWORTH\nKNOWING",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n147-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      42,
+      3.3,
+      13,
+      12
+    ]
+  },
+  {
+    "id": "n148",
+    "number": 148,
+    "batch": 5,
+    "name": "Onyx Bloom",
+    "status": "review",
+    "background": "#10283f",
+    "ink": "#fff3e5",
+    "accent": "#f0b6c7",
+    "font": "modern",
+    "framing": "A strong intentional thighs-up South Asian portrait in blush and white petal organza, onyx jewels and dimensional cobalt fluted glass. The polished speaking face remains dominant and the lower figure continues naturally through the edge.",
+    "description": "An emphatic modern lower-right statement is paired with an upper-left italic story and a quiet low-left paragraph.",
+    "copy": {
+      "editorial.masthead": "PETAL",
+      "editorial.kicker": "ORIGINALITY / IN FULL EXPRESSION",
+      "editorial.issue": "VOLUME 05 / 09",
+      "hook": "IDEAS\nIN FULL\nBLOOM.",
+      "description": "From a first idea to a distinctive expression. Discover the imagination and care that bring your business to life.",
+      "editorial.coverLines.0.title": "A different\nkind of\nbeautiful.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n148-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39,
+      8.5,
+      21.5,
+      20
+    ]
+  },
+  {
+    "id": "n149",
+    "number": 149,
+    "batch": 5,
+    "name": "Citrine Nocturne",
+    "status": "review",
+    "background": "#7b3923",
+    "ink": "#fff1d5",
+    "accent": "#d9e974",
+    "font": "editorial",
+    "framing": "A dominant Black beauty close-up with polished finger waves, chartreuse silk and citrine jewels, against richly lit terracotta tadelakt with amber refracted light. Clear eyes and mouth; upper chest continues naturally through the lower frame.",
+    "description": "An expansive low italic statement meets a left classic feature and a small right modern paragraph, giving the commanding beauty portrait space.",
+    "copy": {
+      "editorial.masthead": "CITRINE",
+      "editorial.kicker": "PERSONALITY / WITH A POINT OF VIEW",
+      "editorial.issue": "VOLUME 05 / 10",
+      "hook": "A brighter\npoint of view.",
+      "description": "Confidence begins with a clear voice. Introduce the person, the purpose and the work that make your brand your own.",
+      "editorial.coverLines.0.title": "BEYOND\nTHE FIRST\nIMPRESSION",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n149-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      27.6,
+      10.7,
+      40.3,
+      44.2
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

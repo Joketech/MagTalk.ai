@@ -1,0 +1,110 @@
+{
+  "id": "n148",
+  "sourceSrc": "/assets/expansion/n148-v1.png",
+  "maskSrc": "/assets/expansion/masks/n148-v1.png",
+  "sourceSha256": "ff8dc3718a1a6a6167c51e5e849d5429e505deda61ea9d24b4f428fb23809f51",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch5-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 839970,
+  "transparentPixels": 700387,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 254.88488488488488,
+      "opaqueFraction": 0.998998998998999,
+      "over240Fraction": 0.9990790790790791
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        518,
+        220
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        610,
+        219
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        567,
+        329
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "polishedUpdo": {
+      "point": [
+        550,
+        60
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPinkOrganza": {
+      "point": [
+        300,
+        400
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightIvoryOrganza": {
+      "point": [
+        850,
+        540
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundGlassLeft": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundGlassRight": {
+      "point": [
+        1000,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "9caa2d032734c6294f550d3d11b0ba6d9114157f96815dc1cfcc72c0c727292b"
+}

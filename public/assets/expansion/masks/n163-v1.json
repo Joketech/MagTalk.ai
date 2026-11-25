@@ -1,0 +1,223 @@
+{
+  "id": "n163",
+  "sourceSrc": "/assets/expansion/n163-v1.png",
+  "maskSrc": "/assets/expansion/masks/n163-v1.png",
+  "sourceSha256": "e61cfd04b7ba16a15aeeae71a8464bd96a6b35f27797064329c4c58d034e4e46",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch7-source-analysis+speaker-connected-component",
+  "sourceCorrections": [],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 518327,
+  "transparentPixels": 1022412,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        468,
+        145
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        533,
+        143
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        505,
+        208
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        502,
+        101
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        505,
+        252
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        502,
+        28
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseCurl": {
+      "point": [
+        377,
+        187
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        600,
+        140
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCapeShoulder": {
+      "point": [
+        250,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulder": {
+      "point": [
+        651,
+        338
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        516,
+        297
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bodice": {
+      "point": [
+        501,
+        463
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftRubyEarring": {
+      "point": [
+        441,
+        233
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightRubyEarring": {
+      "point": [
+        574,
+        226
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportPalm": {
+      "point": [
+        216,
+        868
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cuffHand": {
+      "point": [
+        445,
+        671
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderWall": {
+      "point": [
+        120,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderWall": {
+      "point": [
+        947,
+        185
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "wallBesideHair": {
+      "point": [
+        730,
+        205
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftWall": {
+      "point": [
+        110,
+        260
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "benchLeft": {
+      "point": [
+        95,
+        1000
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "benchRight": {
+      "point": [
+        1014,
+        1040
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "1f3b99074352724db3850e43211482bf640f03a26a4d63e35c0140f260b1f940"
+}

@@ -2388,6 +2388,406 @@ export const expansionDrafts=[
       16.7,
       15.9
     ]
+  },
+  {
+    "id": "n160",
+    "number": 160,
+    "batch": 7,
+    "name": "Citrus Atelier",
+    "status": "review",
+    "background": "#6f3427",
+    "ink": "#fff2dc",
+    "accent": "#f4c39c",
+    "font": "editorial",
+    "framing": "Intentional prominent upper-thigh medium fashion portrait with sculptural orange couture, a supported forearm and purposeful cuff gesture. Keep the short curls, clear frontal eyes and speaking lips, terracotta gallery and natural continuation through the bottom edge.",
+    "description": "A low left italic lead faces a numbered right-hand note and a quiet right-aligned deck, keeping the architectural shoulder open.",
+    "copy": {
+      "editorial.masthead": "CITRUS",
+      "editorial.kicker": "A DISTINCTIVE POINT OF VIEW",
+      "editorial.issue": "VOLUME 07 / 01",
+      "hook": "A bold\npoint of\nview.",
+      "description": "Meet the care, craft and character behind your business.",
+      "editorial.coverLines.0.title": "01\nYour signature\nstarts here.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n160-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      36.5,
+      8.8,
+      22.5,
+      21.2
+    ]
+  },
+  {
+    "id": "n161",
+    "number": 161,
+    "batch": 7,
+    "name": "Noir Cadence",
+    "status": "review",
+    "background": "#080a10",
+    "ink": "#fff3dd",
+    "accent": "#d2d9e3",
+    "font": "modern",
+    "framing": "A complete prominent adult takes a natural supported catwalk step toward camera in black and ivory couture. Keep the low arms, full shoes and visible runway contact, uncovered cropped hair, clear eyes and full speaking mouth.",
+    "description": "A tall left condensed statement and compact opposing serif story frame the runway; the lower centre remains clear for the entire walking step.",
+    "copy": {
+      "editorial.masthead": "CADENCE",
+      "editorial.kicker": "CONFIDENCE IN EVERY STEP",
+      "editorial.issue": "VOLUME 07 / 02",
+      "hook": "SET\nTHE\nPACE.",
+      "description": "Your story moves forward with a signature of its own.",
+      "editorial.coverLines.0.title": "CONFIDENCE.\nIN EVERY\nSTEP.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n161-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.2,
+      2.2,
+      11,
+      10.5
+    ]
+  },
+  {
+    "id": "n162",
+    "number": 162,
+    "batch": 7,
+    "name": "Iris Verve",
+    "status": "review",
+    "background": "#413752",
+    "ink": "#fff4ee",
+    "accent": "#e3c0f1",
+    "font": "editorial",
+    "framing": "Deliberate close-up crown-to-upper-chest portrait with a large clear camera-facing face, polished black bob, lilac pleated collar and amethyst jewels. The photograph continues naturally through the frame; body copy stays in the side scene and below the face.",
+    "description": "A broad low condensed two-line lead contrasts with one narrow numbered classic side story and a small clean lower deck.",
+    "copy": {
+      "editorial.masthead": "IRIS",
+      "editorial.kicker": "DETAILS WITH DISTINCTION",
+      "editorial.issue": "VOLUME 07 / 03",
+      "hook": "BEAUTY.\nWITH INTENT.",
+      "description": "A closer look at the details that make your work unmistakable.",
+      "editorial.coverLines.0.title": "03\nTHE DETAILS\nTHAT DEFINE\nYOUR NAME.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n162-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      33.2,
+      13,
+      47,
+      52.3
+    ]
+  },
+  {
+    "id": "n163",
+    "number": 163,
+    "batch": 7,
+    "name": "Carmine Forme",
+    "status": "review",
+    "background": "#4d0815",
+    "ink": "#fff0dc",
+    "accent": "#ebb1b6",
+    "font": "editorial",
+    "framing": "A complete supported seated three-quarter fashion portrait in crimson cape tailoring on an original black sculptural bench. Keep the purposeful cuff hand and supporting palm, natural knees and ankles, both whole heels, full hair crown and direct speaking face.",
+    "description": "A three-line right serif feature meets a spacious upper-left narrative and a compact low-left bold story; the seated legs and shoes remain prominent.",
+    "copy": {
+      "editorial.masthead": "FORME",
+      "editorial.kicker": "THE PERSON BEHIND THE PURPOSE",
+      "editorial.issue": "VOLUME 07 / 04",
+      "hook": "A seat.\nAt the\ntop.",
+      "description": "Your ideas. Your vision. The thoughtful choices that give your business a place of its own.",
+      "editorial.coverLines.0.title": "THE PERSON\nBEHIND\nTHE PURPOSE.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n163-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.7,
+      5.1,
+      13.9,
+      14.3
+    ]
+  },
+  {
+    "id": "n164",
+    "number": 164,
+    "batch": 7,
+    "name": "Opal Frequency",
+    "status": "review",
+    "background": "#bcc9be",
+    "ink": "#17251e",
+    "accent": "#518c68",
+    "font": "editorial",
+    "framing": "Intentional close-medium beauty portrait with sculpted honey pixie, luminous jade couture, silver torque and dimensional opal panels. Keep the full camera-facing eyes and speaking mouth and the natural continuation through the lower crop.",
+    "description": "A wide two-line classic lead anchors the lower velvet, with an offset numbered note and a narrow opposing deck.",
+    "copy": {
+      "editorial.masthead": "OPALE",
+      "editorial.kicker": "A SIGNATURE OF YOUR OWN",
+      "editorial.issue": "VOLUME 07 / 05",
+      "hook": "THE QUIET\nPOWER OF DETAIL.",
+      "description": "Discover the ideas and considered details behind your name.",
+      "editorial.coverLines.0.title": "01\nA SIGNATURE\nOF YOUR\nOWN.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n164-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      32.3,
+      9.6,
+      35.4,
+      34.8
+    ]
+  },
+  {
+    "id": "n165",
+    "number": 165,
+    "batch": 7,
+    "name": "Saffron Lueur",
+    "status": "review",
+    "background": "#936828",
+    "ink": "#fff3d9",
+    "accent": "#f3cd73",
+    "font": "editorial",
+    "framing": "A complete dominant adult walks naturally through an ochre and walnut fashion gallery in opaque pleated saffron couture. Preserve the whole shoes, weight-bearing contact, low hands, uncovered hair, clear frontal eyes and speaking lips.",
+    "description": "A stepped italic left feature and a narrow bold right stack bring a luminous editorial rhythm, with lower copy kept away from the central shoes.",
+    "copy": {
+      "editorial.masthead": "LUEUR",
+      "editorial.kicker": "THE ART OF MOVING FORWARD",
+      "editorial.issue": "VOLUME 07 / 06",
+      "hook": "A new\nkind of\nbrilliance.",
+      "description": "A clear vision. A considered approach. An unmistakable point of view.",
+      "editorial.coverLines.0.title": "FORM.\nFEELING.\nFORWARD.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n165-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      45.6,
+      2.8,
+      11.4,
+      12
+    ]
+  },
+  {
+    "id": "n166",
+    "number": 166,
+    "batch": 7,
+    "name": "Silver Axis",
+    "status": "review",
+    "background": "#3a424c",
+    "ink": "#fff3e8",
+    "accent": "#d1dee5",
+    "font": "modern",
+    "framing": "Complete supported seated portrait with ivory sculptural tailoring and entire silver boots on a brushed-steel physical set. Keep natural supported knees and ankles, the purposeful chair and thigh hands, high ponytail, and direct clear speaking face.",
+    "description": "An assertive high-left condensed lead balances an italic right story and a low-left narrative, preserving the sculptural seat and full boots.",
+    "copy": {
+      "editorial.masthead": "AXIS",
+      "editorial.kicker": "PRESENCE WITH PURPOSE",
+      "editorial.issue": "VOLUME 07 / 07",
+      "hook": "OWN\nTHE\nROOM.",
+      "description": "Meet the person and the perspective behind a business worth knowing.",
+      "editorial.coverLines.0.title": "A different\nkind of\npresence.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n166-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      34.7,
+      5.3,
+      15.2,
+      14
+    ]
+  },
+  {
+    "id": "n167",
+    "number": 167,
+    "batch": 7,
+    "name": "Petal Voltage",
+    "status": "review",
+    "background": "#123369",
+    "ink": "#fff1eb",
+    "accent": "#f3a6ca",
+    "font": "editorial",
+    "framing": "Deliberate large beauty close-up with rich brown skin, polished swept hair, pearl jewels and a hot-pink couture collar against cobalt velvet. Preserve both frontal eyes, the full speaking mouth and the intentional chest continuation at the bottom edge.",
+    "description": "A sweeping centred italic headline meets a small clean lower deck and one narrow high-left bold note, leaving the large face completely clear.",
+    "copy": {
+      "editorial.masthead": "PETAL",
+      "editorial.kicker": "A NEW EXPRESSION OF YOU",
+      "editorial.issue": "VOLUME 07 / 08",
+      "hook": "Unmistakably\nyou.",
+      "description": "Personality, purpose and a point of view only you can bring.",
+      "editorial.coverLines.0.title": "THE NEW\nEXPRESSION\nOF YOU.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n167-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.7,
+      16.1,
+      48.5,
+      49.5
+    ]
+  },
+  {
+    "id": "n168",
+    "number": 168,
+    "batch": 7,
+    "name": "Celadon Tempo",
+    "status": "review",
+    "background": "#254e43",
+    "ink": "#fff3df",
+    "accent": "#b4dbc0",
+    "font": "editorial",
+    "framing": "Intentional upper-thigh medium portrait in sculptural celadon tailoring, with a naturally supported forward lean on a stone ledge and a low cuff gesture. Keep the clear frontal face, whole visible hands, uncovered waves, burgundy folds and frosted-glass depth.",
+    "description": "A four-line right feature and a low-left narrative answer a compact upper-left bold note; the purposeful forward body angle stays visible.",
+    "copy": {
+      "editorial.masthead": "TEMPO",
+      "editorial.kicker": "YOUR NEXT CHAPTER STARTS HERE",
+      "editorial.issue": "VOLUME 07 / 09",
+      "hook": "Make\nroom for\nyour next\nchapter.",
+      "description": "The vision, care and everyday choices that make your business distinctive.",
+      "editorial.coverLines.0.title": "BUILD\nSOMETHING\nDISTINCTIVE.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n168-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.4,
+      8.8,
+      22.2,
+      23.2
+    ]
+  },
+  {
+    "id": "n169",
+    "number": 169,
+    "batch": 7,
+    "name": "Pearl Skyline",
+    "status": "review",
+    "background": "#10222c",
+    "ink": "#fff3df",
+    "accent": "#bcd1e7",
+    "font": "editorial",
+    "framing": "A complete prominent adult takes a natural forward couture step on a flat conservatory landing at twilight. Preserve both whole heels, low opposing hands, normal supported stride, uncovered dark waves, clear eyes and speaking lips, rich chrome and city light.",
+    "description": "A broad low-left condensed feature and a tall right deck sit below an airy italic night-time story, keeping both walking feet clear.",
+    "copy": {
+      "editorial.masthead": "SKYLINE",
+      "editorial.kicker": "PRESENCE AFTER HOURS",
+      "editorial.issue": "VOLUME 07 / 10",
+      "hook": "WHEN\nPRESENCE\nSPEAKS.",
+      "description": "A distinctive vision. A personal signature. The story behind your work.",
+      "editorial.coverLines.0.title": "City lights.\nA singular\npoint of view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n169-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.2,
+      3.7,
+      10.9,
+      10.2
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

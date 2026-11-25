@@ -1977,7 +1977,7 @@ export const expansionDrafts=[
     "ink": "#fff1d8",
     "accent": "#b9dbdf",
     "font": "modern",
-    "framing": "A prominent complete fictional adult stands upright on a broad submerged slate platform, both entire feet planted beneath her torso, with a restrained speaking gesture and streaming graphite-and-pearl couture train. Keep the clear camera-facing eyes and speaking lips, complete hands and feet, identity, underwater setting and model prominence.",
+    "framing": "A prominent complete fictional adult walks confidently toward the camera in an editorial catwalk step: leading foot planted, trailing toes supported on the slate, tall frontal posture, low relaxed opposing arm swing and direct focused gaze. The fully lined silver beaded couture gown and long train flow through blue-green water. Keep the speaking eyes and full mouth clear, both complete hands and feet, believable walking support, identity, richly lit water setting and full-height model prominence. The user approved this catwalk pose.",
     "description": "A broad condensed lower headline and a tiny centred deck anchor the fluid diagonal photograph; one small italic edge story stays subordinate.",
     "copy": {
       "editorial.masthead": "TIDAL",
@@ -1989,7 +1989,7 @@ export const expansionDrafts=[
       "brandKit.name": "YOUR BRAND",
       "brandKit.website": "yourbrand.com"
     },
-    "photo": "/assets/expansion/n150-v2.png",
+    "photo": "/assets/expansion/n150-v5.png",
     "size": [
       1122,
       1402
@@ -2001,12 +2001,12 @@ export const expansionDrafts=[
       1402
     ],
     "sourceFace": [
-      30.2,
-      3.5,
-      12.9,
-      10.7
+      33.4,
+      4.8,
+      12.5,
+      10.1
     ],
-    "maskSrc": "/assets/expansion/masks/n150-v2.png",
+    "maskSrc": "/assets/expansion/masks/n150-v5.png",
     "previousPhotos": [
       {
         "src": "/assets/expansion/n150-v1.png",
@@ -2015,8 +2015,17 @@ export const expansionDrafts=[
           1122,
           1402
         ]
+      },
+      {
+        "src": "/assets/expansion/n150-v2.png",
+        "maskSrc": "/assets/expansion/masks/n150-v2.png",
+        "size": [
+          1122,
+          1402
+        ]
       }
-    ]
+    ],
+    "layoutKey": "n150-catwalk"
   },
   {
     "id": "n151",
@@ -2386,6 +2395,6 @@ const clone=x=>structuredClone(x);
 export function projectForExpansionDraft(value){
  const d=typeof value==='string'?expansionDrafts.find(d=>d.id===value):value;if(!d||!expansionDrafts.some(item=>item.id===d.id))throw Error('Choose an available new design.');
  const [w,h]=d.size,[x,y,cw,ch]=d.crop;
- const p={version:1,width:1080,height:1350,templateId:'expansion:'+d.id,name:d.name,niche:'High fashion',purpose:'service',pageKind:'cover',background:d.background,ink:d.ink,accent:d.accent,brand:'YOUR BRAND',hook:'',description:'',cta:'',script:'Introduce your brand and the story behind it.',brief:d.description,audio:null,duration:12,captions:false,cues:[],selected:'person',face:[(d.sourceFace[0]*w/100-x)/cw*100,(d.sourceFace[1]*h/100-y)/ch*100,d.sourceFace[2]*w/cw,d.sourceFace[3]*h/ch],layers:[{id:'person',role:'person',type:'image',src:d.photo,crop:clone(d.crop),box:[0,0,100,100],opacity:1,demo:true}],editorial:{layout:'curated',designKey:'expansion-'+d.id,mastheadBehindModel:true,font:d.font||(d.id==='n104'?'modern':'editorial'),titleScale:1,masthead:'',kicker:'',issue:'',coverLines:[{title:'',body:''}]},brandKit:{name:'YOUR BRAND',website:'',primary:d.accent,secondary:d.background,logo:null},campaign:{subject:'',details:'',offer:'',cta:''}};
+ const p={version:1,width:1080,height:1350,templateId:'expansion:'+d.id,name:d.name,niche:'High fashion',purpose:'service',pageKind:'cover',background:d.background,ink:d.ink,accent:d.accent,brand:'YOUR BRAND',hook:'',description:'',cta:'',script:'Introduce your brand and the story behind it.',brief:d.description,audio:null,duration:12,captions:false,cues:[],selected:'person',face:[(d.sourceFace[0]*w/100-x)/cw*100,(d.sourceFace[1]*h/100-y)/ch*100,d.sourceFace[2]*w/cw,d.sourceFace[3]*h/ch],layers:[{id:'person',role:'person',type:'image',src:d.photo,crop:clone(d.crop),box:[0,0,100,100],opacity:1,demo:true}],editorial:{layout:'curated',designKey:'expansion-'+(d.layoutKey||d.id),mastheadBehindModel:true,font:d.font||(d.id==='n104'?'modern':'editorial'),titleScale:1,masthead:'',kicker:'',issue:'',coverLines:[{title:'',body:''}]},brandKit:{name:'YOUR BRAND',website:'',primary:d.accent,secondary:d.background,logo:null},campaign:{subject:'',details:'',offer:'',cta:''}};
  for(const [key,value]of Object.entries(d.copy)){const parts=key.split('.');let target=p;for(const part of parts.slice(0,-1))target=target[part];target[parts.at(-1)]=value;}return p;
 }

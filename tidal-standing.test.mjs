@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {createCanvas,loadImage} from '@napi-rs/canvas';
 import {selectedTemplates,selectedTemplateKeys} from './public/selected-template-data.mjs';
 import {expansionDrafts,projectForExpansionDraft,expansionMaskIndex} from './public/expansion-data.mjs';
-import {expansionCompositions} from './public/expansion-layouts.mjs';
+import {expansionCompositions,expansionComposition,drawExpansionTypography} from './public/expansion-layouts.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
 import {createProject,validateProject} from './public/model.mjs';
 import {paintCreative} from './public/render.mjs';
@@ -17,6 +17,7 @@ import {packProject,unpackProject} from './public/project-io.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),asset=src=>path.join(root,'public',src);
 const before=JSON.parse(await fs.readFile(new URL('./qa-fixtures/tidal-standing-before.json',import.meta.url),'utf8'));
+const standing=JSON.parse(await fs.readFile(new URL('./qa-fixtures/tidal-character-before.json',import.meta.url),'utf8'));
 const hash=value=>createHash('sha256').update(value).digest('hex');
 const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])])):value;
 const current=expansionDrafts.find(draft=>draft.id==='n150'),original=before.expansions.find(draft=>draft.id==='n150');
@@ -40,20 +41,20 @@ test('only pending New 150 changes source revision while all393 old asset payloa
   assert.ok(draft);assert.equal(hash(JSON.stringify(expansionCompositions[draft.id])),prior.compositionHash,draft.id+' typography changed');
   if(draft.id!=='n150')assert.equal(hash(JSON.stringify(canonical(draft))),prior.recordHash,draft.id+' photograph, mask mapping, copy or styling changed');
  }
- const allowed=new Set(['photo','maskSrc','size','crop','sourceFace','previousPhotos','framing']);
+ const allowed=new Set(['photo','maskSrc','size','crop','sourceFace','previousPhotos','framing','layoutKey']);
  const strip=record=>Object.fromEntries(Object.entries(record).filter(([key])=>!allowed.has(key)));
- assert.deepEqual(strip(current),strip(original.record),'the pose correction must preserve all cover words, palette, type, identity and layout');
- assert.equal(current.photo,'/assets/expansion/n150-v2.png');assert.equal(current.maskSrc,'/assets/expansion/masks/n150-v2.png');
+ assert.deepEqual(strip(current),strip(original.record),'the pose correction must preserve all cover words, palette, type and identity');
+ assert.equal(current.photo,'/assets/expansion/n150-v5.png');assert.equal(current.maskSrc,'/assets/expansion/masks/n150-v5.png');
  assert.equal(current.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:n150'),false);
  assert.deepEqual(current.size,original.record.size);assert.deepEqual(current.crop,original.record.crop);
  assert.notDeepEqual(current.sourceFace,original.record.sourceFace,'the fresh face must be measured from the edited source');
  assert.deepEqual(person(projectForExpansionDraft(current)).box,[0,0,100,100]);
  assert.notEqual(hash(await fs.readFile(asset(current.photo))),before.assets[original.record.photo]);
- assert.deepEqual(current.previousPhotos,[{src:original.record.photo,maskSrc:'/assets/expansion/masks/n150-v1.png',size:original.record.size}]);
+ assert.deepEqual(current.previousPhotos,[{src:original.record.photo,maskSrc:'/assets/expansion/masks/n150-v1.png',size:original.record.size},{src:standing.record.photo,maskSrc:standing.record.maskSrc,size:standing.record.size}]);
 });
 
-test('the new standing source has its own independently checked mask and both saved V1 and V2 projects retain exact source mappings',async()=>{
- const oldProject=projectForExpansionDraft(original.record),newProject=projectForExpansionDraft(current),meta=JSON.parse(await fs.readFile(asset(current.maskSrc.replace(/\.png$/,'.json')),'utf8'));
+test('the current character pose has its own independently checked mask and all saved V1, V2 and V5 projects retain exact source mappings',async()=>{
+ const oldProject=projectForExpansionDraft(original.record),standingProject=structuredClone(standing.project),newProject=projectForExpansionDraft(current),meta=JSON.parse(await fs.readFile(asset(current.maskSrc.replace(/\.png$/,'.json')),'utf8'));
  assert.equal(meta.sourceSrc,current.photo);assert.equal(meta.sourceSha256,hash(await fs.readFile(asset(current.photo))));assert.equal(meta.maskSha256,hash(await fs.readFile(asset(current.maskSrc))));
  assert.deepEqual(meta.sourceSize,current.size);assert.equal(meta.sourceUnchanged,true);assert.equal(meta.sourceHeaderIndependentlyInspected,true);
  const mask=await loadImage(asset(current.maskSrc)),context=createCanvas(mask.width,mask.height).getContext('2d');context.drawImage(mask,0,0);
@@ -61,8 +62,8 @@ test('the new standing source has its own independently checked mask and both sa
  for(const key of ['leftEye','rightEye','mouth']){assert.equal(meta.faceCheck[key].minimum,255);assert.equal(context.getImageData(...meta.headerPointChecks[key].point,1,1).data[3],255)}
  const checks=Object.values(meta.headerPointChecks);assert.ok(checks.some(probe=>probe.expectedAlpha===0)&&checks.some(probe=>probe.expectedAlpha===255));
  for(const probe of checks){const actual=context.getImageData(...probe.point,1,1).data[3];assert.equal(actual,probe.alpha);assert.ok(probe.expectedAlpha===0?actual<=5:actual>=250,'fresh source mask probe failed')}
- for(const project of [oldProject,newProject]){
-  const src=person(project).src,expectedMask=src===current.photo?current.maskSrc:'/assets/expansion/masks/n150-v1.png';
+ for(const project of [oldProject,standingProject,newProject]){
+  const src=person(project).src,expectedMask=src===current.photo?current.maskSrc:src===standing.record.photo?standing.record.maskSrc:'/assets/expansion/masks/n150-v1.png';
   assert.deepEqual(expansionMaskIndex[src],{maskSrc:expectedMask,size:current.size});assert.deepEqual(sampleDimensions[src],current.size);
   validateProject(project);assert.deepEqual(unpackProject(packProject(project)),project);assert.deepEqual(maskSourcesForProject(project),[expectedMask]);
   const images=await imagesFor(project),photo=images.get(src).i,localPixels=pixelHash(render(project,images)),canvas=createCanvas(photo.width,photo.height);canvas.getContext('2d').drawImage(photo,0,0);
@@ -80,5 +81,54 @@ test('all138 earlier selected covers, other57 native drafts and the old saved Ti
   assert.equal(pixelHash(render(project,images,false)),expected.pixels,expected.id+' prior complete native cover pixels changed');
  }
  const prior=projectForExpansionDraft(original.record),updated=projectForExpansionDraft(current),images=await imagesFor(prior,updated);
- assert.notEqual(pixelHash(render(updated,images,false)),original.pixels,'the pending cover must display the new standing source');
+ assert.notEqual(pixelHash(render(updated,images,false)),original.pixels,'the pending cover must display the new character pose');
+});
+
+test('the V5 character revision preserves all157 selections, all396 earlier asset payloads and the exact saved V2 native cover',async()=>{
+ assert.equal(standing.selectedCount,157);assert.equal(standing.draftCount,58);assert.equal(Object.keys(standing.assets).length,396);
+ assert.equal(selectedTemplates.length,157);assert.deepEqual(selectedTemplateKeys,standing.selectedKeys);
+ assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),standing.selectedRecordHash,'a pending pose revision must not alter any selected seed');
+ const permittedLfFiles=['/assets/expansion/masks/n151-v2.json','/assets/expansion/masks/n157-v2.json'];
+ assert.deepEqual(Object.keys(standing.textAssetLfHashes).sort(),permittedLfFiles);
+ for(const [src,expected]of Object.entries(standing.assets)){
+  const actual=hash(await fs.readFile(asset(src))),lfExpected=standing.textAssetLfHashes[src];
+  assert.ok(actual===expected||(permittedLfFiles.includes(src)&&actual===lfExpected),src+' pre-character-revision asset changed');
+ }
+ const allowed=new Set(['photo','maskSrc','sourceFace','previousPhotos','framing','layoutKey']);
+ const strip=record=>Object.fromEntries(Object.entries(record).filter(([key])=>!allowed.has(key)));
+ assert.deepEqual(strip(current),strip(standing.record),'the pose and separately verified foot clearance must preserve copy, crop and cover styling');
+ assert.equal(hash(JSON.stringify(expansionCompositions.n150)),standing.compositionHash);
+ assert.deepEqual(projectForExpansionDraft(standing.record),standing.project,'the saved V2 project must still be reconstructible');
+ assert.notDeepEqual(current.sourceFace,standing.record.sourceFace,'the current face must be measured from the new source');
+ assert.notEqual(hash(await fs.readFile(asset(current.photo))),standing.assets[standing.record.photo]);
+ assert.deepEqual(expansionMaskIndex[standing.record.photo],{maskSrc:standing.record.maskSrc,size:standing.record.size});
+ assert.deepEqual(sampleDimensions[standing.record.photo],standing.record.size);
+ assert.deepEqual(maskSourcesForProject(standing.project),[standing.record.maskSrc]);
+ const savedImages=await imagesFor(standing.project),oldNative=pixelHash(render(standing.project,savedImages));
+ if(process.platform==='win32')assert.equal(oldNative,standing.pixels,'the earlier standing V2 artwork changed');
+ const active=projectForExpansionDraft(current),activeImages=await imagesFor(active);
+ assert.notEqual(pixelHash(render(active,activeImages)),oldNative,'the live pending cover must display V5 while V2 stays saved');
+});
+
+test('the V5-only catwalk layout changes just two text y positions and keeps both probed feet clear of actual type',()=>{
+ assert.equal(current.layoutKey,'n150-catwalk');
+ assert.equal(Object.hasOwn(original.record,'layoutKey'),false);assert.equal(Object.hasOwn(standing.record,'layoutKey'),false);
+ const expected=structuredClone(standing.composition);expected.id='n150-catwalk';
+ expected.slots.find(slot=>slot.field==='hook').box[1]=860;
+ expected.slots.find(slot=>slot.field==='description').box[1]=1060;
+ assert.deepEqual(expansionCompositions['n150-catwalk'],expected,'only the hook and description y values may change in the new layout');
+ assert.equal(hash(JSON.stringify(expansionCompositions.n150)),standing.compositionHash,'saved V1/V2 keep the original composition');
+ const active=projectForExpansionDraft(current);
+ assert.equal(active.editorial.designKey,'expansion-n150-catwalk');assert.deepEqual(expansionComposition(active).slots,expected.slots);
+ for(const legacy of [projectForExpansionDraft(original.record),projectForExpansionDraft(standing.record)])assert.equal(legacy.editorial.designKey,'expansion-n150');
+ validateProject(active);assert.equal(unpackProject(packProject(active)).editorial.designKey,'expansion-n150-catwalk');
+ const blank=structuredClone(active);blank.brand='';
+ for(const {field} of expected.slots){const parts=field.split('.');let value=blank;for(const part of parts.slice(0,-1))value=value[part];value[parts.at(-1)]=''}
+ const canvas=createCanvas(1080,1350),context=canvas.getContext('2d'),backdrop=createCanvas(1080,1350).getContext('2d');
+ drawExpansionTypography(context,active);drawExpansionTypography(backdrop,blank);
+ const [cropX,cropY,cropWidth,cropHeight]=person(active).crop;
+ for(const {label,point:[sourceX,sourceY]} of [{label:'leading foot',point:[444,1315]},{label:'trailing toes',point:[366,1215]}]){
+  const x=Math.round((sourceX-cropX)/cropWidth*1080),y=Math.round((sourceY-cropY)/cropHeight*1350),pixels=context.getImageData(x-18,y-18,37,37).data,withoutWords=backdrop.getImageData(x-18,y-18,37,37).data;
+  assert.deepEqual(pixels,withoutWords,label+' has visible type or type shadow over its source-probed detail');
+ }
 });

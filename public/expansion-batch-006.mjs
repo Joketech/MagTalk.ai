@@ -45,3 +45,11 @@ export const expansionBatch006Compositions={
   t('d',[230,1223,620,50],22,'classic',{maxLines:2,align:'center',lineHeight:1.12}),
   t('t',[66,520,250,203],35,'classic',{italic:true,maxLines:3,lineHeight:1.05,color:'accent'})])
 };
+
+// The approved walking source needs clear space around both feet. Keep the
+// original arrangement intact for saved V1/V2 projects and every other cover.
+const tidalCatwalk=structuredClone(expansionBatch006Compositions.n150);
+tidalCatwalk.id='n150-catwalk';
+tidalCatwalk.slots.find(slot=>slot.field==='hook').box[1]=860;
+tidalCatwalk.slots.find(slot=>slot.field==='description').box[1]=1060;
+expansionBatch006Compositions['n150-catwalk']=tidalCatwalk;

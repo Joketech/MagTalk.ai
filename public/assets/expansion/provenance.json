@@ -2,7 +2,7 @@
   "version": 1,
   "createdAt": "2026-11-24",
   "batch": 1,
-  "status": "157 selected designs; Tidal Eclat standing revision available for review",
+  "status": "157 selected designs; user-approved Tidal Eclat catwalk pose available in review",
   "images": [
     {
       "id": "n102",
@@ -1156,30 +1156,30 @@
       "id": "n150",
       "batch": 6,
       "method": "built-in image_gen",
-      "intent": "targeted pose edit preserving fictional identity, couture and blue-green underwater setting",
-      "src": "/assets/expansion/n150-v2.png",
+      "intent": "targeted editorial pose edit preserving fictional identity, couture and blue-green underwater setting",
+      "src": "/assets/expansion/n150-v5.png",
       "size": [
         1122,
         1402
       ],
-      "prompt": "Use case: identity-preserve image edit.\nEdit target: the supplied original Tidal Eclat photograph. Preserve the SAME fictional adult woman exactly: her recognizable freckled face, pale hazel eyes, short sculpted copper curls, polished makeup, moonstone-and-platinum earrings and cuff. Preserve her graphite-and-pearl beaded couture gown and its long translucent train, the luxurious blue-green underwater world, the overhead refracted surface, silver light shafts, photographic colour, rich lighting and fashion polish. Keep the original portrait 4:5 framing, camera distance and prominent full-size model; do not shrink or move her down for later typography. Photograph only, no lettering.\nChange only her pose and the minimal necessary supporting floor. She must now be unmistakably STANDING UPRIGHT and GROUNDED, ready to speak directly to camera, rather than floating or leaning/falling sideways. Add a low broad flat dark slate stone plinth on the underwater seabed along the bottom of the photograph, with clear physical contact under BOTH entire bare feet. The plinth top is horizontal and visible around her feet; it is submerged within the same blue-green scene, not a separate room. Her two feet are flat, planted, approximately hip-width apart or a modest natural close stagger on their own sides. Both heels and toes supported, five natural toes per foot. Knees and ankles align sensibly beneath the pelvis; no crossed ankles, toe-pointing, split legs or suspended feet. Hips, ribcage, shoulders and head form a confident nearly vertical supported line over the feet. Both soles stay on the platform, with a small visible stone margin below. Her whole body, both complete feet and both whole hands fit naturally in the same frame.\nRetain editorial charisma: an assured lifted head looking straight into the lens, subtle controlled shoulder/hip articulation without tilting the body off balance. One forearm makes a restrained natural open gesture at lower-waist height, elbow softly bent; the other hand lightly controls a low fold of the train beside her thigh. Hands elegant and anatomically plausible, not rigid standing at attention, no splayed fingers, no arm crossing eyes or mouth. Her torso and speaking face are steady and upright. Both eyes and her complete speaking lips are fully visible and directed to camera.\nThe train may continue streaming to the side in the water, but her body itself must not float, slant or appear to be falling. Preserve the model identity, clothes, jewels, background atmosphere, framing and luxury look. No new people, no glasses, headwraps, hats, crowns, text, logos, border or watermark. Do not cut feet, hands, hair crown or gown silhouette off. Do not alter her face or generate a different model.",
-      "generation": "exec-1fc65de3-fe4e-4b59-b69b-f833a0b17204.png",
-      "sha256": "da7e5877b8e5994402fb2a256f3f160e645f1bcf127ead3e13d675b71ebecd93",
+      "prompt": "Edit this existing photograph of a fictional adult couture model into a CATWALK WALKING pose, as if a luxury fashion photographer captured one natural runway step toward the camera. Preserve her same freckled face, short copper curls, moonstone and platinum jewellery, fully lined opaque silver beaded floor-length gown and long drifting train. Preserve the rich blue-green underwater setting, surface ripples, silver light shafts and low dark stone walking surface. Portrait 4:5 photograph only, full figure at the same large scale, complete crown, hands and both feet inside the frame. No lettering.\nPOSE: a confident, natural mid-stride walk straight toward the lens, torso tall and almost frontal, head level, shoulders relaxed and drawn back, steady direct gaze with composed fashion attitude. Her leading leg is naturally straight beneath her weight, leading foot planted flat on the stone. Her other foot trails a modest half-step behind on its own side, heel lifted with toes still touching the same stone surface, a normal walking push-off. Feet follow two close parallel paths; do not cross, tangle, twist, spread widely or point sideways. Normal ankles, knees and proportions. Make the forward walking action clear while the body stays balanced over its support, never leaning or falling. Keep both complete feet visible below the dress hem with a margin of floor under them.\nBoth arms stay LOW in a small natural opposing walking swing: relaxed hands, soft elbows, one arm slightly forward and the other slightly behind. No hand at the head, no raised elbow, no frozen waist-hand pose, no dance, no crouch. Her face and complete speaking mouth stay unobstructed and directed toward the camera so she can address the viewer. Let the train and curls drift gently through the water to amplify the walking motion. Keep the dress fully lined and opaque, refined and beautifully fitted. This must read as an expensive editorial catwalk moment with confident presence, not a mannequin standing still.\nKeep identity, styling, photographic richness and full-height framing. No new people, props, glasses, headwear, text, border, logos or watermark.",
+      "generation": "exec-66a008a0-447d-4171-b94b-104c29a1a30c.png",
+      "sha256": "afd2ce51816d27eca9dcb8082113e1574fc2ca1c2e7cfbf88fc33abbebb64e6e",
       "createdAt": "2026-11-25",
       "face": [
-        30.2,
-        3.5,
-        12.9,
-        10.7
+        33.4,
+        4.8,
+        12.5,
+        10.1
       ],
       "noEyewear": true,
       "noHeadwrap": true,
       "visualCheck": {
         "checked": true,
-        "note": "The same recognizable freckled fictional adult with short copper curls, moonstone/platinum jewels and graphite-pearl beading now stands upright on a visible broad slate plinth. Both complete bare feet have flat contact and normal close spacing under a nearly vertical torso. Direct eyes and full speaking mouth remain clear. Open forearm gesture and low train hold add character without imbalance. Both whole hands, feet and crown fit the unchanged full-height framing; a small stone margin remains below feet. The train still streams right in the same blue-green water, light shafts and refracted surface. No eyewear, head covering or text. Knees partly concealed by beaded skirt, so hidden geometry is not fully assessable."
+        "note": "Natural forward catwalk step, leading flat foot on slate and trailing toes supported, low opposing arm swing, tall frontal posture and direct confident gaze. Same fictional face/copper curls/moonstone jewels; lined opaque silver beaded gown and moving train in blue-green water. Complete hands and feet in full-height framing. User explicitly approved the generated catwalk pose. V3 and V4 were never activated."
       },
-      "editPrompt": "Use case: identity-preserve image edit.\nEdit target: the supplied original Tidal Eclat photograph. Preserve the SAME fictional adult woman exactly: her recognizable freckled face, pale hazel eyes, short sculpted copper curls, polished makeup, moonstone-and-platinum earrings and cuff. Preserve her graphite-and-pearl beaded couture gown and its long translucent train, the luxurious blue-green underwater world, the overhead refracted surface, silver light shafts, photographic colour, rich lighting and fashion polish. Keep the original portrait 4:5 framing, camera distance and prominent full-size model; do not shrink or move her down for later typography. Photograph only, no lettering.\nChange only her pose and the minimal necessary supporting floor. She must now be unmistakably STANDING UPRIGHT and GROUNDED, ready to speak directly to camera, rather than floating or leaning/falling sideways. Add a low broad flat dark slate stone plinth on the underwater seabed along the bottom of the photograph, with clear physical contact under BOTH entire bare feet. The plinth top is horizontal and visible around her feet; it is submerged within the same blue-green scene, not a separate room. Her two feet are flat, planted, approximately hip-width apart or a modest natural close stagger on their own sides. Both heels and toes supported, five natural toes per foot. Knees and ankles align sensibly beneath the pelvis; no crossed ankles, toe-pointing, split legs or suspended feet. Hips, ribcage, shoulders and head form a confident nearly vertical supported line over the feet. Both soles stay on the platform, with a small visible stone margin below. Her whole body, both complete feet and both whole hands fit naturally in the same frame.\nRetain editorial charisma: an assured lifted head looking straight into the lens, subtle controlled shoulder/hip articulation without tilting the body off balance. One forearm makes a restrained natural open gesture at lower-waist height, elbow softly bent; the other hand lightly controls a low fold of the train beside her thigh. Hands elegant and anatomically plausible, not rigid standing at attention, no splayed fingers, no arm crossing eyes or mouth. Her torso and speaking face are steady and upright. Both eyes and her complete speaking lips are fully visible and directed to camera.\nThe train may continue streaming to the side in the water, but her body itself must not float, slant or appear to be falling. Preserve the model identity, clothes, jewels, background atmosphere, framing and luxury look. No new people, no glasses, headwraps, hats, crowns, text, logos, border or watermark. Do not cut feet, hands, hair crown or gown silhouette off. Do not alter her face or generate a different model.",
-      "maskSrc": "/assets/expansion/masks/n150-v2.png",
+      "editPrompt": "Edit this existing photograph of a fictional adult couture model into a CATWALK WALKING pose, as if a luxury fashion photographer captured one natural runway step toward the camera. Preserve her same freckled face, short copper curls, moonstone and platinum jewellery, fully lined opaque silver beaded floor-length gown and long drifting train. Preserve the rich blue-green underwater setting, surface ripples, silver light shafts and low dark stone walking surface. Portrait 4:5 photograph only, full figure at the same large scale, complete crown, hands and both feet inside the frame. No lettering.\nPOSE: a confident, natural mid-stride walk straight toward the lens, torso tall and almost frontal, head level, shoulders relaxed and drawn back, steady direct gaze with composed fashion attitude. Her leading leg is naturally straight beneath her weight, leading foot planted flat on the stone. Her other foot trails a modest half-step behind on its own side, heel lifted with toes still touching the same stone surface, a normal walking push-off. Feet follow two close parallel paths; do not cross, tangle, twist, spread widely or point sideways. Normal ankles, knees and proportions. Make the forward walking action clear while the body stays balanced over its support, never leaning or falling. Keep both complete feet visible below the dress hem with a margin of floor under them.\nBoth arms stay LOW in a small natural opposing walking swing: relaxed hands, soft elbows, one arm slightly forward and the other slightly behind. No hand at the head, no raised elbow, no frozen waist-hand pose, no dance, no crouch. Her face and complete speaking mouth stay unobstructed and directed toward the camera so she can address the viewer. Let the train and curls drift gently through the water to amplify the walking motion. Keep the dress fully lined and opaque, refined and beautifully fitted. This must read as an expensive editorial catwalk moment with confident presence, not a mannequin standing still.\nKeep identity, styling, photographic richness and full-height framing. No new people, props, glasses, headwear, text, border, logos or watermark.",
+      "maskSrc": "/assets/expansion/masks/n150-v5.png",
       "generationHistory": [
         {
           "id": "n150",
@@ -1216,8 +1216,48 @@
           "editPrompt": "Use case: identity-preserve image edit.\nEdit target: the supplied original Tidal Eclat photograph. Preserve the SAME fictional adult woman exactly: her recognizable freckled face, pale hazel eyes, short sculpted copper curls, polished makeup, moonstone-and-platinum earrings and cuff. Preserve her graphite-and-pearl beaded couture gown and its long translucent train, the luxurious blue-green underwater world, the overhead refracted surface, silver light shafts, photographic colour, rich lighting and fashion polish. Keep the original portrait 4:5 framing, camera distance and prominent full-size model; do not shrink or move her down for later typography. Photograph only, no lettering.\nChange only her pose and the minimal necessary supporting floor. She must now be unmistakably STANDING UPRIGHT and GROUNDED, ready to speak directly to camera, rather than floating or leaning/falling sideways. Add a low broad flat dark slate stone plinth on the underwater seabed along the bottom of the photograph, with clear physical contact under BOTH entire bare feet. The plinth top is horizontal and visible around her feet; it is submerged within the same blue-green scene, not a separate room. Her two feet are flat, planted, approximately hip-width apart or a modest natural close stagger on their own sides. Both heels and toes supported, five natural toes per foot. Knees and ankles align sensibly beneath the pelvis; no crossed ankles, toe-pointing, split legs or suspended feet. Hips, ribcage, shoulders and head form a confident nearly vertical supported line over the feet. Both soles stay on the platform, with a small visible stone margin below. Her whole body, both complete feet and both whole hands fit naturally in the same frame.\nRetain editorial charisma: an assured lifted head looking straight into the lens, subtle controlled shoulder/hip articulation without tilting the body off balance. One forearm makes a restrained natural open gesture at lower-waist height, elbow softly bent; the other hand lightly controls a low fold of the train beside her thigh. Hands elegant and anatomically plausible, not rigid standing at attention, no splayed fingers, no arm crossing eyes or mouth. Her torso and speaking face are steady and upright. Both eyes and her complete speaking lips are fully visible and directed to camera.\nThe train may continue streaming to the side in the water, but her body itself must not float, slant or appear to be falling. Preserve the model identity, clothes, jewels, background atmosphere, framing and luxury look. No new people, no glasses, headwraps, hats, crowns, text, logos, border or watermark. Do not cut feet, hands, hair crown or gown silhouette off. Do not alter her face or generate a different model.",
           "maskSrc": "/assets/expansion/masks/n150-v2.png",
           "maskSha256": "546bcf77248f83290d41da3576413c674a7daa8561a312a1705e29b6fd37b3ad"
+        },
+        {
+          "src": "/assets/expansion/n150-v5.png",
+          "sha256": "afd2ce51816d27eca9dcb8082113e1574fc2ca1c2e7cfbf88fc33abbebb64e6e",
+          "generation": "exec-66a008a0-447d-4171-b94b-104c29a1a30c.png",
+          "method": "built-in image_gen",
+          "editPrompt": "Edit this existing photograph of a fictional adult couture model into a CATWALK WALKING pose, as if a luxury fashion photographer captured one natural runway step toward the camera. Preserve her same freckled face, short copper curls, moonstone and platinum jewellery, fully lined opaque silver beaded floor-length gown and long drifting train. Preserve the rich blue-green underwater setting, surface ripples, silver light shafts and low dark stone walking surface. Portrait 4:5 photograph only, full figure at the same large scale, complete crown, hands and both feet inside the frame. No lettering.\nPOSE: a confident, natural mid-stride walk straight toward the lens, torso tall and almost frontal, head level, shoulders relaxed and drawn back, steady direct gaze with composed fashion attitude. Her leading leg is naturally straight beneath her weight, leading foot planted flat on the stone. Her other foot trails a modest half-step behind on its own side, heel lifted with toes still touching the same stone surface, a normal walking push-off. Feet follow two close parallel paths; do not cross, tangle, twist, spread widely or point sideways. Normal ankles, knees and proportions. Make the forward walking action clear while the body stays balanced over its support, never leaning or falling. Keep both complete feet visible below the dress hem with a margin of floor under them.\nBoth arms stay LOW in a small natural opposing walking swing: relaxed hands, soft elbows, one arm slightly forward and the other slightly behind. No hand at the head, no raised elbow, no frozen waist-hand pose, no dance, no crouch. Her face and complete speaking mouth stay unobstructed and directed toward the camera so she can address the viewer. Let the train and curls drift gently through the water to amplify the walking motion. Keep the dress fully lined and opaque, refined and beautifully fitted. This must read as an expensive editorial catwalk moment with confident presence, not a mannequin standing still.\nKeep identity, styling, photographic richness and full-height framing. No new people, props, glasses, headwear, text, border, logos or watermark.",
+          "maskSrc": "/assets/expansion/masks/n150-v5.png",
+          "maskSha256": "efd036f1d0ef0432b24c879819460bd6a995d38a0e7dd6ca20f21e617886e419",
+          "compositionRevision": {
+            "key": "n150-catwalk",
+            "reason": "Keep both approved walking feet clear of typography",
+            "changes": {
+              "hook": {
+                "fromY": 1040,
+                "toY": 860
+              },
+              "description": {
+                "fromY": 1232,
+                "toY": 1060
+              }
+            },
+            "unchanged": "All words, font sizes, slot widths/heights, masthead and remaining slots; original n150 layout retained for V1/V2"
+          }
         }
-      ]
+      ],
+      "userPoseResponse": "GOOD!!!",
+      "compositionRevision": {
+        "key": "n150-catwalk",
+        "reason": "Keep both approved walking feet clear of typography",
+        "changes": {
+          "hook": {
+            "fromY": 1040,
+            "toY": 860
+          },
+          "description": {
+            "fromY": 1232,
+            "toY": 1060
+          }
+        },
+        "unchanged": "All words, font sizes, slot widths/heights, masthead and remaining slots; original n150 layout retained for V1/V2"
+      }
     },
     {
       "id": "n151",

@@ -1,0 +1,203 @@
+{
+  "id": "n186",
+  "revision": 1,
+  "sourceSrc": "/assets/expansion/n186-v1.png",
+  "sourceSha256": "fe1dd26913e9ee26287c44714a62585915c2da385ea3f7facf8a97a9ceb1211a",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n186-v1.png",
+  "method": "u2netp-fresh-batch9-c-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "source-traced-floral-tourmaline-earrings",
+    "source-inspected-floating-foreground-flower-exclusion"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 924721,
+  "transparentPixels": 604621,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 254.7139479383038,
+      "opaqueFraction": 0.9975913731382862,
+      "over240Fraction": 0.9978123480797277
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        506,
+        282
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        634,
+        280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        576,
+        416
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCheek": {
+      "point": [
+        472,
+        360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCheek": {
+      "point": [
+        680,
+        360
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        583,
+        486
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crown": {
+      "point": [
+        492,
+        56
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        729,
+        186
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEarring": {
+      "point": [
+        430,
+        377
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEarring": {
+      "point": [
+        710,
+        381
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bodice": {
+      "point": [
+        558,
+        690
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPetal": {
+      "point": [
+        207,
+        510
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPetal": {
+      "point": [
+        927,
+        600
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHand": {
+      "point": [
+        430,
+        1260
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHand": {
+      "point": [
+        722,
+        1245
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlants": {
+      "point": [
+        100,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "topGlass": {
+      "point": [
+        1050,
+        60
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "orchidBackground": {
+      "point": [
+        960,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "ledge": {
+      "point": [
+        850,
+        1295
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "2ffbaa6019595af392437f3b82378bf661166ed56147612b901821dacbb38b63"
+}

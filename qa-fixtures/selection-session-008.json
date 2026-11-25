@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "existingSelected": 157,
+  "capturedAt": "2026-11-25",
+  "captures": [
+    {
+      "batchNumber": 8,
+      "file": "expansion-batch-008-approval.json",
+      "finalized": true,
+      "reviewedIds": [
+        "n170",
+        "n171",
+        "n172",
+        "n173",
+        "n174",
+        "n175",
+        "n176",
+        "n177",
+        "n178",
+        "n179"
+      ]
+    }
+  ],
+  "expectedAddedIds": [
+    "n170",
+    "n171",
+    "n172",
+    "n173",
+    "n174",
+    "n175",
+    "n176",
+    "n177",
+    "n178"
+  ],
+  "expectedTotal": 166,
+  "request": "User completed Batch8 picks and asked for new animal and water high-fashion designs."
+}

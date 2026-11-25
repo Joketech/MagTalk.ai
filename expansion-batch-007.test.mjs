@@ -14,6 +14,7 @@ import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public
 import {starters,createProject,validateProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
+import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const drafts=expansionDrafts.filter(d=>d.batch===7),asset=src=>path.join(root,'public',src);
@@ -37,9 +38,9 @@ function textRecords(project){const context=createCanvas(W,H).getContext('2d'),r
 
 test('batch seven adds exactly ten unapproved drafts without changing157 selected records,58 prior drafts or59 prior compositions',()=>{
  assert.equal(baseline.selectedCount,157);assert.equal(baseline.selectedPixels.length,157);assert.equal(baseline.expansions.length,58);
- assert.equal(selectedTemplates.length,157);assert.equal(selectionSnapshot.total,157);assert.equal(starters.length,157);
- assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),baseline.selectedRecordHash);
- assert.deepEqual(selectedTemplateKeys,baseline.selectedPixels.map(row=>row.id));
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);
+ assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),baseline.selectedRecordHash);
+ assert.deepEqual(selectedTemplateKeys.slice(0,157),baseline.selectedPixels.map(row=>row.id));
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(160+index)));
  for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),false);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),false)}
  for(const before of baseline.expansions){const current=expansionDrafts.find(d=>d.id===before.id);assert.ok(current);assert.equal(hash(JSON.stringify(canonical(current))),before.recordHash,before.id+' earlier draft record changed')}

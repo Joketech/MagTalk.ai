@@ -1,0 +1,226 @@
+{
+  "id": "n187",
+  "revision": 1,
+  "sourceSrc": "/assets/expansion/n187-v1.png",
+  "sourceSha256": "eb5438f396f4a355ea27c58ba3caabb68b4226051f0e9881bd30d2227afa2ded",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n187-v1.png",
+  "method": "u2netp-fresh-batch9-c-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "source-inspected-stone-seat-exclusion-retains-resting-hand-and-skirt"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 720964,
+  "transparentPixels": 828666,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        505,
+        130
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        573,
+        128
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        544,
+        194
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        550,
+        232
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHair": {
+      "point": [
+        468,
+        70
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        625,
+        133
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEarring": {
+      "point": [
+        478,
+        212
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEarring": {
+      "point": [
+        610,
+        212
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        277,
+        324
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulder": {
+      "point": [
+        785,
+        385
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bodice": {
+      "point": [
+        534,
+        536
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHand": {
+      "point": [
+        136,
+        685
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHand": {
+      "point": [
+        840,
+        678
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoe": {
+      "point": [
+        601,
+        1224
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoe": {
+      "point": [
+        678,
+        1225
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "sky": {
+      "point": [
+        100,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightMist": {
+      "point": [
+        1000,
+        400
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "stoneBoat": {
+      "point": [
+        170,
+        850
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "platform": {
+      "point": [
+        800,
+        1299
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "water": {
+      "point": [
+        40,
+        1100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftArmGap": {
+      "point": [
+        344,
+        537
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightArmSpace": {
+      "point": [
+        897,
+        523
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "ab76a887dd24bb041518ce2f731630acb01776c58869e8527fa8112012785de4"
+}

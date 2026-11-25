@@ -3188,6 +3188,406 @@ export const expansionDrafts=[
       14.9,
       12.4
     ]
+  },
+  {
+    "id": "n180",
+    "number": 180,
+    "batch": 9,
+    "name": "Leon Atelier",
+    "status": "review",
+    "background": "#351b31",
+    "ink": "#fff2dc",
+    "accent": "#dab683",
+    "font": "editorial",
+    "framing": "Dominant complete seated fictional adult male in plum jacquard couture, low supported hands and both grounded boots. A calm lion rests separately beside him. Preserve the clear direct speaking face, real elbow gap, rich textured physical set and whole lion face and paws.",
+    "description": "A tall condensed lower-left lead meets an airy high-right serif note and a small deck between the hands and boots.",
+    "copy": {
+      "editorial.masthead": "LEON",
+      "editorial.kicker": "CHARACTER WITHOUT COMPROMISE",
+      "editorial.issue": "VOLUME 09 / 01",
+      "hook": "BORN\nTO\nLEAD.",
+      "description": "An individual vision. A confident voice. Your story, on your terms.",
+      "editorial.coverLines.0.title": "QUIET\nPOWER.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n180-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      41.1,
+      5.8,
+      14,
+      12.7
+    ]
+  },
+  {
+    "id": "n181",
+    "number": 181,
+    "batch": 9,
+    "name": "Ivory Stride",
+    "status": "review",
+    "background": "#d3bba1",
+    "ink": "#201c19",
+    "accent": "#48352a",
+    "font": "editorial",
+    "framing": "A prominent fictional adult male takes a natural supported step in sculpted ivory and black tailoring, with a distinct zebra behind him. Keep both whole boots and hands, coherent support, uncovered hair and camera-facing speaking eyes and lips; preserve the original travertine and charcoal courtyard.",
+    "description": "Bold modern upper-left words answer an italic low-right note and a narrow lower-left narrative. Zebra features and walking feet stay clear.",
+    "copy": {
+      "editorial.masthead": "STRIDE",
+      "editorial.kicker": "A PERSPECTIVE OF YOUR OWN",
+      "editorial.issue": "VOLUME 09 / 02",
+      "hook": "THE\nNEXT\nMOVE.",
+      "description": "An original outlook. Considered choices. The confidence to move your business forward.",
+      "editorial.coverLines.0.title": "A clear\npoint\nof view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n181-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.6,
+      3.5,
+      11.2,
+      10
+    ]
+  },
+  {
+    "id": "n182",
+    "number": 182,
+    "batch": 9,
+    "name": "Sable Companion",
+    "status": "review",
+    "background": "#102833",
+    "ink": "#f0f1e9",
+    "accent": "#b4d3ce",
+    "font": "modern",
+    "framing": "Intentional dominant seated medium portrait of a new adult male in teal moire tailoring and silver jewellery, with a calm Great Dane at the left. Preserve the complete low hands, frontal speaking face and natural trouser continuation through the lower frame. Keep the dog face unobstructed.",
+    "description": "A broad condensed right lead, small italic opposite note and lower-right deck create an asymmetric companion portrait.",
+    "copy": {
+      "editorial.masthead": "ALLURE",
+      "editorial.kicker": "PRESENCE IN GOOD COMPANY",
+      "editorial.issue": "VOLUME 09 / 03",
+      "hook": "THE\nART\nOF\nEASE.",
+      "description": "The personality and purpose behind your name.",
+      "editorial.coverLines.0.title": "Presence.\nWith purpose.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n182-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.2,
+      7.8,
+      21,
+      18
+    ]
+  },
+  {
+    "id": "n183",
+    "number": 183,
+    "batch": 9,
+    "name": "Amethyst Familiar",
+    "status": "review",
+    "background": "#3c1d44",
+    "ink": "#fff0df",
+    "accent": "#e1b2dc",
+    "font": "editorial",
+    "framing": "Dominant intentional medium portrait in amethyst velvet and opulent gemstone couture with a complete adorable cat on a low velvet plinth. Preserve the original adult face, uncovered auburn bob, complete hands, full speaking eyes and mouth, cat face and paws.",
+    "description": "Condensed upper-left copy contrasts with delicate right italics and a short lower-right deck. The cat and both hands remain visible.",
+    "copy": {
+      "editorial.masthead": "FELINE",
+      "editorial.kicker": "AN UNMISTAKABLE SIGNATURE",
+      "editorial.issue": "VOLUME 09 / 04",
+      "hook": "OWN\nYOUR\nCHARM.",
+      "description": "Your personality. Your perspective. Your story.",
+      "editorial.coverLines.0.title": "A rare\nkind of\npresence.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n183-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.8,
+      5.4,
+      18.6,
+      21
+    ]
+  },
+  {
+    "id": "n184",
+    "number": 184,
+    "batch": 9,
+    "name": "Cognac Affinity",
+    "status": "review",
+    "background": "#6d3027",
+    "ink": "#fff0d7",
+    "accent": "#edc89b",
+    "font": "editorial",
+    "framing": "A complete supported seated adult male wears architectural cognac tailoring with burgundy silk trousers and bold amber jewels. An adorable white fluffy dog sits separately beside the stone bench. Preserve the full camera-facing face, complete low hands, grounded whole boots and dog anatomy.",
+    "description": "A strong upper-left three-line lead, slim right narrative and centred italic note balance the full seated figure; brand details occupy deliberate empty gaps.",
+    "copy": {
+      "editorial.masthead": "AFFINITY",
+      "editorial.kicker": "A LIFE WITH CHARACTER",
+      "editorial.issue": "VOLUME 09 / 05",
+      "hook": "STYLE.\nWITH\nSOUL.",
+      "description": "A considered approach. A clear point of view. Meet the person behind the work.",
+      "editorial.coverLines.0.title": "A life.\nWell styled.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n184-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      47.5,
+      4.8,
+      13.6,
+      12.5
+    ]
+  },
+  {
+    "id": "n185",
+    "number": 185,
+    "batch": 9,
+    "name": "Aqua Lumen",
+    "status": "review",
+    "background": "#123c43",
+    "ink": "#fff1d4",
+    "accent": "#a9ddd3",
+    "font": "editorial",
+    "framing": "Original water-caustic beauty portrait of a fictional Black adult in opaque couture and bold jewellery. Keep the direct eyes and full speaking lips above the water and clear of hair or props; preserve natural skin detail, rich aqua depth and dimensional highlights.",
+    "description": "An expansive lower-left beauty statement, delicate side note and compact opposite deck leave the entire speaking face open.",
+    "copy": {
+      "editorial.masthead": "LUMEN",
+      "editorial.kicker": "A DISTINCTIVE KIND OF RADIANCE",
+      "editorial.issue": "VOLUME 09 / 06",
+      "hook": "IN YOUR\nOWN\nLIGHT.",
+      "description": "The perspective and purpose that make your work your own.",
+      "editorial.coverLines.0.title": "The art\nof a\nsignature.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n185-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      32.9,
+      14.7,
+      34.7,
+      34.5
+    ]
+  },
+  {
+    "id": "n186",
+    "number": 186,
+    "batch": 9,
+    "name": "Bloom Current",
+    "status": "review",
+    "background": "#244234",
+    "ink": "#fff4e1",
+    "accent": "#f2bdbe",
+    "font": "editorial",
+    "framing": "Dominant frontal floral-water couture portrait with original pink and coral sculptural embroidery and gemstone jewels. Keep the fictional adult face, uncovered swept hair, direct eyes and speaking lips completely clear, both whole hands supported on a pool ledge and all flowers away from the face.",
+    "description": "A stepped left serif lead and airy opposite italic column frame a small central deck above the supported hands.",
+    "copy": {
+      "editorial.masthead": "FLEUR",
+      "editorial.kicker": "IDEAS IN FULL EXPRESSION",
+      "editorial.issue": "VOLUME 09 / 07",
+      "hook": "A VISION\nIN FULL\nBLOOM.",
+      "description": "The care, character and ideas behind your name.",
+      "editorial.coverLines.0.title": "Your vision.\nYour voice.\nYour way.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n186-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      35.5,
+      9.4,
+      29.8,
+      26.2
+    ]
+  },
+  {
+    "id": "n187",
+    "number": 187,
+    "batch": 9,
+    "name": "Orchid Afloat",
+    "status": "review",
+    "background": "#4e344c",
+    "ink": "#fff0db",
+    "accent": "#ecb6b2",
+    "font": "editorial",
+    "framing": "A dominant complete fictional adult sits upright in copper and orchid sculptural couture on an original carved-stone floating platform at twilight. Keep coherent seated support, both whole heels and low hands, uncovered hair, direct eyes and full speaking mouth; preserve the reflective-water depth.",
+    "description": "A wide stepped lower-left lead and bold high-right note contrast with a short deck kept left of both complete heels.",
+    "copy": {
+      "editorial.masthead": "AURA",
+      "editorial.kicker": "A NEW EXPRESSION OF PRESENCE",
+      "editorial.issue": "VOLUME 09 / 08",
+      "hook": "MAKE\nROOM FOR\nVISION.",
+      "description": "Your next chapter begins with a point of view.",
+      "editorial.coverLines.0.title": "IDEAS\nWITHOUT\nLIMITS.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n187-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      42.7,
+      4.1,
+      12.3,
+      13.3
+    ]
+  },
+  {
+    "id": "n188",
+    "number": 188,
+    "batch": 9,
+    "name": "Emerald Geometry",
+    "status": "review",
+    "background": "#b1b8ad",
+    "ink": "#17342d",
+    "accent": "#1e5748",
+    "font": "modern",
+    "framing": "A new fictional adult takes an upright natural supported catwalk step in original emerald-and-ivory geometric tailoring beside a reflecting pool. Preserve both whole heels and hands, direct frontal speaking face and uncovered sculpted natural hair; keep independent brushed-metal fins and glass ribbons.",
+    "description": "An emphatic high-left condensed lead faces a large low-right classic note, with a restrained opposite narrative above the walking feet.",
+    "copy": {
+      "editorial.masthead": "FORME",
+      "editorial.kicker": "A STRONG POINT OF VIEW",
+      "editorial.issue": "VOLUME 09 / 09",
+      "hook": "MAKE\nYOUR\nMARK.",
+      "description": "Shape your story with character, confidence and care.",
+      "editorial.coverLines.0.title": "THE\nNEXT\nFORM.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n188-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.4,
+      3.1,
+      10.5,
+      10.9
+    ]
+  },
+  {
+    "id": "n189",
+    "number": 189,
+    "batch": 9,
+    "name": "Garnet Cadence",
+    "status": "review",
+    "background": "#48242a",
+    "ink": "#fff1df",
+    "accent": "#e3b9aa",
+    "font": "editorial",
+    "framing": "An intentional medium supported recline in richly styled burgundy leather couture. Preserve the fictional adult face and uncovered hair, upright head turned directly to camera, full unobstructed speaking eyes and lips, complete relaxed hands and credible shoulder support.",
+    "description": "A wide bold low-left serif feature meets a compact right italic story and short lower deck, keeping the full face and supported hands clear.",
+    "copy": {
+      "editorial.masthead": "TACTILE",
+      "editorial.kicker": "PRESENCE WITH PERSONALITY",
+      "editorial.issue": "VOLUME 09 / 10",
+      "hook": "FEEL\nTHE\nMOMENT.",
+      "description": "Introduce the perspective that makes your work unmistakable.",
+      "editorial.coverLines.0.title": "A strong\nvoice.\nA lasting\nimpression.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n189-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      29,
+      7.6,
+      21.4,
+      21.7
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

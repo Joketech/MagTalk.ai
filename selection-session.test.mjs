@@ -29,15 +29,16 @@ test('one actual approval session adds exactly nineteen earlier-batch picks afte
  assert.deepEqual(sessionAddedIds,exactIds);assert.deepEqual(selectionSession.expectedAddedIds,exactIds);
  assert.deepEqual(selectedTemplateKeys.slice(0,138),baseline.selectedPixels.map(record=>record.id));
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,138)))),baseline.selectedRecordHash);
- assert.deepEqual(selectedTemplateKeys.slice(138),sessionAddedKeys);
+ assert.deepEqual(selectedTemplateKeys.slice(138,157),sessionAddedKeys);
  assert.deepEqual(starters.map(record=>record.id),selectedTemplateKeys);
- assert.equal(selectedTemplates.length,157);assert.equal(selectionSnapshot.total,157);assert.equal(selectionSnapshot.expansion,56);
- assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,[4,5]);
+ const historical=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures}]);assert.equal(historical.total,157);assert.equal(historical.expansion,56);assert.deepEqual(historical.reviewedExpansionBatches,[4,5]);
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(selectionSnapshot.expansion,expectedSelection.expansion);
+ assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);
  assert.equal(selectedById.has('expansion:n150'),false);assert.equal(selectedById.has('expansion:n145'),false);
  assert.deepEqual(selectionSession.pendingReviewIds,['n150']);
  assert.equal(selectionSnapshot.excluded.some(record=>record.key==='expansion:n150'),false,'the repaired unpicked cover remains reviewable');
- assert.deepEqual(selectionSnapshot.excluded.filter(record=>record.key.startsWith('expansion:')).map(record=>record.key),['expansion:n145']);
- assert.equal(expectedSelection.total,157);assert.equal(500-expectedSelection.total,343);
+ assert.deepEqual(historical.excludedExpansionIds,['n145']);assert.deepEqual(selectionSnapshot.excluded.filter(record=>record.key.startsWith('expansion:')).map(record=>record.key),expectedSelection.excludedExpansionIds.map(id=>'expansion:'+id));
+ assert.equal(500-historical.total,343);assert.equal(expectedSelection.total,166);assert.equal(500-expectedSelection.total,334);
 });
 
 test('independent batch exports share one captured base and repeated existing choices cannot inflate the collection',()=>{

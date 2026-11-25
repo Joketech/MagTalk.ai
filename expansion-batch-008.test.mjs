@@ -14,7 +14,7 @@ import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public
 import {starters,createProject,validateProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
-import {approvedIdsForBatch} from './qa-fixtures/selection-contract.mjs';
+import {approvedIdsForBatch,expectedSelection,batch8Captures} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const drafts=expansionDrafts.filter(d=>d.batch===8),asset=src=>path.join(root,'public',src);
@@ -36,15 +36,17 @@ function render(project,images,scale=.4,studio=false){const canvas=createCanvas(
 function setAt(project,key,value){const parts=key.split('.');let target=project;for(const part of parts.slice(0,-1))target=target[part];target[parts.at(-1)]=value}
 function textRecords(project){const context=createCanvas(W,H).getContext('2d'),records=[],fill=context.fillText;context.fillText=function(value,x,y,...rest){const metric=context.measureText(String(value));records.push({text:String(value),box:[x-metric.actualBoundingBoxLeft,y-metric.actualBoundingBoxAscent,metric.actualBoundingBoxLeft+metric.actualBoundingBoxRight,metric.actualBoundingBoxAscent+metric.actualBoundingBoxDescent]});return fill.call(context,value,x,y,...rest)};drawExpansionTypography(context,project,{skipMasthead:true});return records}
 
-test('batch eight adds exactly ten unapproved drafts without changing157 selected records,68 prior drafts or69 prior compositions',()=>{
+test('batch eight preserves157 prior selected records,68 prior drafts and69 compositions while activating only its actual captured picks',()=>{
  assert.equal(baseline.selectedCount,157);assert.equal(baseline.selectedPixels.length,157);assert.equal(baseline.expansions.length,68);
- assert.equal(selectedTemplates.length,157);assert.equal(selectionSnapshot.total,157);assert.equal(starters.length,157);
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,index)=>'n'+(151+index)));
- assert.deepEqual(approvedIdsForBatch(7),[]);assert.deepEqual(approvedIdsForBatch(8),[],'new batches must not inherit Batch6 approval IDs');
- assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),baseline.selectedRecordHash);
- assert.deepEqual(selectedTemplateKeys,baseline.selectedPixels.map(row=>row.id));
+ assert.deepEqual(approvedIdsForBatch(7),[]);assert.deepEqual(approvedIdsForBatch(8),batch8Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(9),[],'pending batches must not inherit an earlier approval');
+ assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),baseline.selectedRecordHash);
+ assert.deepEqual(selectedTemplateKeys.slice(0,157),baseline.selectedPixels.map(row=>row.id));
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(170+index)));
- for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),false);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),false)}
+ const picked=new Set(approvedIdsForBatch(8));
+ for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),picked.has(draft.id));assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),picked.has(draft.id))}
+ assert.deepEqual([...picked],Array.from({length:9},(_,index)=>'n'+(170+index)));assert.equal(selectionSnapshot.excluded.some(row=>row.key==='expansion:n179'),true);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(8));
  for(const before of baseline.expansions){const current=expansionDrafts.find(d=>d.id===before.id);assert.ok(current);assert.equal(hash(JSON.stringify(canonical(current))),before.recordHash,before.id+' earlier draft record changed')}
  assert.equal(Object.keys(baseline.compositions).length,69);
  for(const [key,expected]of Object.entries(baseline.compositions)){assert.ok(expansionCompositions[key]);assert.equal(hash(JSON.stringify(expansionCompositions[key])),expected,key+' original composition changed')}

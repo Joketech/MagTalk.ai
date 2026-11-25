@@ -1,0 +1,339 @@
+{
+  "id": "n184",
+  "sourceSrc": "/assets/expansion/n184-v1.png",
+  "maskSrc": "/assets/expansion/masks/n184-v1.png",
+  "sourceSha256": "866a256c4b03519a544f3867330d5e2daba81fb672db5ae768b173a06368f08c",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch9-source-analysis+source-connected-components",
+  "sourceCorrections": [
+    "source-inspected-left-forearm-cuff-and-whole-bench-support-hand",
+    "source-inspected-cognac-shoulder-fold-interiors",
+    "source-inspected-small-white-dog-fur-body-and-paw-contour"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 760884,
+  "transparentPixels": 756405,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        580,
+        124
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        642,
+        123
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        611,
+        185
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        608,
+        91
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        610,
+        224
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        608,
+        23
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCurls": {
+      "point": [
+        535,
+        62
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCurls": {
+      "point": [
+        677,
+        69
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        606,
+        276
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCoatShoulder": {
+      "point": [
+        362,
+        314
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCoatShoulder": {
+      "point": [
+        789,
+        348
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "citrineBrooch": {
+      "point": [
+        735,
+        435
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ivoryShirt": {
+      "point": [
+        578,
+        449
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "benchSupportHand": {
+      "point": [
+        108,
+        821
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "coatHand": {
+      "point": [
+        705,
+        671
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCuff": {
+      "point": [
+        174,
+        744
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCuff": {
+      "point": [
+        787,
+        623
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTrouser": {
+      "point": [
+        434,
+        964
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightTrouser": {
+      "point": [
+        826,
+        968
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBoot": {
+      "point": [
+        467,
+        1336
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBoot": {
+      "point": [
+        825,
+        1341
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dogFace": {
+      "point": [
+        209,
+        1014
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dogLeftPaw": {
+      "point": [
+        152,
+        1320
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dogRightPaw": {
+      "point": [
+        262,
+        1321
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleGlass": {
+      "point": [
+        123,
+        151
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleWall": {
+      "point": [
+        955,
+        152
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "wallBesideHair": {
+      "point": [
+        732,
+        105
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBetweenBoots": {
+      "point": [
+        645,
+        1371
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "benchBesideDog": {
+      "point": [
+        317,
+        1000
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "handFloorOutside": {
+      "point": [
+        23,
+        817
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftForearm": {
+      "point": [
+        208,
+        662
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulderFold": {
+      "point": [
+        324,
+        338
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulderFold": {
+      "point": [
+        782,
+        374
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dogTorso": {
+      "point": [
+        187,
+        1150
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dogOutsideBench": {
+      "point": [
+        47,
+        1020
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "dogOutsideFloor": {
+      "point": [
+        327,
+        1328
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "2525ecc4e5fceeb4ebe39cbdc9eff3ccc49cb158170705e5f3eb4aed7b8e8bc7"
+}

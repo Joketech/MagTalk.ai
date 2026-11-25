@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "batch": "expansion-008",
+  "batchNumber": 8,
+  "existingSelected": 157,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n170",
+      "number": 170,
+      "name": "Rose Allegro"
+    },
+    {
+      "id": "n171",
+      "number": 171,
+      "name": "Scarlet Rhetoric"
+    },
+    {
+      "id": "n172",
+      "number": 172,
+      "name": "Ivory Verite"
+    },
+    {
+      "id": "n173",
+      "number": 173,
+      "name": "Onyx Overture"
+    },
+    {
+      "id": "n174",
+      "number": 174,
+      "name": "Crimson Sculpt"
+    },
+    {
+      "id": "n175",
+      "number": 175,
+      "name": "Clay and Carmine"
+    },
+    {
+      "id": "n176",
+      "number": 176,
+      "name": "Rouge Voltage"
+    },
+    {
+      "id": "n177",
+      "number": 177,
+      "name": "Shadow Axiom"
+    },
+    {
+      "id": "n178",
+      "number": 178,
+      "name": "Noire Muse"
+    }
+  ],
+  "words": {}
+}

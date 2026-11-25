@@ -83,7 +83,7 @@ test('a partly selected unfinished batch distinguishes activated covers from rem
 test('the current collection finalizes the ten additional Batch 4 picks while New 150 remains available beside nine selected Batch 6 covers',async()=>{
  const map=storage();map.set(K4,JSON.stringify(approvedIdsForBatch(4)));map.set('magtalk-kept-expansion-006-v1',JSON.stringify(approvedIdsForBatch(6)));
  const before=[...map],four=await boot(4,map),six=await boot(6,map);
- assert.equal(selectionSnapshot.total,157);assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,[4,5]);
+ assert.equal(selectionSnapshot.total,expectedSelection.total);assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);
  assert.deepEqual(four.cards().map(card=>card.dataset.draftId),approvedIdsForBatch(4));
  assert.equal(four.nodes['kept-count'].textContent,10);
  assert.ok(four.cards().every(card=>card.children[0].children[0].textContent.startsWith('Design ')));
@@ -94,7 +94,7 @@ test('the current collection finalizes the ten additional Batch 4 picks while Ne
  assert.equal(six.cards()[0].children[2].children[0].children[0].checked,false);
  assert.ok(six.cards().slice(1).every(card=>card.children[0].children[0].textContent.startsWith('Design ')));
  assert.ok(six.cards().slice(1).every(card=>card.children[2].children[0].children[0].checked));
- assert.equal(six.nodes['goal-status'].textContent,'157 selected · 9 selected + 1 to review in this batch · 343 to reach 500');
+ assert.equal(six.nodes['goal-status'].textContent,expectedSelection.total+' selected · 9 selected + 1 to review in this batch · '+(500-expectedSelection.total)+' to reach 500');
  assert.match(six.nodes['batch-footer'].textContent,/remaining designs are available for review/);
  assert.deepEqual((await six.download()).data.kept.map(choice=>choice.id),approvedIdsForBatch(6));
  assert.deepEqual([...map],before,'opening both current batches and exporting must preserve every captured choice and word');

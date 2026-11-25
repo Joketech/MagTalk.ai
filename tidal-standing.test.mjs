@@ -14,6 +14,7 @@ import {paintCreative} from './public/render.mjs';
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {maskSourcesForProject,retainPortablePortraitMask} from './public/subject-masthead-layer.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
+import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),asset=src=>path.join(root,'public',src);
 const before=JSON.parse(await fs.readFile(new URL('./qa-fixtures/tidal-standing-before.json',import.meta.url),'utf8'));
@@ -86,8 +87,8 @@ test('all138 earlier selected covers, other57 native drafts and the old saved Ti
 
 test('the V5 character revision preserves all157 selections, all396 earlier asset payloads and the exact saved V2 native cover',async()=>{
  assert.equal(standing.selectedCount,157);assert.equal(standing.draftCount,58);assert.equal(Object.keys(standing.assets).length,396);
- assert.equal(selectedTemplates.length,157);assert.deepEqual(selectedTemplateKeys,standing.selectedKeys);
- assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),standing.selectedRecordHash,'a pending pose revision must not alter any selected seed');
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.deepEqual(selectedTemplateKeys.slice(0,157),standing.selectedKeys);
+ assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),standing.selectedRecordHash,'a pending pose revision must not alter any original selected seed');
  const permittedLfFiles=['/assets/expansion/masks/n151-v2.json','/assets/expansion/masks/n157-v2.json'];
  assert.deepEqual(Object.keys(standing.textAssetLfHashes).sort(),permittedLfFiles);
  for(const [src,expected]of Object.entries(standing.assets)){

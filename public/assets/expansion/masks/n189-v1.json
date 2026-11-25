@@ -1,0 +1,416 @@
+{
+  "id": "n189",
+  "revision": 1,
+  "sourceSrc": "/assets/expansion/n189-v1.png",
+  "sourceSha256": "9073793125e346e5a0a0ec57f93c8dfa109622c29eb72bdaa949041d0bc7e600",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n189-v1.png",
+  "method": "u2netp-fresh-batch9-c-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "source-traced-right-ruby-pendant",
+    "source-inspected-opaque-leather-interior-restoration",
+    "source-grid-inspected-dense-right-curl-restoration",
+    "source-crop-inspected-dense-left-wave-restoration",
+    "source-grid-inspected-right-curl-edge-continuation"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 832540,
+  "transparentPixels": 631875,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        389,
+        215
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        483,
+        212
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        438,
+        328
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        446,
+        387
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHair": {
+      "point": [
+        290,
+        148
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        599,
+        219
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEarring": {
+      "point": [
+        330,
+        337
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEarring": {
+      "point": [
+        549,
+        334
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        241,
+        500
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulder": {
+      "point": [
+        735,
+        496
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bodice": {
+      "point": [
+        559,
+        695
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCuff": {
+      "point": [
+        236,
+        928
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHand": {
+      "point": [
+        918,
+        1127
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHand": {
+      "point": [
+        380,
+        1101
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "trousers": {
+      "point": [
+        881,
+        1317
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftWineBackdrop": {
+      "point": [
+        100,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightWineBackdrop": {
+      "point": [
+        1000,
+        500
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "stonePlinth": {
+      "point": [
+        100,
+        1150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "denseRightCurl607315": {
+      "point": [
+        607,
+        315
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseRightCurl590330": {
+      "point": [
+        590,
+        330
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseLeftWave260329": {
+      "point": [
+        260,
+        329
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseRightCurl580275": {
+      "point": [
+        580,
+        275
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseRightCurl610300": {
+      "point": [
+        610,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseRightCurl625326": {
+      "point": [
+        625,
+        326
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseLeftWave251319": {
+      "point": [
+        251,
+        319
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseLeftWave274341": {
+      "point": [
+        274,
+        341
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "realBackdropOutsideRightHair": {
+      "point": [
+        660,
+        260
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "realBackdropBesideRightCurl": {
+      "point": [
+        680,
+        320
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightDenseCurlWedge642332": {
+      "point": [
+        642,
+        332
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseCurlWedge638325": {
+      "point": [
+        638,
+        325
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseCurlStrip628275": {
+      "point": [
+        628,
+        275
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseCurlOuter649338": {
+      "point": [
+        649,
+        338
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wineBesideUpperCurl651260": {
+      "point": [
+        651,
+        260
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "wineBesideLowerCurl673332": {
+      "point": [
+        673,
+        332
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "9b8f32351a00f017083d83867cd1e13d5208dd596d396333d4131cd2933b3491",
+  "denseHairRepair": {
+    "previousMaskSha256": "c7860f973808bd5eb94dcc96ab1a78f1e3e5af028cce1cc664fd48d7cd5c0958",
+    "sourceSha256": "9073793125e346e5a0a0ec57f93c8dfa109622c29eb72bdaa949041d0bc7e600",
+    "method": "Actual irregular curl contours from enlarged source/alpha comparison; no rectangles and no RGB/type/crop changes",
+    "addedSemanticProbes": 10
+  },
+  "denseHairRepairContinuation": {
+    "previousMaskSha256": "a6e3ec43f15358b3e22fbc5703e1e319bcc77d7092cb2016c991fbe7701f3b67",
+    "sourceSha256": "9073793125e346e5a0a0ec57f93c8dfa109622c29eb72bdaa949041d0bc7e600",
+    "method": "Actual enlarged source-traced curved curl interior; no rectangle, RGB, type or crop change",
+    "contour": [
+      [
+        611,
+        225
+      ],
+      [
+        623,
+        232
+      ],
+      [
+        629,
+        247
+      ],
+      [
+        634,
+        260
+      ],
+      [
+        640,
+        272
+      ],
+      [
+        640,
+        285
+      ],
+      [
+        639,
+        300
+      ],
+      [
+        644,
+        314
+      ],
+      [
+        650,
+        326
+      ],
+      [
+        657,
+        340
+      ],
+      [
+        665,
+        355
+      ],
+      [
+        670,
+        370
+      ],
+      [
+        668,
+        384
+      ],
+      [
+        655,
+        391
+      ],
+      [
+        632,
+        379
+      ],
+      [
+        616,
+        349
+      ],
+      [
+        600,
+        315
+      ],
+      [
+        594,
+        279
+      ],
+      [
+        598,
+        247
+      ]
+    ],
+    "addedSemanticProbes": 6
+  }
+}

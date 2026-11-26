@@ -9,6 +9,7 @@
   },
   "scripts": {
     "start": "node server.mjs",
+    "preview": "node start.mjs",
     "test": "node --test"
   },
   "devDependencies": {

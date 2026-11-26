@@ -39,6 +39,8 @@ npm start
 
 Open http://127.0.0.1:4270/. The server binds only to the local computer; set PORT to choose another port. All sample artwork is bundled locally.
 
+On Windows, double-click `Start MagTalk.cmd` to start the local site again, or run `npm run preview`. Keep its server window open while using the site. The launcher reuses an already healthy MagTalk.ai server and keeps the same `http://127.0.0.1:4270` address so saved browser projects and choices retain their existing origin. After restarting Windows, use the launcher to open the local site again.
+
 ```sh
 npm test
 ```

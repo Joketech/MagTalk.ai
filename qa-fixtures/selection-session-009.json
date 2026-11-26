@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "existingSelected": 166,
+  "capturedAt": "2026-11-26",
+  "captures": [
+    {
+      "batchNumber": 9,
+      "file": "expansion-batch-009-approval.json",
+      "finalized": true,
+      "reviewedIds": [
+        "n180",
+        "n181",
+        "n182",
+        "n183",
+        "n184",
+        "n185",
+        "n186",
+        "n187",
+        "n188",
+        "n189"
+      ]
+    }
+  ],
+  "expectedAddedIds": [
+    "n180",
+    "n181",
+    "n182",
+    "n183",
+    "n184",
+    "n185",
+    "n186",
+    "n188",
+    "n189"
+  ],
+  "expectedTotal": 175,
+  "request": "The user completed Batch9 choices. Save only the nine checked designs, preserving previous artwork and saved projects."
+}

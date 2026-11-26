@@ -40,14 +40,19 @@ export const batch8Captures=await Promise.all(batch8SelectionSession.captures.ma
  const capture=await read(entry.file);assert.equal(capture.batchNumber,entry.batchNumber);
  return {...capture,reviewedIds:[...entry.reviewedIds],finalized:entry.finalized===true};
 }));
-const derived=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures},{...batch8SelectionSession,captures:batch8Captures}]);
+export const batch9SelectionSession=await read('selection-session-009.json');
+export const batch9Captures=await Promise.all(batch9SelectionSession.captures.map(async entry=>{
+ const capture=await read(entry.file);assert.equal(capture.batchNumber,entry.batchNumber);
+ return {...capture,reviewedIds:[...entry.reviewedIds],finalized:entry.finalized===true};
+}));
+const derived=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures},{...batch8SelectionSession,captures:batch8Captures},{...batch9SelectionSession,captures:batch9Captures}]);
 export const expectedSelection=Object.freeze(derived);
 export const sessionAddedIds=Object.freeze(derived.sessionAdditions[0]);
 export const sessionAddedKeys=Object.freeze(sessionAddedIds.map(id=>'expansion:'+id));
 export const batch5ApprovedIds=Object.freeze(batch5Approval.kept.map(row=>row.id));
 export const batch5ApprovedKeys=Object.freeze(batch5ApprovedIds.map(id=>'expansion:'+id));
 export const approvedIdsForBatch=batch=>reviewedIdsForBatch(batch).filter(id=>derived.expansionIds.includes(id));
-export const approvalForId=id=>[...sessionCaptures,batch5Approval,...batch8Captures].find(approval=>approval.kept.some(choice=>choice.id===id));
+export const approvalForId=id=>[...sessionCaptures,batch5Approval,...batch8Captures,...batch9Captures].find(approval=>approval.kept.some(choice=>choice.id===id));
 const wordLimits={'editorial.masthead':24,'editorial.kicker':100,'editorial.issue':70,hook:150,description:500,'editorial.coverLines.0.title':80,'brandKit.name':70,'brandKit.website':150};
 export function applyCapturedWords(project,id,approval=approvalForId(id)||batch5Approval){
  const result=structuredClone(project);

@@ -14,7 +14,7 @@ import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public
 import {starters,createProject,validateProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
-import {approvedIdsForBatch,expectedSelection,batch8Captures,batch8SelectionSession,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
+import {approvedIdsForBatch,expectedSelection,batch8Captures,batch8SelectionSession,batch9Captures,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const drafts=expansionDrafts.filter(d=>d.batch===9),asset=src=>path.join(root,'public',src);
@@ -36,20 +36,21 @@ function render(project,images,scale=.4,studio=false){const canvas=createCanvas(
 function setAt(project,key,value){const parts=key.split('.');let target=project;for(const part of parts.slice(0,-1))target=target[part];target[parts.at(-1)]=value}
 function textRecords(project){const context=createCanvas(W,H).getContext('2d'),records=[],fill=context.fillText;context.fillText=function(value,x,y,...rest){const metric=context.measureText(String(value));records.push({text:String(value),box:[x-metric.actualBoundingBoxLeft,y-metric.actualBoundingBoxAscent,metric.actualBoundingBoxLeft+metric.actualBoundingBoxRight,metric.actualBoundingBoxAscent+metric.actualBoundingBoxDescent]});return fill.call(context,value,x,y,...rest)};drawExpansionTypography(context,project,{skipMasthead:true});return records}
 
-test('batch nine adds exactly ten unapproved drafts while preserving the157 selected prefix,78 prior drafts and79 prior compositions',()=>{
+test('batch nine preserves its157 selected prefix,78 prior drafts and79 compositions while activating only the actual captured picks',()=>{
  assert.equal(baseline.selectedCount,157);assert.equal(baseline.selectedPixels.length,157);assert.equal(baseline.expansions.length,78);
- assert.equal(selectedTemplates.length,166);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(expectedSelection.total,166);assert.equal(starters.length,166);
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),baseline.selectedRecordHash);
  assert.deepEqual(selectedTemplateKeys.slice(0,157),baseline.selectedPixels.map(row=>row.id));
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,index)=>'n'+(151+index)));assert.deepEqual(approvedIdsForBatch(7),[]);
- assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),[],'new drafts must not inherit an earlier approval');
+ assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(10),[],'new drafts must not inherit an earlier approval');
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(180+index)));
- for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),false);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),false)}
+ const picked=new Set(approvedIdsForBatch(9));
+ for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),picked.has(draft.id));assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),picked.has(draft.id))}
  for(const before of baseline.expansions){const current=expansionDrafts.find(d=>d.id===before.id);assert.ok(current);assert.equal(hash(JSON.stringify(canonical(current))),before.recordHash,before.id+' earlier draft record changed')}
  assert.equal(Object.keys(baseline.compositions).length,79);
  for(const [key,expected]of Object.entries(baseline.compositions)){assert.ok(expansionCompositions[key]);assert.equal(hash(JSON.stringify(expansionCompositions[key])),expected,key+' original composition changed')}
- assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(8));assert.equal(selectionSnapshot.reviewedExpansionBatches.includes(9),false);
- assert.deepEqual(selectionSnapshot.excluded.filter(row=>row.key.startsWith('expansion:')).map(row=>row.key),['expansion:n145','expansion:n179']);assert.equal(selectionSnapshot.excluded.some(row=>row.key==='expansion:n150'),false);
+ assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(8));assert.equal(selectionSnapshot.reviewedExpansionBatches.includes(9),true);
+ assert.deepEqual(selectionSnapshot.excluded.filter(row=>row.key.startsWith('expansion:')).map(row=>row.key),['expansion:n145','expansion:n179','expansion:n187']);assert.equal(selectionSnapshot.excluded.some(row=>row.key==='expansion:n150'),false);
 });
 
 test('the actual Batch8 export adds its nine exact reviewed seeds once and keeps rejected179 archived',async()=>{
@@ -57,7 +58,7 @@ test('the actual Batch8 export adds its nine exact reviewed seeds once and keeps
  assert.equal(batch8SelectionSession.existingSelected,157);assert.equal(batch8SelectionSession.expectedTotal,166);assert.deepEqual(batch8SelectionSession.expectedAddedIds,ids);
  assert.deepEqual(batch8Captures.map(capture=>[capture.batchNumber,capture.existingSelected,capture.kept.length,capture.finalized]),[[8,157,9,true]]);
  assert.deepEqual(batch8Captures[0].reviewedIds,Array.from({length:10},(_,index)=>'n'+(170+index)));assert.deepEqual(batch8Captures[0].kept.map(row=>row.id),ids);
- assert.deepEqual(selectedTemplateKeys.slice(157),keys);assert.equal(selectedTemplateKeys.includes('expansion:n179'),false);
+ assert.deepEqual(selectedTemplateKeys.slice(157,166),keys);assert.equal(selectedTemplateKeys.includes('expansion:n179'),false);
  for(const id of ids){const draft=expansionDrafts.find(row=>row.id===id),record=selectedTemplates.find(row=>row.id==='expansion:'+id),reviewed=applyCapturedWords(projectForExpansionDraft(draft),id,batch8Captures[0]),active=createProject(record.id);
   assert.equal(record.reviewStatus,'selected');assert.equal(record.sourceCollection,'expansion');assert.equal(record.sourceId,id);assert.equal(record.sourceNumber,Number(id.slice(1)));assert.equal(record.assets.person,draft.photo);
   assert.deepEqual(record.seedProject,reviewed,id+' approved seed differs from captured words and reviewed image');assert.deepEqual(active,reviewed);validateProject(active);assert.deepEqual(unpackProject(packProject(active)),reviewed);

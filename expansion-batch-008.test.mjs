@@ -14,7 +14,7 @@ import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public
 import {starters,createProject,validateProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
-import {approvedIdsForBatch,expectedSelection,batch8Captures} from './qa-fixtures/selection-contract.mjs';
+import {approvedIdsForBatch,expectedSelection,batch8Captures,batch9Captures} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const drafts=expansionDrafts.filter(d=>d.batch===8),asset=src=>path.join(root,'public',src);
@@ -40,7 +40,7 @@ test('batch eight preserves157 prior selected records,68 prior drafts and69 comp
  assert.equal(baseline.selectedCount,157);assert.equal(baseline.selectedPixels.length,157);assert.equal(baseline.expansions.length,68);
  assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,index)=>'n'+(151+index)));
- assert.deepEqual(approvedIdsForBatch(7),[]);assert.deepEqual(approvedIdsForBatch(8),batch8Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(9),[],'pending batches must not inherit an earlier approval');
+ assert.deepEqual(approvedIdsForBatch(7),[]);assert.deepEqual(approvedIdsForBatch(8),batch8Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(10),[],'pending batches must not inherit an earlier approval');
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),baseline.selectedRecordHash);
  assert.deepEqual(selectedTemplateKeys.slice(0,157),baseline.selectedPixels.map(row=>row.id));
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(170+index)));

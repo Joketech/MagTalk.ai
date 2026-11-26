@@ -12,7 +12,7 @@ import {paintCreative} from './public/render.mjs';
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {maskSourcesForProject} from './public/subject-masthead-layer.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
-import {expectedSelection,selectionSession,sessionCaptures,sessionAddedIds,sessionAddedKeys,batch5Approval,deriveSelectionContract,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
+import {expectedSelection,selectionSession,sessionCaptures,sessionAddedIds,sessionAddedKeys,batch5Approval,batch8SelectionSession,batch8Captures,deriveSelectionContract,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 const baseline=JSON.parse(await fs.readFile(new URL('./qa-fixtures/tidal-standing-before.json',import.meta.url),'utf8'));
@@ -38,7 +38,7 @@ test('one actual approval session adds exactly nineteen earlier-batch picks afte
  assert.deepEqual(selectionSession.pendingReviewIds,['n150']);
  assert.equal(selectionSnapshot.excluded.some(record=>record.key==='expansion:n150'),false,'the repaired unpicked cover remains reviewable');
  assert.deepEqual(historical.excludedExpansionIds,['n145']);assert.deepEqual(selectionSnapshot.excluded.filter(record=>record.key.startsWith('expansion:')).map(record=>record.key),expectedSelection.excludedExpansionIds.map(id=>'expansion:'+id));
- assert.equal(500-historical.total,343);assert.equal(expectedSelection.total,166);assert.equal(500-expectedSelection.total,334);
+ assert.equal(500-historical.total,343);const throughBatch8=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures},{...batch8SelectionSession,captures:batch8Captures}]);assert.equal(throughBatch8.total,166);assert.equal(500-throughBatch8.total,334);
 });
 
 test('independent batch exports share one captured base and repeated existing choices cannot inflate the collection',()=>{

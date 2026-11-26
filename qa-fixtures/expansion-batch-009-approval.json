@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "batch": "expansion-009",
+  "batchNumber": 9,
+  "existingSelected": 166,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n180",
+      "number": 180,
+      "name": "Leon Atelier"
+    },
+    {
+      "id": "n181",
+      "number": 181,
+      "name": "Ivory Stride"
+    },
+    {
+      "id": "n182",
+      "number": 182,
+      "name": "Sable Companion"
+    },
+    {
+      "id": "n183",
+      "number": 183,
+      "name": "Amethyst Familiar"
+    },
+    {
+      "id": "n184",
+      "number": 184,
+      "name": "Cognac Affinity"
+    },
+    {
+      "id": "n185",
+      "number": 185,
+      "name": "Aqua Lumen"
+    },
+    {
+      "id": "n186",
+      "number": 186,
+      "name": "Bloom Current"
+    },
+    {
+      "id": "n188",
+      "number": 188,
+      "name": "Emerald Geometry"
+    },
+    {
+      "id": "n189",
+      "number": 189,
+      "name": "Garnet Cadence"
+    }
+  ],
+  "words": {}
+}

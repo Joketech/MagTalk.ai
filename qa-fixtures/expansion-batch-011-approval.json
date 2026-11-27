@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "batch": "expansion-011",
+  "batchNumber": 11,
+  "existingSelected": 185,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n200",
+      "number": 200,
+      "name": "Citron Contrast"
+    },
+    {
+      "id": "n201",
+      "number": 201,
+      "name": "Mint Circuit"
+    },
+    {
+      "id": "n202",
+      "number": 202,
+      "name": "Woven Manifesto"
+    },
+    {
+      "id": "n203",
+      "number": 203,
+      "name": "Tangram Iris"
+    },
+    {
+      "id": "n204",
+      "number": 204,
+      "name": "Umber Orbit"
+    },
+    {
+      "id": "n205",
+      "number": 205,
+      "name": "Topaz Rhythm"
+    },
+    {
+      "id": "n206",
+      "number": 206,
+      "name": "Lime Velocity"
+    },
+    {
+      "id": "n207",
+      "number": 207,
+      "name": "Celadon Cipher"
+    },
+    {
+      "id": "n208",
+      "number": 208,
+      "name": "Pistachio Axis"
+    },
+    {
+      "id": "n209",
+      "number": 209,
+      "name": "Cobalt Counterpoint"
+    },
+    {
+      "id": "n210",
+      "number": 210,
+      "name": "Lilac Interlude"
+    },
+    {
+      "id": "n211",
+      "number": 211,
+      "name": "Cherry Crescendo"
+    },
+    {
+      "id": "n212",
+      "number": 212,
+      "name": "Amber Turn"
+    },
+    {
+      "id": "n213",
+      "number": 213,
+      "name": "Coral Composition"
+    },
+    {
+      "id": "n214",
+      "number": 214,
+      "name": "Ivory Frequency"
+    },
+    {
+      "id": "n215",
+      "number": 215,
+      "name": "Vermilion Loom"
+    },
+    {
+      "id": "n216",
+      "number": 216,
+      "name": "Teal Intarsia"
+    },
+    {
+      "id": "n217",
+      "number": 217,
+      "name": "Platinum Kinesis"
+    },
+    {
+      "id": "n218",
+      "number": 218,
+      "name": "Indigo Lattice"
+    },
+    {
+      "id": "n219",
+      "number": 219,
+      "name": "Velvet Harmonic"
+    }
+  ],
+  "words": {}
+}

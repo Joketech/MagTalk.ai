@@ -2,7 +2,7 @@
   "version": 1,
   "createdAt": "2026-11-24",
   "batch": 1,
-  "status": "185 selected designs; Batch7, Batch11 and the revised Tidal Eclat remain available for review",
+  "status": "205 selected designs; Batch7 and revised Tidal Eclat remain available for review",
   "images": [
     {
       "id": "n102",
@@ -3711,6 +3711,34 @@
       ],
       "choiceSha256": "e135f6fd6c18fb129bc7c1e598996dfc4d9c605750f677335be37b79265d2cf6",
       "preservedEarlierSelections": 175
+    },
+    {
+      "batch": 11,
+      "date": "2026-11-27",
+      "ids": [
+        "n200",
+        "n201",
+        "n202",
+        "n203",
+        "n204",
+        "n205",
+        "n206",
+        "n207",
+        "n208",
+        "n209",
+        "n210",
+        "n211",
+        "n212",
+        "n213",
+        "n214",
+        "n215",
+        "n216",
+        "n217",
+        "n218",
+        "n219"
+      ],
+      "choiceSha256": "f5e97ba7b31a752fee4f958e7b799cc82fe3d94764b2b3307a929f7ba0ce23cf",
+      "preservedEarlierSelections": 185
     }
   ]
 }

@@ -13,7 +13,7 @@ import {paintCreative} from './public/render.mjs';
 import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {maskSourcesForProject} from './public/subject-masthead-layer.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
-import {expectedSelection,approvedIdsForBatch,selectionSession,sessionCaptures,batch5Approval,batch8SelectionSession,batch8Captures,batch9SelectionSession,batch9Captures,deriveSelectionContract,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
+import {expectedSelection,approvedIdsForBatch,selectionSession,sessionCaptures,batch5Approval,batch8SelectionSession,batch8Captures,batch9SelectionSession,batch9Captures,batch11Captures,deriveSelectionContract,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350,asset=src=>path.join(root,'public',src);
 const readJson=async url=>JSON.parse((await fs.readFile(url,'utf8')).replace(/^\uFEFF/,''));
@@ -33,7 +33,7 @@ test('the actual Batch9 export promotes exactly nine chosen covers after the imm
  assert.equal(rawApproval.batchNumber,9);assert.equal(rawApproval.existingSelected,166);assert.equal(rawApproval.goal,500);assert.deepEqual(rawApproval.kept.map(row=>row.id),chosenIds);
  assert.deepEqual(batch9Captures.map(capture=>[capture.batchNumber,capture.existingSelected,capture.kept.length,capture.finalized]),[[9,166,9,true]]);
  assert.deepEqual(batch9Captures[0].reviewedIds,reviewedIds);assert.deepEqual(batch9Captures[0].words,rawApproval.words);assert.deepEqual(batch9Captures[0].kept,rawApproval.kept);
- assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),chosenIds);assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),[]);
+ assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),chosenIds);assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),[]);
  assert.equal(expectedSelection.current,54);assert.equal(expectedSelection.previous,47);const throughBatch9=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures},{...batch8SelectionSession,captures:batch8Captures},{...batch9SelectionSession,captures:batch9Captures}]);assert.equal(throughBatch9.total,175);assert.equal(throughBatch9.expansion,74);assert.equal(500-throughBatch9.total,325);
  assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(selectionSnapshot.expansion,expectedSelection.expansion);
  assert.deepEqual(selectedTemplateKeys.slice(0,166),before.selectedPixels.map(row=>row.id));assert.equal(prefixHash(),before.selectedRecordHash);assert.deepEqual(selectedTemplateKeys.slice(166,175),chosenKeys);assert.deepEqual(starters.map(row=>row.id),selectedTemplateKeys);

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "existingSelected": 185,
+  "capturedAt": "2026-11-27",
+  "captures": [
+    {
+      "batchNumber": 11,
+      "file": "expansion-batch-011-approval.json",
+      "finalized": true,
+      "reviewedIds": [
+        "n200",
+        "n201",
+        "n202",
+        "n203",
+        "n204",
+        "n205",
+        "n206",
+        "n207",
+        "n208",
+        "n209",
+        "n210",
+        "n211",
+        "n212",
+        "n213",
+        "n214",
+        "n215",
+        "n216",
+        "n217",
+        "n218",
+        "n219"
+      ]
+    }
+  ],
+  "expectedAddedIds": [
+    "n200",
+    "n201",
+    "n202",
+    "n203",
+    "n204",
+    "n205",
+    "n206",
+    "n207",
+    "n208",
+    "n209",
+    "n210",
+    "n211",
+    "n212",
+    "n213",
+    "n214",
+    "n215",
+    "n216",
+    "n217",
+    "n218",
+    "n219"
+  ],
+  "expectedTotal": 205,
+  "request": "The user confirmed \"all passed\" after New205 Topaz Rhythm and New219 Velvet Harmonic leg/pose corrections. The actual browser export contains all twenty current covers, New200–219. Preserve the original185 and all artwork, choices and word edits."
+}

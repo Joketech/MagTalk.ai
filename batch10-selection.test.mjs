@@ -37,9 +37,10 @@ test('actual Batch10 export approves exactly all ten current covers and derives1
  assert.deepEqual(contract.batch10Captures.map(c=>[c.batchNumber,c.existingSelected,c.kept.length,c.finalized]),[[10,175,10,true]]);
  assert.deepEqual(contract.batch10Captures[0].kept,rawApproval.kept);assert.deepEqual(contract.batch10Captures[0].words,rawApproval.words);assert.deepEqual(contract.batch10Captures[0].reviewedIds,chosenIds);
  assert.deepEqual(contract.approvedIdsForBatch(10),chosenIds);
- assert.equal(contract.expectedSelection.total,185);assert.equal(contract.expectedSelection.current,54);assert.equal(contract.expectedSelection.previous,47);assert.equal(contract.expectedSelection.expansion,84);assert.equal(500-contract.expectedSelection.total,315);
- assert.equal(selectedTemplates.length,185);assert.equal(starters.length,185);assert.equal(selectionSnapshot.total,185);assert.equal(selectionSnapshot.expansion,84);assert.equal(new Set(selectedTemplateKeys).size,185);
- assert.deepEqual(selectedTemplateKeys.slice(175),chosenKeys);assert.deepEqual(starters.map(r=>r.id),selectedTemplateKeys);assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,[4,5,8,9,10]);
+ const throughBatch10=contract.deriveSelectionContract([contract.batch5Approval],[{...contract.selectionSession,captures:contract.sessionCaptures},{...contract.batch8SelectionSession,captures:contract.batch8Captures},{...contract.batch9SelectionSession,captures:contract.batch9Captures},{...contract.batch10SelectionSession,captures:contract.batch10Captures}]);
+ assert.equal(throughBatch10.total,185);assert.equal(throughBatch10.current,54);assert.equal(throughBatch10.previous,47);assert.equal(throughBatch10.expansion,84);assert.equal(500-throughBatch10.total,315);assert.deepEqual(throughBatch10.reviewedExpansionBatches,[4,5,8,9,10]);
+ assert.equal(selectedTemplates.length,contract.expectedSelection.total);assert.equal(starters.length,contract.expectedSelection.total);assert.equal(selectionSnapshot.total,contract.expectedSelection.total);assert.equal(selectionSnapshot.expansion,contract.expectedSelection.expansion);assert.equal(new Set(selectedTemplateKeys).size,contract.expectedSelection.total);
+ assert.deepEqual(selectedTemplateKeys.slice(175,185),chosenKeys);assert.deepEqual(starters.map(r=>r.id),selectedTemplateKeys);assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,contract.expectedSelection.reviewedExpansionBatches);
  assert.equal(selectedTemplateKeys.includes('expansion:n150'),false);assert.equal(selectionSnapshot.excluded.some(r=>r.key==='expansion:n150'),false);
  assert.deepEqual(selectionSnapshot.excluded.filter(r=>r.key.startsWith('expansion:')).map(r=>r.key),['expansion:n145','expansion:n179','expansion:n187']);
 });

@@ -14,7 +14,7 @@ import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public
 import {starters,createProject,validateProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
-import {approvedIdsForBatch,expectedSelection,batch8Captures,batch8SelectionSession,batch9Captures,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
+import {approvedIdsForBatch,expectedSelection,batch8Captures,batch8SelectionSession,batch9Captures,batch11Captures,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const drafts=expansionDrafts.filter(d=>d.batch===9),asset=src=>path.join(root,'public',src);
@@ -43,7 +43,7 @@ test('batch nine preserves its157 selected prefix,78 prior drafts and79 composit
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),baseline.selectedRecordHash);
  assert.deepEqual(selectedTemplateKeys.slice(0,157),baseline.selectedPixels.map(row=>row.id));
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,index)=>'n'+(151+index)));assert.deepEqual(approvedIdsForBatch(7),[]);
- assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),[],'new drafts must not inherit an earlier approval');
+ assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),[],'new drafts must not inherit an earlier approval');
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(180+index)));
  const picked=new Set(approvedIdsForBatch(9));
  for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),picked.has(draft.id));assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),picked.has(draft.id))}

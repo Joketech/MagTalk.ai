@@ -14,7 +14,7 @@ import {selectedTemplates,selectedTemplateKeys,selectionSnapshot} from './public
 import {starters,createProject,validateProject} from './public/model.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {sampleDimensions} from './public/catalogue.mjs';
-import {approvedIdsForBatch,expectedSelection,batch9Captures} from './qa-fixtures/selection-contract.mjs';
+import {approvedIdsForBatch,expectedSelection,batch9Captures,batch11Captures} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url)),W=1080,H=1350;
 const drafts=expansionDrafts.filter(d=>d.batch===10),asset=src=>path.join(root,'public',src);
@@ -46,7 +46,7 @@ test('batch ten preserves all175 prior selected records,88 earlier drafts and89 
  assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));
  assert.deepEqual(approvedIdsForBatch(9),['n180','n181','n182','n183','n184','n185','n186','n188','n189']);
  assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));
- assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),[],'pending new drafts must not inherit an earlier approval');
+ assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),[],'pending new drafts must not inherit an earlier approval');
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(190+index)));
  for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),true);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),true)}
  assert.ok(expansionDrafts.length>=98);assert.ok(expansionDrafts.slice(98).every(d=>d.batch>10),'later drafts must append after the preserved first98');

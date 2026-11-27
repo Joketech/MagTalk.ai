@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "batchNumber": 9,
+  "records": {
+    "n180": {
+      "id": "n180",
+      "conceptName": "Plum Sovereign",
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a5-49df-7e30-9e62-4705ba2aa2a7/exec-81d81e79-a889-4040-938a-7d8c45af5476.png",
+      "src": "/assets/expansion/n180-v1.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original ultra-luxury high-fashion magazine cover photograph, full-bleed portrait 4:5, NO typography.\nAn independently conceived couture portrait of a beautiful fictional young adult Black MAN age28 with deep espresso skin, a distinct broad angular jaw, strong cheekbones, expressive dark-brown eyes, full elegant lips and polished short natural sculpted hair. Both eyes and the entire speaking mouth face directly into the camera, charismatic assured expression. No likeness to a real person.\nHe wears striking fully lined opaque midnight-plum sculptural couture: richly textured raised jacquard long jacket with a sweeping asymmetric shoulder and precise black velvet lapel, sophisticated tailored wide trousers, exquisite carved silver and dark garnet necklace, a broad silver cuff and bold rings. Costly dimensional textile detail and polished editorial grooming. No hat, crown, scarf, headwrap or glasses.\nOriginal physical set: a dramatic aubergine-lacquer architectural salon with offset vertical panels, a thick irregular honed-charcoal stone seat, and an amber sidelight cutting through violet haze; floor is dark polished slate with a soft reflection. Modern theatrical luxury, no palace or repeated gold roof. A calm anatomically sound adult male LION with a natural dark mane rests on the floor BESIDE the seat on the model's right, its head and paws visible, distinct from human limbs. The model is the dominant foreground subject, the lion is a dignified companion without touching his face.\nFull supported seated fashion pose, complete crown, BOTH whole shoes and both complete hands inside the photograph. Lean subtly forward from seated hips while keeping torso upright and supported over the stone seat, legs normally aligned, one boot half a step forward and both soles firmly grounded on the same floor. One forearm supported on his thigh, fingers relaxed and individually formed; opposite hand confidently rests on the seat edge. Controlled shoulder rhythm and deliberate fashion attitude, not passive sitting, no spread or tangled legs. Front face naturally high in frame with hair near upper edge; do not create empty title headroom or make the man tiny. Human occupies most of the frame's height and width. 70mm fashion photography, expensive crisp face light and sculptural side lighting, realistic anatomy and fur. No text, logos, publication marks, watermark, border, product, leashes across the person, aggressive animal or bodily distortion.",
+      "generator": "built-in image_gen",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        41.1,
+        5.8,
+        14,
+        12.7
+      ],
+      "visualCheck": {
+        "checked": true,
+        "note": "Fictional Black adult male, polished natural short hair, direct clear eyes and complete lips, striking plum jacquard/velvet couture and garnet/silver jewels. Supported seated torso, one forearm on thigh and one palm on stone seat; two complete boots firmly on the slate floor. Calm lion rests at his right with separate visible forepaws. Full figure fills frame; aubergine lacquer panels and amber side-light. No headwear, eyewear, marks or reference identity observed."
+      },
+      "priorComparison": "New men's seated couture/lion tableau with original plum texture, irregular charcoal stone seat and aubergine panel depth, independent from prior female seated and runway sources.",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2521036,
+      "sha256": "567b69157a0332f117631e7650eec412b09076e62836571910d26a9bbaad86f4"
+    },
+    "n181": {
+      "id": "n181",
+      "conceptName": "Dune Cadence",
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a5-49df-7e30-9e62-4705ba2aa2a7/exec-cb98382a-9a8b-4ef4-8a2a-8a24cebe9c09.png",
+      "src": "/assets/expansion/n181-v1.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original expensive menswear couture magazine cover photograph, full-bleed vertical portrait4:5, NO text.\nA wholly new beautiful fictional adult Arab/Mediterranean MAN aged27, warm olive skin, distinctive long oval face, aquiline refined nose, hazel eyes, defined expressive brows, full relaxed lips, thick glossy dark swept-back wavy hair with uncovered forehead, immaculate grooming and subtle refined facial stubble. Clear direct eyes and entire speaking mouth turned front toward the camera.\nOriginal contemporary high-fashion clothing: fully opaque precisely tailored ivory double-breasted couture jacket with a wide sharply sculpted lapel and diagonal ink-black pleated silk sash integrated into the waist (not a scarf), fluid ink-black trousers with ivory piping, polished black square-toe boots. Sculptural oxidized-silver brooch, bold silver ring and cuff. Fashion swagger with exceptional tailoring, no ordinary business suit.\nPhysical set: an original monumental outdoor editorial courtyard of warm ribbed travertine screens with a long diagonal shadow and a tall weathered charcoal sloping slab, crisp pale stone floor, clear late-afternoon light. No gold ceiling, no palace. A calm anatomically sound ZEBRA walks on a separate parallel path slightly behind and beside him at picture-right, head turned in profile, crisp natural stripes, all four legs anatomically distinct with hooves contacting the ground. The zebra does not obstruct his body or face and is secondary to the large human.\nComplete prominent full figure from intact crown to BOTH complete shoes. A purposeful controlled catwalk motion TOWARD camera: the leading leg carries weight through its flat sole and the trailing toes contact the same floor; legs follow normal close parallel walking paths, no crossing, backward joint, floating feet or wide scissors. Upright balanced torso, one hand deliberately touching the low jacket hem, opposite complete hand naturally low with a small elegant arm swing. Head confidently turned front, eyes to lens. 65mm fashion photography from a subtle low camera height; frame him large, occupying nearly full height with hair naturally near the top. No reserved masthead headroom, no miniature model. Garment and zebra remain separate. Expensive light, refined textured physical depth, clear visible hands and natural fingers. No reference-person likeness, text, logos, magazine mark, watermark, glasses, hat, crown, headwrap, scarf, phone, other humans, extra animal, leash, cropped hands or feet.",
+      "generator": "built-in image_gen",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        39.6,
+        3.5,
+        11.2,
+        10
+      ],
+      "visualCheck": {
+        "checked": true,
+        "note": "Distinct fictional Arab/Mediterranean adult male with swept dark waves, direct clear eyes/full lips, sculptural ivory tailored jacket with integrated diagonal black pleated waist and silver brooch/cuff/ring. Purposeful front walking step, leading sole planted, trailing foot low with natural weight transfer; both whole boots and low complete hands present. Zebra separated behind at right, four distinct leg/hoof paths visible. Travertine screens, weathered charcoal slab and afternoon light. No headwear/eyewear/text/marks."
+      },
+      "priorComparison": "Original men's ivory/black forward couture walk and separate zebra path, warm ribbed stone courtyard; distinct from earlier silver runway, female catwalk and palace sets.",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2996864,
+      "sha256": "c84483b6da54b83d3e8d84f13850a9c78ded0558fea04bac51140f84ced63970"
+    },
+    "n182": {
+      "id": "n182",
+      "conceptName": "Teal Accord",
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a5-49df-7e30-9e62-4705ba2aa2a7/exec-78c32b73-024e-4449-a0b9-38e5fc3cf23c.png",
+      "src": "/assets/expansion/n182-v1.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original premium high-fashion menswear magazine cover photograph, full-bleed portrait4:5, no typography.\nA new exceptionally beautiful fictional East Asian adult MAN aged26 with porcelain-warm skin, a distinct softly square face, sharp expressive brows, dark almond eyes, full poised lips, polished side-parted jet-black hair with one loose sculpted wave and uncovered forehead. Smooth editorial grooming, face turned directly to camera with BOTH eyes and entire speaking lips clear, magnetic confident expression. No recognizable real person.\nHe wears independently designed fully opaque petrol-teal moire couture: sculptural cropped evening jacket with exaggerated crisp curved lapels and a hand-embroidered silver cord edge, matching tailored trousers, a matte black silk undershirt; bold platinum chain, chunky sculptural silver rings and a striking cuff. Rich subtle moire and impeccable fabric construction. No robe, scarf, eyewear or headwear.\nIntentional elegant MEDIUM seated portrait from the complete crown to upper-thigh frame edge, with the body and trousers continuing naturally out of the bottom, no floating half-body. Model fills the foreground and nearly entire frame height. Supported on an original low saddle-shaped pewter leather bench in a richly lit physical set of midnight-blue acoustic pleated wall panels and a large angled brushed-silver disc at the rear, layered cool reflected light and a warm beauty key. Modern expensive editorial depth, no gold palace or plain paper.\nPurposeful poised body three-quarter, shoulder angle controlled, weight balanced on the bench, head facing lens. One complete forearm resting on his thigh and hand gesturing very subtly at a ring below waist; opposite hand relaxed flat on the bench for support. All visible hands entirely present and anatomically sound. A calm elegant adult blue-gray GREAT DANE stands on the floor beside the bench at picture-left, its regal large head, neck and upper body in the medium composition, ears natural, muzzle clear, never covering the human face or hands. The dog is a secondary companion and the human remains visually dominant. Natural animal anatomy, no leash. Professional 85mm fashion camera, defined realistic skin and exquisite textile, no empty title headroom; hair will naturally overlap a later masthead. No text, logos, publication marks, border, watermark, real-person likeness, product, hat, crown, scarf, headwrap, sunglasses or eyeglasses.",
+      "generator": "built-in image_gen",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        39.2,
+        7.8,
+        21,
+        18
+      ],
+      "visualCheck": {
+        "checked": true,
+        "note": "Fictional East Asian adult male with sculpted uncovered black waves and distinct softly square face; full direct eyes and speaking mouth visible. Teal moire/silver-edge opaque couture with platinum chain, cuff and rings. Intentional seated medium composition, lower trousers continue naturally through cover edge; complete low thigh hand and opposite bench-supporting palm. Calm natural-eared blue-gray Great Dane beside model at left; midnight pleated panels and brushed-silver disc physical set. No face props, headwear, eyewear, text or marks observed."
+      },
+      "priorComparison": "New men's dominant medium seated portrait, teal moire construction and silver disc/blue acoustic depth with Great Dane at left; not a recolor of earlier full seated sources.",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2557283,
+      "sha256": "28b0dc2d4615e1d3627b60e9bc45f0dfc5cb11e42ab8507ae15a532ebac0d3b7"
+    },
+    "n183": {
+      "id": "n183",
+      "conceptName": "Amethyst Companion",
+      "batch": 9,
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a7-13e6-76d3-949e-2a5745e27aa2/exec-e49e73d8-7fe1-469b-b743-217eef8c054d.png",
+      "src": "/assets/expansion/n183-v1.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely expensive high-fashion magazine cover photograph, full-bleed vertical 4:5, PHOTOGRAPH ONLY without typography.\nSubject: one entirely fictional exceptionally beautiful young adult North African woman, age27, warm olive skin, distinctive broad softly rounded cheekbones and tapered chin, wide dark eyes and full defined lips, uncovered glossy dark-auburn sculpted bob with glamorous volume. Polished editorial makeup and natural luminous skin. Original extravagant amethyst-and-diamond earrings and a substantial matching cuff. Direct near-frontal camera gaze, both eyes and the complete speaking mouth entirely visible.\nCouture and physical set: a fully lined opaque midnight-violet sculptural velvet couture jacket over an intricately jeweled opaque fitted bodice, original faceted tailoring and opulent textile detail. Deep plum lacquer and brushed pewter curved physical panels create rich depth, controlled violet grazing light and a bright polished beauty key. No gold palace, roof, office or blank void.\nCompanion and pose: one adorable real-looking cream-and-gray longhaired cat, calm and anatomically coherent, sits on a low violet velvet plinth beside her waist, comfortably below the human collarbone and never near her face. Cat head, both forepaws and natural resting body visible; tail gently curled on the plinth. This is a glamorous editorial fashion composition, not a pet product ad. The model has a purposeful gentle three-quarter shoulder angle with frontal head. One complete hand rests lightly at the cat's upper back, the other complete hand confidently rests low at her tailored waist. Natural relaxed fingers, believable physical support, no hands across face. Human remains the large dominant camera-facing speaker; cat is a charming secondary companion.\nFraming: intentional prominent medium crown-to-upper-thigh portrait continuing through the lower edge, both complete hands and the cat inside frame. Complete hair crown naturally near the top edge, no artificial masthead headroom, no shrinking or moving the human down for a later headline. Full-bleed photographic background.\nConstraints: completely new fictional adult identity and independently conceived styling/set. No reference face or publication recreation. No eyewear, glasses, sunglasses, headwrap, scarf, gele, hat or crown. No lip props, facial obstructions, text, marks, brands, lettering, watermark, border, extra people, extra animals, extra limbs or cropped mid-hand.",
+      "generator": "built-in image_gen",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        43.8,
+        5.4,
+        18.6,
+        21
+      ],
+      "visualCheck": {
+        "checked": true,
+        "note": "Prominent intentional medium portrait of fictional young adult North African woman with auburn sculpted bob, clear near-frontal eyes and complete speaking mouth. Rich violet velvet architectural tailoring and lavish amethyst jewellery over a fully lined opaque jewelled bodice. Both whole hands visible, one lightly at the calm cat back and one purposeful waist hand. Adorable cream-gray cat below collarbone on velvet plinth with both whole forepaws and coherent resting body. Plum lacquer/pewter curves with fashion light, no headwear or eyewear. Human dominant; coat/body continue naturally through lower edge."
+      },
+      "priorComparison": "Auburn/violet jewelled medium portrait with a cat and pewter/plum curves, distinct from cognac full seated male/dog scene and frontal water-caustic beauty.",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2571181,
+      "sha256": "aa899f44ccea321c0144b4876649c2a94c1064d049c48153b3337d8980842108"
+    },
+    "n184": {
+      "id": "n184",
+      "conceptName": "Cognac Affinity",
+      "batch": 9,
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a7-13e6-76d3-949e-2a5745e27aa2/exec-c76f4b85-69a9-45fb-8585-4781d45360d1.png",
+      "src": "/assets/expansion/n184-v1.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original expensive men's high-fashion magazine cover PHOTOGRAPH ONLY, full-bleed portrait 4:5, no typography.\nSubject: a NEW entirely fictional exceptionally attractive young adult South Asian man age28, medium warm-brown skin, distinctive broad angular jaw and prominent high cheeks, wide attentive dark eyes, strong slightly broad straight nose, sculpted full lips, clean-shaven and handsome. Uncovered short sculpted black curls with polished editorial finish. Direct frontal camera gaze, both eyes and the entire speaking mouth completely clear. Bold independently designed brushed bronze cuffs, large citrine brooch and sculptural gold rings; no brand motif.\nCouture: sharply structured original long camel/cognac couture coat with architectural lapels and beautiful folded shoulders, warm ivory opaque silk shirt, dramatic high-waist burgundy silk tailored trousers. Sophisticated fashion-week styling and an expensive editorial attitude, never office, wedding groom or corporate headshot. Dark oxblood refined couture ankle boots, both complete boots visible.\nPhysical scene: a large original curved warm-stone bench supports the seated model. Tangible amber glass abstract sculptures and raspberry textured plaster panels create layered dimensional richness with precise warm grazing light and polished beauty lighting. No teal fabric, no teal/blue glass or pleats, no gold palace, roof, throne, office or blank studio.\nCompanion: exactly one adorable fluffy small white Bichon dog sitting naturally beside the bench at the model's side, low and away from his face. Its whole head and coherent body with two complete front paws visible, hindquarters naturally supported, calm lovable expression. One dog and one human only, both physically separate. A fashion editorial with a companion, not a pet advertisement.\nPose and framing: COMPLETE prominent full-height supported seated male figure from entire curl crown to BOTH WHOLE BOOTS, with both complete hands entirely inside frame and a little visible floor beneath the boots. Natural confident posture and charismatic gentle torso angle with head frontal. Pelvis firmly supported by bench, torso upright over it, both normal knees close on their own sides and ankles coherent. Both boots grounded, one a modest few centimetres ahead without crossing or splaying the legs. One whole palm rests firmly and deliberately on the bench, other whole hand purposefully attends low to the coat lapel at waist, hands relaxed and plausible. Model dominates the frame and fills most of its height, crown naturally close to top edge; do not shrink or move him down to create title headroom. Both complete boot soles, hands and fingertips retained. No awkward leg pose or falling torso.\nConstraints: independently conceived new identity, set and couture. NO lettering, logos, publication names, brands, watermark, border, glasses, sunglasses, hats, crowns, scarf, headwrap or gele. No hands, dog or hair over eyes/lips, no lip props, products, devices, extra limbs, fused fingers, cut-off boots or floating feet.",
+      "generator": "built-in image_gen",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        47.5,
+        4.8,
+        13.6,
+        12.5
+      ],
+      "visualCheck": {
+        "checked": true,
+        "note": "Final fresh source replacing the rejected provisional teal portrait. New clean-shaven fictional South Asian adult man with short black curls, direct frontal eyes and clear full speaking mouth. Cognac sculptural longcoat, ivory silk shirt, burgundy high-waist trousers, citrine brooch and bold metal cuffs. Full supported seated figure on curved warm-stone bench, both complete hands and two whole grounded oxblood boots with normal knee/ankle alignment. Small fluffy white dog on floor low left with coherent supported body and complete visible front paws. Amber glass and raspberry plaster provide rich physical set depth, no palace or repeated teal scene. Visible support/contact and joints are plausible; fabric conceals some knee structure."
+      },
+      "priorComparison": "Full seated warm camel/burgundy male couture with complete boots, floor-level fluffy dog and amber/raspberry architecture; differs in framing, material, pose, facial presentation and palette from n182 teal medium portrait.",
+      "rejectedDraft": {
+        "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a7-13e6-76d3-949e-2a5745e27aa2/exec-2cb8b311-f817-41f6-819c-fe09539dcff7.png",
+        "workSource": "work/design-goal/batch-009/n184-rejected-teal-source.png",
+        "sha256": "0780015bd75ffc77e155c87751970ad61055993ed1cebaa6be6a4b1abbc85dce",
+        "prompt": "Use case: photorealistic-natural.\nAsset type: original expensive high-fashion men's editorial magazine photograph, vertical full-bleed 4:5, PHOTOGRAPH ONLY without lettering.\nSubject: exactly one entirely fictional exceptionally attractive young adult South Asian man, age29, warm medium-brown skin, distinctive long oval face and strong cheekbones, straight elegant nose, dark expressive eyes, defined full speaking lips, uncovered thick black waves swept into a polished short style, refined short neatly trimmed beard that does not obscure lips. Clear direct frontal camera gaze with both eyes and full mouth unobstructed. Subtle polished skin, original bold silver-and-emerald sculptural neckpiece and cuffs/rings.\nCouture: an original deep teal silk-and-velvet architectural tailored suit with strong sculpted shoulders and sophisticated fitted silhouette, luxurious opaque layered fabrics over a dark high-neck silk shirt. Expensive forward fashion, not office, groom or corporate headshot styling. No visible brand motif.\nSet and companion: rich physical layered charcoal travertine curves and translucent teal blown-glass forms, directional fashion light and dimensional jewel-toned shadows, no palace or gold ceiling. A sculptural dark stone seat firmly supports the model. One adorable fluffy cream Pomeranian dog sits naturally on an adjacent low upholstered extension, below the model's chest. Dog's entire head, supported fluffy body and two front paws visible, hind paws naturally tucked in a seated pose; animal anatomy coherent and separate from the human.\nPose and framing: charismatic supported seated MEDIUM portrait from complete hair crown to upper-thigh edge, body continues naturally through bottom. Tall supported pelvis/torso, gentle shoulder angle with frontal speaking face, self-assured magnetic expression. One whole hand rests deliberately on the stone chair arm, other whole hand rests lightly beside the dog's shoulder on the low seat. Both complete hands and all visible fingers inside frame, relaxed plausible anatomy. Dog's face remains below and beside the human, never in front of his mouth or eyes. Human dominates the full-bleed page, no small distant portrait. Crown close to the upper image edge, no artificial title band or oversized empty headroom.\nConstraints: one new fictional adult man, one dog, independent scene/styling, not a replica of an existing cover. No text, publication marks, brands, logos, watermark, border, glasses, sunglasses, hats, crowns, scarf, headwrap, gele, products or office devices. No facial obstruction, extra hands/legs or cut-off fingertips.",
+        "reason": "Teal medium seated male plus dog was judged too close in family to concurrent n182; replaced before integration with a full-height cognac/burgundy composition."
+      },
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2886291,
+      "sha256": "866a256c4b03519a544f3867330d5e2daba81fb672db5ae768b173a06368f08c"
+    },
+    "n185": {
+      "id": "n185",
+      "conceptName": "Aqua Reverie",
+      "batch": 9,
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a7-13e6-76d3-949e-2a5745e27aa2/exec-6084ae24-d9ce-4ac0-97f1-8859729f4bbb.png",
+      "src": "/assets/expansion/n185-v1.png",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely luxurious high-fashion WATER-CAUSTIC beauty cover photograph, full-bleed portrait 4:5, PHOTOGRAPH ONLY no text or graphics.\nSubject: one entirely fictional beautiful young adult Black woman age27, deep warm sepia skin, distinctive broad high cheekbones and strong gently tapered jaw, wide dark attentive eyes, full sculpted lips and short polished natural black curls shaped into an uncovered glamorous halo. Complete hair crown visible, refined luminous editorial makeup, healthy natural skin texture. Lavish original aquamarine-and-platinum collar and bold sculptural matching drop earrings.\nCouture/scene: fully lined OPAQUE pale champagne couture bodice with dimensional sculpted silk folds, visible clearly above a low reflective water surface. Rich physical deep-green and aqua curved glass forms recede into a dimensional lagoon-like couture set, polished dark stone and beautiful aqua reflections. Expensive controlled beauty lighting with precise moving-water caustic light patterns reflected across skin and fabric; visible texture and realistic depth. No plain cyan studio, gold roof, palace, boat, animal or reference-copy construction.\nSpeaking-face safety: all of her actual face, chin, jaw and neck are ABOVE the water. The waterline is safely BELOW her upper chest/bodice, well below the jaw and speaking mouth. Only LIGHT reflections play across her face; no actual water, hair, hands, bubbles or jewellery covers either eye or any part of the lips. Her face is fully frontal to camera and both eyes look directly at the lens. The beauty portrait must be suitable for maintaining direct-to-camera speech.\nPose/framing: a dominant intentional beauty/medium-close portrait from her complete curl crown to the upper bodice and low waterline, body naturally continuing through the lower cover edge. Gentle confident shoulder angle with steady upright supported neck and frontal head, regal but contemporary fashion attitude. Hands comfortably outside this intentional chest crop, no raised gestures. The entire crown sits naturally near the upper edge; do not shrink the person or reserve artificial masthead headroom. Human face and couture are the main visual, not a distant small person in water.\nConstraints: original fictional adult identity, independent editorial scene and original jewellery/couture. No text, logos, publication marks, branding, watermark, border, sunglasses, glasses, hat, crown, scarf, headwrap or gele. No hand/prop across face, no lip props, no actual face submersion, no underwater mouth, no extra people or malformed anatomy.\nCritical natural framing: preserve the ENTIRE OUTER OUTLINE of her short curly halo, including every main top curl mass, with only a tiny natural 10-to-20-pixel photographic breathing margin above it. Do not crop the main curl crown on the image boundary. Keep her face large and dominant and keep the waterline very low below the opaque bodice; this is natural beauty-camera framing, not reserved space for a headline. Never make her distant or small.",
+      "generator": "built-in image_gen",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        32.9,
+        14.7,
+        34.7,
+        34.5
+      ],
+      "visualCheck": {
+        "checked": true,
+        "note": "Dominant intentional beauty/medium-close portrait of fictional young adult Black woman with broad sculpted cheeks, clear frontal eyes and entire speaking lips. Uncovered short glossy curl halo and lavish original aquamarine/platinum earrings and collar. Fully lined opaque champagne folded bodice plainly visible. Actual face, chin and neck are above water; low waterline is near the lower cover edge below bodice. Reflected water-caustic LIGHT patterns illuminate skin and fabric without actual face submersion. Dimensional aqua/deep-green glass and dark stone set, no glasses/headcover/lip props. Hands intentionally outside this chest crop; no floating half body."
+      },
+      "priorComparison": "Large frontal uncovered natural-curl beauty framing with low waterline, pale sculptural opaque bodice and aquamarine jewels, distinct from both companion fashion portraits.",
+      "rejectedDraft": {
+        "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a7-13e6-76d3-949e-2a5745e27aa2/exec-30f5d1df-f34a-441a-8be1-9d026a114c11.png",
+        "prompt": "Use case: photorealistic-natural.\nAsset type: original extremely luxurious high-fashion WATER-CAUSTIC beauty cover photograph, full-bleed portrait 4:5, PHOTOGRAPH ONLY no text or graphics.\nSubject: one entirely fictional beautiful young adult Black woman age27, deep warm sepia skin, distinctive broad high cheekbones and strong gently tapered jaw, wide dark attentive eyes, full sculpted lips and short polished natural black curls shaped into an uncovered glamorous halo. Complete hair crown visible, refined luminous editorial makeup, healthy natural skin texture. Lavish original aquamarine-and-platinum collar and bold sculptural matching drop earrings.\nCouture/scene: fully lined OPAQUE pale champagne couture bodice with dimensional sculpted silk folds, visible clearly above a low reflective water surface. Rich physical deep-green and aqua curved glass forms recede into a dimensional lagoon-like couture set, polished dark stone and beautiful aqua reflections. Expensive controlled beauty lighting with precise moving-water caustic light patterns reflected across skin and fabric; visible texture and realistic depth. No plain cyan studio, gold roof, palace, boat, animal or reference-copy construction.\nSpeaking-face safety: all of her actual face, chin, jaw and neck are ABOVE the water. The waterline is safely BELOW her upper chest/bodice, well below the jaw and speaking mouth. Only LIGHT reflections play across her face; no actual water, hair, hands, bubbles or jewellery covers either eye or any part of the lips. Her face is fully frontal to camera and both eyes look directly at the lens. The beauty portrait must be suitable for maintaining direct-to-camera speech.\nPose/framing: a dominant intentional beauty/medium-close portrait from her complete curl crown to the upper bodice and low waterline, body naturally continuing through the lower cover edge. Gentle confident shoulder angle with steady upright supported neck and frontal head, regal but contemporary fashion attitude. Hands comfortably outside this intentional chest crop, no raised gestures. The entire crown sits naturally near the upper edge; do not shrink the person or reserve artificial masthead headroom. Human face and couture are the main visual, not a distant small person in water.\nConstraints: original fictional adult identity, independent editorial scene and original jewellery/couture. No text, logos, publication marks, branding, watermark, border, sunglasses, glasses, hat, crown, scarf, headwrap or gele. No hand/prop across face, no lip props, no actual face submersion, no underwater mouth, no extra people or malformed anatomy.",
+        "reason": "Initial crop met the upper curl mass boundary; final independent generation retains a more complete halo outline near top without artificial title headroom."
+      },
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2710486,
+      "sha256": "e1dd7f583d5502971c964e669f6947f7fec84f3abc3aa04853f6843a470dced2"
+    },
+    "n186": {
+      "id": "n186",
+      "conceptName": "Bloom Current",
+      "batch": 9,
+      "generator": "built-in image_gen",
+      "src": "/assets/expansion/n186-v1.png",
+      "prompt": "Use case: photorealistic-natural. An entirely original expensive high-fashion magazine cover photograph, full-bleed portrait4:5, PHOTOGRAPH ONLY with no lettering. One fictional beautiful East Asian adult woman age27, warm ivory skin, distinctive heart-shaped face with wide-set dark almond eyes, delicate straight nose and clearly defined softly full lips, short sculpted wet black waves swept entirely clear of her face, uncovered hair. Luxurious polished makeup, bold pink-tourmaline and silver sculptural earrings and cuff. Richly styled fully opaque floral-embroidered couture bodice with architectural soft coral and pale-mauve petal-shaped shoulder volume, no transparent skin exposure. Intentional dominant beauty/medium portrait from complete crown to waist, in an original shallow reflective floral-water fashion set. The waterline is clearly BELOW HER CHEST, near waist, naturally explaining the hidden lower body, never across eyes or lips. Model upright and firmly supported at a low submerged stone ledge, both low whole hands resting naturally on that ledge with normal fingers, comfortable arms for speaking, confident assured face directly to camera. Both eyes and entire speaking mouth remain fully unobstructed. Original floating botanicals and richly coloured blossoms arranged around lower corners and behind shoulders, away from her face; deep textured forest glasshouse depth, soft silver-green water reflections, rich coral/magenta accents, tightly controlled luxurious beauty light and natural detailed skin. She fills most of the cover with a large striking face and couture, not a distant landscape figure, no artificial masthead gap or moving her down for words. Completely new fictional adult identity and independently conceived scene, not any supplied image. No text, logos, watermark, borders, eyewear, headwraps, scarves, gele, hats, crowns, face props or flowers across eyes/mouth.",
+      "generation": "exec-1fc14b54-b012-4e63-994d-9311060d5e93.png",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        35.5,
+        9.4,
+        29.8,
+        26.2
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Dominant EastAsian adult floral-water beauty/medium portrait. Full direct eyes/mouth clear, short wet waves uncovered, opaque embroidered bodice with large coral/mauve petal shoulders. Both whole low hands visibly supported on mossy pool ledge; lower body naturally concealed behind support/water. Flowers remain below and beside the head rather than over face. Rich glasshouse forest depth, water reflections and tourmaline jewels, no tiny person or facial prop."
+      },
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a8-ed3a-7911-982f-ecadd010f284/exec-1fc14b54-b012-4e63-994d-9311060d5e93.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 3124028,
+      "sha256": "fe1dd26913e9ee26287c44714a62585915c2da385ea3f7facf8a97a9ceb1211a"
+    },
+    "n187": {
+      "id": "n187",
+      "conceptName": "Orchid Afloat",
+      "batch": 9,
+      "generator": "built-in image_gen",
+      "src": "/assets/expansion/n187-v1.png",
+      "prompt": "Use case: photorealistic-natural. Original luxury high-fashion magazine cover photograph, full-bleed portrait4:5, photograph only with no typography. One entirely fictional beautiful European white adult woman age29, fair skin, distinctive long diamond-shaped face, clear smoky gray eyes, a narrow straight nose and sculpted lips, uncovered smooth dark-chestnut hair in a polished short side-parted sculptural bob. Exquisite editorial makeup, bold copper and amethyst sculptural earrings and cuff. Astonishing fully lined opaque COPPER AND ORCHID couture gown with architectural folded sleeves, a fitted bodice and sweeping expanses of copper silk and orchid-plum pleats flowing low beside her. She is seated confidently UPRIGHT on an original broad carved-stone floating platform with an organic shallow boat silhouette on still reflective water. Visible physical seat and steady upright torso, head directly to camera with both eyes and full speaking mouth clear. One complete forearm rests deliberately on the low stone side, other complete hand gathers a couture fold beside her thigh, arms low and comfortable for speech. Both normally aligned lower legs and BOTH complete elegant closed-toe copper heels visible and supported on the platform floor, not dangling into the water, not crossed/scissored or spread. No sideways body or head, no lying down, slouch or falling impression. The complete large model, hands, shoes and couture fit within frame, some stone margin beneath; no tiny distant person. Rich cinematic water reflections, layered violet twilight sky and textured silver-rose mist, precise luxury light on face and silk. Keep model dominant almost full portrait height and head naturally near upper frame, no added title headroom. No real person, copied magazine arrangement, text, logos, watermark, border, sunglasses/glasses, headwrap/scarf/gele/hats/crowns or face prop.",
+      "generation": "exec-2863aeba-0dd8-4f46-bba2-0b1743debb70.png",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        42.7,
+        4.1,
+        12.3,
+        13.3
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Upright supported charismatic seat on an original carved-stone floating platform with boat-like side. Complete two copper heels supported on stonefloor, ordinary close aligned ankles; whole hands rest on low stone edge and gather gown. Head and eyes/full mouth directed to camera. New fair adult with sculpted chestnutbob, copper/orchid opaque couture and bold amethyst/copper jewels, richly reflected twilight water. Model prominent, no sideways recline or tiny landscape figure; opaque skirt conceals some knees."
+      },
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a8-ed3a-7911-982f-ecadd010f284/exec-2863aeba-0dd8-4f46-bba2-0b1743debb70.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2742924,
+      "sha256": "eb5438f396f4a355ea27c58ba3caabb68b4226051f0e9881bd30d2227afa2ded"
+    },
+    "n188": {
+      "id": "n188",
+      "conceptName": "Emerald Geometry",
+      "batch": 9,
+      "generator": "built-in image_gen",
+      "src": "/assets/expansion/n188-v1.png",
+      "prompt": "Use case: photorealistic-natural. An entirely original expensive high-fashion full-figure cover photograph, full-bleed portrait4:5, photograph only no lettering. One fictional beautiful Black adult woman age28, deep warm-brown skin, distinctive tall cheekbones and refined strong square jaw, clear dark eyes and full defined lips, uncovered short sculpted natural black hair, polished glamorous makeup. Bold platinum geometric earrings and a large emerald cuff. Original sharply tailored emerald-and-ivory geometric couture: opaque sculptural jacket with asymmetrical folded shoulders, fully lined fitted trousers and architectural closed-toe high heels. She takes a natural supported CATWALK HALF-STEP straight toward camera on a broad light-stone dais within a reflecting pool. Original dimensional set of offset angular folded brushed-metal fins and translucent frosted-glass ribbons receding across reflective water, no dark orb, sphere, palace or golden ceiling. Torso tall, upright and near-frontal, head steady directly to lens, both eyes and full speaking mouth unobstructed. Arms remain LOW with a small natural opposing walking swing, both whole hands and fingers natural. Leading leg aligned under her weight with complete foot planted on the dais, trailing foot on its own close parallel path with toes contacting the same flat stone, natural modest step. No crossed/scattered/tangled legs, twisted ankles, dramatic leaning or floating feet. Entire crown, both complete hands, both entire shoes and floor-contact margin stay inside portrait. Model large and dominant, crown close to upper edge naturally; do not shrink her or create artificial masthead headroom. Luxury richly lit architectural water couture, detailed skin and fabric. No copied person or scene, no glasses, scarves, headwraps, gele, hats/crowns, text, logos, watermark, borders or face props.",
+      "generation": "exec-66aee6bc-33df-455e-932f-82117cc23421.png",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        44.4,
+        3.1,
+        10.5,
+        10.9
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Complete confident frontal catwalk halfstep on broad reflecting-pool dais, both whole coordinated heels visible with ordinary close walking paths, tall supported torso and both full low hands. New deep-brown adult with short natural coils, clear direct eyes/full mouth, emerald/ivory architectural opaque tailoring and geometric platinum jewels. Brushedmetal angledfins and translucentglass ribbons create original rich dimensional set, no darkorb/palace. No obvious visible limb contradiction."
+      },
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a8-ed3a-7911-982f-ecadd010f284/exec-66aee6bc-33df-455e-932f-82117cc23421.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2578804,
+      "sha256": "8b39ce98f8936b7f627f4683e698682545517a89d44859fa396747e149a9f60d"
+    },
+    "n189": {
+      "id": "n189",
+      "conceptName": "Burgundy Reverie",
+      "batch": 9,
+      "generator": "built-in image_gen",
+      "src": "/assets/expansion/n189-v1.png",
+      "prompt": "Use case: photorealistic-natural. Entirely original luxury high-fashion magazine photograph, full-bleed portrait4:5, PHOTOGRAPH ONLY, no lettering. One fictional beautiful Latina adult woman age28, rich golden-olive skin, distinctive rounded cheekbones with an angular chin, wide-set hazel eyes, refined nose and full speaking lips, uncovered polished long black waves swept behind shoulders, glamorous editorial makeup. Deep burgundy and oxblood leather couture with fully opaque fitted bodice, sculptural low sleeves and tailored matching trousers, bold burnished-silver and ruby earrings and substantial cuff. An original expensive physical studio with a broad low dark-rust stone plinth, richly pleated wine-coloured fabric behind and a textured charcoal floor, precise warm side-light and cool beauty fill, rich dimensional materials, no plain blank background. Supported MEDIUM RECLINING fashion portrait: her hips and one forearm rest on the low stone platform, torso rises comfortably and head/shoulders remain UPRIGHT and almost frontal to camera, never lying sideways. One whole relaxed hand rests naturally on the stone at hip level, the other complete hand lies loosely on her thigh, arms low and clear of the face, normal joints and fingers. Upper body makes a controlled supported diagonal through the portrait while the steady neck/head address the viewer. Both eyes and ENTIRE speaking mouth clear and direct to camera. Intentional crown-to-upper-thigh medium crop continuing naturally at the bottom, no isolated floating half body or passport-sized inset. Dominant large model with couture attitude, no artificial title headroom, shrinking or downshift. No real identity, copied scene, text, logos, watermark, borders, glasses, headwrap/scarf/gele/hats/crowns or face props.",
+      "generation": "exec-7992e6ae-ad77-480a-82ae-df1621bb5ecb.png",
+      "createdAt": "2026-11-25",
+      "status": "draft",
+      "face": [
+        29,
+        7.6,
+        21.4,
+        21.7
+      ],
+      "noEyewear": true,
+      "noHeadwrap": true,
+      "visualCheck": {
+        "checked": true,
+        "note": "Supported medium recline with shoulders/head upright directly to camera, both eyes and full lips visible. Complete relaxed low hands rest on rust-stone plinth and thigh, natural ordinary fingers, torso and hips visibly supported rather than falling or sideways. New golden-olive Latina adult with blackwaves, rich opaque oxblood leather couture, ruby/silver jewels, textured stonefloor and winepleated physical set. Intentional upper-thigh lowercrop continuesnaturally."
+      },
+      "generatedSource": "C:/Users/USER/.codex/generated_images/01a212a8-ed3a-7911-982f-ecadd010f284/exec-7992e6ae-ad77-480a-82ae-df1621bb5ecb.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bytes": 2474400,
+      "sha256": "9073793125e346e5a0a0ec57f93c8dfa109622c29eb72bdaa949041d0bc7e600"
+    }
+  }
+}

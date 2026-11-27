@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "existingSelected": 175,
+  "capturedAt": "2026-11-27",
+  "captures": [
+    {
+      "batchNumber": 10,
+      "file": "expansion-batch-010-approval.json",
+      "finalized": true,
+      "reviewedIds": [
+        "n190",
+        "n191",
+        "n192",
+        "n193",
+        "n194",
+        "n195",
+        "n196",
+        "n197",
+        "n198",
+        "n199"
+      ]
+    }
+  ],
+  "expectedAddedIds": [
+    "n190",
+    "n191",
+    "n192",
+    "n193",
+    "n194",
+    "n195",
+    "n196",
+    "n197",
+    "n198",
+    "n199"
+  ],
+  "expectedTotal": 185,
+  "request": "The user explicitly confirmed ALL ARE PICKED NOW and ALL THE 10 PICTURES PASS after the191 lion and199 catwalk corrections. Add all ten current reviewed covers and preserve the original175."
+}

@@ -12,6 +12,7 @@ import {paintExpansionCover} from './public/expansion-painter.mjs';
 import {maskSourcesForProject,retainPortablePortraitMask} from './public/subject-masthead-layer.mjs';
 import {packProject,unpackProject} from './public/project-io.mjs';
 import {validateProject} from './public/model.mjs';
+import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 const baseline=JSON.parse(await fs.readFile(new URL('./qa-fixtures/expansion-batch-010-repair-baseline.json',import.meta.url),'utf8'));
@@ -37,11 +38,11 @@ async function assertBytes(src,expected,lfExpected){
  assert.ok(sha===expected||(lfExpected&&hash(raw.toString('utf8').replace(/\r\n/g,'\n'))===lfExpected),src+' original asset bytes changed');
 }
 
-test('only unpicked191 and199 advance to v2 while eight chosen covers,175 prior selections and every v1 asset remain frozen',async t=>{
+test('only191 and199 source corrections advance to v2 while eight earlier chosen covers,175 prior selections and every v1 asset remain frozen',async t=>{
  assert.deepEqual(baseline.repairIds,['n191','n199']);
- assert.equal(selectedTemplates.length,175);assert.equal(selectedTemplates.length,baseline.selectedBefore.count);
- assert.equal(objectHash(selectedTemplates),baseline.selectedBefore.recordSha256,'an original selected record changed');
- assert.deepEqual(selectedTemplateKeys,baseline.selectedBefore.keys);
+ assert.equal(baseline.selectedBefore.count,175);assert.equal(selectedTemplates.length,expectedSelection.total);
+ assert.equal(objectHash(selectedTemplates.slice(0,175)),baseline.selectedBefore.recordSha256,'an original selected record changed');
+ assert.deepEqual(selectedTemplateKeys.slice(0,175),baseline.selectedBefore.keys);
  const batch=expansionDrafts.filter(d=>d.batch===10);
  assert.deepEqual(batch.map(d=>d.id),baseline.batch10Records.map(d=>d.id));
  const changed=baseline.batch10Records.filter(before=>objectHash(draftFor(before.id))!==before.recordSha256).map(r=>r.id);

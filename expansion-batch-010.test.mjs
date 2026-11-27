@@ -21,6 +21,7 @@ const drafts=expansionDrafts.filter(d=>d.batch===10),asset=src=>path.join(root,'
 const hash=value=>createHash('sha256').update(value).digest('hex');
 const readJson=async file=>JSON.parse((await fs.readFile(file,'utf8')).replace(/^\uFEFF/,''));
 const baseline=await readJson(new URL('./qa-fixtures/expansion-batch-010-baseline.json',import.meta.url));
+const generationMetadata=await readJson(new URL('./qa-fixtures/expansion-batch-010-generation.json',import.meta.url));
 const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])])):value;
 const fields=['editorial.masthead','editorial.kicker','editorial.issue','hook','description','editorial.coverLines.0.title','brandKit.name','brandKit.website'];
 const bodyFields=new Set(['hook','description','editorial.coverLines.0.title']);
@@ -36,28 +37,29 @@ function render(project,images,scale=.4,studio=false){const canvas=createCanvas(
 function setAt(project,key,value){const parts=key.split('.');let target=project;for(const part of parts.slice(0,-1))target=target[part];target[parts.at(-1)]=value}
 function textRecords(project){const context=createCanvas(W,H).getContext('2d'),records=[],fill=context.fillText;context.fillText=function(value,x,y,...rest){const metric=context.measureText(String(value));records.push({text:String(value),box:[x-metric.actualBoundingBoxLeft,y-metric.actualBoundingBoxAscent,metric.actualBoundingBoxLeft+metric.actualBoundingBoxRight,metric.actualBoundingBoxAscent+metric.actualBoundingBoxDescent]});return fill.call(context,value,x,y,...rest)};drawExpansionTypography(context,project,{skipMasthead:true});return records}
 
-test('batch ten preserves all175 selected records,88 prior drafts and89 compositions while its ten directions remain pending',()=>{
+test('batch ten preserves all175 prior selected records,88 earlier drafts and89 compositions while activating the ten captured picks',()=>{
  assert.equal(baseline.selectedCount,175);assert.equal(baseline.selectedPixels.length,175);assert.equal(baseline.expansions.length,88);
- assert.equal(expectedSelection.total,175);assert.equal(selectedTemplates.length,175);assert.equal(selectionSnapshot.total,175);assert.equal(starters.length,175);
- assert.equal(hash(JSON.stringify(canonical(selectedTemplates))),baseline.selectedRecordHash,'an existing selected record changed');
- assert.deepEqual(selectedTemplateKeys,baseline.selectedPixels.map(row=>row.id),'the entire175-key selection and its order must remain unchanged');
+ assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,expectedSelection.total);assert.equal(starters.length,expectedSelection.total);
+ assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,175)))),baseline.selectedRecordHash,'an existing selected record changed');
+ assert.deepEqual(selectedTemplateKeys.slice(0,175),baseline.selectedPixels.map(row=>row.id),'the entire175-key selection prefix and its order must remain unchanged');
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,index)=>'n'+(151+index)));assert.deepEqual(approvedIdsForBatch(7),[]);
  assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));
  assert.deepEqual(approvedIdsForBatch(9),['n180','n181','n182','n183','n184','n185','n186','n188','n189']);
  assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));
- assert.deepEqual(approvedIdsForBatch(10),[],'pending new drafts must not inherit an earlier approval');
+ assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),[],'pending new drafts must not inherit an earlier approval');
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(190+index)));
- for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),false);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),false)}
+ for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),true);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),true)}
  assert.equal(expansionDrafts.length,98);
  for(const before of baseline.expansions){const current=expansionDrafts.find(d=>d.id===before.id);assert.ok(current);assert.equal(hash(JSON.stringify(canonical(current))),before.recordHash,before.id+' earlier draft record changed')}
  assert.equal(Object.keys(baseline.compositions).length,89);
  for(const [key,expected]of Object.entries(baseline.compositions)){assert.ok(expansionCompositions[key]);assert.equal(hash(JSON.stringify(expansionCompositions[key])),expected,key+' original composition changed')}
- assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(9));assert.equal(selectionSnapshot.reviewedExpansionBatches.includes(10),false);
+ assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(9));assert.equal(selectionSnapshot.reviewedExpansionBatches.includes(10),true);
  assert.deepEqual(selectionSnapshot.excluded.filter(row=>row.key.startsWith('expansion:')).map(row=>row.key),['expansion:n145','expansion:n179','expansion:n187']);assert.equal(selectionSnapshot.excluded.some(row=>row.key==='expansion:n150'),false);
 });
 
 test('ten separate new AI photographs match actual dimensions, metadata, full-bleed crops and eight editable fields',async()=>{
  const map=await imagesForNew(),provenance=(await readJson(asset('/assets/expansion/provenance.json'))).images;
+ assert.equal(generationMetadata.version,1);assert.equal(generationMetadata.batchNumber,10);assert.deepEqual(Object.keys(generationMetadata.records),drafts.map(d=>d.id));
  const priorEntries=provenance.filter(row=>row.batch!==10),priorPrompts=new Set(priorEntries.map(row=>row.prompt)),priorGenerations=new Set(priorEntries.map(row=>row.generation));
  const priorPhotos=new Set(Object.entries(baseline.assets).filter(([src])=>src.endsWith('.png')&&!src.includes('/masks/')).map(([,sha])=>sha)),photos=new Set(),generations=new Set(),prompts=new Set();
  for(const d of drafts){
@@ -65,7 +67,7 @@ test('ten separate new AI photographs match actual dimensions, metadata, full-bl
   const revision=['n191','n199'].includes(d.id)?2:1;
   assert.equal(d.photo,'/assets/expansion/'+d.id+'-v'+revision+'.png');assert.equal(priorPhotos.has(sha),false,d.id+' reuses prior photo bytes');photos.add(sha);
   assert.ok(entry&&entry.method==='built-in image_gen');assert.equal(entry.sha256,sha);assert.ok(entry.prompt&&entry.generation);assert.equal(priorPrompts.has(entry.prompt),false,d.id+' reuses an earlier generation prompt');assert.equal(priorGenerations.has(entry.generation),false,d.id+' reuses an earlier generation output');prompts.add(entry.prompt);generations.add(entry.generation);
-  const generated=await readJson(path.join(root,'work/design-goal/generation',d.id+(revision===2?'-v2':'')+'.json'));
+  const generated=generationMetadata.records[d.id];assert.ok(generated);
   assert.equal(generated.id,d.id);assert.equal(generated.generator,'built-in image_gen');assert.equal(generated.src,d.photo);assert.equal(generated.sha256,sha);assert.equal(generated.prompt,entry.prompt);assert.ok(generated.prompt.length>=700);
   assert.equal(generated.generatedSource.split(/[\\/]/).at(-1),entry.generation);assert.deepEqual(generated.face,d.sourceFace);assert.deepEqual(generated.size,d.size);assert.equal(generated.visualCheck.checked,true);assert.ok(generated.visualCheck.note.length>100);
 

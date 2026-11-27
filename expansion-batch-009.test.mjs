@@ -21,6 +21,7 @@ const drafts=expansionDrafts.filter(d=>d.batch===9),asset=src=>path.join(root,'p
 const hash=value=>createHash('sha256').update(value).digest('hex');
 const readJson=async file=>JSON.parse((await fs.readFile(file,'utf8')).replace(/^\uFEFF/,''));
 const baseline=await readJson(new URL('./qa-fixtures/expansion-batch-009-baseline.json',import.meta.url));
+const generationMetadata=await readJson(new URL('./qa-fixtures/expansion-batch-009-generation.json',import.meta.url));
 const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])])):value;
 const fields=['editorial.masthead','editorial.kicker','editorial.issue','hook','description','editorial.coverLines.0.title','brandKit.name','brandKit.website'];
 const bodyFields=new Set(['hook','description','editorial.coverLines.0.title']);
@@ -42,7 +43,7 @@ test('batch nine preserves its157 selected prefix,78 prior drafts and79 composit
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,157)))),baseline.selectedRecordHash);
  assert.deepEqual(selectedTemplateKeys.slice(0,157),baseline.selectedPixels.map(row=>row.id));
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,index)=>'n'+(151+index)));assert.deepEqual(approvedIdsForBatch(7),[]);
- assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(10),[],'new drafts must not inherit an earlier approval');
+ assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,index)=>'n'+(170+index)));assert.deepEqual(approvedIdsForBatch(9),batch9Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),[],'new drafts must not inherit an earlier approval');
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(180+index)));
  const picked=new Set(approvedIdsForBatch(9));
  for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),picked.has(draft.id));assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),picked.has(draft.id))}
@@ -69,12 +70,13 @@ test('the actual Batch8 export adds its nine exact reviewed seeds once and keeps
 
 test('ten separate new AI photographs match actual dimensions, metadata, full-bleed crops and eight editable fields',async()=>{
  const map=await imagesForNew(),provenance=(await readJson(asset('/assets/expansion/provenance.json'))).images;
+ assert.equal(generationMetadata.version,1);assert.equal(generationMetadata.batchNumber,9);assert.deepEqual(Object.keys(generationMetadata.records),drafts.map(d=>d.id));
  const priorPhotos=new Set(Object.entries(baseline.assets).filter(([src])=>src.endsWith('.png')&&!src.includes('/masks/')).map(([,sha])=>sha)),photos=new Set(),generations=new Set(),prompts=new Set();
  for(const d of drafts){
   const photo=map.get(d.photo).i,info=expansionMaskIndex[d.photo],mask=map.get(info.maskSrc).i,sha=hash(await fs.readFile(asset(d.photo))),entry=provenance.find(row=>row.id===d.id);
   assert.equal(d.photo,'/assets/expansion/'+d.id+'-v1.png');assert.equal(priorPhotos.has(sha),false,d.id+' reuses prior photo bytes');photos.add(sha);
   assert.ok(entry&&entry.method==='built-in image_gen');assert.equal(entry.sha256,sha);assert.ok(entry.prompt&&entry.generation);prompts.add(entry.prompt);generations.add(entry.generation);
-  const generated=await readJson(path.join(root,'work/design-goal/generation',d.id+'.json'));
+  const generated=generationMetadata.records[d.id];assert.ok(generated);
   assert.equal(generated.id,d.id);assert.equal(generated.generator,'built-in image_gen');assert.equal(generated.src,d.photo);assert.equal(generated.sha256,sha);assert.equal(generated.prompt,entry.prompt);assert.ok(generated.prompt.length>=700);
   assert.equal(generated.generatedSource.split(/[\\/]/).at(-1),entry.generation);assert.deepEqual(generated.face,d.sourceFace);assert.deepEqual(generated.size,d.size);assert.equal(generated.visualCheck.checked,true);assert.ok(generated.visualCheck.note.length>100);
 

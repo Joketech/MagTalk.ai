@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "batch": "expansion-010",
+  "batchNumber": 10,
+  "existingSelected": 175,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n190",
+      "number": 190,
+      "name": "Midnight Poise"
+    },
+    {
+      "id": "n191",
+      "number": 191,
+      "name": "Scarlet Regent"
+    },
+    {
+      "id": "n192",
+      "number": 192,
+      "name": "Apricot Muse"
+    },
+    {
+      "id": "n193",
+      "number": 193,
+      "name": "Copper Cadence"
+    },
+    {
+      "id": "n194",
+      "number": 194,
+      "name": "Rubellite Noir"
+    },
+    {
+      "id": "n195",
+      "number": 195,
+      "name": "Electric Reverie"
+    },
+    {
+      "id": "n196",
+      "number": 196,
+      "name": "Crimson Bloom"
+    },
+    {
+      "id": "n197",
+      "number": 197,
+      "name": "Indigo Accord"
+    },
+    {
+      "id": "n198",
+      "number": 198,
+      "name": "Prism Obsidian"
+    },
+    {
+      "id": "n199",
+      "number": 199,
+      "name": "Pearl Nocturne"
+    }
+  ],
+  "words": {}
+}

@@ -1,0 +1,460 @@
+{
+  "id": "n205",
+  "revision": 2,
+  "sourceSrc": "/assets/expansion/n205-v2.png",
+  "maskSrc": "/assets/expansion/masks/n205-v2.png",
+  "sourceSha256": "50eb9e2bef6594ba6135b6a0628560d1bad8867189b3324c6c1d084123d31b9d",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-n205-v2-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "actual-v2-source-traced-whole-supported-palm-and-finger-contours",
+    "actual-v2-source-connected-skin-restoration-without-disconnected-bench-reflections",
+    "actual-v2-source-traced-black-supporting-pump-interior"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 511944,
+  "transparentPixels": 1039800,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        510,
+        134
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        578,
+        135
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        544,
+        202
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        546,
+        91
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        545,
+        242
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        538,
+        30
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHairSweep": {
+      "point": [
+        450,
+        120
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHairLow": {
+      "point": [
+        424,
+        222
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHairSweep": {
+      "point": [
+        622,
+        137
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHairLow": {
+      "point": [
+        646,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftOnyxEarring": {
+      "point": [
+        475,
+        223
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightOnyxEarring": {
+      "point": [
+        614,
+        227
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlatinumEarringTop": {
+      "point": [
+        473,
+        182
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPlatinumEarringTop": {
+      "point": [
+        616,
+        182
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        544,
+        277
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "topazBodice": {
+      "point": [
+        552,
+        450
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crystalEmbroidery": {
+      "point": [
+        567,
+        375
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBareShoulder": {
+      "point": [
+        386,
+        355
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBareShoulder": {
+      "point": [
+        726,
+        344
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeDressHand": {
+      "point": [
+        528,
+        743
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dressRing": {
+      "point": [
+        490,
+        720
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeDressFingertip": {
+      "point": [
+        559,
+        764
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeSupportPalm": {
+      "point": [
+        959,
+        828
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeSupportIndexFinger": {
+      "point": [
+        1010,
+        832
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeSupportLittleFinger": {
+      "point": [
+        1034,
+        842
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeSupportThumb": {
+      "point": [
+        949,
+        843
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "onyxCuff": {
+      "point": [
+        847,
+        775
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftKneeDrape": {
+      "point": [
+        349,
+        827
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightKneeDrape": {
+      "point": [
+        519,
+        831
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCalf": {
+      "point": [
+        244,
+        1270
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCalf": {
+      "point": [
+        381,
+        1280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "gownTrain": {
+      "point": [
+        653,
+        1260
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leadingWholeShoe": {
+      "point": [
+        230,
+        1370
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportingWholeShoe": {
+      "point": [
+        380,
+        1345
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leadingShoeHeel": {
+      "point": [
+        285,
+        1330
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderBlueStone": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderBlueStone": {
+      "point": [
+        975,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftElbowGap": {
+      "point": [
+        360,
+        519
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightArmGap": {
+      "point": [
+        735,
+        654
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "oxbloodBench": {
+      "point": [
+        943,
+        1060
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "dryFloor": {
+      "point": [
+        1030,
+        1350
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBetweenShoes": {
+      "point": [
+        310,
+        1370
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "benchBelowFingerArch": {
+      "point": [
+        978,
+        843
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "supportingShoeToe": {
+      "point": [
+        378,
+        1355
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportingShoeUpper": {
+      "point": [
+        395,
+        1335
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportingShoeInnerUpper": {
+      "point": [
+        360,
+        1322
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leadingShoeToe": {
+      "point": [
+        223,
+        1376
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportingAnkle": {
+      "point": [
+        385,
+        1300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leadingAnkle": {
+      "point": [
+        242,
+        1310
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportFingerMiddle": {
+      "point": [
+        1003,
+        837
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "gapBetweenShoes": {
+      "point": [
+        318,
+        1361
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "fc95e3360c3de03200821c487fb9c8d38021bc6ed137f5889c640492e917f810"
+}

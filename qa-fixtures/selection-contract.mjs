@@ -2,7 +2,11 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 
 const read=async name=>JSON.parse((await readFile(new URL(name,import.meta.url),'utf8')).replace(/^\uFEFF/,''));
-const reviewedIdsForBatch=batch=>Array.from({length:batch===1?8:10},(_,index)=>'n'+((batch===1?102:110+(batch-2)*10)+index));
+const reviewedIdsForBatch=batch=>{
+ const start=batch===1?102:batch>=11?200+(batch-11)*20:110+(batch-2)*10;
+ const count=batch===1?8:batch>=11?20:10;
+ return Array.from({length:count},(_,index)=>'n'+(start+index));
+};
 export const batch5Approval={...await read('expansion-batch-005-approval.json'),reviewedIds:reviewedIdsForBatch(5),finalized:true};
 export const selectionSession=await read('selection-session-004-006.json');
 export const sessionCaptures=await Promise.all(selectionSession.captures.map(async entry=>{

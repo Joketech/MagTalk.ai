@@ -1,0 +1,217 @@
+{
+  "id": "n208",
+  "sourceSrc": "/assets/expansion/n208-v1.png",
+  "maskSrc": "/assets/expansion/masks/n208-v1.png",
+  "sourceSha256": "bdf69c714ed4c5792171e5a8266b8307e9de47e7fc905e01d554fd7b4beb112d",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch11-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "actual-source-grid-traced-pistachio-micropleated-tailoring-silhouette"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 985664,
+  "transparentPixels": 576504,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        477,
+        400
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        680,
+        399
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        602,
+        646
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        580,
+        252
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        598,
+        785
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "gingerQuiff": {
+      "point": [
+        546,
+        78
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftGingerWave": {
+      "point": [
+        326,
+        180
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightGingerWave": {
+      "point": [
+        812,
+        215
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEar": {
+      "point": [
+        330,
+        475
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEar": {
+      "point": [
+        833,
+        437
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "enamelTorque": {
+      "point": [
+        620,
+        971
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPleatedLapel": {
+      "point": [
+        199,
+        1115
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPleatedLapel": {
+      "point": [
+        968,
+        1184
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitlePaper": {
+      "point": [
+        90,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitlePaper": {
+      "point": [
+        1035,
+        155
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftPaperBesideEar": {
+      "point": [
+        95,
+        610
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightPaperBesideEar": {
+      "point": [
+        1040,
+        749
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "paperAboveLeftLapel": {
+      "point": [
+        230,
+        735
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "paperAboveRightShoulder": {
+      "point": [
+        971,
+        893
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftPleatOuterInterior": {
+      "point": [
+        112,
+        985
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPleatInterior": {
+      "point": [
+        987,
+        1080
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "597390519e1656984f61ddbac5dc1d5159efc794291899ba5591349a1946087f"
+}

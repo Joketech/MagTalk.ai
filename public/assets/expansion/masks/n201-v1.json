@@ -1,0 +1,299 @@
+{
+  "id": "n201",
+  "sourceSrc": "/assets/expansion/n201-v1.png",
+  "maskSrc": "/assets/expansion/masks/n201-v1.png",
+  "sourceSha256": "9df864bd8e5a68f107e0036394031b2cf508cfb44c93dfadcf154d820e5e53d7",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch11-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "actual-source-traced-mint-quilt-and-enamel-opal-jewellery-interiors",
+    "removed-ceramic-glint-above-actual-collar-silhouette",
+    "enclosed-opaque-fabric-and-jewel-interior-restoration-with-real-gap-component-preservation:132"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 1029769,
+  "transparentPixels": 530542,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        482,
+        408
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        712,
+        401
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        612,
+        689
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        610,
+        816
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        574,
+        32
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairLeftCore": {
+      "point": [
+        350,
+        126
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairTopLeft": {
+      "point": [
+        500,
+        73
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairTopRight": {
+      "point": [
+        700,
+        49
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairRightCore": {
+      "point": [
+        842,
+        145
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairLeftInterior": {
+      "point": [
+        330,
+        245
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairRightInterior": {
+      "point": [
+        865,
+        265
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEar": {
+      "point": [
+        320,
+        408
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEar": {
+      "point": [
+        874,
+        406
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "opalEarring": {
+      "point": [
+        858,
+        565
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        608,
+        919
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "enamelNecklace": {
+      "point": [
+        575,
+        1050
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftMintQuilt": {
+      "point": [
+        135,
+        1215
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightMintQuilt": {
+      "point": [
+        1000,
+        1240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowMintQuilt": {
+      "point": [
+        523,
+        1280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderClay": {
+      "point": [
+        100,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderLight": {
+      "point": [
+        1000,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftClay": {
+      "point": [
+        230,
+        560
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightClay": {
+      "point": [
+        1000,
+        850
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftNeckGap": {
+      "point": [
+        280,
+        740
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightNeckGap": {
+      "point": [
+        908,
+        710
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftMintSeam": {
+      "point": [
+        85,
+        1180
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightMintSeam": {
+      "point": [
+        1075,
+        1300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "opalNecklaceCore": {
+      "point": [
+        657,
+        1095
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftNecklaceCore": {
+      "point": [
+        465,
+        1018
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "enamelEarringEdge": {
+      "point": [
+        858,
+        611
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ceramicAboveLeftCollar": {
+      "point": [
+        102,
+        787
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "a021fa3a7c824371d9e4f8d3879487de8332bd2fdf594ffb4bf476d4a7638275"
+}

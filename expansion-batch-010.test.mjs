@@ -49,7 +49,7 @@ test('batch ten preserves all175 prior selected records,88 earlier drafts and89 
  assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,index)=>'n'+(190+index)));assert.deepEqual(approvedIdsForBatch(11),[],'pending new drafts must not inherit an earlier approval');
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:10},(_,index)=>'n'+(190+index)));
  for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),true);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),true)}
- assert.equal(expansionDrafts.length,98);
+ assert.ok(expansionDrafts.length>=98);assert.ok(expansionDrafts.slice(98).every(d=>d.batch>10),'later drafts must append after the preserved first98');
  for(const before of baseline.expansions){const current=expansionDrafts.find(d=>d.id===before.id);assert.ok(current);assert.equal(hash(JSON.stringify(canonical(current))),before.recordHash,before.id+' earlier draft record changed')}
  assert.equal(Object.keys(baseline.compositions).length,89);
  for(const [key,expected]of Object.entries(baseline.compositions)){assert.ok(expansionCompositions[key]);assert.equal(hash(JSON.stringify(expansionCompositions[key])),expected,key+' original composition changed')}

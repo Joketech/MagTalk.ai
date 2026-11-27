@@ -1,0 +1,306 @@
+{
+  "id": "n200",
+  "sourceSrc": "/assets/expansion/n200-v1.png",
+  "maskSrc": "/assets/expansion/masks/n200-v1.png",
+  "sourceSha256": "670a3c028ad812a9448cadf301035fc1dd93ebd1c3f50708fdaef2a896db6f77",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch11-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "actual-source-traced-skin-shoulder-neckline-and-marigold-fringe-body",
+    "source-colour-resolved-real-cobalt-earring-neck-gaps"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 1010020,
+  "transparentPixels": 553716,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        451,
+        343
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        667,
+        340
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        567,
+        565
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        563,
+        689
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        550,
+        26
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairLeftCore": {
+      "point": [
+        350,
+        100
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairTopLeft": {
+      "point": [
+        450,
+        50
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairTopRight": {
+      "point": [
+        650,
+        35
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairRightCore": {
+      "point": [
+        740,
+        100
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairRightInterior": {
+      "point": [
+        800,
+        170
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairLeftInterior": {
+      "point": [
+        325,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftUpperOnyx": {
+      "point": [
+        345,
+        500
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftLowerOnyx": {
+      "point": [
+        358,
+        640
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightUpperOnyx": {
+      "point": [
+        772,
+        492
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightLowerOnyx": {
+      "point": [
+        757,
+        642
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "necklaceOnyx": {
+      "point": [
+        560,
+        928
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        103,
+        800
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulder": {
+      "point": [
+        1030,
+        1020
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "marigoldSilk": {
+      "point": [
+        600,
+        1190
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "fringeLeft": {
+      "point": [
+        220,
+        1280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "fringeRight": {
+      "point": [
+        916,
+        1250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderCeramic": {
+      "point": [
+        155,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderCeramic": {
+      "point": [
+        1010,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftCeramic": {
+      "point": [
+        127,
+        530
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightCeramic": {
+      "point": [
+        966,
+        700
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftJewelGap": {
+      "point": [
+        395,
+        630
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightJewelGap": {
+      "point": [
+        716,
+        685
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftShoulderEdge": {
+      "point": [
+        35,
+        745
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulderSlope": {
+      "point": [
+        1010,
+        975
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowerSilk": {
+      "point": [
+        545,
+        1380
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "jewelBlueGapLeft": {
+      "point": [
+        398,
+        650
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "jewelBlueGapRight": {
+      "point": [
+        715,
+        654
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "2cc79e69bbf702d74c218a18f8e8185bdb48e7b724a09bbd876d23e25f97c7bb"
+}

@@ -1,0 +1,209 @@
+{
+  "id": "n212",
+  "sourceSrc": "/assets/expansion/n212-v1.png",
+  "maskSrc": "/assets/expansion/masks/n212-v1.png",
+  "sourceSha256": "65257c49fa826073d4215eeb0b1d0b84a0d157df5c39cba71e62613cd3eb4314",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch11-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "actual-source-observed-dark-front-boot-shaft-interior"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 348765,
+  "transparentPixels": 1206639,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        547,
+        99
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        586,
+        99
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        570,
+        149
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        571,
+        70
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        568,
+        182
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "twistCrown": {
+      "point": [
+        570,
+        30
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rubyEnamelCollar": {
+      "point": [
+        572,
+        231
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "orangeLeftSleeve": {
+      "point": [
+        438,
+        410
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "orangeRightFold": {
+      "point": [
+        647,
+        318
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowWholeHand": {
+      "point": [
+        424,
+        750
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lapelWholeHand": {
+      "point": [
+        637,
+        511
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "frontWholeBoot": {
+      "point": [
+        498,
+        1348
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backWholeBoot": {
+      "point": [
+        618,
+        1307
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "orangeCoatTail": {
+      "point": [
+        393,
+        1167
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitlePlaster": {
+      "point": [
+        99,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitlePlaster": {
+      "point": [
+        1010,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "brickCutout": {
+      "point": [
+        262,
+        390
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightOutsidePlaster": {
+      "point": [
+        920,
+        900
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBetweenBoots": {
+      "point": [
+        588,
+        1350
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "frontBootShaftInterior": {
+      "point": [
+        499,
+        1304
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "cc41a33dd2ce856e6fee880a2add6325aa3e17e11236b3df34c3d14c286d554a"
+}

@@ -1,0 +1,237 @@
+{
+  "id": "n214",
+  "revision": 1,
+  "sourceSrc": "/assets/expansion/n214-v1.png",
+  "sourceSha256": "44c8a95d2f06fd432d0e3d7b5397f6356c3c6a9c91816cbe1540429969df2e24",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n214-v1.png",
+  "method": "u2netp-fresh-batch11-c-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "source-grid-traced-dense-platinum-coils",
+    "source-colour-refined-outer-coil-edge",
+    "source-grid-traced-opaque-faille-and-bronze-neckline",
+    "source-grid-traced-both-bronze-tourmaline-drops"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 1047886,
+  "transparentPixels": 507295,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        455,
+        374
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        704,
+        375
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        590,
+        617
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        589,
+        775
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        553,
+        184
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crown": {
+      "point": [
+        542,
+        35
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseLeftCoils": {
+      "point": [
+        315,
+        236
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "denseRightCoils": {
+      "point": [
+        815,
+        204
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftOuterCoils": {
+      "point": [
+        300,
+        311
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightOuterCoils": {
+      "point": [
+        840,
+        299
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftUpperEarring": {
+      "point": [
+        305,
+        574
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightUpperEarring": {
+      "point": [
+        844,
+        577
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDropEarring": {
+      "point": [
+        309,
+        728
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDropEarring": {
+      "point": [
+        828,
+        733
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCobaltCouture": {
+      "point": [
+        278,
+        1090
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCobaltCouture": {
+      "point": [
+        963,
+        1100
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "blueCollarBrooch": {
+      "point": [
+        631,
+        1094
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bronzeNecklace": {
+      "point": [
+        442,
+        958
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        554,
+        898
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mosaicBesideLeftDrop": {
+      "point": [
+        358,
+        760
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "mosaicBesideRightDrop": {
+      "point": [
+        790,
+        842
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftCeramicSet": {
+      "point": [
+        100,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightCeramicSet": {
+      "point": [
+        1000,
+        90
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "eca8c519f78d44bf5811ca839a89c4af545e53014873d415ab98db6ff45c742f"
+}

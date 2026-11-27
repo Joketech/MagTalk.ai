@@ -1,0 +1,332 @@
+{
+  "id": "n211",
+  "sourceSrc": "/assets/expansion/n211-v1.png",
+  "maskSrc": "/assets/expansion/masks/n211-v1.png",
+  "sourceSha256": "56162946ce638d423ea975e33bb31a10c59be04b5453f76b1776b7278a8465e8",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch11-source-analysis+speaker-connected-component",
+  "sourceCorrections": [
+    "actual-source-grid-traced-two-real-corrugated-set-arm-openings",
+    "independent-native-review-source-traced-dense-right-auburn-bob",
+    "independent-source-grid-cleared-real-corrugation-gap-below-earring"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 565884,
+  "transparentPixels": 979302,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        528,
+        110
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        581,
+        109
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        557,
+        170
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        551,
+        80
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        556,
+        205
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "auburnCrown": {
+      "point": [
+        531,
+        35
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlumEarring": {
+      "point": [
+        492,
+        164
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPlumEarring": {
+      "point": [
+        600,
+        170
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTaffetaFold": {
+      "point": [
+        400,
+        270
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightTaffetaFold": {
+      "point": [
+        648,
+        284
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cherryBodice": {
+      "point": [
+        545,
+        413
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftWholeHand": {
+      "point": [
+        352,
+        728
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "foldHand": {
+      "point": [
+        785,
+        681
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "plumCuff": {
+      "point": [
+        766,
+        630
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leadingWholeShoe": {
+      "point": [
+        524,
+        1361
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "trailingWholeShoe": {
+      "point": [
+        594,
+        1284
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTrain": {
+      "point": [
+        162,
+        1212
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightTrain": {
+      "point": [
+        844,
+        1044
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleCorrugation": {
+      "point": [
+        120,
+        140
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleCorrugation": {
+      "point": [
+        1010,
+        140
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftArmRealGap": {
+      "point": [
+        434,
+        443
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightArmRealGap": {
+      "point": [
+        653,
+        430
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "dryFloorOutsideTrain": {
+      "point": [
+        1030,
+        1295
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightDenseAuburnUpper": {
+      "point": [
+        635,
+        125
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseAuburnMiddle": {
+      "point": [
+        625,
+        149
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseAuburnOuter": {
+      "point": [
+        641,
+        135
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseAuburnLower": {
+      "point": [
+        622,
+        165
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseAuburnTip": {
+      "point": [
+        611,
+        176
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "corrugationBesideBob": {
+      "point": [
+        656,
+        141
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "corrugationBelowBob": {
+      "point": [
+        630,
+        192
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "corrugationBesideEarring": {
+      "point": [
+        610,
+        202
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "earringBottomPearl": {
+      "point": [
+        594,
+        191
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "realBackdropBelowPearl": {
+      "point": [
+        594,
+        203
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "skinBelowActualGap": {
+      "point": [
+        620,
+        231
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "fb5a6efb7cf3de20dafe4f434c52f85309ac3cdc172e47eb2e8453685872f4b3",
+  "reviewHistory": [
+    {
+      "finding": "Native masthead cream crossed actual dense right auburn lock; adjacent actual set below earring retained gray saliency.",
+      "oldMaskSha256": "9912f60d043f000bd0d981b1f482dacbd0d4f0df6cec29950b041594ed29fff1",
+      "sourceEvidence": "work/design-goal/batch-011/n211-independent-bob-fine-grid.png",
+      "repairGeometry": "work/design-goal/batch-011/n211-bob-repair-geometry.json",
+      "visualCheck": "work/design-goal/batch-011/n211-independent-bob-repair-candidate-check.png"
+    }
+  ]
+}

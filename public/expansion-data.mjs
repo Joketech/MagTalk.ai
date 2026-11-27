@@ -4010,6 +4010,839 @@ export const expansionDrafts=[
       }
     ],
     "maskSrc": "/assets/expansion/masks/n199-v2.png"
+  },
+  {
+    "id": "n200",
+    "number": 200,
+    "batch": 11,
+    "name": "Citron Contrast",
+    "status": "review",
+    "background": "#173579",
+    "ink": "#fff5de",
+    "accent": "#e1bb57",
+    "font": "editorial",
+    "framing": "Beauty portrait in sculptural marigold raffia with onyx and platinum; cobalt glazed-ceramic relief.",
+    "description": "An emphatic low-left sans statement and narrow right italic story frame a dominant speaking face.",
+    "copy": {
+      "editorial.masthead": "CONTRASTE",
+      "editorial.kicker": "BE SEEN IN YOUR OWN LIGHT",
+      "editorial.issue": "VOLUME 11 / 01",
+      "hook": "YOUR\nBRILLIANT\nSIDE.",
+      "description": "Bring your personality and perspective into the light.",
+      "editorial.coverLines.0.title": "A fresh\npoint\nof view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n200-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      26.7,
+      6.7,
+      45.8,
+      44.1
+    ]
+  },
+  {
+    "id": "n201",
+    "number": 201,
+    "batch": 11,
+    "name": "Mint Circuit",
+    "status": "review",
+    "background": "#3e2345",
+    "ink": "#eff4df",
+    "accent": "#b6cfb9",
+    "font": "editorial",
+    "framing": "New adult male beauty portrait in ice-mint quilted silk and enamel/opal jewellery; dimensional aubergine ceramic recesses.",
+    "description": "A low-right classic statement, a slim lower-left narrative and an airy left-side feature.",
+    "copy": {
+      "editorial.masthead": "CIRCUIT",
+      "editorial.kicker": "THE CONFIDENCE OF CONVICTION",
+      "editorial.issue": "VOLUME 11 / 02",
+      "hook": "A QUIET\nCOMMAND.",
+      "description": "The care and conviction behind a distinctive name.",
+      "editorial.coverLines.0.title": "Presence.\nOn your\nown terms.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n201-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.5,
+      10.3,
+      49.3,
+      48.7
+    ]
+  },
+  {
+    "id": "n202",
+    "number": 202,
+    "batch": 11,
+    "name": "Woven Manifesto",
+    "status": "review",
+    "background": "#183529",
+    "ink": "#fff0d9",
+    "accent": "#d5c9a7",
+    "font": "modern",
+    "framing": "Intentional medium portrait in black/ivory woven cocoon couture with a supported low forearm; deep green felt architecture.",
+    "description": "A tall narrow condensed declaration faces a light italic story, with a broad low deck.",
+    "copy": {
+      "editorial.masthead": "MANIFESTO",
+      "editorial.kicker": "FROM VISION TO SIGNATURE",
+      "editorial.issue": "VOLUME 11 / 03",
+      "hook": "MAKE\nYOUR\nMARK.",
+      "description": "Your ideas. Your craft. Your unmistakable signature.",
+      "editorial.coverLines.0.title": "An original\nway to\nsee things.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n202-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.3,
+      4.3,
+      17,
+      17.2
+    ]
+  },
+  {
+    "id": "n203",
+    "number": 203,
+    "batch": 11,
+    "name": "Tangram Iris",
+    "status": "review",
+    "background": "#69224d",
+    "ink": "#fff2e9",
+    "accent": "#b6d5aa",
+    "font": "modern",
+    "framing": "Adult male in iridescent plum and mint interwoven ribbon couture; fuchsia brushed-steel folds and low purposeful hands.",
+    "description": "An asymmetric left italic lead, a small upright counterpoint and a right-aligned low narrative.",
+    "copy": {
+      "editorial.masthead": "TANGRAM",
+      "editorial.kicker": "IDEAS WITHOUT THE ORDINARY",
+      "editorial.issue": "VOLUME 11 / 04",
+      "hook": "SHAPE\nWHAT’S\nNEXT.",
+      "description": "Made with imagination. Expressed with purpose.",
+      "editorial.coverLines.0.title": "THINK\nBEYOND\nTHE FAMILIAR.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n203-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      36.8,
+      6.5,
+      22,
+      20.3
+    ]
+  },
+  {
+    "id": "n204",
+    "number": 204,
+    "batch": 11,
+    "name": "Umber Orbit",
+    "status": "review",
+    "background": "#86532a",
+    "ink": "#fff3d6",
+    "accent": "#a9bad6",
+    "font": "editorial",
+    "framing": "Medium portrait in matte chocolate crepe and sculpted cobalt waist forms; parchment loops in an ochre physical set.",
+    "description": "A bold high-left condensed lead with a higher right feature and a short central deck clear of the hands.",
+    "copy": {
+      "editorial.masthead": "ORBITAL",
+      "editorial.kicker": "THE UNEXPECTED EDITION",
+      "editorial.issue": "VOLUME 11 / 05",
+      "hook": "RAISE\nTHE BAR.",
+      "description": "A clear vision. A story with its own character.",
+      "editorial.coverLines.0.title": "The details\nthat make\nit yours.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n204-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.5,
+      5.4,
+      19.4,
+      18.8
+    ]
+  },
+  {
+    "id": "n205",
+    "number": 205,
+    "batch": 11,
+    "name": "Topaz Rhythm",
+    "status": "review",
+    "background": "#536c77",
+    "ink": "#fff5d8",
+    "accent": "#e3b758",
+    "font": "editorial",
+    "framing": "Complete supported seated red-haired adult in topaz crystal couture on an oxblood bench amid pale-blue limestone drums.",
+    "description": "A high-right stacked feature, low-left italic counterpoint and short upper-left deck keep both heels visible.",
+    "copy": {
+      "editorial.masthead": "TOPAZ",
+      "editorial.kicker": "AN EXTRAORDINARY POINT OF VIEW",
+      "editorial.issue": "VOLUME 11 / 06",
+      "hook": "MORE\nTHAN\nORDINARY.",
+      "description": "Meet the person behind the perspective.",
+      "editorial.coverLines.0.title": "A singular\nsense\nof style.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n205-v2.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      41.2,
+      4.5,
+      14.6,
+      13.2
+    ],
+    "maskSrc": "/assets/expansion/masks/n205-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n205-v1.png",
+        "maskSrc": "/assets/expansion/masks/n205-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n206",
+    "number": 206,
+    "batch": 11,
+    "name": "Lime Velocity",
+    "status": "review",
+    "background": "#665378",
+    "ink": "#fff6dd",
+    "accent": "#c3d383",
+    "font": "modern",
+    "framing": "Complete natural walking step in an acid-lime swing coat and navy tailoring; dry ceramic colonnade and purple textile sails.",
+    "description": "A wide low-left sans statement balances high-right classic words and a short lower-right deck clear of both walking boots.",
+    "copy": {
+      "editorial.masthead": "VELOCITY",
+      "editorial.kicker": "YOUR NEXT CHAPTER IN MOTION",
+      "editorial.issue": "VOLUME 11 / 07",
+      "hook": "A NEW\nDIRECTION.",
+      "description": "Move your vision forward with confidence.",
+      "editorial.coverLines.0.title": "A step\ninto your\nnext chapter.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n206-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.1,
+      3.5,
+      10.2,
+      9.4
+    ]
+  },
+  {
+    "id": "n207",
+    "number": 207,
+    "batch": 11,
+    "name": "Celadon Cipher",
+    "status": "review",
+    "background": "#6f3530",
+    "ink": "#fff1e4",
+    "accent": "#c2d3bc",
+    "font": "editorial",
+    "framing": "Close beauty portrait with a blunt bob and celadon enamel-like couture; dimensional vermilion woven horsehair and glazed tile.",
+    "description": "A lower-right italic signature with a low-left short narrative and delicate opposite-side story.",
+    "copy": {
+      "editorial.masthead": "CIPHER",
+      "editorial.kicker": "PERSONALITY IN EVERY FACET",
+      "editorial.issue": "VOLUME 11 / 08",
+      "hook": "UNMISTAKABLY\nYOU.",
+      "description": "The warmth and character behind your work.",
+      "editorial.coverLines.0.title": "A closer\nlook at\noriginality.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n207-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.3,
+      15.5,
+      48.5,
+      42.9
+    ]
+  },
+  {
+    "id": "n208",
+    "number": 208,
+    "batch": 11,
+    "name": "Pistachio Axis",
+    "status": "review",
+    "background": "#343b35",
+    "ink": "#f5f2db",
+    "accent": "#b8c796",
+    "font": "modern",
+    "framing": "Freckled ginger-haired male beauty in pistachio micropleats and an enamel torque; charcoal embossed-paper lattice.",
+    "description": "A low full-width condensed declaration is paired with a small left feature and a narrow right deck.",
+    "copy": {
+      "editorial.masthead": "AXIS",
+      "editorial.kicker": "CONSIDERED DOWN TO THE DETAIL",
+      "editorial.issue": "VOLUME 11 / 09",
+      "hook": "CHARACTER.\nIN EVERY DETAIL.",
+      "description": "Crafted with intent. Shared with confidence.",
+      "editorial.coverLines.0.title": "THE ART\nOF BEING\nYOURSELF.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n208-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.5,
+      12.5,
+      47,
+      45.5
+    ]
+  },
+  {
+    "id": "n209",
+    "number": 209,
+    "batch": 11,
+    "name": "Cobalt Counterpoint",
+    "status": "review",
+    "background": "#7d294c",
+    "ink": "#fff2e3",
+    "accent": "#c5d0e5",
+    "font": "editorial",
+    "framing": "Royal-blue sculptural faille and ivory piping, a deliberate low cuff gesture; giant magenta woven ribbons.",
+    "description": "A large left serif declaration sits opposite a small modern feature, with a quiet central low deck clear of the hands.",
+    "copy": {
+      "editorial.masthead": "COUNTERPOINT",
+      "editorial.kicker": "A PERSPECTIVE WITH PRESENCE",
+      "editorial.issue": "VOLUME 11 / 10",
+      "hook": "A DISTINCT\nPOINT OF VIEW.",
+      "description": "The perspective that sets your story apart.",
+      "editorial.coverLines.0.title": "EVERY\nDETAIL\nMATTERS.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n209-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      36.8,
+      7.5,
+      21.5,
+      21.5
+    ]
+  },
+  {
+    "id": "n210",
+    "number": 210,
+    "batch": 11,
+    "name": "Lilac Interlude",
+    "status": "review",
+    "background": "#8d5744",
+    "ink": "#fff2df",
+    "accent": "#d1c7e0",
+    "font": "editorial",
+    "framing": "Adult male medium portrait in lilac woven chainmail and structured wool; terracotta felt folds and terrazzo depth.",
+    "description": "A high-right classic statement, a long high-left italic story and a low-left narrative create an asymmetric rhythm.",
+    "copy": {
+      "editorial.masthead": "INTERLUDE",
+      "editorial.kicker": "MEET YOUR INDIVIDUAL APPROACH",
+      "editorial.issue": "VOLUME 11 / 11",
+      "hook": "OWN\nYOUR\nVISION.",
+      "description": "A distinctive approach. An independent spirit.",
+      "editorial.coverLines.0.title": "A conversation\nwith the person\nbehind the work.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n210-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      36.4,
+      4.1,
+      21.1,
+      20.5
+    ]
+  },
+  {
+    "id": "n211",
+    "number": 211,
+    "batch": 11,
+    "name": "Cherry Crescendo",
+    "status": "review",
+    "background": "#332b33",
+    "ink": "#fff2e5",
+    "accent": "#deb8ac",
+    "font": "modern",
+    "framing": "Complete natural walk in deep-cherry architectural taffeta; charcoal corrugated theatrical set and sliced apricot light.",
+    "description": "A tall left sans lead is answered by a high-right italic feature and a narrow right narrative clear of the shoes.",
+    "copy": {
+      "editorial.masthead": "CRESCENDO",
+      "editorial.kicker": "MAKE YOUR OWN ARRIVAL",
+      "editorial.issue": "VOLUME 11 / 12",
+      "hook": "OWN\nTHE\nROOM.",
+      "description": "The next chapter starts with your vision.",
+      "editorial.coverLines.0.title": "The confidence\nto be\nremembered.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n211-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.1,
+      3.3,
+      12.3,
+      11.3
+    ]
+  },
+  {
+    "id": "n212",
+    "number": 212,
+    "batch": 11,
+    "name": "Amber Turn",
+    "status": "review",
+    "background": "#695a73",
+    "ink": "#fff0d4",
+    "accent": "#e2ac75",
+    "font": "modern",
+    "framing": "Complete controlled quarter-pivot in orange/caramel origami leather and charcoal trousers; lavender plaster and brick depth.",
+    "description": "A high-left condensed lead and lower-right display feature counterbalance a quiet left narrative.",
+    "copy": {
+      "editorial.masthead": "PIVOT",
+      "editorial.kicker": "A FRESH TURN IN THE STORY",
+      "editorial.issue": "VOLUME 11 / 13",
+      "hook": "TURN\nTHE\nPAGE.",
+      "description": "A considered approach. A confident next move.",
+      "editorial.coverLines.0.title": "A story\nwith its\nown rhythm.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n212-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      45.4,
+      3.4,
+      10.2,
+      10.4
+    ]
+  },
+  {
+    "id": "n213",
+    "number": 213,
+    "batch": 11,
+    "name": "Coral Composition",
+    "status": "review",
+    "background": "#452b4b",
+    "ink": "#fff2e3",
+    "accent": "#e7b8bb",
+    "font": "editorial",
+    "framing": "Complete supported seat in coral-pink accordion couture on black/white ceramic seating; deeply tufted aubergine textile wall.",
+    "description": "A broad low italic lead is paired with a short high-left story and compact right narrative above the heels.",
+    "copy": {
+      "editorial.masthead": "COMPOSURE",
+      "editorial.kicker": "COMPOSED WITH IMAGINATION",
+      "editorial.issue": "VOLUME 11 / 14",
+      "hook": "THE POWER\nOF COMPOSURE.",
+      "description": "Meet the character behind a carefully crafted story.",
+      "editorial.coverLines.0.title": "In a class\nof your\nown.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n213-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.8,
+      4.1,
+      15.4,
+      13.2
+    ]
+  },
+  {
+    "id": "n214",
+    "number": 214,
+    "batch": 11,
+    "name": "Ivory Frequency",
+    "status": "review",
+    "background": "#1c1e25",
+    "ink": "#fff3e6",
+    "accent": "#8bc6cc",
+    "font": "modern",
+    "framing": "Dominant beauty portrait of a fresh Southeast Asian adult with long uncovered black waves, sculptural ivory silk/black velvet and turquoise/platinum jewellery; black lacquer and hammered-pewter physical relief.",
+    "description": "A low-left two-line sans statement, small lower-right narrative and narrow upper-side feature.",
+    "copy": {
+      "editorial.masthead": "FREQUENCY",
+      "editorial.kicker": "TUNE IN TO YOUR OWN VOICE",
+      "editorial.issue": "VOLUME 11 / 15",
+      "hook": "A STRONG\nSIGNAL.",
+      "description": "Your personality. Clearly expressed.",
+      "editorial.coverLines.0.title": "A different\nkind of\nbrilliance.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n214-v2.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      30.7,
+      12.2,
+      44.3,
+      43.2
+    ],
+    "maskSrc": "/assets/expansion/masks/n214-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n214-v1.png",
+        "maskSrc": "/assets/expansion/masks/n214-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n215",
+    "number": 215,
+    "batch": 11,
+    "name": "Vermilion Loom",
+    "status": "review",
+    "background": "#194c51",
+    "ink": "#fff0dc",
+    "accent": "#d5b4a1",
+    "font": "editorial",
+    "framing": "Medium supported diagonal in vermilion woven-silk couture, low whole hands; dark-turquoise woven-leather screens and carved wood.",
+    "description": "An elongated right classic feature, a small left modern story and a central lower deck leave the low supported hands visible.",
+    "copy": {
+      "editorial.masthead": "LOOM",
+      "editorial.kicker": "WHERE CRAFT MEETS CHARACTER",
+      "editorial.issue": "VOLUME 11 / 16",
+      "hook": "WOVEN\nWITH\nPURPOSE.",
+      "description": "An individual approach. A lasting impression.",
+      "editorial.coverLines.0.title": "THE PERSON\nBEHIND\nTHE VISION.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n215-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      37.3,
+      5.8,
+      17.5,
+      18.9
+    ]
+  },
+  {
+    "id": "n216",
+    "number": 216,
+    "batch": 11,
+    "name": "Teal Intarsia",
+    "status": "review",
+    "background": "#61513c",
+    "ink": "#fff3df",
+    "accent": "#b6c9cc",
+    "font": "modern",
+    "framing": "Male medium portrait in deep-teal pin-tucked silk brocade and tailored trousers; polychrome marquetry baffles and warm recesses.",
+    "description": "A high-right condensed declaration is balanced by a long low-left classic feature and a compact right deck.",
+    "copy": {
+      "editorial.masthead": "INTARSIA",
+      "editorial.kicker": "AN EXPRESSION OF INTENT",
+      "editorial.issue": "VOLUME 11 / 17",
+      "hook": "CRAFTED\nTO STAND\nAPART.",
+      "description": "The care and imagination behind your signature.",
+      "editorial.coverLines.0.title": "A measure\nof true\ncharacter.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n216-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      36.7,
+      5.3,
+      20.3,
+      18.3
+    ]
+  },
+  {
+    "id": "n217",
+    "number": 217,
+    "batch": 11,
+    "name": "Platinum Kinesis",
+    "status": "review",
+    "background": "#553749",
+    "ink": "#fff5eb",
+    "accent": "#d0c8c5",
+    "font": "editorial",
+    "framing": "Complete coherent walking step in pearl-gray sculpted tailoring and wide pleated culottes; dry plum/tangerine tiled salon.",
+    "description": "A low-right display lead sits opposite a high-left italic story and a short low-left narrative clear of the moving shoes.",
+    "copy": {
+      "editorial.masthead": "KINESIS",
+      "editorial.kicker": "INSPIRED TO MOVE FORWARD",
+      "editorial.issue": "VOLUME 11 / 18",
+      "hook": "STYLE.\nIN MOTION.",
+      "description": "A fresh energy for the story you want to tell.",
+      "editorial.coverLines.0.title": "A bold idea.\nA new\npossibility.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n217-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.2,
+      2.4,
+      11.4,
+      10.8
+    ]
+  },
+  {
+    "id": "n218",
+    "number": 218,
+    "batch": 11,
+    "name": "Indigo Lattice",
+    "status": "review",
+    "background": "#9c8866",
+    "ink": "#202537",
+    "accent": "#374f87",
+    "font": "editorial",
+    "framing": "Complete grounded male contrapposto in long indigo embroidered couture; enormous woven-cane pavilion and green enamel columns.",
+    "description": "A high-left classic declaration, a middle-right small serif feature and a lower-left sans narrative frame the full figure.",
+    "copy": {
+      "editorial.masthead": "LATTICE",
+      "editorial.kicker": "ROOTED IN YOUR DISTINCT VISION",
+      "editorial.issue": "VOLUME 11 / 19",
+      "hook": "ROOTED\nIN ORIGINALITY.",
+      "description": "A clear identity. A story that belongs to you.",
+      "editorial.coverLines.0.title": "A distinctive\nway to\nmake your mark.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n218-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      43.7,
+      2.6,
+      9.9,
+      10.7
+    ]
+  },
+  {
+    "id": "n219",
+    "number": 219,
+    "batch": 11,
+    "name": "Velvet Harmonic",
+    "status": "review",
+    "background": "#276a78",
+    "ink": "#fff2dd",
+    "accent": "#d7b780",
+    "font": "modern",
+    "framing": "Complete supported adult in violet sculpted velvet on a cobalt molded-leather spiral chair; rich turquoise/saffron tiled atelier.",
+    "description": "A lower-left condensed declaration balances a higher right italic feature and compact upper-left narrative.",
+    "copy": {
+      "editorial.masthead": "HARMONIC",
+      "editorial.kicker": "A STORY WITH ITS OWN HARMONY",
+      "editorial.issue": "VOLUME 11 / 20",
+      "hook": "A SIGNATURE\nWITH SOUL.",
+      "description": "The passion and personality behind the work.",
+      "editorial.coverLines.0.title": "A richer\nexpression\nof you.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n219-v2.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      37.3,
+      6.4,
+      14.7,
+      13
+    ],
+    "maskSrc": "/assets/expansion/masks/n219-v2.png",
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n219-v1.png",
+        "maskSrc": "/assets/expansion/masks/n219-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

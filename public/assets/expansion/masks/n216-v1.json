@@ -1,0 +1,234 @@
+{
+  "id": "n216",
+  "revision": 1,
+  "sourceSrc": "/assets/expansion/n216-v1.png",
+  "sourceSha256": "fcf10ddfcb06ad7d2189f28c86727d79184acf1f06bb096a9cd82aab23696eb2",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n216-v1.png",
+  "method": "u2netp-fresh-batch11-c-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "source-grid-traced-real-wood-gap-beside-sleeve"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 692561,
+  "transparentPixels": 861233,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        486,
+        173
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        575,
+        171
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        530,
+        265
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        539,
+        320
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crown": {
+      "point": [
+        513,
+        26
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHair": {
+      "point": [
+        420,
+        103
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        627,
+        83
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "neck": {
+      "point": [
+        514,
+        346
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "sapphireBrooch": {
+      "point": [
+        655,
+        614
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulder": {
+      "point": [
+        265,
+        433
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulder": {
+      "point": [
+        733,
+        497
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftSleeve": {
+      "point": [
+        162,
+        800
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightSleeve": {
+      "point": [
+        829,
+        1050
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pocketHand": {
+      "point": [
+        366,
+        1122
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pocketThumb": {
+      "point": [
+        417,
+        1095
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightWholeHand": {
+      "point": [
+        809,
+        1247
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pintuckedJacket": {
+      "point": [
+        566,
+        869
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "trousers": {
+      "point": [
+        297,
+        1368
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftArmGap": {
+      "point": [
+        270,
+        824
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightArmGap": {
+      "point": [
+        750,
+        1060
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "warmWoodSet": {
+      "point": [
+        100,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightMarquetrySet": {
+      "point": [
+        1000,
+        500
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "actualRightSleeveFold": {
+      "point": [
+        740,
+        1026
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "68071c822950934d33279657bb10d4110c628e011bbb48e9e30fc98b7a5f5857"
+}

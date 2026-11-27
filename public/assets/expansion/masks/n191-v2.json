@@ -1,0 +1,539 @@
+{
+  "id": "n191",
+  "revision": 2,
+  "sourceSrc": "/assets/expansion/n191-v2.png",
+  "maskSrc": "/assets/expansion/masks/n191-v2.png",
+  "sourceSha256": "8a26fc34ad15b3b79b5d46aad775573195dcbdee00f50b6942e922ad3fb4ee39",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-edited-source-analysis+speaker-lion-and-supported-arm-components",
+  "sourceCorrections": [
+    "fresh-full-source-u2netp-and-independent-lion-supported-arm-crop-inferences",
+    "source-traced-edited-crimson-supported-sleeve-retaining-real-inner-arm-gap"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 873582,
+  "transparentPixels": 673100,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        598,
+        145
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        667,
+        143
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        634,
+        223
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        633,
+        262
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        633,
+        35
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHairInterior": {
+      "point": [
+        573,
+        76
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHairInterior": {
+      "point": [
+        686,
+        73
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHairTemple": {
+      "point": [
+        557,
+        110
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHairTemple": {
+      "point": [
+        707,
+        110
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEar": {
+      "point": [
+        557,
+        153
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEar": {
+      "point": [
+        710,
+        145
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverNecklaceLeft": {
+      "point": [
+        581,
+        296
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverNecklaceMiddle": {
+      "point": [
+        655,
+        319
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverNecklaceLow": {
+      "point": [
+        651,
+        357
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulderCouture": {
+      "point": [
+        411,
+        318
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulderCouture": {
+      "point": [
+        922,
+        328
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulderSilverBeads": {
+      "point": [
+        936,
+        376
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "bladeLapel": {
+      "point": [
+        573,
+        499
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedSleeveForearm": {
+      "point": [
+        299,
+        617
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedWholeHand": {
+      "point": [
+        375,
+        752
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedIndexTip": {
+      "point": [
+        417,
+        806
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedMiddleTip": {
+      "point": [
+        394,
+        817
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedRingTip": {
+      "point": [
+        371,
+        823
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedLittleTip": {
+      "point": [
+        348,
+        802
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftUpperSleeve": {
+      "point": [
+        369,
+        400
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftMiddleSleeve": {
+      "point": [
+        323,
+        480
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftElbowFabric": {
+      "point": [
+        217,
+        608
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCuffFabric": {
+      "point": [
+        267,
+        651
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedCuffEdge": {
+      "point": [
+        418,
+        610
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftShoulderBead": {
+      "point": [
+        389,
+        297
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightShoulderBead": {
+      "point": [
+        940,
+        309
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "aboveLeftShoulder": {
+      "point": [
+        390,
+        280
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "aboveRightShoulder": {
+      "point": [
+        940,
+        291
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "lowSeamHand": {
+      "point": [
+        832,
+        1038
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverRing": {
+      "point": [
+        815,
+        1084
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crimsonLowerCoat": {
+      "point": [
+        858,
+        1259
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionLeftEye": {
+      "point": [
+        172,
+        987
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionRightEye": {
+      "point": [
+        260,
+        987
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionMuzzle": {
+      "point": [
+        240,
+        1062
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionManeInterior": {
+      "point": [
+        136,
+        913
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionHeadCrown": {
+      "point": [
+        168,
+        860
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionJaw": {
+      "point": [
+        240,
+        1134
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionShoulderBody": {
+      "point": [
+        333,
+        1187
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionFrontLeftLeg": {
+      "point": [
+        98,
+        1300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionFrontRightLeg": {
+      "point": [
+        271,
+        1301
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionLeftWholePaw": {
+      "point": [
+        155,
+        1362
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionRightWholePaw": {
+      "point": [
+        271,
+        1355
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderBasalt": {
+      "point": [
+        170,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderBasalt": {
+      "point": [
+        930,
+        170
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftRedBasalt": {
+      "point": [
+        158,
+        430
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftInnerArmGap": {
+      "point": [
+        450,
+        610
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightInnerArmGap": {
+      "point": [
+        896,
+        808
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "openAboveLionHead": {
+      "point": [
+        149,
+        762
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "openAboveMane": {
+      "point": [
+        149,
+        798
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "removedSlabArea": {
+      "point": [
+        128,
+        682
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "narrowForearmSupport": {
+      "point": [
+        293,
+        736
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "supportBehindMane": {
+      "point": [
+        368,
+        902
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "stoneBehindLionBody": {
+      "point": [
+        387,
+        1040
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "gapSupportToMan": {
+      "point": [
+        465,
+        860
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBelowLeftPaw": {
+      "point": [
+        145,
+        1394
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBelowRightPaw": {
+      "point": [
+        271,
+        1393
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "19920aa15309b6cd30eaac6ea8f6a1d29a3720497e0c503c1ea4162bd0ec6d13"
+}

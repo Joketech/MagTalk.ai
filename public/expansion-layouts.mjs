@@ -6,6 +6,7 @@ import {expansionBatch006Compositions} from './expansion-batch-006.mjs';
 import {expansionBatch007Compositions} from './expansion-batch-007.mjs';
 import {expansionBatch008Compositions} from './expansion-batch-008.mjs';
 import {expansionBatch009Compositions} from './expansion-batch-009.mjs';
+import {expansionBatch010Compositions} from './expansion-batch-010.mjs';
 // Independent native expansion arrangements; the selected catalogue controls approval.
 const W=1080,H=1350;
 const F={display:"'Baskerville Old Face','Times New Roman',Georgia,serif",classic:"Georgia,'Times New Roman',serif",sans:"'Segoe UI',Arial,sans-serif",condensed:"'Arial Narrow','Bahnschrift Condensed',Arial,sans-serif"};
@@ -51,7 +52,8 @@ export const expansionCompositions={
  ...expansionBatch006Compositions,
  ...expansionBatch007Compositions,
  ...expansionBatch008Compositions,
- ...expansionBatch009Compositions
+ ...expansionBatch009Compositions,
+ ...expansionBatch010Compositions
 };
 const clone=x=>structuredClone(x);
 const overlap=(a,b,gap=0)=>a[0]<b[0]+b[2]+gap&&a[0]+a[2]+gap>b[0]&&a[1]<b[1]+b[3]+gap&&a[1]+a[3]+gap>b[1];

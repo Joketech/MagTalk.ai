@@ -53,9 +53,9 @@ test('all nine new selected studio seeds retain the exact captured words, source
  }
 });
 
-test('selection preserves all88 reviewed draft records,89 compositions and489 source asset versions with no new batch',async()=>{
- assert.equal(before.expansions.length,88);assert.equal(expansionDrafts.length,88);assert.equal(Object.keys(before.compositions).length,89);assert.equal(Object.keys(expansionCompositions).length,89);assert.equal(Object.keys(before.assets).length,489);
- assert.deepEqual(expansionDrafts.filter(row=>row.batch===9).map(row=>row.id),reviewedIds);assert.equal(expansionDrafts.some(row=>row.batch>=10),false);
+test('selection preserves all88 historical draft records,89 compositions and489 source asset versions as later batches append',async()=>{
+ assert.equal(before.expansions.length,88);assert.ok(expansionDrafts.length>=88);assert.equal(Object.keys(before.compositions).length,89);assert.ok(Object.keys(expansionCompositions).length>=89);assert.equal(Object.keys(before.assets).length,489);
+ assert.deepEqual(expansionDrafts.slice(0,88).map(row=>row.id),before.expansions.map(row=>row.id));assert.ok(expansionDrafts.slice(88).every(row=>row.batch>9));assert.deepEqual(expansionDrafts.filter(row=>row.batch===9).map(row=>row.id),reviewedIds);
  for(const previous of before.expansions){const draft=expansionDrafts.find(row=>row.id===previous.id);assert.ok(draft);assert.equal(hash(JSON.stringify(canonical(draft))),previous.recordHash,previous.id+' reviewed source or words changed during selection')}
  for(const [key,expected]of Object.entries(before.compositions))assert.equal(hash(JSON.stringify(expansionCompositions[key])),expected,key+' reviewed composition changed during selection');
  for(const [src,expected]of Object.entries(before.assets)){const actual=hash(await fs.readFile(asset(src))),lfExpected=before.textAssetLfHashes?.[src];assert.ok(actual===expected||(lfExpected&&actual===lfExpected),src+' existing source bytes changed during selection')}

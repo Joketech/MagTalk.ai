@@ -3588,6 +3588,428 @@ export const expansionDrafts=[
       21.4,
       21.7
     ]
+  },
+  {
+    "id": "n190",
+    "number": 190,
+    "batch": 10,
+    "name": "Midnight Poise",
+    "status": "review",
+    "background": "#17242c",
+    "ink": "#fff1dc",
+    "accent": "#dec8a5",
+    "font": "editorial",
+    "framing": "Dominant intentional hip-up standing portrait of a new adult man in sculptural navy silk, a low cuff gesture and complete hands. Preserve uncovered platinum hair, full camera-facing eyes and speaking mouth, the complete Borzoi face and independent copper-and-emerald physical depth.",
+    "description": "A large right serif lead, small high-left italic story and centred lower deck keep both cuff hands and the dog face clear.",
+    "copy": {
+      "editorial.masthead": "POISE",
+      "editorial.kicker": "AN INDIVIDUAL WAY TO BE SEEN",
+      "editorial.issue": "VOLUME 10 / 01",
+      "hook": "AFTER\nDARK.",
+      "description": "A clear identity. An assured voice. An impression that stays.",
+      "editorial.coverLines.0.title": "A sharper\npoint\nof view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n190-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      42.8,
+      6.6,
+      19.2,
+      18.2
+    ]
+  },
+  {
+    "id": "n191",
+    "number": 191,
+    "batch": 10,
+    "name": "Scarlet Regent",
+    "status": "review",
+    "background": "#2d1d24",
+    "ink": "#fff0da",
+    "accent": "#d8b3b3",
+    "font": "modern",
+    "framing": "A dominant upright adult man in sharp crimson couture, with a calm lion fully in front of a narrow forearm-support plinth. Preserve open space above the lion, complete grounded forepaws, the original red-lit basalt set and clear direct speaking face; no stone overhang above the animal.",
+    "description": "A condensed left statement faces a long airy right story. The centre deck and brand detail stay away from the low lion and both hands.",
+    "copy": {
+      "editorial.masthead": "REGENT",
+      "editorial.kicker": "A SIGNATURE WITH STRENGTH",
+      "editorial.issue": "VOLUME 10 / 02",
+      "hook": "BOLD\nBY\nDESIGN.",
+      "description": "Introduce the ideas and conviction behind your business.",
+      "editorial.coverLines.0.title": "Distinctive\nby nature.\nDefined\nby you.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n191-v2.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      49.1,
+      4.9,
+      15.2,
+      14.6
+    ],
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n191-v1.png",
+        "maskSrc": "/assets/expansion/masks/n191-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ],
+    "maskSrc": "/assets/expansion/masks/n191-v2.png"
+  },
+  {
+    "id": "n192",
+    "number": 192,
+    "batch": 10,
+    "name": "Apricot Muse",
+    "status": "review",
+    "background": "#dba68b",
+    "ink": "#4c2b23",
+    "accent": "#795344",
+    "font": "editorial",
+    "framing": "Intentional close beauty portrait of a new freckled adult with uncovered pixie hair, pearl couture and full direct speaking face. Preserve the naturally large facial framing and the complete cat face and paws at lower right; no miniature image box or added headroom.",
+    "description": "An expressive low-left italic beauty lead answers a small right story above the cat, with a short left deck and quiet footer.",
+    "copy": {
+      "editorial.masthead": "MUSE",
+      "editorial.kicker": "THE BEAUTY OF BEING YOURSELF",
+      "editorial.issue": "VOLUME 10 / 03",
+      "hook": "SOFT\nPOWER.",
+      "description": "The warmth, care and personality behind your name.",
+      "editorial.coverLines.0.title": "The quiet\nart of\nbeing seen.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n192-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      26.7,
+      12.7,
+      42.5,
+      37.5
+    ]
+  },
+  {
+    "id": "n193",
+    "number": 193,
+    "batch": 10,
+    "name": "Copper Cadence",
+    "status": "review",
+    "background": "#3d2924",
+    "ink": "#fff0dc",
+    "accent": "#e5b799",
+    "font": "modern",
+    "framing": "A complete supported seated adult in black and copper silk on original pink marble steps, with a separate zebra behind him. Keep all human hands and boots, coherent animal legs and hooves, the direct speaking face and uncovered waves.",
+    "description": "A bold stepped left feature contrasts with a centred italic knee-level story and a slim right deck above the boots.",
+    "copy": {
+      "editorial.masthead": "CADENCE",
+      "editorial.kicker": "THE DETAILS MAKE THE DIFFERENCE",
+      "editorial.issue": "VOLUME 10 / 04",
+      "hook": "DRESS\nTHE\nPART.",
+      "description": "Considered choices. A distinctive approach. A story of your own.",
+      "editorial.coverLines.0.title": "A singular\npresence.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n193-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      34.5,
+      5.6,
+      13.3,
+      11.7
+    ]
+  },
+  {
+    "id": "n194",
+    "number": 194,
+    "batch": 10,
+    "name": "Rubellite Noir",
+    "status": "review",
+    "background": "#362025",
+    "ink": "#fff0da",
+    "accent": "#dbb6a3",
+    "font": "editorial",
+    "framing": "Dominant intentional adult male beauty portrait in structured oxblood leather and opulent ruby-and-silver jewellery. Preserve uncovered hair, the complete camera-facing eyes and speaking lips, natural chest continuation and rich amber rain-glass depth; no hands or props near the face.",
+    "description": "A broad low classic statement, a delicate opposite side story and a short lower deck frame a direct beauty portrait.",
+    "copy": {
+      "editorial.masthead": "NOIR",
+      "editorial.kicker": "AN ORIGINAL EXPRESSION OF STYLE",
+      "editorial.issue": "VOLUME 10 / 05",
+      "hook": "TEXTURE.\nWITH\nINTENT.",
+      "description": "The craft and character that give your work its own identity.",
+      "editorial.coverLines.0.title": "Small details.\nA strong\nimpression.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n194-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28.5,
+      17.4,
+      48.5,
+      45
+    ]
+  },
+  {
+    "id": "n195",
+    "number": 195,
+    "batch": 10,
+    "name": "Electric Reverie",
+    "status": "review",
+    "background": "#15253c",
+    "ink": "#fff2de",
+    "accent": "#b9d1ef",
+    "font": "modern",
+    "framing": "A dominant complete adult woman takes a coherent natural catwalk half-step in silver architectural couture and a cobalt train through a richly lit wet city. Keep both whole shoes and low hands, uncovered hair, frontal speaking eyes and mouth and the independent night architecture.",
+    "description": "A broad bold low-left statement meets a refined high-right feature and a short left deck above the city floor.",
+    "copy": {
+      "editorial.masthead": "REVERIE",
+      "editorial.kicker": "A NEW RHYTHM FOR YOUR STORY",
+      "editorial.issue": "VOLUME 10 / 06",
+      "hook": "OWN\nTHE\nNIGHT.",
+      "description": "A fresh perspective. The confidence to make an entrance.",
+      "editorial.coverLines.0.title": "A vision\nthat moves\nwith you.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n195-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44,
+      4,
+      9.5,
+      9.5
+    ]
+  },
+  {
+    "id": "n196",
+    "number": 196,
+    "batch": 10,
+    "name": "Crimson Bloom",
+    "status": "review",
+    "background": "#461d2f",
+    "ink": "#fff0df",
+    "accent": "#f1b8bd",
+    "font": "editorial",
+    "framing": "An intentional dominant medium portrait in scarlet petal couture with polished short waves, ruby jewels, a supported low hand and a deliberate waist gesture. Preserve both full hands and the clear camera-facing speaking face against original translucent red sculpture and dark orchid depth.",
+    "description": "A large italic left feature balances a small bold high-right story and a central low narrative clear of both hands.",
+    "copy": {
+      "editorial.masthead": "BLOOM",
+      "editorial.kicker": "A VISION WITHOUT HESITATION",
+      "editorial.issue": "VOLUME 10 / 07",
+      "hook": "FULL\nBLOOM.",
+      "description": "Bring your perspective, passion and personality into view.",
+      "editorial.coverLines.0.title": "THE ART\nOF\nEXPRESSION.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n196-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.8,
+      5.1,
+      20,
+      20.6
+    ]
+  },
+  {
+    "id": "n197",
+    "number": 197,
+    "batch": 10,
+    "name": "Indigo Accord",
+    "status": "review",
+    "background": "#142745",
+    "ink": "#fff2df",
+    "accent": "#b7cbe7",
+    "font": "modern",
+    "framing": "A complete adult man sits with coherent grounded support in cobalt-and-ivory tailoring on a water-garden bench, with a separate low cat. Keep both full boots and hands, uncovered sculpted hair, direct speaking face and original folded indigo sculpture and white glass.",
+    "description": "A high-left condensed declaration faces a small high-right story and a quiet lower-left column, leaving the low cat and boots visible.",
+    "copy": {
+      "editorial.masthead": "ACCORD",
+      "editorial.kicker": "A DIFFERENT KIND OF CONFIDENCE",
+      "editorial.issue": "VOLUME 10 / 08",
+      "hook": "LIVE\nWITH\nCOLOUR.",
+      "description": "The energy and imagination behind your work. Expressed your way.",
+      "editorial.coverLines.0.title": "Your world.\nYour rhythm.\nYour story.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n197-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      41.4,
+      4.7,
+      13.5,
+      12
+    ]
+  },
+  {
+    "id": "n198",
+    "number": 198,
+    "batch": 10,
+    "name": "Prism Obsidian",
+    "status": "review",
+    "background": "#1d2935",
+    "ink": "#f4ead9",
+    "accent": "#c6d1df",
+    "font": "editorial",
+    "framing": "A dominant intentional medium portrait in black iridescent jewelled couture among original refraction-glass slabs and shallow reflecting water. Preserve the full low hands, uncovered waves and frontal eyes and speaking lips entirely above the water; keep the actual hair contour and real arm gaps.",
+    "description": "A broad centred two-line statement crosses the couture below the face and above the hands, answered by delicate left italics and a small central low deck.",
+    "copy": {
+      "editorial.masthead": "PRISM",
+      "editorial.kicker": "LIGHT ON A DISTINCTIVE PERSPECTIVE",
+      "editorial.issue": "VOLUME 10 / 09",
+      "hook": "A DIFFERENT\nREFLECTION.",
+      "description": "The person and perspective that make your work unmistakable.",
+      "editorial.coverLines.0.title": "Light.\nWith depth.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n198-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      41.5,
+      5.2,
+      18,
+      19
+    ]
+  },
+  {
+    "id": "n199",
+    "number": 199,
+    "batch": 10,
+    "name": "Pearl Nocturne",
+    "status": "review",
+    "background": "#22303a",
+    "ink": "#fff2df",
+    "accent": "#e8d5bb",
+    "font": "editorial",
+    "framing": "A prominent complete adult in black silk and sculptural pearls takes a natural forward catwalk stride on the original moonlit sea-cliff terrace with nacre fins. Preserve coherent planted and trailing legs, both full shoes, low train and waist gestures, uncovered hair and the full direct speaking face; never move the model for words.",
+    "description": "A tall left classic statement and compact right bold story frame the full figure, with lower details positioned away from both shoes.",
+    "copy": {
+      "editorial.masthead": "NACRE",
+      "editorial.kicker": "AN EXTRAORDINARY NEXT CHAPTER",
+      "editorial.issue": "VOLUME 10 / 10",
+      "hook": "DRESSED\nFOR\nPRESENCE.",
+      "description": "The ambition and artistry behind your next chapter.",
+      "editorial.coverLines.0.title": "AFTER\nTHE\nSPOTLIGHT.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n199-v2.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      49.5,
+      3.8,
+      10.4,
+      10.8
+    ],
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n199-v1.png",
+        "maskSrc": "/assets/expansion/masks/n199-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ],
+    "maskSrc": "/assets/expansion/masks/n199-v2.png"
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

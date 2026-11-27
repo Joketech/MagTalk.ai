@@ -1,0 +1,388 @@
+{
+  "id": "n193",
+  "sourceSrc": "/assets/expansion/n193-v1.png",
+  "maskSrc": "/assets/expansion/masks/n193-v1.png",
+  "sourceSha256": "a09335e3ae64bef73e38eae14d0a59a41883d59cd8ff126900735fc7ff3d0a51",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch10-source-analysis+source-connected-components",
+  "sourceCorrections": [
+    "source-grid-inspected-dense-waved-hair",
+    "source-inspected-metal-and-copper-cuff-interior",
+    "source-grid-inspected-zebra-head-body-ears-and-four-grounded-limbs",
+    "source-inspected-lacquer-highlight-above-actual-hair-crown-excluded"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 586078,
+  "transparentPixels": 952901,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        427,
+        134
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        491,
+        132
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        459,
+        200
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        459,
+        94
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        459,
+        237
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        456,
+        34
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHair": {
+      "point": [
+        395,
+        85
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        516,
+        88
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverCollar": {
+      "point": [
+        454,
+        315
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCopperShoulder": {
+      "point": [
+        246,
+        291
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCopperLapel": {
+      "point": [
+        579,
+        369
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBlackSleeve": {
+      "point": [
+        180,
+        533
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBlackSleeve": {
+      "point": [
+        678,
+        503
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportHand": {
+      "point": [
+        97,
+        875
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "waistHand": {
+      "point": [
+        519,
+        618
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverCuff": {
+      "point": [
+        600,
+        612
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTrouser": {
+      "point": [
+        415,
+        988
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightTrouser": {
+      "point": [
+        825,
+        941
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBoot": {
+      "point": [
+        443,
+        1327
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBoot": {
+      "point": [
+        829,
+        1235
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraFace": {
+      "point": [
+        974,
+        167
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraMuzzle": {
+      "point": [
+        986,
+        250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraEar": {
+      "point": [
+        1021,
+        45
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraBody": {
+      "point": [
+        811,
+        273
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraFrontHoof": {
+      "point": [
+        884,
+        575
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraOtherFrontHoof": {
+      "point": [
+        928,
+        568
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraRearHoof": {
+      "point": [
+        754,
+        532
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "zebraOtherRearHoof": {
+      "point": [
+        807,
+        539
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleLacquer": {
+      "point": [
+        115,
+        145
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "middleTitleLacquer": {
+      "point": [
+        618,
+        133
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleLacquer": {
+      "point": [
+        1093,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "lacquerBesideHair": {
+      "point": [
+        572,
+        107
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftArmMarbleGap": {
+      "point": [
+        278,
+        554
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "pinkStepOutside": {
+      "point": [
+        1004,
+        974
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBetweenBoots": {
+      "point": [
+        638,
+        1326
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "zebraBetweenRearLegs": {
+      "point": [
+        774,
+        490
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "zebraBetweenFrontLegs": {
+      "point": [
+        894,
+        382
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "zebraLargeActualLegGap": {
+      "point": [
+        826,
+        475
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "zebraOutsideHeadLacquer": {
+      "point": [
+        1050,
+        200
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "denseLeftTemple": {
+      "point": [
+        396,
+        102
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "aboveCrownTrueLacquer": {
+      "point": [
+        451,
+        8
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "trueDenseCrown": {
+      "point": [
+        462,
+        34
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "c609afaf6b49c17bcf49b2662c080fd0cae0711337721b5bbb396d0792a6d46b"
+}

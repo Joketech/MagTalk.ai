@@ -1,0 +1,346 @@
+{
+  "id": "n195",
+  "sourceSrc": "/assets/expansion/n195-v1.png",
+  "maskSrc": "/assets/expansion/masks/n195-v1.png",
+  "sourceSha256": "f95b65c6edf02de46409aaa122d0fbe5f84f6ba3bbb337dc6a7a9bf716e7a4c4",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch10-source-analysis+source-connected-components",
+  "sourceCorrections": [
+    "source-grid-inspected-entire-long-dark-hair-silhouette-and-actual-hair-between-left-arm-and-bodice",
+    "source-inspected-sapphire-and-diamond-earring-drops"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 442783,
+  "transparentPixels": 1086480,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        517,
+        101
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        566,
+        100
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        544,
+        149
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        545,
+        76
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        545,
+        179
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        547,
+        29
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseHair": {
+      "point": [
+        454,
+        157
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseHair": {
+      "point": [
+        610,
+        172
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftLongHair": {
+      "point": [
+        388,
+        307
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftSapphireEarring": {
+      "point": [
+        495,
+        147
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightSapphireEarring": {
+      "point": [
+        592,
+        146
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftSilverShoulder": {
+      "point": [
+        419,
+        247
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightSilverShoulder": {
+      "point": [
+        682,
+        246
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverBodice": {
+      "point": [
+        548,
+        355
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftArm": {
+      "point": [
+        395,
+        458
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightArm": {
+      "point": [
+        688,
+        438
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHand": {
+      "point": [
+        356,
+        670
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHand": {
+      "point": [
+        783,
+        650
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "sapphireCuff": {
+      "point": [
+        747,
+        552
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverSkirt": {
+      "point": [
+        512,
+        941
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cobaltTrainNearHip": {
+      "point": [
+        705,
+        700
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cobaltTrainMain": {
+      "point": [
+        902,
+        1008
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cobaltTrainLow": {
+      "point": [
+        764,
+        1106
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "frontShoe": {
+      "point": [
+        515,
+        1357
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "trailingShoe": {
+      "point": [
+        585,
+        1187
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleCity": {
+      "point": [
+        136,
+        151
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleCity": {
+      "point": [
+        989,
+        154
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "bridgeBesideHair": {
+      "point": [
+        759,
+        134
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightArmStreetGap": {
+      "point": [
+        634,
+        385
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftWetStreet": {
+      "point": [
+        161,
+        946
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightWetStreetOutsideTrain": {
+      "point": [
+        1061,
+        1220
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftArmGapActualHair": {
+      "point": [
+        446,
+        405
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHairJawJoin": {
+      "point": [
+        507,
+        175
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHairJawJoin": {
+      "point": [
+        590,
+        179
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftStreetOutsideHair": {
+      "point": [
+        365,
+        394
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftHairOutsideCity": {
+      "point": [
+        344,
+        307
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHairOutsideBridge": {
+      "point": [
+        661,
+        170
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "374952b49dba2b1e98d2b31efb0d1f3f65887974d937cc3d1b0869504e570970"
+}

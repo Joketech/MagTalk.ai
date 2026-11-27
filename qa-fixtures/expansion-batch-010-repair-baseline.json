@@ -1,0 +1,3317 @@
+{
+  "version": 1,
+  "capturedAt": "2026-11-27T01:39:20.853Z",
+  "capturedPlatform": "win32",
+  "reason": "User explicitly requested correction of unpicked191 lion-under-rock construction and199 leg pose. Eight actual checked choices must remain frozen. Earlier artistic review is not user approval.",
+  "protectedIds": [
+    "n190",
+    "n192",
+    "n193",
+    "n194",
+    "n195",
+    "n196",
+    "n197",
+    "n198"
+  ],
+  "repairIds": [
+    "n191",
+    "n199"
+  ],
+  "selectedBefore": {
+    "count": 175,
+    "recordSha256": "1b7cd64766369e30fc2dfe4a8dc3d17ec03bc79a75d7d3d878b326a7ab3503eb",
+    "keys": [
+      "current:couture-founder",
+      "current:scarlet-couture",
+      "current:beauty-atelier",
+      "current:executive-profile",
+      "current:product-sculpture",
+      "current:expertise-dossier",
+      "current:taste-enterprise",
+      "current:paris-muse",
+      "current:midnight-gold",
+      "current:studio-power",
+      "current:azure-founder",
+      "current:plum-atelier",
+      "current:reference-runway",
+      "current:reference-paper-room",
+      "current:reference-blue-lounge",
+      "current:reference-cultural-authority",
+      "current:reference-monochrome-lime",
+      "current:reference-ivory-salon",
+      "current:reference-onyx-executive",
+      "current:reference-teal-sculpture",
+      "current:reference-paparazzi-focus",
+      "current:reference-rose-window",
+      "current:reference-rouge-leather",
+      "current:reference-opera-velvet",
+      "current:reference-heirloom-gold",
+      "current:reference-aurelle-duality",
+      "current:reference-peach-muse",
+      "current:reference-burgundy-command",
+      "current:reference-campaign-130553",
+      "current:reference-campaign-130603",
+      "current:reference-campaign-130201",
+      "current:reference-campaign-130301",
+      "current:reference-campaign-130317",
+      "current:reference-campaign-130332",
+      "current:reference-campaign-130343",
+      "current:reference-campaign-130358",
+      "current:reference-campaign-130041",
+      "current:reference-campaign-130057",
+      "current:reference-campaign-130123",
+      "current:reference-campaign-130135",
+      "current:reference-campaign-130148",
+      "current:reference-campaign-130213",
+      "current:reference-editorial-145930",
+      "current:reference-editorial-150015",
+      "current:reference-editorial-145712",
+      "current:reference-editorial-145727",
+      "current:reference-editorial-145738",
+      "current:reference-editorial-145755",
+      "current:reference-editorial-145841",
+      "current:reference-editorial-145447",
+      "current:reference-editorial-145514",
+      "current:reference-editorial-145527",
+      "current:reference-editorial-130411",
+      "current:reference-editorial-130452",
+      "previous:reference-runway",
+      "previous:reference-editorial-145910",
+      "previous:paris-muse",
+      "previous:reference-editorial-145930",
+      "previous:reference-paparazzi-focus",
+      "previous:reference-monochrome-lime",
+      "previous:reference-editorial-150015",
+      "previous:scarlet-couture",
+      "previous:reference-editorial-145712",
+      "previous:reference-editorial-145727",
+      "previous:reference-editorial-145738",
+      "previous:reference-editorial-145755",
+      "previous:reference-ivory-salon",
+      "previous:reference-opera-velvet",
+      "previous:reference-heirloom-gold",
+      "previous:reference-editorial-145841",
+      "previous:reference-cultural-authority",
+      "previous:reference-editorial-145447",
+      "previous:reference-editorial-145514",
+      "previous:reference-editorial-145527",
+      "previous:reference-rose-window",
+      "previous:reference-rouge-leather",
+      "previous:midnight-gold",
+      "previous:reference-blue-lounge",
+      "previous:reference-aurelle-duality",
+      "previous:reference-editorial-130411",
+      "previous:reference-editorial-130422",
+      "previous:reference-paper-room",
+      "previous:reference-editorial-130452",
+      "previous:reference-campaign-130553",
+      "previous:reference-campaign-130603",
+      "previous:reference-campaign-130201",
+      "previous:reference-campaign-130041",
+      "previous:reference-campaign-130057",
+      "previous:reference-onyx-executive",
+      "previous:reference-campaign-130123",
+      "previous:reference-campaign-130135",
+      "previous:reference-campaign-130148",
+      "previous:reference-campaign-130213",
+      "previous:reference-peach-muse",
+      "previous:beauty-atelier",
+      "previous:executive-profile",
+      "previous:product-sculpture",
+      "previous:expertise-dossier",
+      "previous:studio-power",
+      "previous:azure-founder",
+      "previous:reference-teal-sculpture",
+      "expansion:n102",
+      "expansion:n103",
+      "expansion:n104",
+      "expansion:n105",
+      "expansion:n106",
+      "expansion:n107",
+      "expansion:n108",
+      "expansion:n109",
+      "expansion:n110",
+      "expansion:n111",
+      "expansion:n112",
+      "expansion:n113",
+      "expansion:n114",
+      "expansion:n115",
+      "expansion:n116",
+      "expansion:n117",
+      "expansion:n118",
+      "expansion:n119",
+      "expansion:n120",
+      "expansion:n121",
+      "expansion:n122",
+      "expansion:n123",
+      "expansion:n124",
+      "expansion:n125",
+      "expansion:n126",
+      "expansion:n127",
+      "expansion:n128",
+      "expansion:n129",
+      "expansion:n140",
+      "expansion:n141",
+      "expansion:n142",
+      "expansion:n143",
+      "expansion:n144",
+      "expansion:n146",
+      "expansion:n147",
+      "expansion:n148",
+      "expansion:n149",
+      "expansion:n130",
+      "expansion:n131",
+      "expansion:n132",
+      "expansion:n133",
+      "expansion:n134",
+      "expansion:n135",
+      "expansion:n136",
+      "expansion:n137",
+      "expansion:n138",
+      "expansion:n139",
+      "expansion:n151",
+      "expansion:n152",
+      "expansion:n153",
+      "expansion:n154",
+      "expansion:n155",
+      "expansion:n156",
+      "expansion:n157",
+      "expansion:n158",
+      "expansion:n159",
+      "expansion:n170",
+      "expansion:n171",
+      "expansion:n172",
+      "expansion:n173",
+      "expansion:n174",
+      "expansion:n175",
+      "expansion:n176",
+      "expansion:n177",
+      "expansion:n178",
+      "expansion:n180",
+      "expansion:n181",
+      "expansion:n182",
+      "expansion:n183",
+      "expansion:n184",
+      "expansion:n185",
+      "expansion:n186",
+      "expansion:n188",
+      "expansion:n189"
+    ]
+  },
+  "batch10Records": [
+    {
+      "id": "n190",
+      "recordSha256": "be7289b3c2dd2eb060fdfb9b52eee5828bf3cde9a50b19bdf044124e11182370"
+    },
+    {
+      "id": "n191",
+      "recordSha256": "590e511aa7877dcb2591a67ec59126b41d8add0f1379b67a65252e3f5e49debf"
+    },
+    {
+      "id": "n192",
+      "recordSha256": "3c2d354b5cc8b103cea2805d950b9dbcc81ff78e03f7f82411a00ebc82c033bb"
+    },
+    {
+      "id": "n193",
+      "recordSha256": "91a4f378829b78bc64e38262f9f5b2edec21b6bd4afd1125890dd96a48f7c8cf"
+    },
+    {
+      "id": "n194",
+      "recordSha256": "e84f2006d8183596138657fd493d48b5ec19dd8f8bbbff89cb21e5ebf4e6329f"
+    },
+    {
+      "id": "n195",
+      "recordSha256": "e0e6742172a44448080b84f5aa26adabe3f7ea19bf16bc2bd10ea5be37025640"
+    },
+    {
+      "id": "n196",
+      "recordSha256": "e2209c01918643fcf24ac3f2df4361e512ac50ce337902738b35ce5a4cc2827d"
+    },
+    {
+      "id": "n197",
+      "recordSha256": "15cff1e33baced72dfa5ca3b5ca04481bdbea7ede6118bf2242535f92407a64e"
+    },
+    {
+      "id": "n198",
+      "recordSha256": "d40fc24b4ddb963c99fb72e9dbaac74d1a82275660d0540359ee4b375a1c4f94"
+    },
+    {
+      "id": "n199",
+      "recordSha256": "3a83ebcacda48cb4ef62d210b22830729037063298d4a2996fbc36a57d2544db"
+    }
+  ],
+  "protected": [
+    {
+      "id": "n190",
+      "collectionQualifiedId": "expansion:n190",
+      "name": "Midnight Poise",
+      "draft": {
+        "id": "n190",
+        "number": 190,
+        "batch": 10,
+        "name": "Midnight Poise",
+        "status": "review",
+        "background": "#17242c",
+        "ink": "#fff1dc",
+        "accent": "#dec8a5",
+        "font": "editorial",
+        "framing": "Dominant intentional hip-up standing portrait of a new adult man in sculptural navy silk, a low cuff gesture and complete hands. Preserve uncovered platinum hair, full camera-facing eyes and speaking mouth, the complete Borzoi face and independent copper-and-emerald physical depth.",
+        "description": "A large right serif lead, small high-left italic story and centred lower deck keep both cuff hands and the dog face clear.",
+        "copy": {
+          "editorial.masthead": "POISE",
+          "editorial.kicker": "AN INDIVIDUAL WAY TO BE SEEN",
+          "editorial.issue": "VOLUME 10 / 01",
+          "hook": "AFTER\nDARK.",
+          "description": "A clear identity. An assured voice. An impression that stays.",
+          "editorial.coverLines.0.title": "A sharper\npoint\nof view.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n190-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          42.8,
+          6.6,
+          19.2,
+          18.2
+        ]
+      },
+      "recordSha256": "be7289b3c2dd2eb060fdfb9b52eee5828bf3cde9a50b19bdf044124e11182370",
+      "composition": {
+        "id": "n190",
+        "name": "Midnight Poise",
+        "defaultFont": "editorial",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 241,
+            "font": "display",
+            "minSize": 190,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              680,
+              620,
+              334,
+              205
+            ],
+            "size": 103,
+            "font": "display",
+            "minSize": 32,
+            "weight": 400,
+            "lineHeight": 1.01,
+            "maxLines": 2,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "description",
+            "box": [
+              400,
+              1210,
+              430,
+              55
+            ],
+            "size": 21,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.15,
+            "maxLines": 2,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              66,
+              390,
+              250,
+              190
+            ],
+            "size": 33,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 4,
+            "color": "accent",
+            "italic": true
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              340,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "67e3d7e4fb0026b365c8b6e302b977bfa2833a7f3a939ef6125dd586d497af02",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n190",
+        "name": "Midnight Poise",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#17242c",
+        "ink": "#fff1dc",
+        "accent": "#dec8a5",
+        "brand": "YOUR BRAND",
+        "hook": "AFTER\nDARK.",
+        "description": "A clear identity. An assured voice. An impression that stays.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A large right serif lead, small high-left italic story and centred lower deck keep both cuff hands and the dog face clear.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          42.79743223965763,
+          6.599999999999999,
+          19.206847360912978,
+          18.2
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n190-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n190",
+          "mastheadBehindModel": true,
+          "font": "editorial",
+          "titleScale": 1,
+          "masthead": "POISE",
+          "kicker": "AN INDIVIDUAL WAY TO BE SEEN",
+          "issue": "VOLUME 10 / 01",
+          "coverLines": [
+            {
+              "title": "A sharper\npoint\nof view.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#dec8a5",
+          "secondary": "#17242c",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "51f2e3b0eeed7006404c0fe2a576277dec12ed8c96dbc79059c3d883a9aede4c",
+      "source": {
+        "src": "/assets/expansion/n190-v1.png",
+        "sha256": "adaac57e96c442df09dbf19e26d40f1d00bc98aa01f7ce31360c351e1698ec4c",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n190-v1.png",
+        "sha256": "bb82e7fdb49a8559f8f262aacd8c14eb877807d62941e5f282f75364da3ec1fa",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n190-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "40fbd6b8239c75cbbee8cc877db2a52e2645842cf78baf485c47ae8ae7dec915",
+        "sidecarPath": "public/assets/expansion/masks/n190-v1.json",
+        "sidecarSha256": "f88711e1a2edbecadc470575fe6abdc5f4d991cb16e94c376b6c5c1dcc985d1f",
+        "sidecarLfSha256": "e07214d31c698cd559748bbb52a963065df5c4084a407c0677d377e3e974e16e"
+      },
+      "native": {
+        "file": "n190.png",
+        "sha256": "fc5d2aecf79cad909fa5d5a8819c164faf009ef337814e2a09fb4d21bfc8d438",
+        "pixelSha256": "4620bf84da630be7d26f918585865ee7c9eaee7034e04a0836d50e9f4d41e0df",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n192",
+      "collectionQualifiedId": "expansion:n192",
+      "name": "Apricot Muse",
+      "draft": {
+        "id": "n192",
+        "number": 192,
+        "batch": 10,
+        "name": "Apricot Muse",
+        "status": "review",
+        "background": "#dba68b",
+        "ink": "#4c2b23",
+        "accent": "#795344",
+        "font": "editorial",
+        "framing": "Intentional close beauty portrait of a new freckled adult with uncovered pixie hair, pearl couture and full direct speaking face. Preserve the naturally large facial framing and the complete cat face and paws at lower right; no miniature image box or added headroom.",
+        "description": "An expressive low-left italic beauty lead answers a small right story above the cat, with a short left deck and quiet footer.",
+        "copy": {
+          "editorial.masthead": "MUSE",
+          "editorial.kicker": "THE BEAUTY OF BEING YOURSELF",
+          "editorial.issue": "VOLUME 10 / 03",
+          "hook": "SOFT\nPOWER.",
+          "description": "The warmth, care and personality behind your name.",
+          "editorial.coverLines.0.title": "The quiet\nart of\nbeing seen.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n192-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          26.7,
+          12.7,
+          42.5,
+          37.5
+        ]
+      },
+      "recordSha256": "3c2d354b5cc8b103cea2805d950b9dbcc81ff78e03f7f82411a00ebc82c033bb",
+      "composition": {
+        "id": "n192",
+        "name": "Apricot Muse",
+        "defaultFont": "editorial",
+        "tone": "light",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 241,
+            "font": "display",
+            "minSize": 190,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              950,
+              500,
+              240
+            ],
+            "size": 111,
+            "font": "display",
+            "minSize": 32,
+            "weight": 400,
+            "lineHeight": 1.02,
+            "maxLines": 2,
+            "color": "ink",
+            "italic": true
+          },
+          {
+            "field": "description",
+            "box": [
+              66,
+              1220,
+              600,
+              55
+            ],
+            "size": 21,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.14,
+            "maxLines": 2,
+            "color": "ink"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              820,
+              690,
+              194,
+              160
+            ],
+            "size": 32,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 4,
+            "color": "accent",
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "57a06b50910c36156a29dc34e017ddac9533ac4f69e219d004f5a7047e7dff91",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n192",
+        "name": "Apricot Muse",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#dba68b",
+        "ink": "#4c2b23",
+        "accent": "#795344",
+        "brand": "YOUR BRAND",
+        "hook": "SOFT\nPOWER.",
+        "description": "The warmth, care and personality behind your name.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "An expressive low-left italic beauty lead answers a small right story above the cat, with a short left deck and quiet footer.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          26.69169044222539,
+          12.699999999999998,
+          42.51515691868759,
+          37.5
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n192-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n192",
+          "mastheadBehindModel": true,
+          "font": "editorial",
+          "titleScale": 1,
+          "masthead": "MUSE",
+          "kicker": "THE BEAUTY OF BEING YOURSELF",
+          "issue": "VOLUME 10 / 03",
+          "coverLines": [
+            {
+              "title": "The quiet\nart of\nbeing seen.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#795344",
+          "secondary": "#dba68b",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "74a639757e89d50539cda353a8a8df105e4aa85094de8316d7c6814d242f1191",
+      "source": {
+        "src": "/assets/expansion/n192-v1.png",
+        "sha256": "44b56d729efec7b172a0988659bd490998f6f6d7df4419c26acbb1d691c30769",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n192-v1.png",
+        "sha256": "6b2936093a9267c409d90dd2cd1ad6e64c25e6f04da2ed41634f5621f983c22a",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n192-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "fdcec464a3cd54ce48782786e43ee77acf23fdf13f291842092038bf140325dc",
+        "sidecarPath": "public/assets/expansion/masks/n192-v1.json",
+        "sidecarSha256": "3392d9d68f2d1588f88118425d94c736a9e2aa326e01331a36335134cc93f947",
+        "sidecarLfSha256": "304cff25adc94e3ac9acccf1730eff64d0f5fc737bef22b3931a39d26002f382"
+      },
+      "native": {
+        "file": "n192.png",
+        "sha256": "161597f67d4090783613cf0643987be3a395fd99b408eba8ae0874f844d90879",
+        "pixelSha256": "c1a5e4d2080e245c38293273d0807043813ddf82fdb91911b756a39abb36c609",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n193",
+      "collectionQualifiedId": "expansion:n193",
+      "name": "Copper Cadence",
+      "draft": {
+        "id": "n193",
+        "number": 193,
+        "batch": 10,
+        "name": "Copper Cadence",
+        "status": "review",
+        "background": "#3d2924",
+        "ink": "#fff0dc",
+        "accent": "#e5b799",
+        "font": "modern",
+        "framing": "A complete supported seated adult in black and copper silk on original pink marble steps, with a separate zebra behind him. Keep all human hands and boots, coherent animal legs and hooves, the direct speaking face and uncovered waves.",
+        "description": "A bold stepped left feature contrasts with a centred italic knee-level story and a slim right deck above the boots.",
+        "copy": {
+          "editorial.masthead": "CADENCE",
+          "editorial.kicker": "THE DETAILS MAKE THE DIFFERENCE",
+          "editorial.issue": "VOLUME 10 / 04",
+          "hook": "DRESS\nTHE\nPART.",
+          "description": "Considered choices. A distinctive approach. A story of your own.",
+          "editorial.coverLines.0.title": "A singular\npresence.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n193-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          34.5,
+          5.6,
+          13.3,
+          11.7
+        ]
+      },
+      "recordSha256": "91a4f378829b78bc64e38262f9f5b2edec21b6bd4afd1125890dd96a48f7c8cf",
+      "composition": {
+        "id": "n193",
+        "name": "Copper Cadence",
+        "defaultFont": "modern",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 232,
+            "font": "sans",
+            "minSize": 190,
+            "weight": 800,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              440,
+              300,
+              300
+            ],
+            "size": 100,
+            "font": "condensed",
+            "minSize": 32,
+            "weight": 800,
+            "lineHeight": 1,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "description",
+            "box": [
+              805,
+              820,
+              209,
+              170
+            ],
+            "size": 23,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.17,
+            "maxLines": 6,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              410,
+              960,
+              350,
+              100
+            ],
+            "size": 45,
+            "font": "display",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 2,
+            "color": "accent",
+            "italic": true,
+            "align": "center"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "753edb8112f49385edd8f59a3e4ebc3c78d4546ac5783801ebe495f2fe5dac1e",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n193",
+        "name": "Copper Cadence",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#3d2924",
+        "ink": "#fff0dc",
+        "accent": "#e5b799",
+        "brand": "YOUR BRAND",
+        "hook": "DRESS\nTHE\nPART.",
+        "description": "Considered choices. A distinctive approach. A story of your own.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A bold stepped left feature contrasts with a centred italic knee-level story and a slim right deck above the boots.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          34.49447218259629,
+          5.6000000000000005,
+          13.304743223965762,
+          11.7
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n193-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n193",
+          "mastheadBehindModel": true,
+          "font": "modern",
+          "titleScale": 1,
+          "masthead": "CADENCE",
+          "kicker": "THE DETAILS MAKE THE DIFFERENCE",
+          "issue": "VOLUME 10 / 04",
+          "coverLines": [
+            {
+              "title": "A singular\npresence.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#e5b799",
+          "secondary": "#3d2924",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "39e663ad91d90e4c96c6c790818346adabb626168b992ac7e2d0a02fda7219e6",
+      "source": {
+        "src": "/assets/expansion/n193-v1.png",
+        "sha256": "a09335e3ae64bef73e38eae14d0a59a41883d59cd8ff126900735fc7ff3d0a51",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n193-v1.png",
+        "sha256": "c609afaf6b49c17bcf49b2662c080fd0cae0711337721b5bbb396d0792a6d46b",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n193-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "745ae05f489025ef1cda5f3e304cee7868ae70004cbd5591638bee77c748242c",
+        "sidecarPath": "public/assets/expansion/masks/n193-v1.json",
+        "sidecarSha256": "13ac36697dfb323f3dd55b8692260e4af9056b0b742fa4cca23c415d3b98e56b",
+        "sidecarLfSha256": "13ac36697dfb323f3dd55b8692260e4af9056b0b742fa4cca23c415d3b98e56b"
+      },
+      "native": {
+        "file": "n193.png",
+        "sha256": "e548ab8f6addb70e7b1d05c0865c9953801a2db0b9f3ad41935afac1db7138c1",
+        "pixelSha256": "b5fdd8b8ecede0ea4badc098fa3d5eec0ce713f9bbf6571dd122d61dd3447761",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n194",
+      "collectionQualifiedId": "expansion:n194",
+      "name": "Rubellite Noir",
+      "draft": {
+        "id": "n194",
+        "number": 194,
+        "batch": 10,
+        "name": "Rubellite Noir",
+        "status": "review",
+        "background": "#362025",
+        "ink": "#fff0da",
+        "accent": "#dbb6a3",
+        "font": "editorial",
+        "framing": "Dominant intentional adult male beauty portrait in structured oxblood leather and opulent ruby-and-silver jewellery. Preserve uncovered hair, the complete camera-facing eyes and speaking lips, natural chest continuation and rich amber rain-glass depth; no hands or props near the face.",
+        "description": "A broad low classic statement, a delicate opposite side story and a short lower deck frame a direct beauty portrait.",
+        "copy": {
+          "editorial.masthead": "NOIR",
+          "editorial.kicker": "AN ORIGINAL EXPRESSION OF STYLE",
+          "editorial.issue": "VOLUME 10 / 05",
+          "hook": "TEXTURE.\nWITH\nINTENT.",
+          "description": "The craft and character that give your work its own identity.",
+          "editorial.coverLines.0.title": "Small details.\nA strong\nimpression.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n194-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          28.5,
+          17.4,
+          48.5,
+          45
+        ]
+      },
+      "recordSha256": "e84f2006d8183596138657fd493d48b5ec19dd8f8bbbff89cb21e5ebf4e6329f",
+      "composition": {
+        "id": "n194",
+        "name": "Rubellite Noir",
+        "defaultFont": "editorial",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 241,
+            "font": "display",
+            "minSize": 190,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              900,
+              250,
+              300
+            ],
+            "size": 98,
+            "font": "condensed",
+            "minSize": 32,
+            "weight": 800,
+            "lineHeight": 1.01,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "description",
+            "box": [
+              66,
+              1220,
+              600,
+              55
+            ],
+            "size": 21,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.14,
+            "maxLines": 2,
+            "color": "ink"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              835,
+              865,
+              179,
+              300
+            ],
+            "size": 32,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 7,
+            "color": "accent",
+            "italic": true,
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "2871e8c0afbec172648c990b1713ac31d920e1e4dcfe698e756fe4b13b000859",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n194",
+        "name": "Rubellite Noir",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#362025",
+        "ink": "#fff0da",
+        "accent": "#dbb6a3",
+        "brand": "YOUR BRAND",
+        "hook": "TEXTURE.\nWITH\nINTENT.",
+        "description": "The craft and character that give your work its own identity.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A broad low classic statement, a delicate opposite side story and a short lower deck frame a direct beauty portrait.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          28.492332382310988,
+          17.4,
+          48.51729671897289,
+          45
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n194-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n194",
+          "mastheadBehindModel": true,
+          "font": "editorial",
+          "titleScale": 1,
+          "masthead": "NOIR",
+          "kicker": "AN ORIGINAL EXPRESSION OF STYLE",
+          "issue": "VOLUME 10 / 05",
+          "coverLines": [
+            {
+              "title": "Small details.\nA strong\nimpression.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#dbb6a3",
+          "secondary": "#362025",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "6a3ff37ebf91ae0187a6256bda0d110a88e85e62d3e41350aaef221b71349aa7",
+      "source": {
+        "src": "/assets/expansion/n194-v1.png",
+        "sha256": "46aab6a28234979d605f75faeeac7d44bd3ee007244eee10a7237c55f2c81bec",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n194-v1.png",
+        "sha256": "815c6943407f8f21f7c203a4c50ad44d2058e1963455dadd471d52370adb3545",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n194-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "681e6816dcf88c5d70d42049081b6451701cba31ba4f22b6a39b5c3b2322c644",
+        "sidecarPath": "public/assets/expansion/masks/n194-v1.json",
+        "sidecarSha256": "52e0e295186c66143d0a8b81583a3a5bcdd9f189c44e436acc749fe828887a4b",
+        "sidecarLfSha256": "52e0e295186c66143d0a8b81583a3a5bcdd9f189c44e436acc749fe828887a4b"
+      },
+      "native": {
+        "file": "n194.png",
+        "sha256": "6e7137ffcd228898f3469e018429155864082cc2f85ba0a44e94d913d24e1c7d",
+        "pixelSha256": "fe0d894d96e8f720cdaa0b6f62979facf4bf9106a2fb07fbb1593ab9ee790891",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n195",
+      "collectionQualifiedId": "expansion:n195",
+      "name": "Electric Reverie",
+      "draft": {
+        "id": "n195",
+        "number": 195,
+        "batch": 10,
+        "name": "Electric Reverie",
+        "status": "review",
+        "background": "#15253c",
+        "ink": "#fff2de",
+        "accent": "#b9d1ef",
+        "font": "modern",
+        "framing": "A dominant complete adult woman takes a coherent natural catwalk half-step in silver architectural couture and a cobalt train through a richly lit wet city. Keep both whole shoes and low hands, uncovered hair, frontal speaking eyes and mouth and the independent night architecture.",
+        "description": "A broad bold low-left statement meets a refined high-right feature and a short left deck above the city floor.",
+        "copy": {
+          "editorial.masthead": "REVERIE",
+          "editorial.kicker": "A NEW RHYTHM FOR YOUR STORY",
+          "editorial.issue": "VOLUME 10 / 06",
+          "hook": "OWN\nTHE\nNIGHT.",
+          "description": "A fresh perspective. The confidence to make an entrance.",
+          "editorial.coverLines.0.title": "A vision\nthat moves\nwith you.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n195-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          44,
+          4,
+          9.5,
+          9.5
+        ]
+      },
+      "recordSha256": "e0e6742172a44448080b84f5aa26adabe3f7ea19bf16bc2bd10ea5be37025640",
+      "composition": {
+        "id": "n195",
+        "name": "Electric Reverie",
+        "defaultFont": "modern",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 232,
+            "font": "sans",
+            "minSize": 190,
+            "weight": 800,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              900,
+              550,
+              260
+            ],
+            "size": 104,
+            "font": "sans",
+            "minSize": 32,
+            "weight": 800,
+            "lineHeight": 0.99,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "description",
+            "box": [
+              66,
+              1200,
+              390,
+              75
+            ],
+            "size": 22,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.17,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              800,
+              420,
+              214,
+              230
+            ],
+            "size": 36,
+            "font": "display",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 5,
+            "color": "accent",
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "277e895446926efaeb24c8e6fa5c07ac320bb993cfe74d7f2eec6a3ca2123c81",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n195",
+        "name": "Electric Reverie",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#15253c",
+        "ink": "#fff2de",
+        "accent": "#b9d1ef",
+        "brand": "YOUR BRAND",
+        "hook": "OWN\nTHE\nNIGHT.",
+        "description": "A fresh perspective. The confidence to make an entrance.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A broad bold low-left statement meets a refined high-right feature and a short left deck above the city floor.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          43.997860199714694,
+          4,
+          9.503388017118402,
+          9.5
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n195-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n195",
+          "mastheadBehindModel": true,
+          "font": "modern",
+          "titleScale": 1,
+          "masthead": "REVERIE",
+          "kicker": "A NEW RHYTHM FOR YOUR STORY",
+          "issue": "VOLUME 10 / 06",
+          "coverLines": [
+            {
+              "title": "A vision\nthat moves\nwith you.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#b9d1ef",
+          "secondary": "#15253c",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "d6990257b585712ab821c44e72960a7c32b5f57e338827452dc0920a862b9f06",
+      "source": {
+        "src": "/assets/expansion/n195-v1.png",
+        "sha256": "f95b65c6edf02de46409aaa122d0fbe5f84f6ba3bbb337dc6a7a9bf716e7a4c4",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n195-v1.png",
+        "sha256": "374952b49dba2b1e98d2b31efb0d1f3f65887974d937cc3d1b0869504e570970",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n195-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "ec7a96a49347bd98d82770a91e8d641fbb7c2728d199006d6c3dd5ffab76837f",
+        "sidecarPath": "public/assets/expansion/masks/n195-v1.json",
+        "sidecarSha256": "7db72f4a2983ec8ea3fbf7c315c702dc66d409c4232f7674fb47d7126fdddfdf",
+        "sidecarLfSha256": "7db72f4a2983ec8ea3fbf7c315c702dc66d409c4232f7674fb47d7126fdddfdf"
+      },
+      "native": {
+        "file": "n195.png",
+        "sha256": "1157246ddc7b11540c8668b5fb2f98db820a959954cbac78f71a0b5d09064959",
+        "pixelSha256": "6fbd99f12d70d27343100de3dfe13549c406434f943d08a6b463a0bf40456d91",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n196",
+      "collectionQualifiedId": "expansion:n196",
+      "name": "Crimson Bloom",
+      "draft": {
+        "id": "n196",
+        "number": 196,
+        "batch": 10,
+        "name": "Crimson Bloom",
+        "status": "review",
+        "background": "#461d2f",
+        "ink": "#fff0df",
+        "accent": "#f1b8bd",
+        "font": "editorial",
+        "framing": "An intentional dominant medium portrait in scarlet petal couture with polished short waves, ruby jewels, a supported low hand and a deliberate waist gesture. Preserve both full hands and the clear camera-facing speaking face against original translucent red sculpture and dark orchid depth.",
+        "description": "A large italic left feature balances a small bold high-right story and a central low narrative clear of both hands.",
+        "copy": {
+          "editorial.masthead": "BLOOM",
+          "editorial.kicker": "A VISION WITHOUT HESITATION",
+          "editorial.issue": "VOLUME 10 / 07",
+          "hook": "FULL\nBLOOM.",
+          "description": "Bring your perspective, passion and personality into view.",
+          "editorial.coverLines.0.title": "THE ART\nOF\nEXPRESSION.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n196-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          38.8,
+          5.1,
+          20,
+          20.6
+        ]
+      },
+      "recordSha256": "e2209c01918643fcf24ac3f2df4361e512ac50ce337902738b35ce5a4cc2827d",
+      "composition": {
+        "id": "n196",
+        "name": "Crimson Bloom",
+        "defaultFont": "editorial",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 241,
+            "font": "display",
+            "minSize": 190,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              500,
+              370,
+              250
+            ],
+            "size": 107,
+            "font": "display",
+            "minSize": 32,
+            "weight": 400,
+            "lineHeight": 1.01,
+            "maxLines": 2,
+            "color": "ink",
+            "italic": true
+          },
+          {
+            "field": "description",
+            "box": [
+              350,
+              1170,
+              360,
+              100
+            ],
+            "size": 22,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.16,
+            "maxLines": 4,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              805,
+              415,
+              209,
+              210
+            ],
+            "size": 31,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 4,
+            "color": "accent",
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "26294730c8acf383ce59605a48636569516952c1c017989c54797c6d2a9dd13b",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n196",
+        "name": "Crimson Bloom",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#461d2f",
+        "ink": "#fff0df",
+        "accent": "#f1b8bd",
+        "brand": "YOUR BRAND",
+        "hook": "FULL\nBLOOM.",
+        "description": "Bring your perspective, passion and personality into view.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A large italic left feature balances a small bold high-right story and a central low narrative clear of both hands.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          38.796005706134096,
+          5.1,
+          20.007132667617686,
+          20.6
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n196-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n196",
+          "mastheadBehindModel": true,
+          "font": "editorial",
+          "titleScale": 1,
+          "masthead": "BLOOM",
+          "kicker": "A VISION WITHOUT HESITATION",
+          "issue": "VOLUME 10 / 07",
+          "coverLines": [
+            {
+              "title": "THE ART\nOF\nEXPRESSION.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#f1b8bd",
+          "secondary": "#461d2f",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "dcafd81ef713dba6b24193fb83e9e25b16436765b30eb04086efb70283781b82",
+      "source": {
+        "src": "/assets/expansion/n196-v1.png",
+        "sha256": "cdda01b7d300b4300b7dcdf53b05bce433808cce6c865284a9a8f6a55fd9b441",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n196-v1.png",
+        "sha256": "6a338d4bf2b3a3f028b0095385483eff7bfa88e92b606f3d6b686326310e7579",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n196-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "70a501df459d53e48302262df92ed95a4e87afcb1cff4743ba421141180b8e74",
+        "sidecarPath": "public/assets/expansion/masks/n196-v1.json",
+        "sidecarSha256": "b1dfe28ed575dba599f80b92d463fb2b66188f3c7fd74543e1d6e9f66bc471fd",
+        "sidecarLfSha256": "b1dfe28ed575dba599f80b92d463fb2b66188f3c7fd74543e1d6e9f66bc471fd"
+      },
+      "native": {
+        "file": "n196.png",
+        "sha256": "3bbb577eabd84b4625a7f74ff7721b1bdab9a20f23b033a221c1d801f887a076",
+        "pixelSha256": "08caf4c43d40240a6abc424bc4471cd693e48a9e5d0b4c129898523d57d71e9b",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n197",
+      "collectionQualifiedId": "expansion:n197",
+      "name": "Indigo Accord",
+      "draft": {
+        "id": "n197",
+        "number": 197,
+        "batch": 10,
+        "name": "Indigo Accord",
+        "status": "review",
+        "background": "#142745",
+        "ink": "#fff2df",
+        "accent": "#b7cbe7",
+        "font": "modern",
+        "framing": "A complete adult man sits with coherent grounded support in cobalt-and-ivory tailoring on a water-garden bench, with a separate low cat. Keep both full boots and hands, uncovered sculpted hair, direct speaking face and original folded indigo sculpture and white glass.",
+        "description": "A high-left condensed declaration faces a small high-right story and a quiet lower-left column, leaving the low cat and boots visible.",
+        "copy": {
+          "editorial.masthead": "ACCORD",
+          "editorial.kicker": "A DIFFERENT KIND OF CONFIDENCE",
+          "editorial.issue": "VOLUME 10 / 08",
+          "hook": "LIVE\nWITH\nCOLOUR.",
+          "description": "The energy and imagination behind your work. Expressed your way.",
+          "editorial.coverLines.0.title": "Your world.\nYour rhythm.\nYour story.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n197-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          41.4,
+          4.7,
+          13.5,
+          12
+        ]
+      },
+      "recordSha256": "15cff1e33baced72dfa5ca3b5ca04481bdbea7ede6118bf2242535f92407a64e",
+      "composition": {
+        "id": "n197",
+        "name": "Indigo Accord",
+        "defaultFont": "modern",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 232,
+            "font": "sans",
+            "minSize": 190,
+            "weight": 800,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              410,
+              280,
+              300
+            ],
+            "size": 96,
+            "font": "condensed",
+            "minSize": 32,
+            "weight": 800,
+            "lineHeight": 0.99,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "description",
+            "box": [
+              66,
+              920,
+              260,
+              220
+            ],
+            "size": 24,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.18,
+            "maxLines": 7,
+            "color": "ink"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              800,
+              370,
+              214,
+              230
+            ],
+            "size": 35,
+            "font": "display",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 5,
+            "color": "accent",
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "58bf7c097704e27c921b8061816a468e31448ed858ee9a806ea971dc82c60f98",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n197",
+        "name": "Indigo Accord",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#142745",
+        "ink": "#fff2df",
+        "accent": "#b7cbe7",
+        "brand": "YOUR BRAND",
+        "hook": "LIVE\nWITH\nCOLOUR.",
+        "description": "The energy and imagination behind your work. Expressed your way.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A high-left condensed declaration faces a small high-right story and a quiet lower-left column, leaving the low cat and boots visible.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          41.396932952924395,
+          4.700000000000001,
+          13.504814550641939,
+          12
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n197-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n197",
+          "mastheadBehindModel": true,
+          "font": "modern",
+          "titleScale": 1,
+          "masthead": "ACCORD",
+          "kicker": "A DIFFERENT KIND OF CONFIDENCE",
+          "issue": "VOLUME 10 / 08",
+          "coverLines": [
+            {
+              "title": "Your world.\nYour rhythm.\nYour story.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#b7cbe7",
+          "secondary": "#142745",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "14bfd8a52bede46485006ad3d446fb6fce1ccc593f24fa30edc3f5e7197e7a4b",
+      "source": {
+        "src": "/assets/expansion/n197-v1.png",
+        "sha256": "c69b9da25787426ebead8c9caca74628fbf320acc4e2508ab5438cd045efdb0c",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n197-v1.png",
+        "sha256": "5ed5a7277c34c67865bbf0a6a4950c376d449e7ad2bca3f7b283854de716cbfa",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n197-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "5fbce5bdcab5d11b6009561edd02f755f79b1e8babe41cc64c27a9da03a66d48",
+        "sidecarPath": "public/assets/expansion/masks/n197-v1.json",
+        "sidecarSha256": "6060dbce3823636999cd99bc8b833304668db5772189e9be3ab54021e597d611",
+        "sidecarLfSha256": "6060dbce3823636999cd99bc8b833304668db5772189e9be3ab54021e597d611"
+      },
+      "native": {
+        "file": "n197.png",
+        "sha256": "028d3ea281e10c415d7d7230152a06af58fb3e3a5f8adf4b1892b68b4addc106",
+        "pixelSha256": "182e57377e62b7cb0d2bbc2dfa80b94259284969c1dcb7cfd20f0e3d264428c4",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "n198",
+      "collectionQualifiedId": "expansion:n198",
+      "name": "Prism Obsidian",
+      "draft": {
+        "id": "n198",
+        "number": 198,
+        "batch": 10,
+        "name": "Prism Obsidian",
+        "status": "review",
+        "background": "#1d2935",
+        "ink": "#f4ead9",
+        "accent": "#c6d1df",
+        "font": "editorial",
+        "framing": "A dominant intentional medium portrait in black iridescent jewelled couture among original refraction-glass slabs and shallow reflecting water. Preserve the full low hands, uncovered waves and frontal eyes and speaking lips entirely above the water; keep the actual hair contour and real arm gaps.",
+        "description": "A broad centred two-line statement crosses the couture below the face and above the hands, answered by delicate left italics and a small central low deck.",
+        "copy": {
+          "editorial.masthead": "PRISM",
+          "editorial.kicker": "LIGHT ON A DISTINCTIVE PERSPECTIVE",
+          "editorial.issue": "VOLUME 10 / 09",
+          "hook": "A DIFFERENT\nREFLECTION.",
+          "description": "The person and perspective that make your work unmistakable.",
+          "editorial.coverLines.0.title": "Light.\nWith depth.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n198-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          41.5,
+          5.2,
+          18,
+          19
+        ]
+      },
+      "recordSha256": "d40fc24b4ddb963c99fb72e9dbaac74d1a82275660d0540359ee4b375a1c4f94",
+      "composition": {
+        "id": "n198",
+        "name": "Prism Obsidian",
+        "defaultFont": "editorial",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 241,
+            "font": "display",
+            "minSize": 190,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              730,
+              948,
+              220
+            ],
+            "size": 115,
+            "font": "display",
+            "minSize": 32,
+            "weight": 700,
+            "lineHeight": 1.02,
+            "maxLines": 2,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "description",
+            "box": [
+              360,
+              1160,
+              330,
+              100
+            ],
+            "size": 22,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.15,
+            "maxLines": 4,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              66,
+              410,
+              250,
+              180
+            ],
+            "size": 34,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 4,
+            "color": "accent",
+            "italic": true
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "e266b714796e4e62bdf286a1689f4ce057cdb1949dacb2e2671894af433c0c93",
+      "reviewedProject": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n198",
+        "name": "Prism Obsidian",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#1d2935",
+        "ink": "#f4ead9",
+        "accent": "#c6d1df",
+        "brand": "YOUR BRAND",
+        "hook": "A DIFFERENT\nREFLECTION.",
+        "description": "The person and perspective that make your work unmistakable.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A broad centred two-line statement crosses the couture below the face and above the hands, answered by delicate left italics and a small central low deck.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          41.49696861626248,
+          5.2,
+          18.00641940085592,
+          19
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n198-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n198",
+          "mastheadBehindModel": true,
+          "font": "editorial",
+          "titleScale": 1,
+          "masthead": "PRISM",
+          "kicker": "LIGHT ON A DISTINCTIVE PERSPECTIVE",
+          "issue": "VOLUME 10 / 09",
+          "coverLines": [
+            {
+              "title": "Light.\nWith depth.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#c6d1df",
+          "secondary": "#1d2935",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "reviewedProjectSha256": "5893e40c5ae4373ce4b8c9e28b3c5a4ef4676d223225ef5095c054f52f8182c4",
+      "source": {
+        "src": "/assets/expansion/n198-v1.png",
+        "sha256": "da3ca6efc2e1573de7424207fef649b66302f35e5cc0e78146dde9b51836571a",
+        "size": [
+          1122,
+          1402
+        ]
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n198-v1.png",
+        "sha256": "3f4071173315f13733e3cc0aac4312fad183a5c0887088a0f38a56755e96fdd8",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n198-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "mappingSha256": "3a98707914ffbb1748790cae8894d17606dd4b2cbab58a1c8b93fddbac92d315",
+        "sidecarPath": "public/assets/expansion/masks/n198-v1.json",
+        "sidecarSha256": "98b11d6c648f9a976875e28280a83c1f6a2a80c881b9bdc3bad9a209aff349e4",
+        "sidecarLfSha256": "98b11d6c648f9a976875e28280a83c1f6a2a80c881b9bdc3bad9a209aff349e4"
+      },
+      "native": {
+        "file": "n198.png",
+        "sha256": "b1060b781adf28e23e5a0fbe3453f22bcc7f451623ec6a59498710df3ce7e9a8",
+        "pixelSha256": "7cb1477225abae8dbf2b8b67e4588222157cf6a9eb39a668296548f6ed57ac57",
+        "size": [
+          1080,
+          1350
+        ]
+      }
+    }
+  ],
+  "v1": [
+    {
+      "id": "n191",
+      "record": {
+        "id": "n191",
+        "number": 191,
+        "batch": 10,
+        "name": "Scarlet Regent",
+        "status": "review",
+        "background": "#2d1d24",
+        "ink": "#fff0da",
+        "accent": "#d8b3b3",
+        "font": "modern",
+        "framing": "A prominent upright adult man in sharp crimson tailoring with supported low hands and a calm lion separately at lower left. Keep the direct eyes and full speaking mouth, precise uncovered hair, whole hands, lion face and paws, basalt texture and red raking light.",
+        "description": "A condensed left statement faces a long airy right story. The centre deck and brand detail stay away from the low lion and both hands.",
+        "copy": {
+          "editorial.masthead": "REGENT",
+          "editorial.kicker": "A SIGNATURE WITH STRENGTH",
+          "editorial.issue": "VOLUME 10 / 02",
+          "hook": "BOLD\nBY\nDESIGN.",
+          "description": "Introduce the ideas and conviction behind your business.",
+          "editorial.coverLines.0.title": "Distinctive\nby nature.\nDefined\nby you.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n191-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          49.1,
+          4.9,
+          15.2,
+          14.6
+        ]
+      },
+      "recordSha256": "590e511aa7877dcb2591a67ec59126b41d8add0f1379b67a65252e3f5e49debf",
+      "project": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n191",
+        "name": "Scarlet Regent",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#2d1d24",
+        "ink": "#fff0da",
+        "accent": "#d8b3b3",
+        "brand": "YOUR BRAND",
+        "hook": "BOLD\nBY\nDESIGN.",
+        "description": "Introduce the ideas and conviction behind your business.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A condensed left statement faces a long airy right story. The centre deck and brand detail stay away from the low lion and both hands.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          49.09967902995721,
+          4.9,
+          15.20542082738944,
+          14.6
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n191-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n191",
+          "mastheadBehindModel": true,
+          "font": "modern",
+          "titleScale": 1,
+          "masthead": "REGENT",
+          "kicker": "A SIGNATURE WITH STRENGTH",
+          "issue": "VOLUME 10 / 02",
+          "coverLines": [
+            {
+              "title": "Distinctive\nby nature.\nDefined\nby you.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#d8b3b3",
+          "secondary": "#2d1d24",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "projectSha256": "9fae8157099f839ebb1b54b1716e14698028bc9df6a8ceef9cd8923a1eda734b",
+      "composition": {
+        "id": "n191",
+        "name": "Scarlet Regent",
+        "defaultFont": "modern",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 232,
+            "font": "sans",
+            "minSize": 190,
+            "weight": 800,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              390,
+              240,
+              230
+            ],
+            "size": 92,
+            "font": "condensed",
+            "minSize": 32,
+            "weight": 800,
+            "lineHeight": 1,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "description",
+            "box": [
+              410,
+              1120,
+              350,
+              120
+            ],
+            "size": 23,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.17,
+            "maxLines": 4,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              805,
+              430,
+              209,
+              290
+            ],
+            "size": 36,
+            "font": "classic",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 6,
+            "color": "accent",
+            "italic": true,
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              500,
+              1295,
+              190,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              701,
+              1295,
+              313,
+              25
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "e5fb229ac770d29feca3323d8abd2c50da7f6452a8ae28f1289a94beeaccbfb6",
+      "source": {
+        "src": "/assets/expansion/n191-v1.png",
+        "sha256": "86d500c3c708a1089b4079e67caf0ce8a568fe275cd11f996e5a26c4909234fa"
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n191-v1.png",
+        "sha256": "4e178086b284413019e1b3460d973c995247eb95d9203a916dc7c1f5f04f53a5",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n191-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "sidecarSrc": "/assets/expansion/masks/n191-v1.json",
+        "sidecarSha256": "ee94b25f79fe07f07b90e4c9934ad464925a7b41b050aad15ae588eb88fdd063",
+        "sidecarLfSha256": "65ac0336fcdafe1866e7496557fdc08832073ca2648815e65c2e456c1c9df2ad"
+      },
+      "native": {
+        "file": "n191.png",
+        "sha256": "183c9a2164a9c257ece70ea4aa6680172d7492134b450f5894080836c99258ab",
+        "pixelSha256": "21c92d0c02996f147886d54fb20a3f6a4d4536421cfa070841a45705c58dda46"
+      }
+    },
+    {
+      "id": "n199",
+      "record": {
+        "id": "n199",
+        "number": 199,
+        "batch": 10,
+        "name": "Pearl Nocturne",
+        "status": "review",
+        "background": "#22303a",
+        "ink": "#fff2df",
+        "accent": "#e8d5bb",
+        "font": "editorial",
+        "framing": "A prominent complete adult in black silk and sculptural pearls stands with credible support on an original moonlit sea-cliff terrace with nacre fins. Preserve both full shoes, low train and waist gestures, uncovered hair and the full direct speaking face; never move the model for words.",
+        "description": "A tall left classic statement and compact right bold story frame the full figure, with lower details positioned away from both shoes.",
+        "copy": {
+          "editorial.masthead": "NACRE",
+          "editorial.kicker": "AN EXTRAORDINARY NEXT CHAPTER",
+          "editorial.issue": "VOLUME 10 / 10",
+          "hook": "DRESSED\nFOR\nPRESENCE.",
+          "description": "The ambition and artistry behind your next chapter.",
+          "editorial.coverLines.0.title": "AFTER\nTHE\nSPOTLIGHT.",
+          "brandKit.name": "YOUR BRAND",
+          "brandKit.website": "yourbrand.com"
+        },
+        "photo": "/assets/expansion/n199-v1.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "crop": [
+          0.1999999999999318,
+          0,
+          1121.6000000000001,
+          1402
+        ],
+        "sourceFace": [
+          49.5,
+          3.8,
+          10.4,
+          10.8
+        ]
+      },
+      "recordSha256": "3a83ebcacda48cb4ef62d210b22830729037063298d4a2996fbc36a57d2544db",
+      "project": {
+        "version": 1,
+        "width": 1080,
+        "height": 1350,
+        "templateId": "expansion:n199",
+        "name": "Pearl Nocturne",
+        "niche": "High fashion",
+        "purpose": "service",
+        "pageKind": "cover",
+        "background": "#22303a",
+        "ink": "#fff2df",
+        "accent": "#e8d5bb",
+        "brand": "YOUR BRAND",
+        "hook": "DRESSED\nFOR\nPRESENCE.",
+        "description": "The ambition and artistry behind your next chapter.",
+        "cta": "",
+        "script": "Introduce your brand and the story behind it.",
+        "brief": "A tall left classic statement and compact right bold story frame the full figure, with lower details positioned away from both shoes.",
+        "audio": null,
+        "duration": 12,
+        "captions": false,
+        "cues": [],
+        "selected": "person",
+        "face": [
+          49.499821683309555,
+          3.8,
+          10.403708987161197,
+          10.8
+        ],
+        "layers": [
+          {
+            "id": "person",
+            "role": "person",
+            "type": "image",
+            "src": "/assets/expansion/n199-v1.png",
+            "crop": [
+              0.1999999999999318,
+              0,
+              1121.6000000000001,
+              1402
+            ],
+            "box": [
+              0,
+              0,
+              100,
+              100
+            ],
+            "opacity": 1,
+            "demo": true
+          }
+        ],
+        "editorial": {
+          "layout": "curated",
+          "designKey": "expansion-n199",
+          "mastheadBehindModel": true,
+          "font": "editorial",
+          "titleScale": 1,
+          "masthead": "NACRE",
+          "kicker": "AN EXTRAORDINARY NEXT CHAPTER",
+          "issue": "VOLUME 10 / 10",
+          "coverLines": [
+            {
+              "title": "AFTER\nTHE\nSPOTLIGHT.",
+              "body": ""
+            }
+          ]
+        },
+        "brandKit": {
+          "name": "YOUR BRAND",
+          "website": "yourbrand.com",
+          "primary": "#e8d5bb",
+          "secondary": "#22303a",
+          "logo": null
+        },
+        "campaign": {
+          "subject": "",
+          "details": "",
+          "offer": "",
+          "cta": ""
+        }
+      },
+      "projectSha256": "b0b8a6c7197befeec511e9fcc7a5b6f6e8d010c6cd380747e74bf7e973402081",
+      "composition": {
+        "id": "n199",
+        "name": "Pearl Nocturne",
+        "defaultFont": "editorial",
+        "tone": "dark",
+        "logoBox": [
+          924,
+          1238,
+          92,
+          44
+        ],
+        "slots": [
+          {
+            "field": "editorial.masthead",
+            "box": [
+              60,
+              112,
+              960,
+              224
+            ],
+            "size": 241,
+            "font": "display",
+            "minSize": 190,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "center"
+          },
+          {
+            "field": "editorial.kicker",
+            "box": [
+              66,
+              20,
+              380,
+              25
+            ],
+            "size": 16,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "tracking": 0.8
+          },
+          {
+            "field": "editorial.issue",
+            "box": [
+              792,
+              22,
+              222,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          },
+          {
+            "field": "hook",
+            "box": [
+              66,
+              820,
+              440,
+              330
+            ],
+            "size": 103,
+            "font": "display",
+            "minSize": 32,
+            "weight": 400,
+            "lineHeight": 1.01,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "description",
+            "box": [
+              66,
+              1180,
+              360,
+              80
+            ],
+            "size": 22,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 400,
+            "lineHeight": 1.15,
+            "maxLines": 3,
+            "color": "ink"
+          },
+          {
+            "field": "editorial.coverLines.0.title",
+            "box": [
+              810,
+              480,
+              204,
+              250
+            ],
+            "size": 34,
+            "font": "sans",
+            "minSize": 20,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 5,
+            "color": "accent",
+            "align": "right"
+          },
+          {
+            "field": "brandKit.name",
+            "box": [
+              66,
+              1295,
+              340,
+              25
+            ],
+            "size": 17,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 700,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink"
+          },
+          {
+            "field": "brandKit.website",
+            "box": [
+              800,
+              1200,
+              214,
+              24
+            ],
+            "size": 15,
+            "font": "sans",
+            "minSize": 13,
+            "weight": 400,
+            "lineHeight": 1.08,
+            "maxLines": 1,
+            "color": "ink",
+            "align": "right"
+          }
+        ]
+      },
+      "compositionSha256": "172edd087675f6984030dd6d1b3343bc8fa171e0d4fe2d8ed07f0933eff327de",
+      "source": {
+        "src": "/assets/expansion/n199-v1.png",
+        "sha256": "0fa3c8517135db82e8aff6da0cda6ae395f5fe0f30de4c631f635bbd2d7d8441"
+      },
+      "mask": {
+        "src": "/assets/expansion/masks/n199-v1.png",
+        "sha256": "ecfc51acc8f05b4e406f448529bfefc06e42c149b5a91b7f1a9625bae020de05",
+        "mapping": {
+          "maskSrc": "/assets/expansion/masks/n199-v1.png",
+          "size": [
+            1122,
+            1402
+          ]
+        },
+        "sidecarSrc": "/assets/expansion/masks/n199-v1.json",
+        "sidecarSha256": "7f3085564498cf272ce2161bb305edff2db482c0cceb585e44ecfd11b3f072ca",
+        "sidecarLfSha256": "7f3085564498cf272ce2161bb305edff2db482c0cceb585e44ecfd11b3f072ca"
+      },
+      "native": {
+        "file": "n199.png",
+        "sha256": "bed9bb196c79a35f62842705f4eb96521960ec79957f9594d0d8065ec9f023e5",
+        "pixelSha256": "b854b294c6308ba06fff025afd8d44ee01ccd0672ec1d2d36954f606bf011246"
+      }
+    }
+  ]
+}

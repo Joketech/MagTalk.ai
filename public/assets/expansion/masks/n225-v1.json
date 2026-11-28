@@ -1,0 +1,346 @@
+{
+  "id": "n225",
+  "sourceSrc": "/assets/expansion/n225-v1.png",
+  "maskSrc": "/assets/expansion/masks/n225-v1.png",
+  "sourceSha256": "a9ad4a6d83de0832b513c3766fae3f72a754d2c471ecec4e87d9e1c938cea7f5",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-and-animal-connected-components",
+  "sourceCorrections": [
+    "fresh-local-source-inference-for-each-separate-animal",
+    "actual-source-traced-right-platinum-citrine-earring"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 761736,
+  "transparentPixels": 775769,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        427,
+        131
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        484,
+        131
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        457,
+        191
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        458,
+        228
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pixieCrown": {
+      "point": [
+        453,
+        31
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDensePixie": {
+      "point": [
+        388,
+        77
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDensePixie": {
+      "point": [
+        521,
+        83
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCitrineEarring": {
+      "point": [
+        395,
+        212
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCitrineEarring": {
+      "point": [
+        518,
+        212
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "blackNecklaceJewel": {
+      "point": [
+        461,
+        303
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "citrineNecklaceDrop": {
+      "point": [
+        461,
+        352
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "ivoryBodice": {
+      "point": [
+        437,
+        464
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cobaltUpperFold": {
+      "point": [
+        336,
+        369
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowWholeHand": {
+      "point": [
+        379,
+        677
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedWholePalm": {
+      "point": [
+        814,
+        725
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "citrineCuff": {
+      "point": [
+        313,
+        578
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "dressRing": {
+      "point": [
+        395,
+        680
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftKneeDrape": {
+      "point": [
+        248,
+        795
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCobaltSkirt": {
+      "point": [
+        543,
+        1040
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftWholeShoe": {
+      "point": [
+        78,
+        1266
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightWholeShoe": {
+      "point": [
+        208,
+        1268
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionMane": {
+      "point": [
+        904,
+        861
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionFace": {
+      "point": [
+        891,
+        1006
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionLeftPaw": {
+      "point": [
+        706,
+        1316
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionRightPaw": {
+      "point": [
+        850,
+        1325
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderTerracotta": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderTerracotta": {
+      "point": [
+        1000,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftElbowGap": {
+      "point": [
+        319,
+        510
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightArmGap": {
+      "point": [
+        610,
+        570
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "benchAboveLion": {
+      "point": [
+        1034,
+        727
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "woodBackBesideArm": {
+      "point": [
+        1003,
+        631
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBetweenShoes": {
+      "point": [
+        143,
+        1286
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightPlatinumEarring": {
+      "point": [
+        518,
+        181
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "indigoAboveHumanShoulder": {
+      "point": [
+        676,
+        250
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "lionLeftEye": {
+      "point": [
+        839,
+        936
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionRightEye": {
+      "point": [
+        936,
+        936
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lionNose": {
+      "point": [
+        889,
+        1018
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "ed8c1e067c88b3973551514ca7f54dd8857b7ab89592b867fb4dc7406783f3d9"
+}

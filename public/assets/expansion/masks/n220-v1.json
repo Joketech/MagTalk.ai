@@ -1,0 +1,308 @@
+{
+  "id": "n220",
+  "sourceSrc": "/assets/expansion/n220-v1.png",
+  "maskSrc": "/assets/expansion/masks/n220-v1.png",
+  "sourceSha256": "acfe7371043362ec702ffc53f2e7d3004cedec1caf0b43a4fc5db03de44cae99",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-and-animal-connected-components",
+  "sourceCorrections": [
+    "fresh-local-source-inference-for-each-separate-animal",
+    "actual-source-traced-uncovered-ponytail-braid-interiors",
+    "actual-source-traced-transparent-inner-elbow-stone-gap",
+    "source-colour-resolved-real-warm-paving-between-black-boots"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 481611,
+  "transparentPixels": 1065770,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        583,
+        115
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        633,
+        115
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        609,
+        164
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        608,
+        197
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "crownBraid": {
+      "point": [
+        603,
+        20
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHair": {
+      "point": [
+        552,
+        82
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightHair": {
+      "point": [
+        654,
+        72
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPonytail": {
+      "point": [
+        513,
+        206
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEarring": {
+      "point": [
+        556,
+        170
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEarring": {
+      "point": [
+        656,
+        168
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCoatShoulder": {
+      "point": [
+        476,
+        284
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCoatShoulder": {
+      "point": [
+        744,
+        292
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowWholeHand": {
+      "point": [
+        409,
+        730
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "seamWholeHand": {
+      "point": [
+        649,
+        565
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "silverCuff": {
+      "point": [
+        701,
+        526
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCoatTail": {
+      "point": [
+        401,
+        1090
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "pistachioPleats": {
+      "point": [
+        599,
+        1020
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leadingWholeBoot": {
+      "point": [
+        581,
+        1336
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "trailingWholeBoot": {
+      "point": [
+        642,
+        1265
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cheetahFace": {
+      "point": [
+        171,
+        883
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cheetahBody": {
+      "point": [
+        239,
+        901
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cheetahLeadingPaw": {
+      "point": [
+        183,
+        1250
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cheetahBackPaw": {
+      "point": [
+        252,
+        1154
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderStone": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderPortal": {
+      "point": [
+        1000,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftElbowGap": {
+      "point": [
+        500,
+        490
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightStage": {
+      "point": [
+        995,
+        750
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "cityBetweenCheetahAndCoat": {
+      "point": [
+        345,
+        970
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "floorBetweenBoots": {
+      "point": [
+        611,
+        1310
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "cheetahLeftEye": {
+      "point": [
+        132,
+        825
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cheetahRightEye": {
+      "point": [
+        190,
+        825
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "cheetahNose": {
+      "point": [
+        170,
+        874
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "15ed79fbc95ae21d693f3752714f6bcdd135836667ce546758bcb0ae46c3e1bd"
+}

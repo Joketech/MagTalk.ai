@@ -1,0 +1,347 @@
+{
+  "id": "n224",
+  "sourceSrc": "/assets/expansion/n224-v1.png",
+  "maskSrc": "/assets/expansion/masks/n224-v1.png",
+  "sourceSha256": "d8ff5aa2ca43fe26a03b483d33e50e60b62acdc858a4c00355e3cbeb9ad30c58",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-and-animal-connected-components",
+  "sourceCorrections": [
+    "fresh-local-source-inference-for-each-separate-animal",
+    "actual-source-traced-near-jaguar-whole-body-and-forepaws",
+    "actual-source-traced-seat-supported-whole-hand-and-fingers"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 907291,
+  "transparentPixels": 640864,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        500,
+        134
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        579,
+        134
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        543,
+        216
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        542,
+        267
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        542,
+        25
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseHair": {
+      "point": [
+        418,
+        228
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseHair": {
+      "point": [
+        645,
+        243
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCitrineEarring": {
+      "point": [
+        445,
+        204
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCitrineEarring": {
+      "point": [
+        626,
+        201
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "platinumNecklace": {
+      "point": [
+        544,
+        391
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "citrinePendant": {
+      "point": [
+        577,
+        446
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftCordedShoulder": {
+      "point": [
+        289,
+        394
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightCordedShoulder": {
+      "point": [
+        753,
+        395
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowWholeHand": {
+      "point": [
+        483,
+        1026
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedWholeHand": {
+      "point": [
+        1033,
+        957
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "citrineCuff": {
+      "point": [
+        419,
+        942
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightSleeve": {
+      "point": [
+        878,
+        774
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTrouser": {
+      "point": [
+        437,
+        1260
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nearJaguarEye": {
+      "point": [
+        129,
+        1027
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nearJaguarMuzzle": {
+      "point": [
+        193,
+        1128
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nearJaguarLeftPaw": {
+      "point": [
+        127,
+        1362
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nearJaguarRightPaw": {
+      "point": [
+        236,
+        1351
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "farJaguarFace": {
+      "point": [
+        1025,
+        368
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "farJaguarPaw": {
+      "point": [
+        1031,
+        470
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderFern": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderRoot": {
+      "point": [
+        1000,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "forestBesideRightSleeve": {
+      "point": [
+        1015,
+        671
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "innerRightArmGap": {
+      "point": [
+        770,
+        773
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "woodSeatBesidePalm": {
+      "point": [
+        1049,
+        1035
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "forestBetweenJaguarAndCoat": {
+      "point": [
+        284,
+        1160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "supportWholeFingertips": {
+      "point": [
+        1107,
+        991
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "jaguarLowerFur": {
+      "point": [
+        178,
+        1290
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nearJaguarRightEye": {
+      "point": [
+        225,
+        1014
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "nearJaguarNose": {
+      "point": [
+        194,
+        1098
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "farJaguarLeftEye": {
+      "point": [
+        1007,
+        354
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "farJaguarRightEye": {
+      "point": [
+        1049,
+        352
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "farJaguarNose": {
+      "point": [
+        1025,
+        378
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "246388ac14a58ee1f487a60911b3e7d1489271ede3e9212b9162bb20e256b5df"
+}

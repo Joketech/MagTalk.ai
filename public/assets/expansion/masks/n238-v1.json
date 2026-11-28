@@ -1,0 +1,244 @@
+{
+  "id": "n238",
+  "revision": 1,
+  "sourceSrc": "/assets/expansion/n238-v1.png",
+  "sourceSha256": "eeffc2d2b26ec81b052196eb61f1a442562ec928925638da63cfd579e6dd703b",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n238-v1.png",
+  "method": "u2netp-fresh-batch12-c-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "source-grid-traced-dense-finger-wave-silhouette",
+    "source-grid-traced-right-amethyst-platinum-drop",
+    "source-shaped-head-envelope-excludes-scalloped-mirror-reflection"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 952958,
+  "transparentPixels": 604124,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 119,
+      "mean": 254.99335977405204,
+      "opaqueFraction": 0.9998898303387216,
+      "over240Fraction": 0.9999098611862268
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        470,
+        396
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        653,
+        396
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        574,
+        592
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        575,
+        703
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        560,
+        246
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        560,
+        25
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseWave": {
+      "point": [
+        272,
+        355
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseWave": {
+      "point": [
+        827,
+        347
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftLowerWave": {
+      "point": [
+        262,
+        528
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightLowerWave": {
+      "point": [
+        828,
+        510
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEarring": {
+      "point": [
+        347,
+        555
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEarring": {
+      "point": [
+        741,
+        559
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDropTip": {
+      "point": [
+        351,
+        656
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDropTip": {
+      "point": [
+        735,
+        650
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "amethystCollar": {
+      "point": [
+        600,
+        806
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftEspressoPleat": {
+      "point": [
+        140,
+        846
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEspressoPleat": {
+      "point": [
+        965,
+        951
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "roseBodice": {
+      "point": [
+        650,
+        1150
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftArm": {
+      "point": [
+        100,
+        1100
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftJewelSetGap": {
+      "point": [
+        396,
+        650
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightJewelSetGap": {
+      "point": [
+        753,
+        707
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftTealSet": {
+      "point": [
+        100,
+        100
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightEspressoSet": {
+      "point": [
+        1010,
+        350
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "pinkMarblePedestal": {
+      "point": [
+        1060,
+        810
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "3ba57bfbb6150584e470e8f667650fac1424a7fb15f5ed0da31155453eee6fe1"
+}

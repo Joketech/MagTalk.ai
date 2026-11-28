@@ -4843,6 +4843,836 @@ export const expansionDrafts=[
         ]
       }
     ]
+  },
+  {
+    "id": "n220",
+    "number": 220,
+    "batch": 12,
+    "name": "Boulevard Instinct",
+    "status": "review",
+    "background": "#7b8069",
+    "ink": "#20241f",
+    "accent": "#735936",
+    "font": "editorial",
+    "framing": "Complete natural city catwalk in pearl-gray sculptural tailoring and pistachio pleats, with a separate cheetah and green-limestone architecture.",
+    "description": "A tall lower-right declaration and a high-left italic feature leave the walking figure and feline visible.",
+    "copy": {
+      "editorial.masthead": "INSTINCT",
+      "editorial.kicker": "STYLE WITH A SINGULAR INSTINCT",
+      "editorial.issue": "VOLUME 12 / 01",
+      "hook": "MAKE\nAN\nENTRANCE.",
+      "description": "A fresh direction for the story you want to share.",
+      "editorial.coverLines.0.title": "Your identity.\nYour pace.\nYour world.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n220-v1.png",
+    "maskSrc": "/assets/expansion/masks/n220-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      48.3,
+      4.1,
+      11.4,
+      11.5
+    ]
+  },
+  {
+    "id": "n221",
+    "number": 221,
+    "batch": 12,
+    "name": "Dune Rhapsody",
+    "status": "review",
+    "background": "#8c563b",
+    "ink": "#fff3e4",
+    "accent": "#e6c4a8",
+    "font": "editorial",
+    "framing": "Full supported plum fan-pleated couture against wind-carved desert clay, with leopards at separate near and far depths.",
+    "description": "A central condensed declaration, high-right feature and low central narrative preserve the supporting hand and both leopards.",
+    "copy": {
+      "editorial.masthead": "RHAPSODY",
+      "editorial.kicker": "A DIFFERENT KIND OF EXCELLENCE",
+      "editorial.issue": "VOLUME 12 / 02",
+      "hook": "THE WILD\nSIDE OF\nEXCELLENCE.",
+      "description": "Find the person and purpose behind an unmistakable name.",
+      "editorial.coverLines.0.title": "A signature\nshaped by\nconviction.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n221-v1.png",
+    "maskSrc": "/assets/expansion/masks/n221-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      45.3,
+      3,
+      11.5,
+      11.8
+    ]
+  },
+  {
+    "id": "n222",
+    "number": 222,
+    "batch": 12,
+    "name": "Mineral Command",
+    "status": "review",
+    "background": "#b1a494",
+    "ink": "#29272b",
+    "accent": "#643e34",
+    "font": "modern",
+    "framing": "Young adult man in cinnabar/ivory architectural tailoring takes a coherent walking step through mineral cliffs, with two separate tigers.",
+    "description": "A high-right condensed lead balances a small left statement and a central narrative over the couture.",
+    "copy": {
+      "editorial.masthead": "COMMAND",
+      "editorial.kicker": "THE POWER OF A DECISIVE IDEA",
+      "editorial.issue": "VOLUME 12 / 03",
+      "hook": "INSTINCT.\nWITH\nINTENT.",
+      "description": "A clear ambition. A considered way forward.",
+      "editorial.coverLines.0.title": "The courage\nto choose\nyour course.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n222-v1.png",
+    "maskSrc": "/assets/expansion/masks/n222-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.4,
+      3.6,
+      11.2,
+      11.2
+    ]
+  },
+  {
+    "id": "n223",
+    "number": 223,
+    "batch": 12,
+    "name": "Amethyst Instinct",
+    "status": "review",
+    "background": "#6b536e",
+    "ink": "#fff1e7",
+    "accent": "#c9b3d7",
+    "font": "editorial",
+    "framing": "Dominant intentional medium portrait in petrol sculpted silk with amethyst jewellery and a low leopard against pink granite and corded forms.",
+    "description": "A low-right classic lead and two slim upper-left features keep the human and feline faces clear.",
+    "copy": {
+      "editorial.masthead": "KINSHIP",
+      "editorial.kicker": "AN EXPRESSION OF RARE CHARACTER",
+      "editorial.issue": "VOLUME 12 / 04",
+      "hook": "RARE\nBY NATURE.",
+      "description": "Meet the imagination behind a distinctive story.",
+      "editorial.coverLines.0.title": "A closer look\nat what makes\nyou different.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n223-v1.png",
+    "maskSrc": "/assets/expansion/masks/n223-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      49.4,
+      5.1,
+      20.7,
+      20.8
+    ]
+  },
+  {
+    "id": "n224",
+    "number": 224,
+    "batch": 12,
+    "name": "Canopy Sovereign",
+    "status": "review",
+    "background": "#254b39",
+    "ink": "#fff4df",
+    "accent": "#cfb088",
+    "font": "modern",
+    "framing": "A long-haired adult man in aubergine corded couture sits with grounded support in a richly layered rainforest; jaguars occupy separate depths.",
+    "description": "A broad low declaration is answered by slim opposing features above the low hands and feline faces.",
+    "copy": {
+      "editorial.masthead": "VERDURE",
+      "editorial.kicker": "INDEPENDENCE HAS A PRESENCE",
+      "editorial.issue": "VOLUME 12 / 05",
+      "hook": "A FORCE\nOF CHARACTER.",
+      "description": "An independent vision, brought to life with care.",
+      "editorial.coverLines.0.title": "An uncommon\npoint\nof view.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n224-v1.png",
+    "maskSrc": "/assets/expansion/masks/n224-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39,
+      4.1,
+      17.3,
+      16.2
+    ]
+  },
+  {
+    "id": "n225",
+    "number": 225,
+    "batch": 12,
+    "name": "Regal Counterpoint",
+    "status": "review",
+    "background": "#a8836d",
+    "ink": "#fff1df",
+    "accent": "#534d86",
+    "font": "editorial",
+    "framing": "A prominent pixie-haired adult in ivory/cobalt geometric faille sits naturally on a walnut bench; a complete lion rests separately on the floor.",
+    "description": "An upper-right classic lead and high-left feature balance a low central deck, with the seated heels and lion open.",
+    "copy": {
+      "editorial.masthead": "REGALIA",
+      "editorial.kicker": "AN OCCASION TO BE REMEMBERED",
+      "editorial.issue": "VOLUME 12 / 06",
+      "hook": "COMPOSED\nTO\nCOMMAND.",
+      "description": "The confidence to make your own impression.",
+      "editorial.coverLines.0.title": "A considered\nsense\nof occasion.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n225-v1.png",
+    "maskSrc": "/assets/expansion/masks/n225-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      34.1,
+      4.3,
+      13.1,
+      12.2
+    ]
+  },
+  {
+    "id": "n226",
+    "number": 226,
+    "batch": 12,
+    "name": "Graphic Accord",
+    "status": "review",
+    "background": "#56232a",
+    "ink": "#fff3e4",
+    "accent": "#d9bca9",
+    "font": "modern",
+    "framing": "Dominant male medium portrait in black/ivory folded couture, with a zebra in a burgundy lacquer and graphic textile courtyard.",
+    "description": "Right-side modern type and a high italic feature leave the zebra and low hands visible.",
+    "copy": {
+      "editorial.masthead": "ACCORD",
+      "editorial.kicker": "A FRESH BALANCE OF IDEAS",
+      "editorial.issue": "VOLUME 12 / 07",
+      "hook": "THE NEW\nSYMMETRY.",
+      "description": "Bring a different balance to your brand story.",
+      "editorial.coverLines.0.title": "An original\napproach\nto presence.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n226-v1.png",
+    "maskSrc": "/assets/expansion/masks/n226-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      47,
+      6.2,
+      18.5,
+      18.2
+    ]
+  },
+  {
+    "id": "n227",
+    "number": 227,
+    "batch": 12,
+    "name": "Paper Reserve",
+    "status": "review",
+    "background": "#6e4b63",
+    "ink": "#fff3e6",
+    "accent": "#d4b7c7",
+    "font": "editorial",
+    "framing": "Supported hip-up adult portrait in plum sculpted leather and amethyst/pewter jewels, with dimensional precious-paper and metal reserve architecture.",
+    "description": "A high-left classic lead, a narrow right feature and low-left narrative frame the supported portrait.",
+    "copy": {
+      "editorial.masthead": "RESERVE",
+      "editorial.kicker": "THE ART OF ASSURED EXPRESSION",
+      "editorial.issue": "VOLUME 12 / 08",
+      "hook": "QUIET\nPOWER.",
+      "description": "The work behind a name that carries its own weight.",
+      "editorial.coverLines.0.title": "A perspective\nworth\nknowing.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n227-v1.png",
+    "maskSrc": "/assets/expansion/masks/n227-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      40.3,
+      8.2,
+      20.5,
+      19.8
+    ]
+  },
+  {
+    "id": "n228",
+    "number": 228,
+    "batch": 12,
+    "name": "Crimson Asset",
+    "status": "review",
+    "background": "#51272c",
+    "ink": "#fff2de",
+    "accent": "#d2bec3",
+    "font": "editorial",
+    "framing": "Young adult male medium portrait in red architectural velvet and platinum/garnet, with smoked-glass and pale-metal reserve discs.",
+    "description": "A right classic lead, high-left italic feature and small left narrative balance the low cuff gesture.",
+    "copy": {
+      "editorial.masthead": "ASSET",
+      "editorial.kicker": "A VISION WITH ITS OWN VALUE",
+      "editorial.issue": "VOLUME 12 / 09",
+      "hook": "THE VALUE\nOF VISION.",
+      "description": "A distinctive idea. A lasting point of view.",
+      "editorial.coverLines.0.title": "The intention\nbehind\nthe impact.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n228-v1.png",
+    "maskSrc": "/assets/expansion/masks/n228-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      35.6,
+      7.7,
+      23.4,
+      21
+    ]
+  },
+  {
+    "id": "n229",
+    "number": 229,
+    "batch": 12,
+    "name": "Ivory Capital",
+    "status": "review",
+    "background": "#b4a28a",
+    "ink": "#28282a",
+    "accent": "#715632",
+    "font": "modern",
+    "framing": "Complete adult woman in ivory architectural tailoring walks naturally through a travertine and graphite sculpture gallery.",
+    "description": "A bold upper-left lead and high-right classic story leave the lower walking figure open.",
+    "copy": {
+      "editorial.masthead": "CAPITAL",
+      "editorial.kicker": "THE POSSIBILITY BEYOND THE EXPECTED",
+      "editorial.issue": "VOLUME 12 / 10",
+      "hook": "GO\nBEYOND.",
+      "description": "The next possibility begins with your imagination.",
+      "editorial.coverLines.0.title": "A decisive\nstep toward\nyour future.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n229-v1.png",
+    "maskSrc": "/assets/expansion/masks/n229-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.9,
+      4.3,
+      11.5,
+      10.9
+    ]
+  },
+  {
+    "id": "n230",
+    "number": 230,
+    "batch": 12,
+    "name": "Ember Resolve",
+    "status": "review",
+    "background": "#6a3829",
+    "ink": "#fff0df",
+    "accent": "#daa27e",
+    "font": "editorial",
+    "framing": "A dark-skinned young adult man with very short polished hair wears charcoal/caramel sculpted couture in a complete supported seat against distant ember-lit arches.",
+    "description": "An asymmetric left lead and slim right feature keep the seated silhouette, low hands and complete boots clear.",
+    "copy": {
+      "editorial.masthead": "RESOLVE",
+      "editorial.kicker": "RESOLVE IN EVERY CONSIDERED MOVE",
+      "editorial.issue": "VOLUME 12 / 11",
+      "hook": "CALM.\nWITH\nCONVICTION.",
+      "description": "An assured presence. An independent direction.",
+      "editorial.coverLines.0.title": "There is power\nin knowing\nyour purpose.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n230-v2.png",
+    "maskSrc": "/assets/expansion/masks/n230-v2.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      40.1,
+      5.2,
+      14.4,
+      13.4
+    ],
+    "previousPhotos": [
+      {
+        "src": "/assets/expansion/n230-v1.png",
+        "maskSrc": "/assets/expansion/masks/n230-v1.png",
+        "size": [
+          1122,
+          1402
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n231",
+    "number": 231,
+    "batch": 12,
+    "name": "Ruby Afterglow",
+    "status": "review",
+    "background": "#3e2b31",
+    "ink": "#fff1df",
+    "accent": "#d8a5a1",
+    "font": "modern",
+    "framing": "Dominant adult beauty portrait in charcoal micropleats and bold ruby jewellery, against smoky architectural ember depth.",
+    "description": "A bold lower-left declaration and two narrow right-side narratives frame the long ruby pendant.",
+    "copy": {
+      "editorial.masthead": "AFTERGLOW",
+      "editorial.kicker": "THE BRILLIANCE OF BEING YOURSELF",
+      "editorial.issue": "VOLUME 12 / 12",
+      "hook": "BRILLIANCE.\nON YOUR TERMS.",
+      "description": "Let your character become the story.",
+      "editorial.coverLines.0.title": "The spark\nbehind\nyour vision.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n231-v1.png",
+    "maskSrc": "/assets/expansion/masks/n231-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      26.7,
+      16,
+      47.7,
+      43.8
+    ]
+  },
+  {
+    "id": "n232",
+    "number": 232,
+    "batch": 12,
+    "name": "Copper Defiance",
+    "status": "review",
+    "background": "#5b4438",
+    "ink": "#fff0dd",
+    "accent": "#cfac8f",
+    "font": "editorial",
+    "framing": "Adult male medium portrait in espresso cut-jacquard and copper silk, with a controlled low gesture in a bronze mesh and light-column salon.",
+    "description": "A low-left italic lead faces an upper-right modern story and compact opposite narrative.",
+    "copy": {
+      "editorial.masthead": "DEFIANCE",
+      "editorial.kicker": "AN AMBITION WORTH EXPRESSING",
+      "editorial.issue": "VOLUME 12 / 13",
+      "hook": "THE BOLD\nOUTLOOK.",
+      "description": "A clear voice for the ambition behind your work.",
+      "editorial.coverLines.0.title": "PURPOSE.\nCOURAGE.\nVISION.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n232-v1.png",
+    "maskSrc": "/assets/expansion/masks/n232-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.1,
+      7.7,
+      23.2,
+      21.3
+    ]
+  },
+  {
+    "id": "n233",
+    "number": 233,
+    "batch": 12,
+    "name": "Jade Fortune",
+    "status": "review",
+    "background": "#52364c",
+    "ink": "#fff1e6",
+    "accent": "#bdd6c7",
+    "font": "editorial",
+    "framing": "Dominant Latina beauty with supported diagonal shoulders, jade ribbed couture and pink-silver jewels, amid parchment and plum sculptural paper.",
+    "description": "A low-left classic statement, narrow lower-right narrative and slim side feature frame the jewellery portrait.",
+    "copy": {
+      "editorial.masthead": "FORTUNE",
+      "editorial.kicker": "A NEW DIMENSION OF CHARACTER",
+      "editorial.issue": "VOLUME 12 / 14",
+      "hook": "A FRESH\nADVANTAGE.",
+      "description": "Your approach. Distinctly expressed.",
+      "editorial.coverLines.0.title": "A story\nwith depth\nand intention.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n233-v1.png",
+    "maskSrc": "/assets/expansion/masks/n233-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      35.6,
+      12,
+      36,
+      37.8
+    ]
+  },
+  {
+    "id": "n234",
+    "number": 234,
+    "batch": 12,
+    "name": "Roller Rhapsody",
+    "status": "review",
+    "background": "#663142",
+    "ink": "#fff0df",
+    "accent": "#dba8ad",
+    "font": "editorial",
+    "framing": "A dominant Black adult beauty in neat copper rollers, raspberry embellished couture and ruby jewellery beneath a chrome hood in a plush lacquer salon.",
+    "description": "A broad lower classic lead, narrow right deck and high-left italic story preserve the full speaking face and salon styling.",
+    "copy": {
+      "editorial.masthead": "ROLLCALL",
+      "editorial.kicker": "PERSONALITY BEHIND THE POLISH",
+      "editorial.issue": "VOLUME 12 / 15",
+      "hook": "READY\nFOR YOUR MOMENT.",
+      "description": "The personality behind the polish.",
+      "editorial.coverLines.0.title": "A new kind\nof beautiful\nambition.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n234-v1.png",
+    "maskSrc": "/assets/expansion/masks/n234-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      32,
+      18.1,
+      41,
+      40
+    ]
+  },
+  {
+    "id": "n235",
+    "number": 235,
+    "batch": 12,
+    "name": "Folio Meridian",
+    "status": "review",
+    "background": "#5b504a",
+    "ink": "#fff0d7",
+    "accent": "#d8ab80",
+    "font": "modern",
+    "framing": "Adult East Asian male in tangerine raw silk and chocolate velvet holds a folio below his waist; graphite press ribs, chrome and sculptural paper form the set.",
+    "description": "A high-left condensed declaration and two right-side stories keep the low folio and hands visible.",
+    "copy": {
+      "editorial.masthead": "MERIDIAN",
+      "editorial.kicker": "WHERE YOUR NEXT CHAPTER BEGINS",
+      "editorial.issue": "VOLUME 12 / 16",
+      "hook": "WRITE\nYOUR\nCHAPTER.",
+      "description": "Your next idea deserves a distinctive introduction.",
+      "editorial.coverLines.0.title": "A clear story.\nA strong\nperspective.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n235-v1.png",
+    "maskSrc": "/assets/expansion/masks/n235-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      39.3,
+      7.6,
+      23.6,
+      21.8
+    ]
+  },
+  {
+    "id": "n236",
+    "number": 236,
+    "batch": 12,
+    "name": "Mint Backstage",
+    "status": "review",
+    "background": "#a88473",
+    "ink": "#fff1df",
+    "accent": "#376754",
+    "font": "editorial",
+    "framing": "A freckled adult woman in mint facet couture and polished strawberry-blonde waves takes a supported low vanity pose in ruby/ivory theatrical light.",
+    "description": "A wide left classic lead balances high-right words and a quiet central low deck away from the vanity hands.",
+    "copy": {
+      "editorial.masthead": "BACKSTAGE",
+      "editorial.kicker": "BEHIND A DISTINCTIVE IMPRESSION",
+      "editorial.issue": "VOLUME 12 / 17",
+      "hook": "BEFORE\nTHE\nSPOTLIGHT.",
+      "description": "Discover the thought behind the finished impression.",
+      "editorial.coverLines.0.title": "MADE WITH\nCARE\nAND INTENT.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n236-v1.png",
+    "maskSrc": "/assets/expansion/masks/n236-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      38.8,
+      7.6,
+      20.8,
+      23.5
+    ]
+  },
+  {
+    "id": "n237",
+    "number": 237,
+    "batch": 12,
+    "name": "Chrome Rehearsal",
+    "status": "review",
+    "background": "#554860",
+    "ink": "#fff2df",
+    "accent": "#c9cfdf",
+    "font": "modern",
+    "framing": "A young adult man in ice-blue/aubergine architectural tailoring sits naturally in a chrome/mirror styling atelier, knees close and both boots grounded.",
+    "description": "A low-left modern declaration, high-right italic story and slim lower narrative leave both whole boots open.",
+    "copy": {
+      "editorial.masthead": "REHEARSAL",
+      "editorial.kicker": "A PERSPECTIVE ENTIRELY YOUR OWN",
+      "editorial.issue": "VOLUME 12 / 18",
+      "hook": "IN YOUR\nELEMENT.",
+      "description": "An individual style. An assured point of view.",
+      "editorial.coverLines.0.title": "A confident\nway to\nbe yourself.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n237-v1.png",
+    "maskSrc": "/assets/expansion/masks/n237-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      45.8,
+      5.8,
+      15.6,
+      14.5
+    ]
+  },
+  {
+    "id": "n238",
+    "number": 238,
+    "batch": 12,
+    "name": "Rose Rendezvous",
+    "status": "review",
+    "background": "#345a5a",
+    "ink": "#fff1e2",
+    "accent": "#d7b4c3",
+    "font": "editorial",
+    "framing": "Dominant Afro-Latina beauty with polished finger waves, rose/espresso folded couture and vivid amethyst jewels in a teal-lacquer powder room.",
+    "description": "A right low classic lead is balanced by a small left narrative and narrow upper-left italic feature.",
+    "copy": {
+      "editorial.masthead": "RENDEZVOUS",
+      "editorial.kicker": "A PERSONAL DEFINITION OF GLAMOUR",
+      "editorial.issue": "VOLUME 12 / 19",
+      "hook": "BOLD\nAFTER HOURS.",
+      "description": "The expression of an unmistakable character.",
+      "editorial.coverLines.0.title": "A personal\ndefinition\nof glamour.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n238-v1.png",
+    "maskSrc": "/assets/expansion/masks/n238-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      28,
+      10.4,
+      41,
+      41.8
+    ]
+  },
+  {
+    "id": "n239",
+    "number": 239,
+    "batch": 12,
+    "name": "Folio Front Row",
+    "status": "review",
+    "background": "#315758",
+    "ink": "#fff2df",
+    "accent": "#c8b99f",
+    "font": "editorial",
+    "framing": "A prominent Latino adult in bone/ink graphic cape tailoring takes a supported natural step, carrying a low matte-red folio through a petrol/chrome Art Deco hall.",
+    "description": "A tall right condensed lead and opposing high story keep the low folio, walking hands and complete shoes clear.",
+    "copy": {
+      "editorial.masthead": "FRONT ROW",
+      "editorial.kicker": "YOUR STORY DESERVES AN OPENING",
+      "editorial.issue": "VOLUME 12 / 20",
+      "hook": "THE\nNEXT\nACT.",
+      "description": "A new chapter, led by your own vision.",
+      "editorial.coverLines.0.title": "A distinctive\nopening\nstatement.",
+      "brandKit.name": "YOUR BRAND",
+      "brandKit.website": "yourbrand.com"
+    },
+    "photo": "/assets/expansion/n239-v1.png",
+    "maskSrc": "/assets/expansion/masks/n239-v1.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "crop": [
+      0.1999999999999318,
+      0,
+      1121.6000000000001,
+      1402
+    ],
+    "sourceFace": [
+      44.3,
+      3.6,
+      11.9,
+      11.1
+    ]
   }
 ];
 export const expansionMaskIndex=Object.fromEntries(expansionDrafts.flatMap(d=>[[d.photo,{maskSrc:d.maskSrc||'/assets/expansion/masks/'+d.id+'-v1.png',size:d.size}],...(d.previousPhotos||[]).map(p=>[p.src,{maskSrc:p.maskSrc,size:p.size}])]));

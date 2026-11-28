@@ -1,0 +1,261 @@
+{
+  "id": "n227",
+  "sourceSrc": "/assets/expansion/n227-v1.png",
+  "sourceSha256": "1877e031f68095d86bab186ba39a788b206c781f732f6c4548b59a56d2357936",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n227-v1.png",
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "actual-source-grid-inspected-dark-dense-braid-colour-restoration-excludes-real-pale-paper",
+    "actual-source-grid-traced-dense-right-braid-edge",
+    "actual-source-grid-traced-three-hanging-braid-strands-preserving-real-paper-openings",
+    "actual-source-grid-traced-central-hanging-braid",
+    "actual-source-grid-traced-right-hanging-braid"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 840911,
+  "transparentPixels": 704934,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        508,
+        204
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        615,
+        204
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        560,
+        315
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        560,
+        135
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        558,
+        365
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "braidCrown": {
+      "point": [
+        540,
+        70
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseBraids": {
+      "point": [
+        380,
+        280
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseBraids": {
+      "point": [
+        686,
+        270
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftAmethystDrop": {
+      "point": [
+        448,
+        309
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightAmethystDrop": {
+      "point": [
+        666,
+        298
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "amethystCollar": {
+      "point": [
+        568,
+        450
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftPlumShoulder": {
+      "point": [
+        250,
+        425
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightPlumShoulder": {
+      "point": [
+        800,
+        500
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "plumBodice": {
+      "point": [
+        570,
+        800
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeSupportHand": {
+      "point": [
+        102,
+        1245
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeFoldHand": {
+      "point": [
+        906,
+        1110
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitlePaper": {
+      "point": [
+        100,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleMesh": {
+      "point": [
+        1030,
+        160
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "paperOutsideArm": {
+      "point": [
+        1070,
+        800
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftBraidDenseInner": {
+      "point": [
+        380,
+        300
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "paperBesideLeftBraids": {
+      "point": [
+        340,
+        280
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "actualPaperNearBraidTip": {
+      "point": [
+        335,
+        380
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightBraidLowerInterior": {
+      "point": [
+        686,
+        350
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "paperOutsideRightBraids": {
+      "point": [
+        715,
+        350
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "centralHangingBraid": {
+      "point": [
+        312,
+        870
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "paperLeftOfHangingBraids": {
+      "point": [
+        269,
+        865
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    }
+  },
+  "semanticFailures": [],
+  "sourceUnchanged": true,
+  "maskSha256": "4adb5ea113f7730725b3e398b6221957788e5afea3856cf11fabbe66d2e3ebb7"
+}

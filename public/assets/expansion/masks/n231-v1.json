@@ -1,0 +1,202 @@
+{
+  "id": "n231",
+  "sourceSrc": "/assets/expansion/n231-v1.png",
+  "sourceSha256": "7cc65b5512b6c519db3ea44ba40ca16c6827b2eaee44f974d97fa482d3f8063c",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n231-v1.png",
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "actual-source-traced-opaque-left-micropleated-couture-interior",
+    "actual-source-traced-opaque-right-micropleated-couture-interior"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 1012196,
+  "transparentPixels": 537348,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 0,
+      "mean": 254.956353909465,
+      "opaqueFraction": 0.9996049382716049,
+      "over240Fraction": 0.9996378600823045
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        453,
+        441
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        676,
+        442
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        569,
+        682
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        566,
+        312
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        565,
+        815
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mahoganyCrown": {
+      "point": [
+        535,
+        90
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseWave": {
+      "point": [
+        318,
+        260
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseWave": {
+      "point": [
+        807,
+        310
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftRubyDrop": {
+      "point": [
+        329,
+        666
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightRubyDrop": {
+      "point": [
+        788,
+        673
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rubyCollar": {
+      "point": [
+        659,
+        1096
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftMicropleats": {
+      "point": [
+        110,
+        1100
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightMicropleats": {
+      "point": [
+        1000,
+        1200
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleRelief": {
+      "point": [
+        90,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleRelief": {
+      "point": [
+        1040,
+        180
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "actualGapBelowDrop": {
+      "point": [
+        369,
+        756
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "actualGapRightOfDrop": {
+      "point": [
+        830,
+        730
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leftOpaquePleatInterior": {
+      "point": [
+        100,
+        760
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightOpaquePleatInterior": {
+      "point": [
+        983,
+        970
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "semanticFailures": [],
+  "sourceUnchanged": true,
+  "maskSha256": "cecc09942d3ce6f0a764e3b02a9fbb9b65bd8bb68d5962f92db5761bd0651e4e"
+}

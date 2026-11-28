@@ -1,0 +1,315 @@
+{
+  "id": "n223",
+  "sourceSrc": "/assets/expansion/n223-v1.png",
+  "maskSrc": "/assets/expansion/masks/n223-v1.png",
+  "sourceSha256": "c8181f7f249310a6fb0a42845677bf4d51c87cc2b32cee8ae23ccff681632041",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-and-animal-connected-components",
+  "sourceCorrections": [
+    "fresh-local-source-inference-for-each-separate-animal",
+    "actual-source-traced-leopard-body-and-complete-forepaws",
+    "actual-source-traced-transparent-physical-textile-set-outside-hair-earring-shoulder-silhouette"
+  ],
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 928350,
+  "transparentPixels": 624470,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        621,
+        181
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        718,
+        181
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        669,
+        292
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        669,
+        346
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        667,
+        25
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftFingerWaves": {
+      "point": [
+        526,
+        154
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightBob": {
+      "point": [
+        808,
+        183
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftAmethystEarring": {
+      "point": [
+        561,
+        314
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightAmethystEarring": {
+      "point": [
+        777,
+        315
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "petrolFoldShoulder": {
+      "point": [
+        343,
+        380
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "petrolBodice": {
+      "point": [
+        695,
+        599
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftBareArm": {
+      "point": [
+        390,
+        720
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowWholeCuffHand": {
+      "point": [
+        824,
+        842
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "supportedWholeHand": {
+      "point": [
+        850,
+        1046
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "amethystCuff": {
+      "point": [
+        930,
+        875
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "lowerSilk": {
+      "point": [
+        587,
+        1240
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leopardEye": {
+      "point": [
+        108,
+        909
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leopardMuzzle": {
+      "point": [
+        178,
+        987
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leopardForepaw": {
+      "point": [
+        232,
+        1313
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leopardShoulder": {
+      "point": [
+        190,
+        1113
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftHeaderGranite": {
+      "point": [
+        150,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightHeaderGranite": {
+      "point": [
+        1010,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "graniteNearLeopardEar": {
+      "point": [
+        284,
+        752
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightGranitePier": {
+      "point": [
+        1040,
+        1170
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightInnerElbowGap": {
+      "point": [
+        937,
+        731
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "pinkAboveShoulder": {
+      "point": [
+        212,
+        214
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "backgroundPetrolDrape": {
+      "point": [
+        986,
+        350
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "graniteAboveBareShoulder": {
+      "point": [
+        914,
+        410
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "leopardWholeForepaw": {
+      "point": [
+        178,
+        1320
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "backgroundPetrolBesideWaves": {
+      "point": [
+        488,
+        85
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "denseFingerWaveInterior": {
+      "point": [
+        554,
+        109
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leopardRightEye": {
+      "point": [
+        205,
+        887
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leopardNose": {
+      "point": [
+        178,
+        967
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "sourceUnchanged": true,
+  "semanticFailures": [],
+  "maskSha256": "a915438b6c8b95c2301e3dfe4289e1190a49e3b9660a0e7e3d57ebc857d6dc00"
+}

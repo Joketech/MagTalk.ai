@@ -1,0 +1,217 @@
+{
+  "id": "n228",
+  "sourceSrc": "/assets/expansion/n228-v1.png",
+  "sourceSha256": "32c70323eac7ee97408a942441d820643f9569fc3517fb8b4def54c9b361dea8",
+  "sourceSize": [
+    1122,
+    1402
+  ],
+  "maskSrc": "/assets/expansion/masks/n228-v1.png",
+  "method": "u2netp-fresh-batch12-source-analysis+speaker-connected-component",
+  "modelMd5": "8e83ca70e441ab06c318d82300c84806",
+  "sourceCorrections": [
+    "actual-source-grid-traced-true-metal-elbow-opening"
+  ],
+  "sourceHeaderIndependentlyInspected": true,
+  "opaquePixels": 710988,
+  "transparentPixels": 845171,
+  "faceCheck": {
+    "faceCore": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "leftEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "rightEye": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    },
+    "mouth": {
+      "minimum": 255,
+      "mean": 255.0,
+      "opaqueFraction": 1.0,
+      "over240Fraction": 1.0
+    }
+  },
+  "headerPointChecks": {
+    "leftEye": {
+      "point": [
+        478,
+        218
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightEye": {
+      "point": [
+        578,
+        218
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "mouth": {
+      "point": [
+        535,
+        335
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "forehead": {
+      "point": [
+        540,
+        157
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "chin": {
+      "point": [
+        536,
+        386
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "hairCrown": {
+      "point": [
+        531,
+        50
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftDenseHair": {
+      "point": [
+        410,
+        140
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightDenseHair": {
+      "point": [
+        642,
+        110
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "garnetBrooch": {
+      "point": [
+        716,
+        620
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "platinumCuff": {
+      "point": [
+        649,
+        1227
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "garnetRing": {
+      "point": [
+        849,
+        1150
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeLowHand": {
+      "point": [
+        747,
+        1290
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "wholeCuffHand": {
+      "point": [
+        815,
+        1120
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftRedShoulder": {
+      "point": [
+        225,
+        538
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "rightRedSleeve": {
+      "point": [
+        857,
+        968
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "leftTitleGlass": {
+      "point": [
+        90,
+        150
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "rightTitleDisc": {
+      "point": [
+        1000,
+        300
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "realElbowGap": {
+      "point": [
+        379,
+        1000
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "elbowGapInterior": {
+      "point": [
+        374,
+        993
+      ],
+      "expectedAlpha": 0,
+      "alpha": 0
+    },
+    "redSleeveBesideGap": {
+      "point": [
+        341,
+        1005
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    },
+    "redBodiceBesideGap": {
+      "point": [
+        408,
+        1021
+      ],
+      "expectedAlpha": 255,
+      "alpha": 255
+    }
+  },
+  "semanticFailures": [],
+  "sourceUnchanged": true,
+  "maskSha256": "df1b84a99b542847a738c027ba71662c6bc36f5d69ab881cb37934af011de831"
+}

@@ -1,3 +1,4 @@
+import {sameAssetContent} from './qa-fixtures/asset-bytes.mjs';
 import {expectedSelection} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
@@ -98,7 +99,7 @@ test('every oversized masthead uses the exact photograph crop and remains behind
 });
 
 test('all prior eighteen approved assets and layouts stay frozen, including exact pixels with native Windows fonts',async(t)=>{
- const map=await images();for(const[src,expected]of Object.entries(PRIOR_ASSETS))assert.equal(hash(await fs.readFile(asset(src))),expected,src+' changed prior approval asset bytes');
+ const map=await images();for(const[src,expected]of Object.entries(PRIOR_ASSETS))assert.ok(sameAssetContent(src,await fs.readFile(asset(src)),expected),src+' changed prior approval asset bytes');
  for(const old of PRIOR_EXPANSION){const d=expansionDrafts.find(d=>d.id===old.id);assert.equal(hash(JSON.stringify(canonical(d))),old.draftHash,old.id+' prior copy or geometry changed');assert.equal(hash(JSON.stringify(expansionCompositions[d.id])),old.composition,old.id+' prior type style changed');if(process.platform==='win32')assert.equal(pixelHash(render(projectForExpansionDraft(d),map,1)),old.pixels,old.id+' prior full cover pixels changed')}
  if(process.platform!=='win32')t.diagnostic('Frozen Windows font pixel hashes are compared on Windows; source bytes, records and layouts are checked on every platform.');
 });

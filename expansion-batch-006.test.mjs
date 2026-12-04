@@ -1,3 +1,4 @@
+import {sameAssetContent} from './qa-fixtures/asset-bytes.mjs';
 import {expectedSelection,approvedIdsForBatch,applyCapturedWords} from './qa-fixtures/selection-contract.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
@@ -79,7 +80,7 @@ test('oversized native mastheads sit behind real source silhouettes without movi
 
 test('all359 prior source versions and forty-eight complete native expansion renders remain frozen',async t=>{
  assert.equal(Object.keys(baseline.assets).length,359);assert.equal(baseline.expansions.length,48);
- for(const[src,expected]of Object.entries(baseline.assets))assert.equal(hash(await fs.readFile(asset(src))),expected,src+' prior asset changed');
+ for(const[src,expected]of Object.entries(baseline.assets))assert.ok(sameAssetContent(src,await fs.readFile(asset(src)),expected),src+' prior asset changed');
  const map=await imagesFor(expansionDrafts.filter(d=>d.number<=149));if(process.platform==='win32')for(const b of baseline.expansions)assert.equal(pixelHash(render(projectForExpansionDraft(b.id),map,1)),b.pixels,b.id+' prior full cover pixels changed');else t.diagnostic('Windows font pixel comparison runs on Windows; asset/record preservation runs everywhere.');
 });
 

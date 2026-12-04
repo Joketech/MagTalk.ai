@@ -45,7 +45,7 @@ test('batch eleven activates its actual captured twenty picks while preserving a
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,i)=>'n'+(151+i)));assert.deepEqual(approvedIdsForBatch(7),[]);
  assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,i)=>'n'+(170+i)));
  assert.deepEqual(approvedIdsForBatch(9),['n180','n181','n182','n183','n184','n185','n186','n188','n189']);
- assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,i)=>'n'+(190+i)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),[]);
+ assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,i)=>'n'+(190+i)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),Array.from({length:20},(_,i)=>'n'+(220+i)));assert.deepEqual(approvedIdsForBatch(13),[]);
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:20},(_,i)=>'n'+(200+i)));assert.ok(expansionDrafts.length>=118);assert.ok(expansionDrafts.slice(118).every(d=>d.batch>11));
  const picked=new Set(approvedIdsForBatch(11));
  for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),picked.has(draft.id));assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),picked.has(draft.id))}

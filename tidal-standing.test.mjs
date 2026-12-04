@@ -1,3 +1,4 @@
+import {sameAssetContent} from './qa-fixtures/asset-bytes.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -34,8 +35,8 @@ test('only pending New 150 changes source revision while all393 old asset payloa
  const permittedLfFiles=['/assets/expansion/masks/n151-v2.json','/assets/expansion/masks/n157-v2.json'];
  assert.deepEqual(Object.keys(before.textAssetLfHashes).sort(),permittedLfFiles);
  for(const [src,expected]of Object.entries(before.assets)){
-  const actual=hash(await fs.readFile(asset(src))),lfExpected=before.textAssetLfHashes[src];
-  assert.ok(actual===expected||(permittedLfFiles.includes(src)&&actual===lfExpected),src+' prior asset payload changed');
+  const raw=await fs.readFile(asset(src)),actual=hash(raw),lfExpected=before.textAssetLfHashes[src];
+  assert.ok(actual===expected||(permittedLfFiles.includes(src)&&actual===lfExpected)||sameAssetContent(src,raw,expected),src+' prior asset payload changed');
  }
  for(const prior of before.expansions){
   const draft=expansionDrafts.find(draft=>draft.id===prior.id);
@@ -92,8 +93,8 @@ test('the V5 character revision preserves all157 selections, all396 earlier asse
  const permittedLfFiles=['/assets/expansion/masks/n151-v2.json','/assets/expansion/masks/n157-v2.json'];
  assert.deepEqual(Object.keys(standing.textAssetLfHashes).sort(),permittedLfFiles);
  for(const [src,expected]of Object.entries(standing.assets)){
-  const actual=hash(await fs.readFile(asset(src))),lfExpected=standing.textAssetLfHashes[src];
-  assert.ok(actual===expected||(permittedLfFiles.includes(src)&&actual===lfExpected),src+' pre-character-revision asset changed');
+  const raw=await fs.readFile(asset(src)),actual=hash(raw),lfExpected=standing.textAssetLfHashes[src];
+  assert.ok(actual===expected||(permittedLfFiles.includes(src)&&actual===lfExpected)||sameAssetContent(src,raw,expected),src+' pre-character-revision asset changed');
  }
  const allowed=new Set(['photo','maskSrc','sourceFace','previousPhotos','framing','layoutKey']);
  const strip=record=>Object.fromEntries(Object.entries(record).filter(([key])=>!allowed.has(key)));

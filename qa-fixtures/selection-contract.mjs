@@ -59,14 +59,19 @@ export const batch11Captures=await Promise.all(batch11SelectionSession.captures.
  const capture=await read(entry.file);assert.equal(capture.batchNumber,entry.batchNumber);
  return {...capture,reviewedIds:[...entry.reviewedIds],finalized:entry.finalized===true};
 }));
-const derived=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures},{...batch8SelectionSession,captures:batch8Captures},{...batch9SelectionSession,captures:batch9Captures},{...batch10SelectionSession,captures:batch10Captures},{...batch11SelectionSession,captures:batch11Captures}]);
+export const batch12SelectionSession=await read('selection-session-012.json');
+export const batch12Captures=await Promise.all(batch12SelectionSession.captures.map(async entry=>{
+ const capture=await read(entry.file);assert.equal(capture.batchNumber,entry.batchNumber);
+ return {...capture,reviewedIds:[...entry.reviewedIds],finalized:entry.finalized===true};
+}));
+const derived=deriveSelectionContract([batch5Approval],[{...selectionSession,captures:sessionCaptures},{...batch8SelectionSession,captures:batch8Captures},{...batch9SelectionSession,captures:batch9Captures},{...batch10SelectionSession,captures:batch10Captures},{...batch11SelectionSession,captures:batch11Captures},{...batch12SelectionSession,captures:batch12Captures}]);
 export const expectedSelection=Object.freeze(derived);
 export const sessionAddedIds=Object.freeze(derived.sessionAdditions[0]);
 export const sessionAddedKeys=Object.freeze(sessionAddedIds.map(id=>'expansion:'+id));
 export const batch5ApprovedIds=Object.freeze(batch5Approval.kept.map(row=>row.id));
 export const batch5ApprovedKeys=Object.freeze(batch5ApprovedIds.map(id=>'expansion:'+id));
 export const approvedIdsForBatch=batch=>reviewedIdsForBatch(batch).filter(id=>derived.expansionIds.includes(id));
-export const approvalForId=id=>[...sessionCaptures,batch5Approval,...batch8Captures,...batch9Captures,...batch10Captures,...batch11Captures].find(approval=>approval.kept.some(choice=>choice.id===id));
+export const approvalForId=id=>[...sessionCaptures,batch5Approval,...batch8Captures,...batch9Captures,...batch10Captures,...batch11Captures,...batch12Captures].find(approval=>approval.kept.some(choice=>choice.id===id));
 const wordLimits={'editorial.masthead':24,'editorial.kicker':100,'editorial.issue':70,hook:150,description:500,'editorial.coverLines.0.title':80,'brandKit.name':70,'brandKit.website':150};
 export function applyCapturedWords(project,id,approval=approvalForId(id)||batch5Approval){
  const result=structuredClone(project);

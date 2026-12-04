@@ -37,21 +37,21 @@ function render(project,images,scale=.4,studio=false){const canvas=createCanvas(
 function setAt(project,key,value){const parts=key.split('.');let target=project;for(const part of parts.slice(0,-1))target=target[part];target[parts.at(-1)]=value}
 function textRecords(project){const context=createCanvas(W,H).getContext('2d'),records=[],fill=context.fillText;context.fillText=function(value,x,y,...rest){const metric=context.measureText(String(value));records.push({text:String(value),box:[x-metric.actualBoundingBoxLeft,y-metric.actualBoundingBoxAscent,metric.actualBoundingBoxLeft+metric.actualBoundingBoxRight,metric.actualBoundingBoxAscent+metric.actualBoundingBoxDescent]});return fill.call(context,value,x,y,...rest)};drawExpansionTypography(context,project,{skipMasthead:true});return records}
 
-test('batch twelve adds twenty pending covers while preserving all205 prior selected records,118 earlier drafts and119 native arrangements',()=>{
+test('batch twelve activates all twenty approved picks while preserving all205 prior selected records,118 earlier drafts and119 native arrangements',()=>{
  assert.equal(baseline.selectedCount,205);assert.equal(baseline.selectedPixels.length,205);assert.equal(baseline.expansions.length,118);
- assert.equal(selectedTemplates.length,205);assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,205);assert.equal(starters.length,205);
+ assert.equal(selectedTemplates.length,225);assert.equal(selectedTemplates.length,expectedSelection.total);assert.equal(selectionSnapshot.total,225);assert.equal(starters.length,225);assert.deepEqual(selectedTemplateKeys.slice(205),Array.from({length:20},(_,i)=>'expansion:n'+(220+i)));
  assert.equal(hash(JSON.stringify(canonical(selectedTemplates.slice(0,205)))),baseline.selectedRecordHash,'an existing selected record changed');
  assert.deepEqual(selectedTemplateKeys.slice(0,205),baseline.selectedPixels.map(row=>row.id),'all205 prior selected keys and order must remain frozen');
  assert.deepEqual(approvedIdsForBatch(6),Array.from({length:9},(_,i)=>'n'+(151+i)));assert.deepEqual(approvedIdsForBatch(7),[]);
  assert.deepEqual(approvedIdsForBatch(8),Array.from({length:9},(_,i)=>'n'+(170+i)));
  assert.deepEqual(approvedIdsForBatch(9),['n180','n181','n182','n183','n184','n185','n186','n188','n189']);
- assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,i)=>'n'+(190+i)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),[]);
+ assert.deepEqual(approvedIdsForBatch(10),Array.from({length:10},(_,i)=>'n'+(190+i)));assert.deepEqual(approvedIdsForBatch(11),batch11Captures.flatMap(capture=>capture.kept.map(row=>row.id)));assert.deepEqual(approvedIdsForBatch(12),Array.from({length:20},(_,i)=>'n'+(220+i)));assert.deepEqual(approvedIdsForBatch(13),[]);
  assert.deepEqual(drafts.map(d=>d.id),Array.from({length:20},(_,i)=>'n'+(220+i)));assert.ok(expansionDrafts.length>=138);assert.ok(expansionDrafts.slice(138).every(d=>d.batch>12));
- for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),false);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),false)}
+ for(const draft of drafts){assert.equal(draft.status,'review');assert.equal(selectedTemplateKeys.includes('expansion:'+draft.id),true);assert.equal(starters.some(row=>row.id==='expansion:'+draft.id),true)}
  for(const before of baseline.expansions){const current=expansionDrafts.find(d=>d.id===before.id);assert.ok(current);assert.equal(hash(JSON.stringify(canonical(current))),before.recordHash,before.id+' earlier draft changed')}
  assert.equal(Object.keys(baseline.compositions).length,119);assert.ok(Object.keys(expansionCompositions).length>=139);
  for(const [id,expected]of Object.entries(baseline.compositions))assert.equal(hash(JSON.stringify(expansionCompositions[id])),expected,id+' earlier composition changed');
- assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(11));assert.equal(selectionSnapshot.reviewedExpansionBatches.includes(12),false);
+ assert.deepEqual(selectionSnapshot.reviewedExpansionBatches,expectedSelection.reviewedExpansionBatches);assert.ok(selectionSnapshot.reviewedExpansionBatches.includes(11));assert.equal(selectionSnapshot.reviewedExpansionBatches.includes(12),true);assert.deepEqual(approvedIdsForBatch(7),[]);
  assert.deepEqual(selectionSnapshot.excluded.filter(row=>row.key.startsWith('expansion:')).map(row=>row.key),['expansion:n145','expansion:n179','expansion:n187']);assert.equal(selectedTemplateKeys.includes('expansion:n150'),false);
 });
 

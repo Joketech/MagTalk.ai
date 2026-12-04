@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "existingSelected": 205,
+  "capturedAt": "2026-12-04",
+  "captures": [
+    {
+      "batchNumber": 12,
+      "file": "expansion-batch-012-approval.json",
+      "finalized": true,
+      "reviewedIds": [
+        "n220",
+        "n221",
+        "n222",
+        "n223",
+        "n224",
+        "n225",
+        "n226",
+        "n227",
+        "n228",
+        "n229",
+        "n230",
+        "n231",
+        "n232",
+        "n233",
+        "n234",
+        "n235",
+        "n236",
+        "n237",
+        "n238",
+        "n239"
+      ]
+    }
+  ],
+  "expectedAddedIds": [
+    "n220",
+    "n221",
+    "n222",
+    "n223",
+    "n224",
+    "n225",
+    "n226",
+    "n227",
+    "n228",
+    "n229",
+    "n230",
+    "n231",
+    "n232",
+    "n233",
+    "n234",
+    "n235",
+    "n236",
+    "n237",
+    "n238",
+    "n239"
+  ],
+  "expectedTotal": 225,
+  "request": "The user (Ms. J) approved all twenty Batch 12 covers, New 220–239, in chat on 2026-12-04, answering \"YES\" to adding all twenty to the approved collection (205 to 225). This is a chat approval, not a browser export: no review-page word edits were captured, so the reviewed default words are kept. Preserve the original 205 and all artwork, choices and word edits."
+}

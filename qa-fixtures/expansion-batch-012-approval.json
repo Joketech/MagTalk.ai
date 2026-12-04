@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "batch": "expansion-012",
+  "batchNumber": 12,
+  "existingSelected": 205,
+  "goal": 500,
+  "kept": [
+    {
+      "id": "n220",
+      "number": 220,
+      "name": "Boulevard Instinct"
+    },
+    {
+      "id": "n221",
+      "number": 221,
+      "name": "Dune Rhapsody"
+    },
+    {
+      "id": "n222",
+      "number": 222,
+      "name": "Mineral Command"
+    },
+    {
+      "id": "n223",
+      "number": 223,
+      "name": "Amethyst Instinct"
+    },
+    {
+      "id": "n224",
+      "number": 224,
+      "name": "Canopy Sovereign"
+    },
+    {
+      "id": "n225",
+      "number": 225,
+      "name": "Regal Counterpoint"
+    },
+    {
+      "id": "n226",
+      "number": 226,
+      "name": "Graphic Accord"
+    },
+    {
+      "id": "n227",
+      "number": 227,
+      "name": "Paper Reserve"
+    },
+    {
+      "id": "n228",
+      "number": 228,
+      "name": "Crimson Asset"
+    },
+    {
+      "id": "n229",
+      "number": 229,
+      "name": "Ivory Capital"
+    },
+    {
+      "id": "n230",
+      "number": 230,
+      "name": "Ember Resolve"
+    },
+    {
+      "id": "n231",
+      "number": 231,
+      "name": "Ruby Afterglow"
+    },
+    {
+      "id": "n232",
+      "number": 232,
+      "name": "Copper Defiance"
+    },
+    {
+      "id": "n233",
+      "number": 233,
+      "name": "Jade Fortune"
+    },
+    {
+      "id": "n234",
+      "number": 234,
+      "name": "Roller Rhapsody"
+    },
+    {
+      "id": "n235",
+      "number": 235,
+      "name": "Folio Meridian"
+    },
+    {
+      "id": "n236",
+      "number": 236,
+      "name": "Mint Backstage"
+    },
+    {
+      "id": "n237",
+      "number": 237,
+      "name": "Chrome Rehearsal"
+    },
+    {
+      "id": "n238",
+      "number": 238,
+      "name": "Rose Rendezvous"
+    },
+    {
+      "id": "n239",
+      "number": 239,
+      "name": "Folio Front Row"
+    }
+  ],
+  "words": {}
+}

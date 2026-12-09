@@ -15,13 +15,17 @@ export function validateJob(d){
  if(!Array.isArray(d.captions)||d.captions.length>100||d.captions.some(c=>typeof c.text!=='string'||c.text.length>1000||!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.start<0||c.end<=c.start||c.end>d.duration+.1))throw Error('Invalid captions.');
  return d;
 }
-export function createServer({workerURL=process.env.TALKING_WORKER_URL||'',workerToken=process.env.TALKING_WORKER_TOKEN||''}={}){
- const jobs=new Map();
+// Extra host names (no port) allowed besides localhost, e.g. a private Tailscale address in front of this server.
+export function parseAllowedHosts(value=''){return String(value).split(',').map(s=>s.trim().toLowerCase()).filter(s=>/^[a-z0-9.-]+$/.test(s)&&s!=='localhost'&&s!=='127.0.0.1')}
+export function createServer({workerURL=process.env.TALKING_WORKER_URL||'',workerToken=process.env.TALKING_WORKER_TOKEN||'',allowedHosts=parseAllowedHosts(process.env.MAGTALK_ALLOWED_HOSTS)}={}){
+ const jobs=new Map(),extraHosts=new Set(allowedHosts.map(h=>h.toLowerCase()));
+ const hostAllowed=host=>{const m=/^([a-z0-9.-]+)(?::(\d+))?$/i.exec(host||'');if(!m)return false;const name=m[1].toLowerCase();return ((name==='localhost'||name==='127.0.0.1')&&m[2]!==undefined)||extraHosts.has(name)};
+ const originAllowed=(origin,host)=>origin==='http://'+host||(extraHosts.has(String(host).split(':')[0].toLowerCase())&&origin==='https://'+host);
  const json=(res,status,data)=>{res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify(data))};
  async function call(path,options={}){if(!workerURL)throw Error('No GPU worker configured.');const base=new URL(workerURL);if(!['http:','https:'].includes(base.protocol)||base.username||base.password)throw Error('Invalid worker address.');return fetch(new URL(path,base),{...options,redirect:'error',headers:{...(workerToken?{Authorization:'Bearer '+workerToken}:{}),...options.headers},signal:AbortSignal.timeout(30000)})}
  return http.createServer(async(req,res)=>{try{
- const host=req.headers.host;if(!host||!/^((localhost)|(127\.0\.0\.1)):\d+$/.test(host))return json(res,403,{error:'Local preview only.'});
- if(req.headers.origin&&req.headers.origin!=='http://'+host)return json(res,403,{error:'Cross-origin requests are not allowed.'});
+ const host=req.headers.host;if(!hostAllowed(host))return json(res,403,{error:'Local preview only.'});
+ if(req.headers.origin&&!originAllowed(req.headers.origin,host))return json(res,403,{error:'Cross-origin requests are not allowed.'});
  const url=new URL(req.url,'http://'+host);res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');
  if(url.pathname==='/api/health')return json(res,200,{ok:true,app:'magtalk-business-magazine-studio',generation:'external-worker-required'});
  if(url.pathname==='/api/worker'&&req.method==='GET'){
@@ -41,4 +45,4 @@ export function createServer({workerURL=process.env.TALKING_WORKER_URL||'',worke
  const path=resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));if(!path.startsWith(root.endsWith(sep)?root:root+sep))return json(res,404,{error:'Not found.'});const info=await stat(path).catch(()=>null);if(!info?.isFile()||!types[extname(path)])return json(res,404,{error:'Not found.'});res.writeHead(200,{'Content-Type':types[extname(path)],'Cache-Control':'no-cache'});res.end(await readFile(path));
  }catch(e){if(!res.headersSent)json(res,502,{error:'The preview could not complete this request.'});else res.destroy()}});
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){const port=Number(process.env.PORT)||4270;const server=createServer();server.listen(port,'127.0.0.1',()=>console.log(`MagTalk.ai preview: http://127.0.0.1:${port}/`))}
+if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){const port=Number(process.env.PORT)||4270,bind=process.env.HOST||'127.0.0.1';const server=createServer();server.listen(port,bind,()=>console.log(`MagTalk.ai preview: http://${bind}:${port}/`))}

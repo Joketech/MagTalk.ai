@@ -1,0 +1,13 @@
+# Private MagTalk.ai on the Contabo server.
+# It listens only on the server itself (127.0.0.1:4270); Tailscale serve gives it a private HTTPS link.
+services:
+  magtalk:
+    build: .
+    container_name: magtalk
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4270:4270"
+    environment:
+      MAGTALK_ALLOWED_HOSTS: ${MAGTALK_ALLOWED_HOSTS:-the-s-mission-control.tail23d602.ts.net}
+      TALKING_WORKER_URL: ${TALKING_WORKER_URL:-}
+      TALKING_WORKER_TOKEN: ${TALKING_WORKER_TOKEN:-}
